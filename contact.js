@@ -8,6 +8,7 @@
   const status = form.querySelector('.send-state');
   const label = form.querySelector('.send-label');
   const again = form.querySelector('.anew');
+  const copy = form.querySelector('.copy-message');
   const message = form.elements.namedItem('message');
   const address = new URL(form.action);
   const ready = label.textContent;
@@ -16,6 +17,14 @@
   function report(text, state) {
     status.dataset.state = state;
     status.textContent = text;
+    if (copy) {
+      copy.hidden = state !== 'error';
+      copy.textContent = 'Copy message';
+    }
+  }
+
+  function unconfirmed() {
+    report('We couldn’t confirm delivery. Your note may already be in our inbox. Save a copy and wait a few minutes before sending again.', 'error');
   }
 
   function clearError() {
@@ -24,6 +33,16 @@
   }
 
   form.addEventListener('input', clearError);
+  if (copy) copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(message.value);
+      copy.textContent = 'Message copied';
+    } catch {
+      message.focus();
+      message.select();
+      copy.textContent = 'Text selected. Use Copy on your device.';
+    }
+  });
   again.addEventListener('click', () => {
     fields.hidden = false;
     again.hidden = true;
@@ -57,7 +76,7 @@
     report('Sending your message…', 'pending');
     const controller = new AbortController();
     const slow = setTimeout(() => {
-      report('Sending can take a minute or two. Keep this tab open and please send only once.', 'pending');
+      report('Sending can take a few minutes. Keep this tab open and please send only once.', 'pending');
     }, 8000);
     const limit = setTimeout(() => controller.abort(), 240000);
     try {
@@ -72,7 +91,7 @@
       const result = await response.json();
       if (!response.ok || ![true, 'true'].includes(result.success) ||
           /activat|confirm your email|captcha/i.test(result.message || '')) {
-        report('The email service did not confirm your message. Your text is still here. Please save a copy and try again later.', 'error');
+        unconfirmed();
         return;
       }
       form.reset();
@@ -81,7 +100,7 @@
       report('Thank you. The email service accepted your message for Project Salvage.', 'sent');
       again.focus();
     } catch {
-      report('We couldn’t confirm delivery. Your text is still here. Please save a copy and wait before trying again to avoid a duplicate.', 'error');
+      unconfirmed();
     } finally {
       clearTimeout(slow);
       clearTimeout(limit);
