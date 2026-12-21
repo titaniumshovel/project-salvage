@@ -1,0 +1,214 @@
+{
+  "status": "AI analysis of drawing only. No human verification.",
+  "sheet_sha256": "5141d09d09df47eed069cb98e640f6ea4b1f0eb636f67a432df301b963b1ec5c",
+  "boxes_216dpi": {
+    "stern": {
+      "center": [
+        701.5,
+        164.5
+      ],
+      "min": [
+        587,
+        37
+      ],
+      "max": [
+        816,
+        292
+      ]
+    },
+    "hull": {
+      "center": [
+        453.5,
+        386.0
+      ],
+      "min": [
+        323,
+        191
+      ],
+      "max": [
+        584,
+        581
+      ]
+    },
+    "wheelhouse": {
+      "center": [
+        174.5,
+        824.0
+      ],
+      "min": [
+        53,
+        726
+      ],
+      "max": [
+        296,
+        922
+      ]
+    },
+    "reel": {
+      "center": [
+        994.5,
+        458.5
+      ],
+      "min": [
+        959,
+        417
+      ],
+      "max": [
+        1030,
+        500
+      ]
+    },
+    "moor": {
+      "center": [
+        190.0,
+        253.0
+      ],
+      "min": [
+        142,
+        216
+      ],
+      "max": [
+        238,
+        290
+      ]
+    }
+  },
+  "boxes_288dpi": {
+    "stern": {
+      "center": [
+        935.0,
+        220.0
+      ],
+      "min": [
+        782,
+        50
+      ],
+      "max": [
+        1088,
+        390
+      ]
+    },
+    "hull": {
+      "center": [
+        605.0,
+        514.5
+      ],
+      "min": [
+        431,
+        255
+      ],
+      "max": [
+        779,
+        774
+      ]
+    },
+    "wheelhouse": {
+      "center": [
+        232.0,
+        1099.0
+      ],
+      "min": [
+        70,
+        969
+      ],
+      "max": [
+        394,
+        1229
+      ]
+    },
+    "reel": {
+      "center": [
+        1325.0,
+        610.5
+      ],
+      "min": [
+        1277,
+        555
+      ],
+      "max": [
+        1373,
+        666
+      ]
+    },
+    "moor": {
+      "center": [
+        253.0,
+        337.0
+      ],
+      "min": [
+        189,
+        288
+      ],
+      "max": [
+        317,
+        386
+      ]
+    }
+  },
+  "bar_transitions_px": {
+    "1142": [
+      903.5,
+      1010.5
+    ],
+    "1153": [
+      903.5,
+      905.5,
+      930.5,
+      958.5,
+      982.5,
+      1010.5
+    ]
+  },
+  "outer_dark_center_gap_px": 106.0,
+  "bar_span_px": 104.0,
+  "illustrative_distances": [
+    {
+      "pair": [
+        "stern",
+        "hull"
+      ],
+      "box_gap_xy_px": [
+        3,
+        0
+      ],
+      "box_gap_ft": 0.23,
+      "closest_ink_ft": 1.23
+    },
+    {
+      "pair": [
+        "hull",
+        "wheelhouse"
+      ],
+      "box_gap_xy_px": [
+        37,
+        195
+      ],
+      "box_gap_ft": 15.27,
+      "closest_ink_ft": 21.75
+    },
+    {
+      "pair": [
+        "hull",
+        "moor"
+      ],
+      "box_gap_xy_px": [
+        114,
+        0
+      ],
+      "box_gap_ft": 8.77,
+      "closest_ink_ft": 16.52
+    },
+    {
+      "pair": [
+        "stern",
+        "reel"
+      ],
+      "box_gap_xy_px": [
+        189,
+        165
+      ],
+      "box_gap_ft": 19.3,
+      "closest_ink_ft": 22.6
+    }
+  ]
+}

@@ -138,6 +138,11 @@ html:has(dialog[open]) {overflow:hidden}
 .viewerbar a,.viewerbar button span {color:var(--lime)}
 .viewerbar button span {font-size:1.4rem}
 #large {object-fit:contain;width:100%;max-height:calc(95dvh - 8rem)}
+.review-link {margin-top:1.65rem;color:var(--tone);line-height:1.55;font-size:.88rem;max-width:46ch}
+.review-link a {font-weight:600;color:var(--deep);font-size:.945rem}
+.review-row {margin-top:2.25rem;padding:clamp(1.4rem,3vw,3.25rem);background:var(--mist);display:grid;grid-template-columns:1fr 1.42fr;gap:5%;align-items:center}
+.review-row p {color:var(--tone);margin-bottom:.8rem}
+@media (max-width:790px) {.review-row {grid-template-columns:1fr;gap:1rem}.review-link {margin-top:1.25rem}}
 @media (max-width:1120px) {
   .width {width:91%}.hero {gap:3.8vw;grid-template-columns:5fr 6fr}
   .lead {padding-bottom:1.4rem}

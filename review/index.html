@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reading the wreck · Project Salvage</title>
+  <meta name="description" content="Check the trawler’s reel, windows and sonar against the original images. All interpretations here come from AI and have no human verification.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#103a34">
+  <meta property="og:title" content="Reading the wreck · An AI analysis for human review">
+  <meta property="og:description" content="Can you trace the axle on the Stellwagen trawler’s reel? Try your own marks and check an unverified AI interpretation.">
+  <meta property="og:image" content="https://titaniumshovel.github.io/project-salvage/images/net-reel.jpg">
+  <meta property="og:image:alt" content="A diver and a net reel on the seabed. NOAA / Stellwagen Bank National Marine Sanctuary.">
+  <link rel="canonical" href="https://titaniumshovel.github.io/project-salvage/review/">
+  <link rel="icon" type="image/svg+xml" href="../images/mark.svg">
+  <link rel="stylesheet" href="../guide.css">
+  <link rel="stylesheet" href="review.css">
+  <script defer src="review.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the review</a>
+<header class="mast">
+  <div class="width">
+    <a class="brand" href="../index.html"><img src="../images/mark.svg" alt="" width="48" height="44">Project Salvage</a>
+    <nav aria-label="Image review"><a href="#reel">Reel</a><a href="#house">Windows</a><a href="#sonar">Sonar</a><a href="#length">Length</a><a href="#help">Review</a></nav>
+    <a class="out" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md">Methods <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <div class="width intro">
+    <div>
+      <p class="eyebrow loc"><span class="beacon" aria-hidden="true"></span>Stellwagen Bank · 21 December 2026</p>
+      <h1>Reading the wreck</h1>
+    </div>
+    <div>
+      <p class="notice"><strong>AI analysis only.</strong> No human has verified these interpretations.</p>
+      <p>The vessel remains unidentified. Compare the AI’s markings with the original survey and dive images, or make your own marks first.</p>
+    </div>
+  </div>
+  <section class="width feature" id="reel" aria-labelledby="reel-title">
+    <div class="first-copy">
+      <p class="eyebrow">01 &nbsp; / &nbsp; The net reel</p>
+      <h2 id="reel-title">Where does the axle point?</h2>
+      <p>Follow the barrel through the middle of the reel. If the axle is straight, its center and both end hubs should appear on one line in a photograph with little lens distortion.</p>
+      <p>Look at the bright spot high on the right rim. Is that where you would expect the axle to emerge?</p>
+      <details id="answer">
+        <summary>See the AI finding</summary>
+        <p>Two sets of end marks put the spot <strong>87 and 98 pixels</strong> off the line. The middle marks miss by less than 3 pixels. The spot is a poor fit for a straight axle tip. It could still be a different fitting or marine growth.</p>
+        <p>The two sets use the same image. They tell us little about a hidden drive or the true sizes of the two bays.</p>
+      </details>
+    </div>
+    <figure class="viewer">
+      <div class="plate" id="reel-photo">
+        <img width="600" height="338" src="../images/net-reel.jpg" alt="A diver behind a loose reel with two large end plates, a smaller central plate and a bright spot near the upper right rim." fetchpriority="high">
+        <svg viewBox="0 0 600 338" id="reel-layer" aria-hidden="true"></svg>
+        <button id="pick" hidden type="button" aria-label="Mark a point on the reel" aria-describedby="instructions readout"></button>
+      </div>
+      <div class="tools js" role="group" aria-label="Reel markings" id="reel-tools">
+        <button type="button" aria-pressed="true" data-mode="plain">Photo alone</button>
+        <button type="button" aria-pressed="false" data-mode="first">AI 1</button>
+        <button type="button" aria-pressed="false" data-mode="second">AI 2</button>
+        <button type="button" aria-pressed="false" data-mode="own">Mark your own</button>
+      </div>
+      <div id="own" hidden>
+        <p id="instructions">Mark the center of each end hub, then a point you want to test. Tap the photo or use the arrow keys and Enter. Hold Shift for larger steps.</p>
+        <div class="reset-row"><button type="button" id="undo">Undo</button><button type="button" id="reset">Start over</button><span>No marks are saved or sent.</span></div>
+      </div>
+      <p class="readout js" role="status" id="readout">Try your own marks before looking at the two AI overlays.</p>
+      <figcaption><span>G &nbsp;·&nbsp; NOAA / SBNMS</span><a href="../images/net-reel.jpg">Open original ↗</a></figcaption>
+    </figure>
+  </section>
+  <aside class="width comparison">
+    <h3>Three views of one reel</h3>
+    <p>The end plates and smaller divider recur in <a href="https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_unid_trawl_mooring.pdf#page=2">guide photo 5</a> and a <a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue8_2015-5944.pdf#page=3">2015 dive newsletter</a>. The apparent spacing changes with the camera angle and the chosen centers. No maker, drive side or exact ratio follows from these views.</p>
+  </aside>
+  <section class="findings" id="house" aria-labelledby="house-title">
+    <div class="width chapter">
+      <div class="kicker"><span class="eyebrow">02 &nbsp; / &nbsp; Wheelhouse</span></div>
+      <div class="sectionhead">
+        <h2 id="house-title">Two windows hold up</h2>
+        <p>The left and middle openings in B appear to match the second and third in A. The right opening is harder to place. The complete window count is still unknown.</p>
+      </div>
+      <div class="pair shots">
+        <figure>
+          <a href="../images/wheelhouse.jpg"><img src="../images/wheelhouse.jpg" width="1000" height="564" loading="lazy" alt="Wide view with a diver at the wheelhouse, four openings and a triangular fitting on the roof."></a>
+          <figcaption><span class="mono">A</span> Wide view · Count from the left</figcaption>
+        </figure>
+        <figure>
+          <a href="../images/detail.jpg"><img src="../images/detail.jpg" width="600" height="338" loading="lazy" alt="Three window openings seen from closer to the roof fitting."></a>
+          <figcaption><span class="mono">B</span> Closer view · Three openings</figcaption>
+        </figure>
+      </div>
+      <div class="notesplit">
+        <h3>What if we hide part of the evidence?</h3>
+        <div>
+          <p>The AI matched surface textures away from the windows. Then it removed a different area of matches each time. The first two predictions moved by under 5 pixels. The third moved by up to 20 pixels and lay outside the area covered by the matches.</p>
+          <p>Follow the slant of the pillar up toward the triangular fitting. Its tip is close to that line in both views. The mounting feet are difficult to see, so the fitting’s depth remains unknown.</p>
+          <a class="under" href="../index.html#evidence">Compare the marked windows ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="width chapter" id="sonar" aria-labelledby="sonar-title">
+    <div class="kicker"><span class="eyebrow">03 &nbsp; / &nbsp; Side-scan and multibeam</span></div>
+    <div class="sectionhead">
+      <h2 id="sonar-title">Three large pieces, one elusive reel</h2>
+      <p>The drawing fits the side-scan best with stern, hull and wheelhouse from left to right. Try moving the three reference marks. The predicted reel position shifts even when the large pieces keep their order.</p>
+    </div>
+    <div class="pair scans">
+      <figure>
+        <a class="plate" href="../images/side-scan.jpg">
+          <img width="600" height="338" src="../images/side-scan.jpg" alt="Three prominent areas interrupt the rippled seabed in the grayscale sonar display." loading="lazy">
+          <svg id="scan-layer" viewBox="0 0 600 338" aria-hidden="true"></svg>
+        </a>
+        <figcaption><span class="mono">J</span> Side-scan · Open original</figcaption>
+      </figure>
+      <figure>
+        <a class="plate" href="../images/multibeam.jpg">
+          <img width="596" height="338" src="../images/multibeam.jpg" alt="Oblique multibeam rendering with three rises in a row from lower left to upper right." loading="lazy">
+          <svg id="depth-layer" viewBox="0 0 596 338" aria-hidden="true"></svg>
+        </a>
+        <figcaption><span class="mono">K</span> Multibeam · Open original</figcaption>
+      </figure>
+      <div id="scan-tools" role="group" aria-label="Side-scan reference marks" class="tools js">
+        <button type="button" aria-pressed="false" data-mode="plain">No marks</button>
+        <button type="button" aria-pressed="true" data-mode="first_review">First marks</button>
+        <button type="button" aria-pressed="false" data-mode="whole">Whole shapes</button>
+        <button type="button" aria-pressed="false" data-mode="lower">Lower areas</button>
+        <button type="button" aria-pressed="false" data-mode="midway">Halfway</button>
+        <button type="button" aria-pressed="false" data-mode="visual">By eye</button>
+      </div>
+      <p class="readout js" role="status" id="scan-reading"></p>
+    </div>
+    <div class="notesplit">
+      <h3>How often do the ends switch?</h3>
+      <div>
+        <p>In J the leading order survived <strong>602 of 729</strong> small shifts of the whole-shape marks. The other 127 favored a mirrored reversal. The ring on J is where the fit puts the reel. The seabed often looks just as rough elsewhere.</p>
+        <p>K shows the bottom at an angle. Across 60 ways to flatten the view and mark the three rises, the middle stayed the same. The ends switched in 11. The two images and the drawing may share survey data. None of these counts gives the odds of a match.</p>
+        <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md#sonar">Check the assumptions ↗</a>
+      </div>
+    </div>
+  </section>
+  <section class="length-band" id="length" aria-labelledby="length-title">
+    <div class="width chapter">
+      <div class="kicker"><span class="eyebrow">04 &nbsp; / &nbsp; A length experiment</span></div>
+      <div class="measure">
+        <div>
+          <h2 id="length-title">55 feet or 65?</h2>
+          <p>The <a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">dive team</a> estimated 55 feet. <a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA</a> estimates 65. The 19-foot width was measured near the stern. The full extent of the bow is unclear. Neither figure is an end-to-end measurement.</p>
+          <p>Try changing how much hull the image might hide. At 15% extra, 55 feet scores higher. At 50% extra, 65 feet does. <strong>We can’t measure that missing portion here.</strong></p>
+        </div>
+        <div class="experiment">
+          <div class="js" id="ruler">
+            <label for="extra">Extra length beyond the visible hull section <output id="extra-val" for="extra">15%</output></label>
+            <input type="range" id="extra" min="0" max="65" step="1" value="15" aria-describedby="score-note">
+            <div class="rangelimits"><span>None</span><span>65% extra</span></div>
+          </div>
+          <div class="chartrow"><span>55 ft</span><div class="track"><div id="short" style="width:95.9%"></div></div><span id="short-value">0.959</span></div>
+          <div class="chartrow"><span>65 ft</span><div class="track"><div id="long" style="width:83.1%"></div></div><span id="long-value">0.831</span></div>
+          <p id="score-note">Illustrative scores from 0 to 1. Higher means a closer fit to the model’s assumptions. These are not probabilities.</p>
+          <p id="score-reading" role="status">At 15% extra hull length, 55 ft fits better.</p>
+        </div>
+      </div>
+      <p class="caution">A second problem is scale. The guide drawing would make 19 feet span about 42–44 pixels on the side-scan. The model assumes it can see 52–62 pixels of that width. Both assumptions can’t hold together. Keep both estimates open.</p>
+    </div>
+  </section>
+  <section class="chapter width" id="details" aria-labelledby="detail-title">
+    <div class="kicker"><span class="eyebrow">05 &nbsp; / &nbsp; Other details</span></div>
+    <div class="sectionhead">
+      <h2 id="detail-title">Which view is missing?</h2>
+      <p>These are questions for anyone with existing footage. A few continuous seconds can show what connects to what. A single frame can hide the connection.</p>
+    </div>
+    <div class="catalog">
+      <article>
+        <a href="../images/aft-door.jpg"><img src="../images/aft-door.jpg" alt="Rounded corners of the rear doorway viewed from the outside." width="1000" height="750" loading="lazy"></a>
+        <div><p class="eyebrow">C &amp; D · Wheelhouse</p><h3>Inside the doorway</h3>
+        <p>Could a frame show the inner beam or a number? The <a href="https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-11-600.jpg">helm view by Heather Knowles</a> shows equipment. The AI could not read a reliable identifier.</p></div>
+      </article>
+      <article>
+        <a href="../images/hull-opening.jpg"><img src="../images/hull-opening.jpg" alt="Diver next to an elongated opening near a raised plate edge." width="1000" height="563" loading="lazy"></a>
+        <div><p class="eyebrow">E &amp; I · Hull section</p><h3>Two different openings?</h3>
+        <p>Compare the elongated opening with the round dark shape beside two ribs in the <a href="../images/netting.jpg">netting view</a>. A continuous pan might link them to the same piece.</p></div>
+      </article>
+      <article>
+        <a href="../images/rudder-post.jpg"><img src="../images/rudder-post.jpg" alt="Line wrapped around a post on the inverted stern." width="600" height="338" loading="lazy"></a>
+        <div><p class="eyebrow">F &amp; H · Inverted stern</p><h3>Follow the curve</h3>
+        <p>NOAA calls F the rudder post. Is the arch in <a href="https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-8-600.jpg">Heather Knowles’s photo</a> the bent propeller shaft described in the guide? Look for an unbroken view from the housing to the free end.</p></div>
+      </article>
+    </div>
+  </section>
+  <section class="help" id="help" aria-labelledby="review-title">
+    <div class="width chapter">
+      <div class="kicker"><span class="eyebrow">06 &nbsp; / &nbsp; Human review needed</span></div>
+      <div class="sectionhead">
+        <h2 id="review-title">What do you see?</h2>
+        <p>AI produced the analysis, markings and code. No human has verified the interpretations. A correction is most useful with the image letter, the feature, and a pixel position, page or timecode. Say what else it could be.</p>
+      </div>
+      <div class="actions">
+        <a class="action" href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Share a correction <span aria-hidden="true">↗</span></a>
+        <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md">Read the full analysis</a>
+        <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/analysis/photo_review.py">Python code</a>
+        <a class="under" href="../analysis/photo-review.json">All results (JSON)</a>
+      </div>
+      <p class="note">Use existing records and imagery. Keep locations, fishing marks, personal information and material you lack permission to publish out of public replies. Please leave the wreck undisturbed.</p>
+    </div>
+  </section>
+  <p class="width" id="load-note" hidden>The interactive controls are unavailable. The original images, findings and <a href="../analysis/photo-review.json">numerical results</a> are still available.</p>
+</main>
+<footer class="width">
+  <a class="footbrand" href="../index.html">Project Salvage</a>
+  <p>Images shown on this page by <a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA / Stellwagen Bank National Marine Sanctuary</a>. The overlays are separate AI interpretations. Independent project without agency endorsement.</p>
+  <nav aria-label="Sources and project"><a href="../images/sources.json">Image credits</a><a href="https://github.com/titaniumshovel/project-salvage">GitHub</a><a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Public research log ↗</a></nav>
+</footer>
+</body>
+</html>

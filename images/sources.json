@@ -16,5 +16,41 @@
     "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
     "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-5-600.jpg",
     "sha256": "709c09d2d75fe7ca8503153e4fe312dab14e626c59b63a23969f633237985e36"
+  },
+  {
+    "file": "images/aft-door.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-9-1000.jpg",
+    "sha256": "9eb037192fd43e3367c5a942b757bb0b56fc5802b4f0d93b62876b7ed458bc13"
+  },
+  {
+    "file": "images/hull-opening.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-7-1000.jpg",
+    "sha256": "39e4d084685f45ff5c4a71d9db990d065811628e502b6bb485a1261c89b826a5"
+  },
+  {
+    "file": "images/rudder-post.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-4-600.jpg",
+    "sha256": "bb66bdf207e57a9a9a68b47c3fb4c40068872f547dcbc883e6736615d72d8f39"
+  },
+  {
+    "file": "images/netting.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-6-600.jpg",
+    "sha256": "016b08606f04354be9abc4c64c49ebddc02b517e12bf8aaaa73c4b81b52dc408"
+  },
+  {
+    "file": "images/side-scan.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-scan-1-600.jpg",
+    "sha256": "b4e697f005bc6bca8d0923144363d6da6a22b97a961aeba32ead12b6851cefed"
+  },
+  {
+    "file": "images/multibeam.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-scan-2-600.jpg",
+    "sha256": "abdb6064b0b8010f0cfb342d88e0396bbcfa5db7451ab180e98a68993a5242f7"
   }
 ]

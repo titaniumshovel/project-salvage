@@ -1,5 +1,7 @@
 # Which openings appear in both views?
 
+> **AI analysis only. No human has verified these interpretations.** The [extended review](photo-review.md) tests the pairings after removing entire groups of matches and examines the reel, stern and sonar.
+
 **Two pairings are well supported. A third is tentative.** A fish partly obscures the first opening in the wide view. The two photographs alone cannot establish a total window count or give the dimensions of the house.
 
 [Use the marked comparison](https://titaniumshovel.github.io/project-salvage/#evidence) · [Wide original](../images/wheelhouse.jpg) · [Close original](../images/detail.jpg)
