@@ -2,10 +2,10 @@
   <img src="images/mark.svg" width="63" alt="">
 </p>
 <h1 align="center">Project Salvage</h1>
-<p align="center"><strong>Can you name the steel trawler on Stellwagen Bank?</strong><br>
-An independent inquiry into a shipwreck off Cape Cod, Massachusetts</p>
+<p align="center"><strong>Can you identify the Stellwagen Bank trawler?</strong><br>
+An independent investigation of an unidentified steel fishing vessel wreck off Cape Cod, Massachusetts</p>
 <p align="center">
-  <a href="https://titaniumshovel.github.io/project-salvage/"><strong>Open the photo guide</strong></a> &nbsp; · &nbsp;
+  <a href="https://titaniumshovel.github.io/project-salvage/"><strong>Stellwagen Bank shipwreck guide</strong></a> &nbsp; · &nbsp;
   <a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/"><strong>Public research log on ChatGPT</strong></a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/review/">Image review</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/hulls/">Hull comparison</a> &nbsp; · &nbsp;
