@@ -1,5 +1,7 @@
 # The film shown in Plymouth
 
+**AI analysis only. No human has verified the links between these records or the date estimates.**
+
 **Can you place a copy of a short dive film shown on October 22, 2009?** The published meeting record confirms the screening. Two accounts strongly suggest the subject was the unidentified trawler on Stellwagen Bank. We have not located a playable copy.
 
 [The photo guide](https://titaniumshovel.github.io/project-salvage/) · [Share a public reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
@@ -18,7 +20,37 @@ Two useful catalog phrases are **The SAC Dive** and **Stellwagen SAC Dive**. The
 
 The sanctuary's ecology team [reviewed earlier ROV and diver surveys](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/45sacminutes.pdf#page=6). In [March 2016, PDF 22](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/46sacminutes.pdf#page=22), the team listed a shallow unidentified trawler for future analysis. The report leaves the survey date, camera and review outcome open. The team's material could include the same film.
 
-A [2021 archive proposal, items 10 and 15](https://www.ncei.noaa.gov/archive/atrac/export/2021-05-11T14-36-48.pdf?id=63171#page=2) describes a spreadsheet indexing video segments by wreck and year. [The project listing](https://www.ncei.noaa.gov/archive/atrac/projectdetails.html?id=16630) does not establish coverage of this trawler. Any public catalog reference would help even if the media itself is restricted.
+## What the 18-wreck study leaves open
+
+In [a firsthand account](https://kirstinmeyer.blogspot.com/2021/09/artificial-reefs.html), Kirstin Meyer-Kaiser describes reviewing sanctuary archaeological video going back to 2003 alongside newer work. There are **two different spreadsheets** to distinguish.
+
+- **Published study.** Under Supplementary material for [Meyer-Kaiser, Mires and Haskell (2022)](https://doi.org/10.3354/meps13987), the *Totals* sheet covers 18 wrecks. Rows 16–18 list three 2009 samples. All three are wood, at depths of 105, 82 and 80 **meters**. The trawler lies at roughly 105–110 **feet** (32–34 m). The three metal entries in rows 10, 11 and 15 are *Mystery Collier*, *NF 2006 Target 1* and *Josephine Marie*. None fits this wreck. The *Paul Palmer* row concerns 2005. [Check the spreadsheet locally](../analysis/check_study.py) with the publisher’s original file. The script omits location columns.
+- **Film inventory sought.** Item 15 of [NOAA request 63171](https://www.ncei.noaa.gov/archive/atrac/export/2021-05-11T14-36-48.pdf?id=63171#page=2) describes a list connecting **video segment names to years and wrecks**. Item 10 distinguishes historical sanctuary material from the 2019–20 *Pixel* ROV work. Still filenames record when someone extracted a frame. A folder label and the corresponding index row could tell us which dive it belongs to.
+
+[Project 16630](https://www.ncei.noaa.gov/archive/atrac/projectdetails.html?id=16630) records an affirmative archive decision with ingest pending when checked on December 21, 2026. The proposal includes frame grabs, counts and selected highlights. It does not promise a complete set of original recordings. We have found no public copy of the segment index and no confirmed row for this wreck. All 18 published rows have an age value. Whether unknown age caused any footage to be left out is an open question.
+
+**The most useful clue would be a segment label, year and timecode** from a source folder, an unused clip or the 2016 review notes. Keep the original recording, the short film and any later analysis separate until a catalog entry or matching frames connect them.
+
+## Where to look in an August dive log
+
+The [dive newsletter, pp. 7–8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) describes a Friday in mid-August 2009. It also says *Gauntlet* visited *Paul Palmer* the same weekend. A dated entry for either trip could help find the other. There is no statement that the second visit fell on Sunday.
+
+**Try August 14–16 first, then August 21–23.** The Friday readings are very similar. Sunday is what separates these weekends in two regional buoy records. August 7–9 was calm too. We kept all four full Friday-to-Sunday weekends in the data.
+
+| Weekend | NOAA 44013 Fri / Sat / Sun | NERACOOS A01 Fri / Sat / Sun |
+| --- | --- | --- |
+| August 7–9 | 0.42 / 0.41 / 0.33 | 0.40 / 0.54 / 0.42 |
+| August 14–16 | 0.53 / 0.34 / 0.31 | 0.53 / 0.36 / 0.34 |
+| August 21–23 | 0.55 / 0.82 / 1.83 | 0.54 / 0.52 / 1.25 |
+| August 28–30 | 0.70 / 1.51 / 1.06 | 0.69 / 1.76 / 1.24 |
+
+These are median significant wave heights in meters, 6 am to before 6 pm Eastern daylight time. We omitted missing and failed quality readings. Of 12 possible hourly readings in each cell, station 44013 has 11 on August 22 and A01 has 10 on August 23. All other daytime cells have 12. [Compare the two stations](https://titaniumshovel.github.io/project-salvage/#film).
+
+We repeated the calculation for 8 am–4 pm, morning, afternoon and full calendar days. Sunday the 16th stays lower than the 23rd in all five windows at both stations. The Friday ordering can reverse. The Saturday morning values for A01 tie at two decimal places. The buoys measured different places from the dive. The comparison can guide a folder search. It cannot establish local conditions, a safe dive window, the boat’s movements or the date the footage was made.
+
+### Reproduce the wave comparison
+
+Use the [hourly extract](../analysis/august-2009.csv) and [Python script](../analysis/dive_dates.py). Run `python3 analysis/dive_dates.py` offline from the repository root. Add `--check-source` to compare the extract against [NOAA’s 2009 archive for 44013](https://www.ndbc.noaa.gov/data/historical/stdmet/44013h2009.txt.gz) and [NERACOOS A01](https://data.neracoos.org/erddap/tabledap/A01_waves.html). We use 44013’s WVHT field and A01’s significant wave heights with original QC 0 and aggregate QC 1. The extract keeps 576 hourly slots including nine blanks across all hours. Each window starts on the hour and excludes its ending hour. The script converts UTC to EDT and rounds medians half up to 0.01 m.
 
 ## Why another angle matters
 

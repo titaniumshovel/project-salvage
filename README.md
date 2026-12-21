@@ -23,6 +23,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 > **Were you at Plymouth Yacht Club on October 22, 2009?** Council minutes record a short film. A dive newsletter links the presentation to this trawler. A title or archive reference could lead to a new angle on the wreck. [Read the two accounts](notes/film.md) · [Share a clue](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md)
 
+**Can you date a trip on *Gauntlet*?** The divers also visited *Paul Palmer* the same weekend. Look for a mid-August 2009 log or a folder marked “The SAC Dive.” We checked the [18-wreck study](notes/film.md#what-the-18-wreck-study-leaves-open). The three 2009 samples are wood. The separate video index could still contain this trawler. [Compare the weekends](https://titaniumshovel.github.io/project-salvage/#film).
+
 ## Can you check the images?
 
 [**Mark the reel yourself**](https://titaniumshovel.github.io/project-salvage/review/) · [Full review of images A–K](notes/photo-review.md) · [Code](analysis/photo_review.py) · [Results](analysis/photo-review.json)
@@ -54,6 +56,8 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 **Can the hull shape identify the boat?** We compared 475 steel fishing records. Sixteen earned full points at 55 or 65 feet. Ten had later Coast Guard boardings, five have evidence of losses elsewhere and one still lacks a confirmed final position. [Try both estimates](https://titaniumshovel.github.io/project-salvage/hulls/) or [check how the points work](notes/comparison.md).
 
+**Which boats were still afloat?** Of the final 109 checks, 95 turned up Coast Guard boardings after the August 2009 dive. That makes **315 of 475** in the full comparison. A missing record leaves the question open. [Check the dates, see the limitations and follow eleven separate histories](notes/boardings.md).
+
 ## How to help
 
 - **Photographs or film** — A public archive link, approximate year and frame or timecode help us check details without guessing.
@@ -75,7 +79,8 @@ Please use existing material. Leave the site undisturbed. Keep private details, 
 | [Photo comparison](notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](analysis/compare.py) |
 | [Coast Guard records](notes/records.md) | Counting rules, coverage and export instructions |
 | [Hull comparison](notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](analysis/hulls.py) |
-| [Missing film](notes/film.md) | Screening records, archive references and checks on repeated images |
+| [Later boardings](notes/boardings.md) | [475 rows](analysis/boardings.csv), [1,272 activities in the last batch](analysis/last-109-events.csv) and [offline recount](analysis/boardings.py) |
+| [Missing film](notes/film.md) | Screening records, [published study check](analysis/check_study.py), [hourly buoy data](analysis/august-2009.csv) and [date comparison](analysis/dive_dates.py) |
 | [Hull 268](notes/hull-268.json) | A worked example with register, license and investigation identifiers |
 
 The [field guide](https://titaniumshovel.github.io/project-salvage/) has no build step. Serve the folder over HTTP for the image review to load its bundled results. To preview it from a clone, run `python3 -m http.server 8000 --bind 127.0.0.1` and open <http://127.0.0.1:8000/>.

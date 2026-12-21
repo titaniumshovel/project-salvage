@@ -34,7 +34,7 @@
     <h1 id="question">Can you name <em>this trawler?</em></h1>
     <p class="brief">A steel fishing boat lies in pieces on Stellwagen Bank off Cape Cod. Do you recognize the wheelhouse or have a photo of the boat afloat?</p>
     <div class="actions"><a class="action" href="#help">Share a clue <span aria-hidden="true">↓</span></a><a class="under" href="#evidence">Examine the evidence</a></div>
-    <p class="review-link"><a href="review/index.html">Check the photo and sonar analysis ↗</a><br>AI analysis only. No human has verified these interpretations.</p>
+    <p class="review-link"><a href="review/index.html">Review the images ↗</a> &nbsp;·&nbsp; <a href="#film">Find the 2009 film ↓</a><br>AI analysis only. No human has verified these interpretations.</p>
   </div>
   <figure class="gallery" aria-label="Photographs of the wreck">
     <a id="inspect" href="images/wheelhouse.jpg" aria-label="Enlarge photograph of the wheelhouse">
@@ -102,6 +102,7 @@
       <li><span class="mono">1989–97</span><h3>Heidi Anne</h3><p>Four <a href="https://catalog.archives.gov/id/1900012">Coast Guard entries</a> and a radio license carry the same number under a new name.</p></li>
       <li><span class="mono">6 June 2000</span><h3>Infinity</h3><p>The same hull sank off Cape Elizabeth, Maine. The <a href="https://fishsafewest.info/PDFs/CFVCasualties92to2010.pdf#page=37">Coast Guard report</a> rules it out here.</p></li>
     </ol>
+    <p class="time-test">Across the full comparison, <strong>315 of 475</strong> boats have a Coast Guard boarding after the August 2009 dive. The others include gaps and losses elsewhere. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md">Check the dates and activity IDs ↗</a></p>
     <div class="actions match">
       <a class="action" href="hulls/index.html">Compare 475 records <span aria-hidden="true">→</span></a>
       <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md">Read the full trace for hull 268 ↗</a>
@@ -118,9 +119,54 @@
   </div>
   <a class="chart" aria-label="Open interactive map of 162 nearby reports" href="map/index.html"><img src="images/reports.svg" loading="lazy" width="620" height="415" alt="Relative chart of 162 records at 146 reported positions around the wreck."><span>Reported positions · 15 nautical miles</span></a>
 </section>
+<section class="chapter width film" id="film" aria-labelledby="film-heading">
+  <div class="kicker"><span class="eyebrow">04 &nbsp; / &nbsp; The missing film</span></div>
+  <div class="film-grid">
+    <div class="film-text">
+      <h2 id="film-heading">Where is the 2009 dive film?</h2>
+      <p>The <a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7">dive account</a> gives us a Friday in mid-August. The same weekend, <em>Gauntlet</em> visited a second wreck, <em>Paul Palmer</em>. A log entry for either trip could date the footage.</p>
+      <p><strong>Look in August 14–16 folders first.</strong> The two Fridays look similar at both buoys. The first Sunday had much lower waves. The account gives no day for the second trip, and August 7–9 was calm too. The dive date remains open.</p>
+      <p>A <a href="https://www.ncei.noaa.gov/archive/atrac/export/2021-05-11T14-36-48.pdf?id=63171#page=2">NOAA archive request</a> describes a film index. All three wrecks sampled in 2009 for a <a href="https://doi.org/10.3354/meps13987">published study</a> were wooden. Could a folder marked “The SAC Dive” contain unused footage of this steel boat?</p>
+      <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md">Read the archive notes and check the data ↗</a>
+    </div>
+    <figure class="wave-figure">
+      <figcaption>Median significant wave height <span>in meters</span></figcaption>
+      <fieldset class="wave-choice">
+        <legend>Compare a buoy across two weekends</legend>
+        <input type="radio" name="buoy" id="w-boston" checked><label for="w-boston">NOAA 44013</label>
+        <input type="radio" name="buoy" id="w-bay"><label for="w-bay">NERACOOS A01</label>
+        <div class="station station-boston">
+          <table>
+            <caption>NOAA 44013 · August 2009</caption>
+            <thead><tr><th scope="col">Day</th><th scope="col">Aug 14–16</th><th scope="col">Aug 21–23</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Fri</th><td><span class="wave-number">0.53</span><span class="wave-rule" aria-hidden="true" style="--level:26.5%"></span></td><td><span class="wave-number">0.55</span><span class="wave-rule" aria-hidden="true" style="--level:27.5%"></span></td></tr>
+              <tr><th scope="row">Sat</th><td><span class="wave-number">0.34</span><span class="wave-rule" aria-hidden="true" style="--level:17%"></span></td><td><span class="wave-number">0.82</span><span class="wave-rule" aria-hidden="true" style="--level:41%"></span></td></tr>
+              <tr><th scope="row">Sun</th><td><span class="wave-number">0.31</span><span class="wave-rule" aria-hidden="true" style="--level:15.5%"></span></td><td><span class="wave-number">1.83</span><span class="wave-rule" aria-hidden="true" style="--level:91.5%"></span></td></tr>
+            </tbody>
+          </table>
+          <p>Hourly readings from 6 am to before 6 pm EDT. Each day has 12 readings except for 11 readings on Aug 22.</p>
+        </div>
+        <div class="station station-bay">
+          <table>
+            <caption>NERACOOS A01 · August 2009</caption>
+            <thead><tr><th scope="col">Day</th><th scope="col">Aug 14–16</th><th scope="col">Aug 21–23</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Fri</th><td><span class="wave-number">0.53</span><span class="wave-rule" aria-hidden="true" style="--level:26.5%"></span></td><td><span class="wave-number">0.54</span><span class="wave-rule" aria-hidden="true" style="--level:27%"></span></td></tr>
+              <tr><th scope="row">Sat</th><td><span class="wave-number">0.36</span><span class="wave-rule" aria-hidden="true" style="--level:18%"></span></td><td><span class="wave-number">0.52</span><span class="wave-rule" aria-hidden="true" style="--level:26%"></span></td></tr>
+              <tr><th scope="row">Sun</th><td><span class="wave-number">0.34</span><span class="wave-rule" aria-hidden="true" style="--level:17%"></span></td><td><span class="wave-number">1.25</span><span class="wave-rule" aria-hidden="true" style="--level:62.5%"></span></td></tr>
+            </tbody>
+          </table>
+          <p>Hourly readings from 6 am to before 6 pm EDT. Each day has 12 readings except for 10 readings on Aug 23.</p>
+        </div>
+      </fieldset>
+      <p class="wave-limit">AI analysis, awaiting human review. Regional buoy data can guide an archive search. They cannot establish dive conditions or a date.</p>
+    </figure>
+  </div>
+</section>
 <section class="help" id="help">
   <div class="width chapter">
-    <div class="kicker"><span class="eyebrow">04 &nbsp; / &nbsp; Contribute</span></div>
+    <div class="kicker"><span class="eyebrow">05 &nbsp; / &nbsp; Contribute</span></div>
     <div class="sectionhead"><h2>Do you remember this boat?</h2><p>A dated photograph, a repair invoice, a page from a yard book or a firsthand memory can tell us where to look next.</p></div>
     <div class="asks">
       <div><h3>On the waterfront</h3><p>Look for the spacing of the wheelhouse windows, the stern opening and the reel. Include a boat name, port and approximate year if you know them.</p></div>

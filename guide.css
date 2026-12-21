@@ -276,3 +276,51 @@ html:has(dialog[open]) {overflow:hidden}
   .pair,.asks,figure,.timeline li,.strip {break-inside:avoid}
   .pair {grid-template-columns:1fr 1fr}
 }
+
+/* The archive search compares both weekends on the same 0–2 m scale. */
+.time-test {border-top:1px solid #97afa1;padding-top:1.4rem;color:var(--tone);max-width:76ch}
+.time-test strong,.time-test a {color:var(--deep)}
+.film {border-top:1px solid var(--line)}
+.film-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.11fr);gap:7%;align-items:start}
+.film-text p {margin:1.15rem 0;max-width:56ch}
+.film-text .under {display:inline;white-space:normal;line-height:1.6}
+.wave-figure {background:var(--mist);padding:clamp(1.1rem,2.6vw,2.65rem);min-width:0}
+.wave-figure figcaption {font:500 clamp(1.45rem,2.02vw,2rem)/1.18 var(--serif);letter-spacing:-.025em;text-wrap:balance}
+.wave-figure figcaption span {color:var(--tone)}
+.wave-choice {border:0;padding:0;margin:1rem 0 0;min-width:0;font-size:0}
+.wave-choice legend,.wave-choice input,.wave-choice caption {width:1px;height:1px;position:absolute;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.wave-choice label {display:inline-flex;justify-content:center;align-items:center;min-height:44px;vertical-align:top;font:600 .9rem/1.2 var(--sans);width:50%;border:1px solid var(--tone);padding:.54rem .17rem;cursor:pointer}
+.wave-choice input:checked+label {color:var(--page);background:var(--deep);border-color:var(--deep)}
+.wave-choice input:focus-visible+label {outline:3px solid #bc5616;outline-offset:3px}
+.wave-choice input:not(:checked)+label:hover {background:var(--page)}
+#w-boston:checked~.station-bay,#w-bay:checked~.station-boston {display:none}
+.station table {width:100%;table-layout:fixed;border-collapse:collapse;margin:.9rem 0 .85rem;font-size:1rem}
+.station th,.station td {text-align:right;padding:.63rem 0 .63rem 1.6rem;vertical-align:middle}
+.station th:first-child {width:17%;padding-left:0;text-align:left}
+.station th {color:var(--tone);font-size:.91rem;font-weight:500}
+.station thead th {font-weight:600;color:var(--deep)}
+.station tr {border-bottom:1px solid var(--line)}
+.wave-number {font:500 1.04rem var(--mono)}
+.wave-rule {display:block;height:.37rem;margin:.35rem 0 .14rem;background:linear-gradient(to right,#226350 var(--level),#ccd9cc var(--level))}
+.station p,.wave-limit {font:normal .89rem/1.5 var(--sans);color:var(--tone)}
+.wave-limit {margin-top:.8rem}
+@media (max-width:930px) {
+  .film-grid {gap:4%}
+  .station th,.station td {padding-left:.85rem}
+}
+@media (max-width:790px) {
+  .film-grid {grid-template-columns:minmax(0,1fr);gap:1.8rem}
+  .film-text p {max-width:none;font-size:1.045rem}
+  .wave-figure {padding:clamp(1rem,5vw,2rem)}
+}
+@media (max-width:460px) {
+  .wave-choice label {font-size:.79rem}
+  .station th {font-size:.82rem}
+  .station th,.station td {padding-left:.55rem}
+  .station th:first-child {width:15%}
+}
+@media print {
+  .wave-choice label {display:none}
+  .wave-choice .station {display:block!important}
+  .wave-choice caption {position:static;width:auto;height:auto;clip-path:none;font-size:1rem}
+}

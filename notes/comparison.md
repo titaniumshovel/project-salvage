@@ -4,6 +4,8 @@
 
 **First comparison, 21 December 2026.** We used a list of steel fishing boats to test which ones could resemble the broken trawler photographed on Stellwagen Bank. Sixteen records earned all 100 points under one of two length estimates. We know of no positive identification among them.
 
+**Later chronology check.** In this same sample, 315 had closed Coast Guard boardings after the August 2009 dive. [Check the dates and the next 14 overall lengths](boardings.md). These observations are separate from the points displayed in the guide. AI produced the analysis. It awaits human verification.
+
 ## Two ways a perfect fit can fail
 
 | Compare | What fits | What changes the interpretation |

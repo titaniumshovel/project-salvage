@@ -1,0 +1,106 @@
+"""Recount dated evidence from public extracts. Python 3, offline.
+
+AI analysis. No human has verified the source links or conclusions.
+Use Python without -O so all the consistency checks run.
+"""
+import csv
+import json
+from collections import Counter, defaultdict
+from datetime import date
+from pathlib import Path
+
+import hulls
+
+HERE = Path(__file__).resolve().parent
+FIRST = date(2009, 9, 1)
+LAST = date(2026, 12, 21)
+
+
+def read(name):
+    with (HERE / name).open(encoding="utf-8", newline="") as fp:
+        return list(csv.DictReader(fp))
+
+
+def category(row):
+    last, activity = row["last_closed_boarding"], row["activity_id"]
+    assert bool(last) == bool(activity)
+    count = row["closed_boardings_since_2009_09_01"]
+    if not row["activity_rows"]:
+        assert not any((row["official_number"], row["psix_vessel_id"], last, count))
+        return "no usable response"
+    assert row["official_number"].isdecimal() and row["psix_vessel_id"].isdecimal()
+    assert int(row["activity_rows"]) >= int(count) >= 0
+    if not last:
+        assert int(count) == 0
+        return "no closed boarding"
+    day = date.fromisoformat(last)
+    assert activity.isdecimal() and int(row["activity_rows"]) > 0
+    assert date(1977, 1, 1) <= day <= LAST
+    assert (day >= FIRST) == (int(count) > 0)
+    return "later" if day >= FIRST else "only earlier"
+
+
+def recount():
+    samples = read("boardings.csv")
+    original = (HERE.parent / "hulls" / "observations.js").read_text(encoding="utf-8")
+    info = json.loads(original.split("=", 1)[1].strip().rstrip(";"))
+    assert len(samples) == info["cohort"] == 475
+    for example in info["examples"]:
+        if example["row"] < len(samples):
+            entry = samples[example["row"]]
+            if entry["official_number"]:
+                assert entry["official_number"] == example["number"]
+    for column in ("official_number", "psix_vessel_id", "activity_id"):
+        ids = [r[column] for r in samples if r[column]]
+        assert len(ids) == len(set(ids))
+    events = read("last-109-events.csv")
+    by_index = defaultdict(set)
+    assert len(events) == len({r["activity_id"] for r in events}) == 1272
+    for event in events:
+        index = int(event["sample_index"])
+        assert 0 <= index < len(samples) and samples[index]["batch"] == "last 109"
+        assert FIRST <= date.fromisoformat(event["boarding_date"]) <= LAST
+        by_index[index].add((event["boarding_date"], event["activity_id"]))
+    total, final = Counter(), Counter()
+    for index, row in enumerate(samples):
+        assert int(row["sample_index"]) == index
+        outcome = category(row)
+        assert outcome == row["result"]
+        total[outcome] += 1
+        if row["batch"] == "last 109":
+            group = by_index[index]
+            assert len(group) == int(row["closed_boardings_since_2009_09_01"])
+            if group:
+                assert max(day for day, _ in group) == row["last_closed_boarding"]
+                assert (row["last_closed_boarding"], row["activity_id"]) in group
+            final[outcome] += 1
+        else:
+            assert row["batch"] == "prior"
+    assert total == {"later": 315, "only earlier": 27, "no closed boarding": 63, "no usable response": 70}
+    assert final == {"later": 95, "only earlier": 7, "no closed boarding": 7}
+    lengths = read("last-109-lengths.csv")
+    assert len({v["sample_index"] for v in lengths}) == len(lengths) == 14
+    changed, scores = 0, 0
+    for v in lengths:
+        idx = int(v["sample_index"])
+        assert v["measurement"] == "Hull(Overall) Formal" and samples[idx]["batch"] == "last 109"
+        old = info["sample"][idx]
+        assert old[0] == "missing"
+        if v["overall_beam_ft"]:
+            assert float(v["overall_beam_ft"]) == old[3]
+        revised = [old[0], float(v["overall_ft"]), False, old[3]]
+        changed += revised[1] != old[1]
+        scores += any(hulls.support(old, c)[0] != hulls.support(revised, c)[0] for c in (55, 65))
+        assert all(hulls.support(revised, c)[0] < 100 for c in (55, 65))
+    assert (changed, scores) == (2, 7)
+    assert sum(r["activity_rows"] == "0" for r in samples if r["result"] == "no closed boarding") == 32
+    print("Lengths with a numerical change", changed, "and rows with a score change", scores)
+    print("All 475", dict(total))
+    print("Final 109", dict(final))
+    print("Distinct later boarding activities in the final group", len(events))
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("Run without -O to enable the checks")
+    recount()
