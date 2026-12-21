@@ -7,6 +7,7 @@ An independent inquiry into a shipwreck off Cape Cod, Massachusetts</p>
 <p align="center">
   <a href="https://titaniumshovel.github.io/project-salvage/"><strong>Open the photo guide</strong></a> &nbsp; · &nbsp;
   <a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/"><strong>Public research log on ChatGPT</strong></a> &nbsp; · &nbsp;
+  <a href="https://titaniumshovel.github.io/project-salvage/hulls/">Hull comparison</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/map/">Exclusion map</a> &nbsp; · &nbsp;
   <a href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Share a clue</a>
 </p>
@@ -16,6 +17,8 @@ An independent inquiry into a shipwreck off Cape Cod, Massachusetts</p>
 *The detached wheelhouse. Photograph by [NOAA / Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).*
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
+
+> **Were you at Plymouth Yacht Club on October 22, 2009?** Council minutes record a short film. A dive newsletter links the presentation to this trawler. A title or archive reference could lead to a new angle on the wreck. [Read the two accounts](notes/film.md) · [Share a clue](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md)
 
 ## Do you recognize the windows?
 
@@ -36,7 +39,7 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 **The loss reports leave gaps.** We reviewed 144 nearby vessel entries from 1980–91. None of the 31 steel fishing entries carries a total loss or foundering code. A second, incomplete sample adds 18 investigations. [Explore all 162 records](https://titaniumshovel.github.io/project-salvage/map/) or [check how they were counted](notes/records.md).
 
-**We’re starting from builders.** We’re comparing steel fishing boats and converted hulls with the wreck’s distinctive features, then checking what became of each. A blank loss field, a familiar color or a registry status cannot establish an identity.
+**Can the hull shape identify the boat?** We compared 475 steel fishing records. Sixteen earned full points at 55 or 65 feet. Ten had later Coast Guard boardings, five have evidence of losses elsewhere and one still lacks a confirmed final position. [Try both estimates](https://titaniumshovel.github.io/project-salvage/hulls/) or [check how the points work](notes/comparison.md).
 
 ## How to help
 
@@ -57,8 +60,10 @@ Please use existing material. Leave the site undisturbed. Keep private details, 
 | [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/) | Verified findings, sources and open questions |
 | [Photo comparison](notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](analysis/compare.py) |
 | [Coast Guard records](notes/records.md) | Counting rules, coverage and export instructions |
+| [Hull comparison](notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](analysis/hulls.py) |
+| [Missing film](notes/film.md) | Screening records, archive references and checks on repeated images |
 | [Hull 268](notes/hull-268.json) | A worked example with register, license and investigation identifiers |
 
-The [field guide](https://titaniumshovel.github.io/project-salvage/) runs directly from `index.html` with no build step. Its photographs and map are bundled locally. To preview it from a clone, run `python3 -m http.server 8000 --bind 127.0.0.1` and open <http://127.0.0.1:8000/>.
+The [field guide](https://titaniumshovel.github.io/project-salvage/) runs directly from `index.html` with no build step. Its photographs, map and hull comparison are bundled locally. To preview it from a clone, run `python3 -m http.server 8000 --bind 127.0.0.1` and open <http://127.0.0.1:8000/>.
 
 This is independent, AI-assisted historical research. NOAA and the other cited institutions have not endorsed the project. All three underwater photographs are credited to NOAA / Stellwagen Bank National Marine Sanctuary. See the [photo credits and source files](images/sources.json). Please follow each archive’s terms when sharing its material.

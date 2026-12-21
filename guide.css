@@ -23,6 +23,7 @@ button,a {-webkit-tap-highlight-color:#62947744}
 :focus-visible {outline:3px solid #d36923;outline-offset:4px}
 .width {width:min(89.5%,1436px);margin-inline:auto}
 .skip {position:fixed;left:1rem;top:1rem;z-index:10;padding:.75rem;background:var(--lime);transform:translateY(-170%)}
+.skip:not(:focus) {clip-path:inset(50%)}
 .skip:focus {transform:none}
 .mono,.eyebrow {font:500 .78rem/1.45 var(--mono);letter-spacing:.045em}
 .eyebrow {display:inline-flex;align-items:center;gap:.8em;text-transform:uppercase;letter-spacing:.104em;font-weight:600}
@@ -106,6 +107,7 @@ h3 {font-size:clamp(1.7rem,2.26vw,2.7rem);line-height:1.12;letter-spacing:-.035e
 .timeline h3,.asks h3 {margin:.3em 0 .42em}
 .timeline p {font-size:1.04rem;max-width:35ch;color:var(--tone);line-height:1.6}
 .timeline a {color:var(--deep)}
+.actions.match {margin-top:0}
 .records {display:grid;grid-template-columns:10fr 12fr;align-items:center;gap:9%}
 .records p {margin:1.2rem 0}
 .records .action {margin-top:.65rem}
@@ -117,7 +119,7 @@ h3 {font-size:clamp(1.7rem,2.26vw,2.7rem);line-height:1.12;letter-spacing:-.035e
 .help h2,.help h3 {color:inherit}
 .help p {color:#cde0d9}
 .help .eyebrow {color:var(--lime)}
-.asks {display:grid;grid-template-columns:1.08fr 1fr;gap:7%}
+.asks {display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
 .asks>div {border-top:1px solid var(--line);padding-block:1.35rem}
 .asks p {font-size:1.06rem;max-width:49ch}
 .help .action {background:var(--lime);color:var(--dark)}

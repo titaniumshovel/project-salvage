@@ -1,0 +1,83 @@
+# What can three measurements tell us?
+
+[Try the hull comparison](https://titaniumshovel.github.io/project-salvage/hulls/) · [Run it offline](../analysis/hulls.py) · [Inspect the inputs](../hulls/observations.js)
+
+**First comparison, 21 December 2026.** We used a list of steel fishing boats to test which ones could resemble the broken trawler photographed on Stellwagen Bank. Sixteen records earned all 100 points under one of two length estimates. We know of no positive identification among them.
+
+## Two ways a perfect fit can fail
+
+| Compare | What fits | What changes the interpretation |
+| --- | --- | --- |
+| [*Nemesis*, 942391](https://titaniumshovel.github.io/project-salvage/hulls/?boat=942391&feet=65#example) | The Coast Guard describes a stern trawler. Two overall dimension records give 65 × 19 feet. | USCG vessel ID 321524 has a boarding dated 12 February 2023, activity 7635764. The Stellwagen wreck was already in pieces in 2009. |
+| [*Miss Shirley*, 588781](https://titaniumshovel.github.io/project-salvage/hulls/?boat=588781&feet=55#example) | The museum photograph and catalog give a 58-foot stern trawler with a 19-foot beam. The 52.3-foot register entry would have made it easy to miss. | The number follows the hull to *Heidi Anne* and *Infinity*. A federal report places the loss in Maine. [See the records](hull-268.md). |
+
+Ten of the 16 had Coast Guard boardings after the wreck was photographed. Five have evidence of losses elsewhere. The accounts for [*Atlantis*, 529716](https://titaniumshovel.github.io/project-salvage/hulls/?boat=529716#example) describe a last contact or search off Nantucket. They leave the final wreck position uncertain. That uncertainty contributes no points.
+
+Open **Sources and record IDs** on a boat to find its references. The Coast Guard links describe service operations. They do not open a saved result. Use the displayed **PSIX vessel ID** in [particulars](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselParticulars), [dimensions](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDimensions) and [cases](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases). The last query spanned 01/01/1977 to 12/21/2026. Check the official number before joining records. A boarding is evidence of activity. A registry status, permit renewal or missing return alone is much weaker.
+
+## Which records entered the comparison?
+
+We started with 82 New England yard tables and other sources, including museum catalogs, contemporary registers and registry supplements. The wider review retrieved 395 of 397 selected yard lists. These sets can overlap. The [Naval Marine Archive index](https://navalmarinearchive.com/sbh/shipbuildersindex.html), [small builders](https://navalmarinearchive.com/sbh/shipyards/small.html), [large yacht yards](https://navalmarinearchive.com/sbh/shipyards/yachtlarge.html) and [December Coast Guard file](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip) are starting points.
+
+1. Keep steel fishing records with at least one reported length from 55 through 80 feet. Use construction years through 2008 and retain unresolved years. Eight of the 475 lack a year. A boat built earlier in 2009 could escape this screen.
+2. Look for a regional connection through a yard, construction or hailing location, Massachusetts records, Cape Wind material, a New England permit port or a Northwest Atlantic fleet list. These indicators extend well beyond Stellwagen. A yard location cannot establish where a boat fished.
+3. Require a distinct usable official number for this comparison. Of 121 initial regional records, eight had provisional numbers. The remaining 113 and 362 wider records yielded **475**. Each is a record with a working identity. A yard list can contain transcription errors, omissions and conflated histories.
+4. Attach service information only after checking the vessel number and identity. A Coast Guard service description may apply to a different time from a launch photograph. Keep other uses and layout conflicts visible.
+5. Freeze the inputs before testing alternate weights. The public file contains the physical inputs for all 475 and linked histories for 23 of them, including every full fit. Three additional examples are marked † and excluded from all counts.
+
+The 475 are a comparison sample. Other work covers additional regions, unnumbered entries, boundary sizes, competing identities and conversions. This screen cannot measure how many qualifying boats were missed.
+
+## How we counted points
+
+The [divers’ newsletter, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) motivate two estimates. The 19-foot measurement near the stern may be smaller than the maximum beam. We specified the following rules before ranking. They are judgments about resemblance. There is no confirmed example of the target under a known name with which to calibrate probabilities.
+
+| Component | Default points | What earns them |
+| --- | ---: | --- |
+| Working arrangement | 40 | Stern trawl or western layout gets 100% of the component. Generic trawling gets 65%, a side-trawl code alone 35% and another reported use 15%. A general fishing label leaves the layout unknown. |
+| Length | 35 | Full credit within 3 feet of the selected estimate, declining in a straight line to zero at a difference of 18 feet. Use an overall length when available, otherwise the best supported listed length. |
+| Breadth | 25 | Full credit from 18 through 22 feet, declining in a straight line to zero at 14 feet on the narrow side or 32 on the wide side. |
+
+A stern or western layout gets priority over a competing gear code in this first pass. A western layout alone does not prove the stern carried this type of reel. Of the 475, 93 had stern or western evidence, 22 generic trawling, 20 only a directional side code, 106 other uses and 234 no usable layout. One lacked a breadth. **Missing components add zero to the displayed total and their entire weight to the possible upper limit.** A score of 70 with 25 points unknown means the record could reach 95 with additional evidence.
+
+For **225 registry-only lengths** we measure the distance from the estimate to an interval running from the registered length to 12 feet above it. Turning the allowance off collapses the interval to the recorded length. Either way, we cap the length component at 80% for these records. This is a sensitivity test. There is no universal 12-foot correction. The other lengths include 174 yard entries, 46 formal Coast Guard overall measurements and 30 additional measurements or reported sizes. A rounded yard figure can be wrong.
+
+Names, paint, assumed sinking year, distance to a reported loss, administrative status and later activity receive no points. We examine chronology separately so that a known negative can expose how misleading a strong physical resemblance can be.
+
+## How stable is the result?
+
+The first number in each pair counts rows scoring at least 90 with the length allowance. The second removes it. The threshold illustrates sensitivity. It has no special historical significance.
+
+| Estimated length | Default 40/35/25 | More weight on gear 55/25/20 | More weight on length 25/50/25 | Full fits under every weighting | Other records that could reach 100 with missing evidence |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 55 ft | 12 / 12 | 19 / 19 | 9 / 9 | 3 | 6 |
+| 65 ft | 42 / 41 | 51 / 50 | 39 / 36 | 13 | 21 |
+
+Full fits are stable by construction. All components must earn full credit under any of these positive weights. The two groups of full fits do not overlap. The [named wrecks *Acme II*](https://stellwagen.noaa.gov/maritime/acme-II.html) and [*Josephine Marie*](https://stellwagen.noaa.gov/maritime/josephine-marie.html) remain separate, whatever their scores.
+
+## Checking 11 lengths
+
+A second pass found formal Coast Guard overall lengths for 11 of the same boats. We saved this as a [separate table](../analysis/lengths.csv) so readers can reproduce the original chart and the revision. Nine boats changed score under at least one estimate. The two unchanged scores had the same numerical length and no scoring effect from the change of basis. All 11 have later boarding records. The 16 full fits stayed the same.
+
+One example shows why the distinction matters. The yard figure for **594749** was 70 feet. The formal overall value for vessel ID **160435** was 77.9 feet. Its 65-foot score fell from 95.1 to 76.7. A boarding on 4 January 2010, activity 3677077, independently places the boat in use after the dive. These observations alone cannot establish when, or whether, the hull was altered.
+
+With the default weights and allowance, the 90-point counts changed from 12 to 13 at 55 feet and from 42 to 41 at 65 feet. The interactive guide retains the first comparison. The spreadsheet and the command below allow an independent check of the changes.
+
+### Reproduce the comparison
+
+From a copy of this repository, using Python 3 with no added packages, run
+
+```sh
+python3 analysis/hulls.py
+python3 analysis/hulls.py --csv > comparisons.csv
+python3 analysis/hulls.py --recheck --csv > revised.csv
+```
+
+[The input file](../hulls/observations.js) assigns a JSON object to a constant so it can also run offline in a browser. Each row gives the layout category, length in feet, registry-only flag, breadth in feet, and two default scores for cross-checking. The last two fields never enter scoring. Example indices start at zero. The CSV starts at row one and includes a membership flag.
+
+The independent Python and [browser](../hulls/compare.js) implementations were compared against the frozen working scores for 478 records × 12 scenarios. All 5,736 totals, upper limits and observed weights agreed to three decimal places. This verifies arithmetic. It cannot validate an uncertain yard attribution.
+
+## Where a reader could make a difference
+
+A photograph of the stern of an older conversion, a dated image of the wheelhouse or a confirmed build number can change the evidence itself. In particular, the [builder](https://derecktor.com/derecktor-built-vessels/) lists an unnamed 1979 steel stern dragger. The [compiled list](https://navalmarinearchive.com/sbh/shipyards/yachtlarge/derecktor.html) associates it with 116. We need an independent order, launch or delivery record to establish whether this was a separate boat. We are also [looking for a film screened in Plymouth](film.md).
+
+[Share a public reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md). Please omit private details, coordinates and fishing marks.

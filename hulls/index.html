@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Comparing 475 fishing boats · Project Salvage</title>
+  <meta name="description" content="Try both estimates of the Stellwagen trawler’s length. Compare its shape with 475 fishing records and find out why even a perfect fit can lead to the wrong boat.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#103a34">
+  <link rel="canonical" href="https://titaniumshovel.github.io/project-salvage/hulls/">
+  <link rel="icon" type="image/svg+xml" href="../images/mark.svg">
+  <link rel="stylesheet" href="../guide.css">
+  <link rel="stylesheet" href="compare.css">
+  <script defer src="observations.js"></script>
+  <script defer src="compare.js"></script>
+</head>
+<body>
+<a class="skip" href="#tools">Skip to the comparison</a>
+<header class="mast">
+  <div class="width">
+    <a class="brand" href="../index.html"><img src="../images/mark.svg" alt="" width="48" height="44">Project Salvage</a>
+    <nav aria-label="Field guide"><a href="../index.html#evidence">Evidence</a><a href="#tools" aria-current="page">Hulls</a><a href="../map/index.html">Map</a><a href="../index.html#help">Contribute</a></nav>
+    <a class="out" href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Research log <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+  <section class="overview" aria-labelledby="title">
+    <div class="width panorama">
+      <div>
+        <p class="eyebrow">Stellwagen Bank &nbsp; / &nbsp; Hull comparison</p>
+        <h1 id="title">Would this hull fit?</h1>
+        <p>Two estimates put the broken trawler at 55 or 65 feet. Compare its gear, length and breadth with 475 steel fishing records. Then check what happened to 26 examples.</p>
+      </div>
+      <div class="panel" id="panel" hidden>
+        <svg id="dots" aria-hidden="true" viewBox="0 0 250 190"></svg>
+        <div class="legend">
+          <p class="eyebrow" id="scenario">At 65 feet</p>
+          <p><i class="solid"></i><b id="fits"></b> Full fits</p>
+          <p><i class="ring"></i><b id="unknown"></b> Could fit if missing details agree</p>
+          <p><i class="rest"></i><b id="others"></b> Partial fit at best</p>
+          <div class="cutoff"><strong id="ninety"></strong> of 475 score 90 or more</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="width" id="tools">
+    <noscript><p>The interactive view needs JavaScript. <a href="#summary">Read the results</a> or <a href="https://github.com/titaniumshovel/project-salvage/blob/main/analysis/hulls.py">run the comparison offline</a>.</p></noscript>
+    <form id="settings" hidden>
+      <fieldset><legend>Estimated length</legend>
+        <div class="seg">
+          <label><input type="radio" name="target" value="55"><span>55 ft</span></label>
+          <label><input type="radio" name="target" value="65" checked><span>65 ft</span></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>Scoring weights</legend>
+        <div class="seg">
+          <label><input type="radio" name="profile" value="base" checked><span>Default</span></label>
+          <label><input type="radio" name="profile" value="rig"><span>Gear</span></label>
+          <label><input type="radio" name="profile" value="length"><span>Length</span></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>Registered length only</legend>
+        <label class="check"><input type="checkbox" name="extra" checked><span>Allow up to 12 extra feet</span></label>
+      </fieldset>
+      <button type="reset">Reset</button>
+    </form>
+    <p role="status" class="sr" id="announce"></p>
+    <div class="workspace" id="workspace" hidden>
+      <section class="roster" aria-labelledby="pick">
+        <div class="pickline"><h2 id="pick">26 examples</h2><span class="mono">Points</span></div>
+        <div id="choices" role="group" aria-label="Choose a vessel, sorted by physical points"></div>
+        <select id="chooser" aria-label="Choose a vessel"></select>
+        <p>All 16 full fits across both estimates, seven other records and three extra examples marked <strong>†</strong> outside the 475.</p>
+      </section>
+      <article aria-labelledby="boat" id="example">
+        <div class="titleline">
+          <div>
+            <div id="identity" class="mono"></div>
+            <h2 id="boat"></h2>
+          </div>
+          <div class="score"><strong id="points"></strong><span> / 100 points</span></div>
+        </div>
+        <div id="measures"></div>
+        <p id="gap" hidden></p>
+        <p id="physical"></p>
+        <div class="trail">
+          <h3 id="outcome"></h3>
+          <p id="story"></p>
+          <p id="boarding" class="mono" hidden></p>
+        </div>
+        <details id="refs">
+          <summary>Sources and record IDs</summary>
+          <p id="psix"></p>
+          <ul id="links"></ul>
+        </details>
+        <a id="permalink" class="under" href="#example">Link to this comparison</a>
+      </article>
+    </div>
+  </div>
+  <section id="summary" class="findings">
+    <div class="width">
+      <div class="kicker"><p class="eyebrow">What the comparison tells us</p></div>
+      <div class="sectionhead">
+        <h2>A full fit can still be the wrong boat.</h2>
+        <p>Every point measures physical agreement. The dates and places tell a separate story. The Stellwagen wreck was already on film in 2009.</p>
+      </div>
+      <div class="resultgrid">
+        <div>
+          <h3>16 full fits</h3>
+          <p>Three reached 100 points at 55 feet. Thirteen did at 65 feet. Ten had subsequent Coast Guard boardings. Five have evidence of losses elsewhere. The last contact for <em>Atlantis</em> leaves its final position uncertain.</p>
+        </div>
+        <div>
+          <h3>234 unknown layouts</h3>
+          <p>Missing evidence earns no points. We also show how high a score could go if those details agreed. Registered lengths can be shorter than overall lengths. Even with the allowance, their length points are capped at 80%.</p>
+        </div>
+        <div>
+          <h3>One open question</h3>
+          <p>Was the <a href="#example" id="yard">unnamed 1979 dragger</a> a separate boat? A yard order, delivery photograph or contemporary register could settle that. A second listing alone cannot.</p>
+        </div>
+      </div>
+      <p class="revision"><strong>Length check.</strong> We reran this first comparison with 11 more Coast Guard overall measurements. Nine scores changed. The same 16 boats still earned full points. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#checking-11-lengths">See what changed ↗</a></p>
+      <div class="actions">
+        <a class="action" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md">Read the method <span aria-hidden="true">↗</span></a>
+        <a class="under" href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Share a public reference ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="width">
+  <p class="footbrand">Project Salvage</p>
+  <p>First comparison · <time datetime="2026-12-21">21 December 2026</time><br>Independent, AI-assisted historical research. The wreck remains unidentified.</p>
+  <nav aria-label="Sources and project"><a href="../index.html">Photo guide</a><a href="https://github.com/titaniumshovel/project-salvage">GitHub</a><a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md">Missing film</a></nav>
+</footer>
+</body>
+</html>
