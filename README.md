@@ -21,9 +21,13 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
-> **Were you at Plymouth Yacht Club on October 22, 2009?** Council minutes record a short film. A dive newsletter links the presentation to this trawler. A title or archive reference could lead to a new angle on the wreck. [Read the two accounts](notes/film.md) · [Share a clue](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md)
+> **[Watch the sanctuary’s 2009 trawler film](https://www.youtube.com/watch?v=oQ1LG955zWY)**
+>
+> Start at [00:32 for the interior](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s), [01:09 for the windows](https://www.youtube.com/watch?v=oQ1LG955zWY&t=69s) or [02:52 for the net reel](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s). [Read the scene guide](notes/film.md#check-the-footage) and [test the reel estimates](analysis/reel_video.py).
 
-**Can you date a trip on *Gauntlet*?** The divers also visited *Paul Palmer* the same weekend. Look for a mid-August 2009 log or a folder marked “The SAC Dive.” We checked the [18-wreck study](notes/film.md#what-the-18-wreck-study-leaves-open). The three 2009 samples are wood. The separate video index could still contain this trawler. [Compare the weekends](https://titaniumshovel.github.io/project-salvage/#film).
+**Were you at Plymouth Yacht Club on October 22, 2009?** The sanctuary uploaded the film 33 days later. We don’t know if the council saw this edit. [Compare the accounts](notes/film.md#how-the-accounts-fit) or [tell us what you remember](https://titaniumshovel.github.io/project-salvage/#contact).
+
+**Can you date a trip on *Gauntlet*?** The divers also visited *Paul Palmer* the same weekend. Look for a mid-August 2009 log or a folder marked “The SAC Dive.” We checked the [18-wreck study](notes/film.md#what-the-18-wreck-study-leaves-open). The three 2009 samples are wood. The separate video index could still contain this trawler. [Compare the weekends](https://titaniumshovel.github.io/project-salvage/#dive-dates).
 
 **Do you have the 2016 dive photos?** A [published pilothouse photo](notes/film.md#a-filename-for-the-2016-pilothouse-photo) records `DSC_2118.NEF` and June 11 at 12:03 on the camera clock. A neighboring frame could show the other side of the helm. [Check the metadata](analysis/check_photo_source.py) or [contact the project](https://titaniumshovel.github.io/project-salvage/#contact). AI found this clue. Human verification is pending.
 
@@ -86,7 +90,7 @@ Please use existing material. Leave the site undisturbed. Keep private details, 
 | [Coast Guard records](notes/records.md) | Counting rules, coverage and export instructions |
 | [Hull comparison](notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](analysis/hulls.py) |
 | [Later boardings](notes/boardings.md) | [475 rows](analysis/boardings.csv), [1,272 activities in the last batch](analysis/last-109-events.csv) and [offline recount](analysis/boardings.py) |
-| [Missing film](notes/film.md) | Screening records, [published study check](analysis/check_study.py), [hourly buoy data](analysis/august-2009.csv) and [date comparison](analysis/dive_dates.py) |
+| [2009 footage](notes/film.md) | Timed views, screening records, [published study check](analysis/check_study.py), [hourly buoy data](analysis/august-2009.csv) and [date comparison](analysis/dive_dates.py) |
 | [Hull 268](notes/hull-268.json) | A worked example with register, license and investigation identifiers |
 
 The [field guide](https://titaniumshovel.github.io/project-salvage/) has no build step. Serve the folder over HTTP for the image review to load its bundled results. To preview it from a clone, run `python3 -m http.server 8000 --bind 127.0.0.1` and open <http://127.0.0.1:8000/>.

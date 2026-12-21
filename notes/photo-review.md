@@ -23,6 +23,8 @@ The [nine files in this repository](../images/sources.json) are credited to NOAA
 
 ## Reel
 
+The [sanctuary video at 02:52](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s) adds a view of both ends and the divider together. [Check three estimates from this pass](film.md#the-reel-in-motion). The original still-image tests below remain available.
+
 ### Does the bright spot lie on a straight axle?
 
 The proposed tip is the bright spot at **(550, 175)** toward the upper right rim of G, a 600 × 338 image. In a pinhole camera a straight line projects to a line. We drew the line through the two proposed end centers and held both the middle mark and the bright spot out of the fit.

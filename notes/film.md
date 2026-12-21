@@ -1,10 +1,46 @@
-# The film shown in Plymouth
+# The 2009 trawler video and the Plymouth screening
 
-**AI analysis only. No human has verified the links between these records or the date estimates.**
+**AI analysis only. No human has verified these interpretations.** The wreck is still unidentified. We found two official uploads of a short video about this trawler.
 
-**Can you place a copy of a short dive film shown on October 22, 2009?** The published meeting record confirms the screening. Two accounts strongly suggest the subject was the unidentified trawler on Stellwagen Bank. We have not located a playable copy.
+- [Stellwagen Bank National Marine Sanctuary, November 24, 2009](https://www.youtube.com/watch?v=oQ1LG955zWY). The title and description name the unidentified trawler and describe the same four pieces as the [sanctuary’s current account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).
+- [NOAA Sanctuaries, February 14, 2017](https://www.youtube.com/watch?v=svJXzH0tMAQ). The title, player duration and views at 00:18, 01:32 and 02:52 match, with a logo on this copy. We count one sequence. We did not compare every frame.
 
-[The photo guide](https://titaniumshovel.github.io/project-salvage/) · [Share a public reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
+**Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. Neither the upload description nor the meeting minutes establish that the same edit was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
+
+[Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
+
+## Check the footage
+
+Pause at a time below, then look a second or two either way. These are approximate player readings. Some transitions blend two views. The letters refer to the [photo key](photo-review.md#source-key).
+
+| Start in the 2009 upload | What to check |
+| --- | --- |
+| [00:13](https://www.youtube.com/watch?v=oQ1LG955zWY&t=13s) | A diver approaches an opening. The yellow lettering moves with the suit. At 00:23–00:28 a mask is visible through a tall opening. |
+| [00:32](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s) | Interior. Compare the tall opening at left, the diagonal member and the rectangular openings beyond it at 00:37 and 00:42. The view blends into another shot around 00:47. Can you relate the fittings to the helm in D? |
+| [00:52](https://www.youtube.com/watch?v=oQ1LG955zWY&t=52s) | Follow the orange growth beside an opening, then two little dark circles above a white patch as the camera moves. |
+| [01:09](https://www.youtube.com/watch?v=oQ1LG955zWY&t=69s) | Two broad openings and a narrower apparent opening around the right corner. Compare the frame edges and the post between them with A and B. Camera angle can make the same window look narrower. A total window count remains open. |
+| [01:32](https://www.youtube.com/watch?v=oQ1LG955zWY&t=92s) | Close view of a rim. Around 01:37 a bright irregular patch sits above an opening. We cannot read it as lettering. |
+| [01:56](https://www.youtube.com/watch?v=oQ1LG955zWY&t=116s) | A triangular fitting projects above an edge. Compare the silhouette at the top of A and B. Its function is unresolved. |
+| [02:14](https://www.youtube.com/watch?v=oQ1LG955zWY&t=134s) | Plate edge, then upright strips and a small cutout around 02:28. A diver passes a sloping member with a raised loop at [02:38](https://www.youtube.com/watch?v=oQ1LG955zWY&t=158s). The edit alone cannot join the pieces. |
+| [02:49](https://www.youtube.com/watch?v=oQ1LG955zWY&t=169s) | Look at the net reel through [02:52](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s) and [02:54](https://www.youtube.com/watch?v=oQ1LG955zWY&t=174s). Both outer plates and the smaller divider are in view together before the left edge crops out. Dark patches on the barrel could be recesses, shadow or growth. |
+
+We found no legible vessel name, official number or maker’s plate in the sampled views. An original frame, even a few seconds before or after a cut, might change this.
+
+## The reel in motion
+
+The divider appears close to the midpoint in this pass. This is useful when checking an [angled still](photo-review.md#are-the-two-bays-equal) where the two spans look different. The film does not settle their physical widths.
+
+| Player time and channel | Left, middle, right x estimates in pixels | Divider position | Stress test |
+| --- | --- | ---: | ---: |
+| [02:49, sanctuary](https://www.youtube.com/watch?v=oQ1LG955zWY&t=169s) | 310, 625, 920 | 51.6% | 39.3–63.9% |
+| [02:52, sanctuary](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s) | 195, 575, 950 | 50.3% | 40.4–60.3% |
+| [02:53, NOAA](https://www.youtube.com/watch?v=svJXzH0tMAQ&t=173s) | 180, 605, 1025 | 50.3% | 41.4–59.2% |
+
+We estimated each plate’s center near the barrel by eye in a 1,145 × 644 player, measured from its left edge and rounded to five pixels. These are rough marks from one moving shot. The wide face at left makes that center particularly hard to place. To approximate the paused views on a desktop player, use the 70%, 90% and 80% seek shortcuts and advance 40, 5 and 25 seconds respectively. Small differences in player rounding are expected.
+
+Calculate the fraction as `(middle − left) / (right − left)`. The [reproducible check](../analysis/reel_video.py) tries every combination of ±50 pixels at the outer plates and ±25 at the divider. Those are chosen offsets, not statistical confidence intervals. Even ±10 pixels at all three marks allows 50% in each view. The calculation does not correct for depth or lens distortion. We cannot assign a drive side, regional practice, make or model from these marks.
+
+**For a second opinion**, use the unmarked video first. Please include the time, which features you used and any equipment catalog or comparison photograph that supports your reading. Keep locations and private details out of public replies.
 
 ## How the accounts fit
 
@@ -12,6 +48,7 @@
 | --- | --- |
 | August 2009 | The [divers’ account, p. 7](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) names the unknown trawler and the intended October presentation. [Page 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) describes video, still photographs and a measurement taken during the mid-August visit. |
 | October 22, 2009 | [Stellwagen Bank Sanctuary Advisory Council, meeting 28, p. 10, section VII.iv](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac28minutes.pdf#page=10) records a short screening at Plymouth Yacht Club. Heather Knowles and Matthew Lawrence presented a joint summer dive on an unnamed wreck. The minutes do not identify the type of vessel. |
+| November 24, 2009 | The [sanctuary upload](https://www.youtube.com/watch?v=oQ1LG955zWY) places an edited trawler video in public circulation that year. The page supplies no screening reference. |
 | January 27, 2010 | [Meeting 29, PDF 4](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac29minutes.pdf#page=4) describes a proposal for a summit case study. Selection and reuse of the footage remain unconfirmed. |
 
 Two useful catalog phrases are **The SAC Dive** and **Stellwagen SAC Dive**. The dive team, purpose, season and planned meeting connect the records. A slide, filename, dated reel or copy of the presentation could settle the attribution.
@@ -82,7 +119,7 @@ The script checks the PDF and embedded image against their SHA-256 hashes, then 
 
 ## Which wreck appears at seven seconds?
 
-**AI analysis only. No human has verified this attribution.** The [green wreck in the 2020 overview](https://www.youtube.com/watch?v=vT9WCp_ru9M&t=6s) appears in a longer NOAA film about **F/V *Patriot***. We have stopped using that shot as a lead for the unidentified trawler. The 2009 Plymouth film is still missing.
+**AI analysis only. No human has verified this attribution.** The [green wreck in the 2020 overview](https://www.youtube.com/watch?v=vT9WCp_ru9M&t=6s) appears in a longer NOAA film about **F/V *Patriot***. We have stopped using that shot as a lead for the unidentified trawler. Whether the 2009 Plymouth audience saw the sanctuary edit remains open.
 
 ### Check the images yourself
 
