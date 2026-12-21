@@ -2,6 +2,10 @@
 
 Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#evidence) or [the public case log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/). A careful correction is as welcome as a new lead. Check [existing issues](https://github.com/titaniumshovel/project-salvage/issues) to see whether someone is already working on the same observation.
 
+## Check an image
+
+[Try the original reel and sonar views](https://titaniumshovel.github.io/project-salvage/review/). AI produced the analysis. No human has verified the interpretations. Look at the unmarked image first. Give the image letter, a pixel position or timecode, and a reason you agree or disagree. A public reference to an original frame is especially helpful.
+
 ## What makes a useful report
 
 1. Describe the feature you can see or the words you can read. Use a question mark for an unclear character. For a firsthand recollection, give an approximate year and port.
@@ -12,7 +16,7 @@ Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#e
 
 > The museum gives *Miss Shirley* a length of 58 feet overall. The 1979 register prints 52.3 feet for number 588781. Please keep the two measurements separate when comparing her with the wreck.
 
-[Verify that example](notes/hull-268.md) · [Open an evidence issue](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Use the Reddit discussion](https://www.reddit.com/r/Shipwrecks/comments/1yq5r9x/does_anyone_recognize_the_wheelhouse_on/)
+[Verify that example](notes/hull-268.md) · [Open an evidence issue](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Discuss the wheelhouse on gCaptain](https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974)
 
 ## Protect the source and the site
 

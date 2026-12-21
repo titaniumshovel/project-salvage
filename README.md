@@ -60,7 +60,7 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 - **Yard or service records** — Look for an official number, a builder’s hull number or an equipment serial linked to a specific installation.
 - **Firsthand knowledge** — A port, date and distinctive feature can be useful even if you remember only part of a name.
 
-[Submit a public observation](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Join the discussion on r/Shipwrecks](https://www.reddit.com/r/Shipwrecks/comments/1yq5r9x/does_anyone_recognize_the_wheelhouse_on/) · [Read the contribution guide](CONTRIBUTING.md)
+[Submit a public observation](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Discuss the wheelhouse on gCaptain](https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974) · [Read the contribution guide](CONTRIBUTING.md)
 
 Please use existing material. Leave the site undisturbed. Keep private details, coordinates and fishing marks out of the public discussion.
 
