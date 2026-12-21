@@ -1,0 +1,64 @@
+<p align="center">
+  <img src="images/mark.svg" width="63" alt="">
+</p>
+<h1 align="center">Project Salvage</h1>
+<p align="center"><strong>Can you name the steel trawler on Stellwagen Bank?</strong><br>
+An independent inquiry into a shipwreck off Cape Cod, Massachusetts</p>
+<p align="center">
+  <a href="https://titaniumshovel.github.io/project-salvage/"><strong>Open the photo guide</strong></a> &nbsp; · &nbsp;
+  <a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/"><strong>Public research log on ChatGPT</strong></a> &nbsp; · &nbsp;
+  <a href="https://titaniumshovel.github.io/project-salvage/map/">Exclusion map</a> &nbsp; · &nbsp;
+  <a href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Share a clue</a>
+</p>
+
+[![A diver examines the detached wheelhouse with four dark openings visible across the front.](images/wheelhouse.jpg)](https://titaniumshovel.github.io/project-salvage/#evidence)
+
+*The detached wheelhouse. Photograph by [NOAA / Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).*
+
+**The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
+
+## Do you recognize the windows?
+
+A deckhand might remember the view from inside. A yard worker might recognize how the front was built. A diver may already have footage of lettering on the stern.
+
+[Compare the two views](https://titaniumshovel.github.io/project-salvage/#evidence) with the markings on or off. The two middle openings in the wide photograph line up with the left and center openings in the closer view. The last pairing is less certain.
+
+| What we can see | What still needs checking |
+| --- | --- |
+| A steel hull with traces of light blue and white paint | Paint changes over a boat’s working life. A dated image of the same structure is more useful. |
+| About 19 feet across near the stern | The widest part of the hull may have been broader. |
+| The [dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) give rough lengths of 55 and 65 feet | Neither is an intact measurement. A register can give a shorter length than a builder. |
+| A net reel separated from the hull | The maker, installation and exact working arrangement remain open questions. |
+
+## What the records changed
+
+**A very good physical match sank elsewhere.** A 1977 photograph led from *Miss Shirley* to *Heidi Anne* and *Infinity* through official number **588781**. The Coast Guard places that sinking off Maine. [Follow one hull through three names](notes/hull-268.md).
+
+**The loss reports leave gaps.** We reviewed 144 nearby vessel entries from 1980–91. None of the 31 steel fishing entries carries a total loss or foundering code. A second, incomplete sample adds 18 investigations. [Explore all 162 records](https://titaniumshovel.github.io/project-salvage/map/) or [check how they were counted](notes/records.md).
+
+**We’re starting from builders.** We’re comparing steel fishing boats and converted hulls with the wreck’s distinctive features, then checking what became of each. A blank loss field, a familiar color or a registry status cannot establish an identity.
+
+## How to help
+
+- **Photographs or film** — A public archive link, approximate year and frame or timecode help us check details without guessing.
+- **Yard or service records** — Look for an official number, a builder’s hull number or an equipment serial linked to a specific installation.
+- **Firsthand knowledge** — A port, date and distinctive feature can be useful even if you remember only part of a name.
+
+[Submit a public observation](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Join the discussion on r/Shipwrecks](https://www.reddit.com/r/Shipwrecks/comments/1yq5r9x/does_anyone_recognize_the_wheelhouse_on/) · [Read the contribution guide](CONTRIBUTING.md)
+
+Please use existing material. Leave the site undisturbed. Keep private details, coordinates and fishing marks out of the public discussion.
+
+---
+
+### Check the work
+
+| Resource | Contents |
+| --- | --- |
+| [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/) | Verified findings, sources and open questions |
+| [Photo comparison](notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](analysis/compare.py) |
+| [Coast Guard records](notes/records.md) | Counting rules, coverage and export instructions |
+| [Hull 268](notes/hull-268.json) | A worked example with register, license and investigation identifiers |
+
+The [field guide](https://titaniumshovel.github.io/project-salvage/) runs directly from `index.html` with no build step. Its photographs and map are bundled locally. To preview it from a clone, run `python3 -m http.server 8000 --bind 127.0.0.1` and open <http://127.0.0.1:8000/>.
+
+This is independent, AI-assisted historical research. NOAA and the other cited institutions have not endorsed the project. All three underwater photographs are credited to NOAA / Stellwagen Bank National Marine Sanctuary. See the [photo credits and source files](images/sources.json). Please follow each archive’s terms when sharing its material.

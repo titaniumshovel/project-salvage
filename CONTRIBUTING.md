@@ -1,0 +1,27 @@
+# Share a clue
+
+Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#evidence) or [the public case log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/). A careful correction is as welcome as a new lead. Check [existing issues](https://github.com/titaniumshovel/project-salvage/issues) to see whether someone is already working on the same observation.
+
+## What makes a useful report
+
+1. Describe the feature you can see or the words you can read. Use a question mark for an unclear character. For a firsthand recollection, give an approximate year and port.
+2. Cite a public source. Include the item number, newspaper page, frame or timecode so a second person can find it. For a privately held record, describe the type of record and its date without publishing it.
+3. Explain the connection in a separate sentence. Include contradictory details. A similar boat can help us understand a feature even when it sank elsewhere.
+
+**Example of a useful correction**
+
+> The museum gives *Miss Shirley* a length of 58 feet overall. The 1979 register prints 52.3 feet for number 588781. Please keep the two measurements separate when comparing her with the wreck.
+
+[Verify that example](notes/hull-268.md) · [Open an evidence issue](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Use the Reddit discussion](https://www.reddit.com/r/Shipwrecks/comments/1yq5r9x/does_anyone_recognize_the_wheelhouse_on/)
+
+## Protect the source and the site
+
+Both discussion channels are public. Keep vessel coordinates, private fishing marks, identifying details about private people, personal correspondence and sensitive records out of submissions. Share links to collections whenever possible. Check your rights before attaching an image, and check attachments for location metadata and personal details.
+
+Please use existing observations. We are not requesting dives, retrievals, cleaning or disturbance of the wreck. The maps are for historical research only.
+
+## How we review a possible name
+
+We compare the photograph or document with the original source, distinguish direct observations from retellings, and look for a second record tying the detail to one hull. Multiple copies of one photograph count once. A piece of equipment can move between boats. A dated installation record matters.
+
+A well-supported correction should include the previous reading, the new reading, and a source. For changes to the guide itself, preview the page on a narrow screen as well as a desktop. Keep the original photographs intact and place any annotations on a separate layer.

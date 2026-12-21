@@ -1,0 +1,93 @@
+{
+  "official_number": "588781",
+  "register": {
+    "source": "1979 Merchant Vessels Vol I p.970, scan 982. Manual image transcription.",
+    "name": "MISS SHIRLEY",
+    "call": "WYF8915",
+    "registered_ft": [
+      52.3,
+      19.2,
+      8.0
+    ],
+    "gt": 58,
+    "nt": 41,
+    "material": "steel",
+    "place": "South Bristol ME",
+    "build_year": 1977,
+    "home": "Plymouth MA",
+    "hp": 340
+  },
+  "earlier_reports": [
+    {
+      "line": 53593,
+      "date": "06/12/1989",
+      "case": "MC89003101",
+      "official": "D588781",
+      "key": "VN83600637",
+      "name": "HEIDI ANNE"
+    },
+    {
+      "line": 54953,
+      "date": "09/21/1989",
+      "case": "MC89004976",
+      "official": "D588781",
+      "key": "VN83600637",
+      "name": "HEIDI ANNE"
+    },
+    {
+      "line": 55613,
+      "date": "11/01/1989",
+      "case": "MC89005868",
+      "official": "D588781",
+      "key": "VN83600637",
+      "name": "HEIDI ANNE"
+    },
+    {
+      "line": 59735,
+      "date": "06/21/1990",
+      "case": "MC90003813",
+      "official": "D588781",
+      "key": "VN83600637",
+      "name": "HEIDI ANNE"
+    }
+  ],
+  "ship_licenses": [
+    {
+      "ship_line": 228368,
+      "license_key": "1535128",
+      "call": "WBD9767",
+      "vessel": "HEIDI ANNE",
+      "official": "588781",
+      "header_line": 228376,
+      "grant": "03/03/1997",
+      "expiry": "03/02/2007",
+      "status": "E"
+    },
+    {
+      "ship_line": 266073,
+      "license_key": "1572837",
+      "call": "WCZ7305",
+      "vessel": "INFINITY",
+      "official": "588781",
+      "header_line": 266084,
+      "grant": "03/29/2000",
+      "expiry": "03/29/2010",
+      "status": "E"
+    }
+  ],
+  "psix": {
+    "id": "155130",
+    "name": "INFINITY",
+    "call": "WCZ7305",
+    "dimensions_ft": [
+      52.3,
+      19.2,
+      8.0
+    ],
+    "dated_record": "2000-06-06",
+    "activity": "179944",
+    "case": "968363",
+    "status_as_filed": "Active"
+  },
+  "outcome": "USCG fishing casualty study issued December 2011, printed page 35, scan 37. Loss off Maine. Used as a negative control."
+}

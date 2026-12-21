@@ -1,0 +1,20 @@
+[
+  {
+    "file": "images/wheelhouse.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200731-unidentified-trawler-1-1000.jpg",
+    "sha256": "88c7e320446788b69616f1dcb41dbe3c2a7b405da2b3c5fc18dcae878f187e63"
+  },
+  {
+    "file": "images/detail.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-10-600.jpg",
+    "sha256": "f4f7b42211b26b81bb48aa4e7ea973a04e688ead54d3fc2333d95f7e60caaf4a"
+  },
+  {
+    "file": "images/net-reel.jpg",
+    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-5-600.jpg",
+    "sha256": "709c09d2d75fe7ca8503153e4fe312dab14e626c59b63a23969f633237985e36"
+  }
+]
