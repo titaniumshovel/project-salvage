@@ -27,6 +27,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **Do you have the 2016 dive photos?** A [published pilothouse photo](notes/film.md#a-filename-for-the-2016-pilothouse-photo) records `DSC_2118.NEF` and June 11 at 12:03 on the camera clock. A neighboring frame could show the other side of the helm. [Check the metadata](analysis/check_photo_source.py) or [contact the project](https://titaniumshovel.github.io/project-salvage/#contact). AI found this clue. Human verification is pending.
 
+**Which wreck is in the 2020 promo?** The shot at 00:07 matches a longer view in NOAA’s *F/V Patriot* film. We set it aside. [Compare three pairs of timestamps](notes/film.md#which-wreck-appears-at-seven-seconds) and [repeat the broadcast check](analysis/check_edit.py). This AI attribution awaits human review.
+
 ## Can you check the images?
 
 [**Mark the reel yourself**](https://titaniumshovel.github.io/project-salvage/review/) · [Full review of images A–K](notes/photo-review.md) · [Code](analysis/photo_review.py) · [Results](analysis/photo-review.json)

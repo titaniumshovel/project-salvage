@@ -80,6 +80,36 @@ python3 analysis/check_photo_source.py The-Lookout-Issue-9-2016.pdf
 
 The script checks the PDF and embedded image against their SHA-256 hashes, then reads the filename and times. It examines only the 1,500 × 1,000 photograph in PDF object 63. Page 5 also contains a different photograph.
 
+## Which wreck appears at seven seconds?
+
+**AI analysis only. No human has verified this attribution.** The [green wreck in the 2020 overview](https://www.youtube.com/watch?v=vT9WCp_ru9M&t=6s) appears in a longer NOAA film about **F/V *Patriot***. We have stopped using that shot as a lead for the unidentified trawler. The 2009 Plymouth film is still missing.
+
+### Check the images yourself
+
+Open the two links in each row. The color changes between edits. Look at the position of the structures and the diver’s movement.
+
+| [2020 overview](https://sanctuaries.noaa.gov/live/2020/whoi.html) | [NOAA Sanctuaries, *Dive Site: F/V Patriot*](https://www.youtube.com/watch?v=rYS1Ug_SwoI) | What to compare |
+| --- | --- | --- |
+| [00:07](https://sanctuaries.noaa.gov/media/videos/20200813-sbnms-promo.mp4#t=6.8,8.8) | [01:10–01:16](https://www.youtube.com/watch?v=rYS1Ug_SwoI&t=70s) | Framework on the left with a hanging dark shape, a tall encrusted edge, two openings to its right and a squared fitting low on the right. |
+| [00:45](https://sanctuaries.noaa.gov/media/videos/20200813-sbnms-promo.mp4#t=44,46.5) | [01:21](https://www.youtube.com/watch?v=rYS1Ug_SwoI&t=81s) | The diver approaches from the left. The light crosses the angled hull and the raised strip below it. |
+| [00:48](https://sanctuaries.noaa.gov/media/videos/20200813-sbnms-promo.mp4#t=46.8,50) | [02:37–02:42](https://www.youtube.com/watch?v=rYS1Ug_SwoI&t=157s) | The diver faces left beside four parallel runs. Compare the bends on the left, the light and the marks on the plating. |
+
+The NOAA film credits Matthew Lawrence and Ben Cowie-Haskell for the footage and Matthew Lawrence for the edit. The credits say February 2013. NOAA posted the video on February 14, 2017. Neither date establishes the day of the dive. [NOAA documents *Patriot*](https://stellwagen.noaa.gov/maritime/patriot.html) and the [unidentified trawler](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) separately. A similar arrangement of pipes on another boat would be weak evidence by itself. We have made no attribution for the sea-star close-up or for the rest of the montage.
+
+### How we checked reuse
+
+The [2019 broadcast archive](https://sanctuaries.noaa.gov/live/2019/whoi.html) supplies two earlier copies of the overview. The same short view follows a map in both 2019 recordings. Sand precedes it in 2020. All three cut to an orange sea star after about 1.87 seconds. The narration describes the sanctuary generally.
+
+| NOAA recording | Wreck shot, approximate elapsed time | Mean frame correlation with the 2020 shot |
+| --- | --- | --- |
+| [September 17, 2019 memorial](https://sanctuaries.noaa.gov/media/videos/20190917-stellwagen-bank-facebook-live.mp4#t=189,194) | 03:10.0–03:11.9 | 0.9915 |
+| [September 19, 2019 program](https://sanctuaries.noaa.gov/media/videos/20190919-stellwagen-live.mp4#t=149,154) | 02:30.2–02:32.1 | 0.9972 |
+| [August 2020 promo](https://sanctuaries.noaa.gov/media/videos/20200813-sbnms-promo.mp4#t=5.9,10.5) | 00:06.9–00:08.7 | Reference |
+
+Run [check_edit.py](../analysis/check_edit.py) with Python, NumPy, FFmpeg and internet access. The script samples six seconds from each NOAA file at 30 frames per second. It resizes to 192 × 108 grayscale, measures the middle 152 × 84 pixels and detects cuts separately in each file. Three correlation thresholds gave the same boundaries. All 56 aligned views match closely, and shifting the middle section by 0.3 seconds in either direction reduces the agreement. The preceding ten frames have negative mean correlations with the 2020 sand shot.
+
+**The numbers measure reuse across the three NOAA edits.** The attribution to *Patriot* comes from visual comparison with the longer, titled YouTube film. A correlation is not a probability of identity. If you see a discrepancy, [send the two timestamps](https://titaniumshovel.github.io/project-salvage/#contact).
+
 ## Why another angle matters
 
 The [2009 helm image](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8), the [2010 publication](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue4_2010-5951.pdf#page=7) and the [NOAA crop](https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-11-600.jpg) depict the same instant. At equal width the NOAA version aligns with the 2010 image after omitting 31 rows above and 30 below. There is no extra depth information in those crops. A [different interior view from 2016](https://northernatlanticdive.com/wp-content/uploads/2017/02/The-Lookout-Issue-9-2016.pdf#page=5) still leaves the base of the helm obscured.
