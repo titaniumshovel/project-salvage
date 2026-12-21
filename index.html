@@ -17,13 +17,14 @@
   <link rel="icon" type="image/svg+xml" href="images/mark.svg">
   <link rel="stylesheet" href="guide.css">
   <script defer src="guide.js"></script>
+  <script defer src="contact.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the field guide</a>
 <header class="mast">
   <div class="width">
     <a class="brand" href="./"><img src="images/mark.svg" alt="" width="48" height="44">Project Salvage</a>
-    <nav aria-label="Field guide"><a href="#evidence">Evidence</a><a href="hulls/index.html">Hulls</a><a href="map/index.html">Map</a><a href="#help">Contribute</a></nav>
+    <nav aria-label="Field guide"><a href="#evidence">Evidence</a><a href="hulls/index.html">Hulls</a><a href="map/index.html">Map</a><a href="#contact">Contact</a></nav>
     <a class="out" href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Research log <span aria-hidden="true">↗</span></a>
   </div>
 </header>
@@ -164,24 +165,63 @@
     </figure>
   </div>
 </section>
-<section class="help" id="help">
+<section class="help" id="help" aria-labelledby="help-title">
   <div class="width chapter">
     <div class="kicker"><span class="eyebrow">05 &nbsp; / &nbsp; Contribute</span></div>
-    <div class="sectionhead"><h2>Do you remember this boat?</h2><p>A dated photograph, a repair invoice, a page from a yard book or a firsthand memory can tell us where to look next.</p></div>
-    <div class="asks">
-      <div><h3>On the waterfront</h3><p>Look for the spacing of the wheelhouse windows, the stern opening and the reel. Include a boat name, port and approximate year if you know them.</p></div>
-      <div><h3>In existing footage</h3><p>Point us to lettering on the stern, a structural number or a maker’s plate. A timecode and the source can help someone else check a partial reading.</p></div>
-      <div><h3>At a 2009 screening</h3><p>A short dive film played at Plymouth Yacht Club on October 22. Did you see it? A <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md">title, catalog reference or timecode</a> could help us find an early view of the stern or wheelhouse.</p></div>
+    <div class="contribute">
+      <div class="invite">
+        <h2 id="help-title">Do you remember this boat?</h2>
+        <p>A photograph, a line in a yard book or a detail you remember from the waterfront could give this trawler a name.</p>
+      </div>
+      <div class="letters" id="contact">
+        <h3 id="contact-title">Send a private message</h3>
+        <p id="contact-intro">Your note goes to the project inbox. We’ll use your email to reply and ask before sharing anything you send.</p>
+        <form id="clue-form" method="post" action="https://formsubmit.co/efc16be89aa9f3aba104b646a7232fca" aria-labelledby="contact-title" aria-describedby="contact-intro privacy">
+          <input type="hidden" name="_subject" value="Project Salvage | Private trawler message">
+          <input type="hidden" name="_url" value="https://titaniumshovel.github.io/project-salvage/">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
+          <fieldset class="fields">
+            <legend class="offscreen">Your message to Project Salvage</legend>
+            <div class="who">
+              <label for="sender">Name <span>Optional</span>
+                <input type="text" name="name" id="sender" autocomplete="name" maxlength="90">
+              </label>
+              <label for="answer">Email <span>Required</span>
+                <input type="email" name="email" id="answer" required autocomplete="email" inputmode="email" maxlength="254" autocapitalize="none" spellcheck="false">
+              </label>
+            </div>
+            <label for="clue">Message <span>Required</span></label>
+            <textarea name="message" id="clue" rows="5" maxlength="4000" required placeholder="What do you recognize? Include a date, source or link if you have one." aria-describedby="sharing"></textarea>
+            <p id="sharing">Please leave out coordinates, fishing marks and other people’s personal details.</p>
+            <div class="send-row">
+              <button type="submit" class="action"><span class="send-label">Send message</span><span aria-hidden="true">→</span></button>
+              <p id="privacy"><a href="https://formsubmit.co/documentation" target="_blank" rel="noopener noreferrer">FormSubmit</a> delivers your message and retains it for 30 days.</p>
+            </div>
+          </fieldset>
+          <p class="send-state" role="status" aria-live="polite" aria-atomic="true"></p>
+          <button type="button" class="under anew" hidden>Write another message</button>
+        </form>
+      </div>
+      <div class="examples">
+        <h3>What to look for</h3>
+        <p><strong>On the waterfront</strong> &nbsp;Think of the window spacing, stern opening or net reel. A name, port or approximate year can help.</p>
+        <p><strong>In a photograph or film</strong> &nbsp;Look for lettering, a structural number or a maker’s plate. A frame or timecode helps us check it.</p>
+        <p><strong>At the 2009 screening</strong> &nbsp;Did you see the <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md">short film at Plymouth Yacht Club</a> on October 22? A title or catalog reference would help.</p>
+        <div class="public-choices">
+          <h3>Join the public discussion</h3>
+          <div class="actions"><a class="under" href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Post on GitHub ↗</a><a class="under" href="https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974">Discuss on gCaptain ↗</a></div>
+          <p>Share only what you have permission to post. Please use existing evidence and leave the wreck undisturbed.</p>
+        </div>
+      </div>
     </div>
-    <div class="actions"><a class="action" href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Share evidence on GitHub <span aria-hidden="true">↗</span></a><a class="under" href="https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974">Discuss the wheelhouse on gCaptain ↗</a></div>
-    <p class="note">Both channels are public. Share only material you have permission to post. Omit private details, locations and fishing marks. Please use existing evidence and leave the wreck undisturbed.</p>
   </div>
 </section>
 </main>
 <footer class="width">
   <p class="footbrand">Project Salvage</p>
   <p>Independent research with AI analysis awaiting human review · <time datetime="2026-12-21">21 December 2026</time><br>All underwater photographs by NOAA / Stellwagen Bank National Marine Sanctuary. No agency affiliation or endorsement.</p>
-  <nav aria-label="Sources and project"><a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA account</a><a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">2009 dive report</a><a href="https://github.com/titaniumshovel/project-salvage">GitHub</a><a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Public research log ↗</a></nav>
+  <nav aria-label="Sources and project"><a href="#contact">Contact</a><a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA account</a><a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">2009 dive report</a><a href="https://github.com/titaniumshovel/project-salvage">GitHub</a><a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Public research log ↗</a></nav>
 </footer>
 <dialog id="viewer" aria-labelledby="plate-title">
   <div class="viewerbar"><strong id="plate-title">Photograph</strong><button id="close" type="button" autofocus>Close <span aria-hidden="true">×</span></button></div>

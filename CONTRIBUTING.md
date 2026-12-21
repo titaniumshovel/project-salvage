@@ -2,6 +2,10 @@
 
 Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#evidence) or [the public case log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/). A careful correction is as welcome as a new lead. Check [existing issues](https://github.com/titaniumshovel/project-salvage/issues) to see whether someone is already working on the same observation.
 
+## Contact the project privately
+
+[Use the contact form](https://titaniumshovel.github.io/project-salvage/#contact) for a lead you would prefer to keep out of a public thread. We ask for a reply address. Your name is optional. We’ll ask before publishing anything you send. [FormSubmit](https://formsubmit.co/documentation) forwards your message and keeps a copy for 30 days. Describe a private image or record first. Leave out coordinates, fishing marks and other people’s personal information.
+
 ## Check an image
 
 [Try the original reel and sonar views](https://titaniumshovel.github.io/project-salvage/review/). AI produced the analysis. No human has verified the interpretations. Look at the unmarked image first. Give the image letter, a pixel position or timecode, and a reason you agree or disagree. A public reference to an original frame is especially helpful.

@@ -10,7 +10,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
   <a href="https://titaniumshovel.github.io/project-salvage/review/">Image review</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/hulls/">Hull comparison</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/map/">Exclusion map</a> &nbsp; · &nbsp;
-  <a href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Share a clue</a>
+  <a href="https://titaniumshovel.github.io/project-salvage/#contact">Send a private message</a>
 </p>
 
 > **AI analysis only. No human has verified these interpretations.** The original photographs and accounts come from the credited sources. Please point out mistakes with a public source or a frame reference.
@@ -59,6 +59,8 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 **Which boats were still afloat?** Of the final 109 checks, 95 turned up Coast Guard boardings after the August 2009 dive. That makes **315 of 475** in the full comparison. A missing record leaves the question open. [Check the dates, see the limitations and follow eleven separate histories](notes/boardings.md).
 
 ## How to help
+
+[**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We will ask before publishing anything you send. Please omit coordinates, fishing marks and other people’s personal information.
 
 - **Photographs or film** — A public archive link, approximate year and frame or timecode help us check details without guessing.
 - **Yard or service records** — Look for an official number, a builder’s hull number or an equipment serial linked to a specific installation.
