@@ -25,6 +25,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **Can you date a trip on *Gauntlet*?** The divers also visited *Paul Palmer* the same weekend. Look for a mid-August 2009 log or a folder marked “The SAC Dive.” We checked the [18-wreck study](notes/film.md#what-the-18-wreck-study-leaves-open). The three 2009 samples are wood. The separate video index could still contain this trawler. [Compare the weekends](https://titaniumshovel.github.io/project-salvage/#film).
 
+**Do you have the 2016 dive photos?** A [published pilothouse photo](notes/film.md#a-filename-for-the-2016-pilothouse-photo) records `DSC_2118.NEF` and June 11 at 12:03 on the camera clock. A neighboring frame could show the other side of the helm. [Check the metadata](analysis/check_photo_source.py) or [contact the project](https://titaniumshovel.github.io/project-salvage/#contact). AI found this clue. Human verification is pending.
+
 ## Can you check the images?
 
 [**Mark the reel yourself**](https://titaniumshovel.github.io/project-salvage/review/) · [Full review of images A–K](notes/photo-review.md) · [Code](analysis/photo_review.py) · [Results](analysis/photo-review.json)

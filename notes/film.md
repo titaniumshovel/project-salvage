@@ -31,6 +31,12 @@ In [a firsthand account](https://kirstinmeyer.blogspot.com/2021/09/artificial-re
 
 **The most useful clue would be a segment label, year and timecode** from a source folder, an unused clip or the 2016 review notes. Keep the original recording, the short film and any later analysis separate until a catalog entry or matching frames connect them.
 
+### Do the study codes identify the trawler?
+
+Ten of the 18 entries in the publisher’s *Totals* sheet use an `STB-` label. The three 2009 entries, `STB-024`, `STB-025` and `STB-027`, are all wood. A gap between numbers tells us nothing about the steel trawler. The numbers also do not follow sampling year. For example, the team sampled `STB-016` in 2004 and `STB-005` in 2012.
+
+[NOAA’s management plan, activity MH 3.3 on PDF page 42](https://stellwagen.noaa.gov/media/docs/2023-sbnms-final-management-plan.pdf#page=42) describes an inventory of sites and survey targets. We have no verified link between those inventory records and the study labels. A public catalog reference or a staff-confirmed search term could help locate older images. Please keep locations and restricted records private.
+
 ## Where to look in an August dive log
 
 The [dive newsletter, pp. 7–8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) describes a Friday in mid-August 2009. It also says *Gauntlet* visited *Paul Palmer* the same weekend. A dated entry for either trip could help find the other. There is no statement that the second visit fell on Sunday.
@@ -51,6 +57,28 @@ We repeated the calculation for 8 am–4 pm, morning, afternoon and full calenda
 ### Reproduce the wave comparison
 
 Use the [hourly extract](../analysis/august-2009.csv) and [Python script](../analysis/dive_dates.py). Run `python3 analysis/dive_dates.py` offline from the repository root. Add `--check-source` to compare the extract against [NOAA’s 2009 archive for 44013](https://www.ndbc.noaa.gov/data/historical/stdmet/44013h2009.txt.gz) and [NERACOOS A01](https://data.neracoos.org/erddap/tabledap/A01_waves.html). We use 44013’s WVHT field and A01’s significant wave heights with original QC 0 and aggregate QC 1. The extract keeps 576 hourly slots including nine blanks across all hours. Each window starts on the hour and excludes its ending hour. The script converts UTC to EDT and rounds medians half up to 0.01 m.
+
+## A filename for the 2016 pilothouse photo
+
+**AI analysis only. No human has verified this reading.** [Page 5 of the 2016 issue of *The Lookout*](https://northernatlanticdive.com/wp-content/uploads/2017/02/The-Lookout-Issue-9-2016.pdf#page=5) identifies the horizontal photograph as the interior of the unidentified trawler’s pilothouse. The published JPEG preserves a lead for anyone who has the original photo collection.
+
+| Field inside that JPEG | Value |
+| --- | --- |
+| Camera Raw metadata, `crs:RawFileName` | `DSC_2118.NEF` |
+| EXIF original and digitized times | June 11, 2016 at 12:03:00 |
+| EXIF modification time | June 11, 2016 at 16:47:31 |
+
+Search for the **filename and date together**. If the image matches the one on page 5, check the photographs taken just before and after it for another angle on the doorway, a beam or the back of the helm. A [private note](https://titaniumshovel.github.io/project-salvage/#contact) describing what you see would help. Leave out coordinates and personal details.
+
+Filenames can repeat. The camera clock and time zone are unverified. Both time fields come from one file. We have the published photograph only. Whether the raw file survives, who holds it and what the adjacent images show are open questions. This 2016 image cannot date the 2009 recording or establish the boat’s identity.
+
+To reproduce the reading, download the linked issue and run [this offline check](../analysis/check_photo_source.py) with Python 3.
+
+```sh
+python3 analysis/check_photo_source.py The-Lookout-Issue-9-2016.pdf
+```
+
+The script checks the PDF and embedded image against their SHA-256 hashes, then reads the filename and times. It examines only the 1,500 × 1,000 photograph in PDF object 63. Page 5 also contains a different photograph.
 
 ## Why another angle matters
 

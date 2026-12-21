@@ -45,6 +45,13 @@ def check(filename):
     metal = [i for i in indices if data["H" + str(i)] == "Metal"]
     assert dated == [16, 17, 18] and metal == [10, 11, 15]
     assert all(data["H" + str(i)] == "Wood" for i in dated)
+    labels = {data["B" + str(i)]: data["A" + str(i)] for i in indices
+              if data["B" + str(i)].startswith("STB-")}
+    assert len(labels) == 10
+    assert {k for k, v in labels.items() if v == "2009"} == {"STB-024", "STB-025", "STB-027"}
+    assert labels["STB-016"] == "2004" and labels["STB-005"] == "2012"
+    print("STB labels", len(labels), "of", len(indices))
+    print("STB-016 sampled in", labels["STB-016"], "and STB-005 in", labels["STB-005"])
     print("Rows with 2009 samples", dated)
     print("Depths in meters", [int(data["E" + str(i)]) for i in dated])
     print("Rows labeled metal", metal)
