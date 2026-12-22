@@ -29,6 +29,8 @@ The plate’s position is worth comparing with drawings. Its apparent height in 
 
 Two projecting tips in the additional footage move roughly with an end plate. The tips fall outside the area used to estimate the motion. Growth or debris could move that way too. No later still confirms them as fittings. None of these comparisons supplies a reliable probability, maker or vessel name. The [auction notices](newspapers.md#what-the-deck-advertisements-tell-us) also show why a reel and a winch should be identified separately.
 
+**What to check in a sale notice.** Look for a count of drums and a description of how the crew stowed the gear. The [1972 account of *Suffolk Harvester*](https://www.newspapers.com/image/1269528006/) names two nets and two drums. Several New England ads describe split winches or paired trawl doors separately from the reel. [See the printed examples](newspapers.md#two-nets-or-two-doors).
+
 ## Other period fittings
 
 | Period comparison | What the page lets us check |

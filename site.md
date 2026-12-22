@@ -2415,6 +2415,8 @@ The plate’s position is worth comparing with drawings. Its apparent height in 
 
 Two projecting tips in the additional footage move roughly with an end plate. The tips fall outside the area used to estimate the motion. Growth or debris could move that way too. No later still confirms them as fittings. None of these comparisons supplies a reliable probability, maker or vessel name. The [auction notices](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-the-deck-advertisements-tell-us) also show why a reel and a winch should be identified separately.
 
+**What to check in a sale notice.** Look for a count of drums and a description of how the crew stowed the gear. The [1972 account of *Suffolk Harvester*](https://www.newspapers.com/image/1269528006/) names two nets and two drums. Several New England ads describe split winches or paired trawl doors separately from the reel. [See the printed examples](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#two-nets-or-two-doors).
+
 ## Other period fittings
 
 | Period comparison | What the page lets us check |
@@ -2860,6 +2862,19 @@ Those soundings concern a different search. The [three peaks near the Stellwagen
 A [December 9, 1990 Maine Sunday Telegram auction notice, p. 79](https://www.newspapers.com/image/1311506663/) describes a 1975 western-rig trawler. It lists 52 ft overall and 46.7 ft registered. The equipment list mentions forward trawl winches on both sides, a hydraulic net reel at center deck and one above the stern ramp. The [November 27 notice](https://www.newspapers.com/image/1310565004/) repeats the description. It may describe two installations, but the ad has no deck plan. A single detached reel at a wreck tells us little about the original count.
 
 A feature in the [Boston Globe, October 20, 1982, pp. 49](https://www.newspapers.com/image/437254934/) and [61](https://www.newspapers.com/image/437254972/) shows the working deck on *Christopher Andrew*. A [June 19, 1983 auction notice, p. 128](https://www.newspapers.com/image/437260968/) lists an overhead reel and a separate split deck winch. The McElroy 503 designation belongs to the winch. [Compare the period drawings and fittings](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work).
+
+## Two nets or two doors?
+
+A search for “two trawls” and “net reel” turned up a [May 14, 1981 sale notice in the Ellsworth American, p. 31](https://www.newspapers.com/image/962743731/). The printed list specifies **one hydraulic net reel and two trawl doors**. The doors spread the mouth of a net as the boat tows it. A [1982 illustrated guide in The Daily Astorian, p. 18](https://www.newspapers.com/image/1173555146/) shows what to look for at the stern. Two doors by themselves tell us nothing about the number of nets stored on a reel.
+
+| Search result | What the printed page shows |
+| --- | --- |
+| [Portland Press Herald, May 26, 1986, p. 27](https://www.newspapers.com/image/1309868765/) | In a broker’s listing, “double” describes the winch. The reel is a separate item. |
+| [Bangor Daily News, September 1, 1990, p. 39](https://www.newspapers.com/image/663112438/) | The sale notice lists Marco split winches on one line and a net reel on the next. It gives no make or divider arrangement for the reel. |
+| [The Daily Astorian, September 18, 1978, p. 15](https://www.newspapers.com/image/1173002086/) | A page search for a split drum and a net reel combines two different advertisements. |
+| [Lowestoft Journal, September 22, 1972, p. 5](https://www.newspapers.com/image/1269528006/) | The British trawler *Suffolk Harvester* could alternate between two nets. The account specifies **two drums**. |
+
+The useful distinction is how the crew stored the idle net. A drawing or a working-deck photograph showing what wound onto **each side of the same barrel** would help us interpret the middle plate. [Compare a documented single-reel arrangement](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work).
 
 ## From the newspaper to dated data
 

@@ -52,6 +52,19 @@ A [December 9, 1990 Maine Sunday Telegram auction notice, p. 79](https://www.new
 
 A feature in the [Boston Globe, October 20, 1982, pp. 49](https://www.newspapers.com/image/437254934/) and [61](https://www.newspapers.com/image/437254972/) shows the working deck on *Christopher Andrew*. A [June 19, 1983 auction notice, p. 128](https://www.newspapers.com/image/437260968/) lists an overhead reel and a separate split deck winch. The McElroy 503 designation belongs to the winch. [Compare the period drawings and fittings](trade-evidence.md#how-a-divided-reel-could-work).
 
+## Two nets or two doors?
+
+A search for “two trawls” and “net reel” turned up a [May 14, 1981 sale notice in the Ellsworth American, p. 31](https://www.newspapers.com/image/962743731/). The printed list specifies **one hydraulic net reel and two trawl doors**. The doors spread the mouth of a net as the boat tows it. A [1982 illustrated guide in The Daily Astorian, p. 18](https://www.newspapers.com/image/1173555146/) shows what to look for at the stern. Two doors by themselves tell us nothing about the number of nets stored on a reel.
+
+| Search result | What the printed page shows |
+| --- | --- |
+| [Portland Press Herald, May 26, 1986, p. 27](https://www.newspapers.com/image/1309868765/) | In a broker’s listing, “double” describes the winch. The reel is a separate item. |
+| [Bangor Daily News, September 1, 1990, p. 39](https://www.newspapers.com/image/663112438/) | The sale notice lists Marco split winches on one line and a net reel on the next. It gives no make or divider arrangement for the reel. |
+| [The Daily Astorian, September 18, 1978, p. 15](https://www.newspapers.com/image/1173002086/) | A page search for a split drum and a net reel combines two different advertisements. |
+| [Lowestoft Journal, September 22, 1972, p. 5](https://www.newspapers.com/image/1269528006/) | The British trawler *Suffolk Harvester* could alternate between two nets. The account specifies **two drums**. |
+
+The useful distinction is how the crew stored the idle net. A drawing or a working-deck photograph showing what wound onto **each side of the same barrel** would help us interpret the middle plate. [Compare a documented single-reel arrangement](trade-evidence.md#how-a-divided-reel-could-work).
+
 ## From the newspaper to dated data
 
 - A [November 30, 1994 Patriot Ledger feature, p. 53](https://www.newspapers.com/image/1332245218/) led us to the [November survey archive](https://pubs.usgs.gov/publication/ofr98222). The dates on individual lines let us check the [three sonar peaks](https://titaniumshovel.github.io/project-salvage/sonar/).
