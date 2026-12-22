@@ -61,6 +61,8 @@ The divider looks smaller than the outer plates. In an earlier example the ratio
 
 Number A’s visible openings 1–4 from the left. The best-supported pairings are **B left → A2** and **B middle → A3**. B right → A4 is plausible by adjacency. A1 has no reliable counterpart. A central pair with flanking windows is a useful search pattern. Four visible openings do not establish a total of four.
 
+The [2009 film comparison](film.md#comparing-the-windows) also favors A2 and A3. Moving the estimated edges farther makes the other adjacent pairs plausible.
+
 The [first test](photographs.md) used 112 matched texture patches, then 59 away from the openings. Repeating the fit without the window areas moved the three predicted centers by 2.33, 2.33 and 35.91 pixels in A. Nearby patches can share texture. To see whether one group dominates, we divided B into 80-pixel squares from the upper left and removed one occupied square of match centers at a time. The same robust cubic model was fitted again each time.
 
 | B opening | Largest shift in 16 full fits | Largest shift in 9 fits away from windows | Distance to nearest retained match center in B |

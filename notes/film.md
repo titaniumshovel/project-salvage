@@ -5,6 +5,8 @@
 - [Stellwagen Bank National Marine Sanctuary, November 24, 2009](https://www.youtube.com/watch?v=oQ1LG955zWY). The title and description name the unidentified trawler and describe the same four pieces as the [sanctuary’s current account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).
 - [NOAA Sanctuaries, February 14, 2017](https://www.youtube.com/watch?v=svJXzH0tMAQ). The title, player duration and views at 00:18, 01:32 and 02:52 match, with a logo on this copy. We count one sequence. We did not compare every frame.
 
+**Looking for the original files?** The [opening frame](https://www.youtube.com/watch?v=oQ1LG955zWY&t=0s) reads **Broken Trawler Shipwreck on Stellwagen Bank**. The upload title uses *Unidentified Trawler*. Both are useful search terms for the same film. Neither gives the vessel’s name.
+
 **Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. Neither the upload description nor the meeting minutes establish that the same edit was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
 
 [Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
@@ -25,6 +27,37 @@ Pause at a time below, then look a second or two either way. These are approxima
 | [02:49](https://www.youtube.com/watch?v=oQ1LG955zWY&t=169s) | Look at the net reel through [02:52](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s) and [02:54](https://www.youtube.com/watch?v=oQ1LG955zWY&t=174s). Both outer plates and the smaller divider are in view together before the left edge crops out. Dark patches on the barrel could be recesses, shadow or growth. |
 
 We found no legible vessel name, official number or maker’s plate in the sampled views. An original frame, even a few seconds before or after a cut, might change this.
+
+## Comparing the windows
+
+**AI interpretation only. No human has verified the marks.** The two broad openings in [the moving view at 01:07](https://www.youtube.com/watch?v=oQ1LG955zWY&t=67s) most closely resemble the middle pair in [photo A](../images/wheelhouse.jpg) among its three adjacent pairs. Count from the left. Compare the same pair with the first two openings in [photo B](../images/detail.jpg). This agrees with an [earlier comparison of surface texture](photo-review.md#wheelhouse-and-hull). It gives us a pair to look for in a yard photo. The total number of windows remains open.
+
+Try following the growth that hangs from the upper right of the left opening, then the pale double patch below it. They move with that window at [01:09](https://www.youtube.com/watch?v=svJXzH0tMAQ&t=69s). These two times sample one camera pass. Only the spacing enters the calculation.
+
+| View | Halfway down each edge | Same horizontal line | Shift by 5% | Shift by 10% |
+| --- | ---: | ---: | ---: | ---: |
+| 01:07 | 0.344 | 0.342 | 0.277–0.420 | 0.231–0.480 |
+| 01:09 | 0.328 | 0.327 | 0.276–0.383 | 0.231–0.438 |
+| A1–A2 | 0.191 | 0.192 | 0.160–0.223 | 0.137–0.250 |
+| **A2–A3** | **0.338** | **0.334** | 0.282–0.394 | 0.246–0.436 |
+| A3–A4 | 0.161 | 0.149 | 0.093–0.241 | 0.066–0.283 |
+| B1–B2 | 0.331 | 0.324 | 0.267–0.398 | 0.217–0.461 |
+| B2–B3 | 0.149 | No shared row | 0.123–0.181 | 0.102–0.210 |
+
+**How much does placement matter?** With small shifts the two film ranges stay clear of A’s outer pairs. At 10% the film ranges overlap both outer pairs. Growth obscures the edges, and the wall may turn between openings. These ranges describe chosen shifts. They give no probability of a match.
+
+<details>
+<summary>Repeat the spacing test</summary>
+
+Run `python3 analysis/film_windows.py` from the repository root. The [script](../analysis/film_windows.py) includes the film marks and reads the [photo corners](../analysis/Pilothouse.json). It needs only standard Python. To approximate the same moments, pause the 2009 upload, press 2, then step forward six times by five seconds. On the 2017 copy, press 4 and step back five seconds. The player measured 1,145 × 644 pixels. Player times are rounded.
+
+For apparent widths L and R and the horizontal gap G, multiply `L / (L + G)` by `R / (R + G)`. A smaller gap relative to the widths gives a larger number. First use the halfway point of each side. Then draw a horizontal line midway through the vertical extent common to all four edges. B2–B3 has no such line within the marks.
+
+The ranges combine the tops, midpoints and bottoms of the four edges. At each level move each horizontal position independently left or right by the stated fraction of the four sides’ mean vertical height. Take the lowest and highest of the 48 values per view at each setting. The test does not correct for lens distortion, depth or perspective.
+
+</details>
+
+**Inside the wheelhouse**, compare [00:33](https://www.youtube.com/watch?v=oQ1LG955zWY&t=33s) with the [helm on page 8 of the 2009 newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8). A pale irregular cluster sits below the openings, with a diagonal member to the left and a second group of fittings to the right. The film shows more of the tall opening on the left. The still shows more of the base. The arrangement is consistent with another angle on the helm area. The growth alone cannot date the views or identify a fitting.
 
 ## The reel in motion
 
@@ -52,6 +85,8 @@ Calculate the fraction as `(middle − left) / (right − left)`. The [reproduci
 | January 27, 2010 | [Meeting 29, PDF 4](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac29minutes.pdf#page=4) describes a proposal for a summit case study. Selection and reuse of the footage remain unconfirmed. |
 
 Two useful catalog phrases are **The SAC Dive** and **Stellwagen SAC Dive**. The dive team, purpose, season and planned meeting connect the records. A slide, filename, dated reel or copy of the presentation could settle the attribution.
+
+The [Spring/Summer 2011 issue of *Banknotes*, p. 2](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/banknotes_sprsum2011.pdf#page=2) captions Heather Knowles’s photo of Matthew Lawrence filming an unidentified trawler. The [March 2013 council report, p. 14](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/38_sac_minutes.pdf#page=14) identifies Lawrence and Deborah Marx as the sanctuary’s video production team at that time. Neither source assigns individual credits for the 2009 edit. The most useful archive record would tie the opening title to the original clips or a dated edit list.
 
 ### A second way to find the footage
 
