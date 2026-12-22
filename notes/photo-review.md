@@ -6,6 +6,8 @@
 
 **The boat remains unidentified.** The most useful result concerns a proposed axle tip. It misses the projected axle line by a large margin in both sets of markings. The windows offer two useful pairings for comparison with a dated photograph. Neither sonar display settles the length or shows an unambiguous reel. We found no readable vessel name, permanent number or builder mark in these views.
 
+[Six dives, 2009–2021](six-dives.md) adds 85 photo observations. Two of the NOAA images below also appear in the photographer’s dated sequence.
+
 ## Source key
 
 All letters here refer to images in [NOAA’s gallery](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). Numbers 3 and 5 below refer to photographs on [page 2 of the NOAA guide](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_unid_trawl_mooring.pdf#page=2). The guide includes a drawing. Its scale applies to that drawing alone.

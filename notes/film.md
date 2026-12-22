@@ -243,6 +243,8 @@ The optional edit check looks for groups of frames with at most two consistent t
 
 ## Equipment beside the helm
 
+**December 22 update.** [K39 from the 2012 dive](https://titaniumshovel.github.io/project-salvage/dives/) shows a box beside a pale coiled cord at a sill. No visible connection to the console has been established. [See the matched footage and the limits of the comparison](six-dives.md).
+
 Compare [00:32–00:39](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s), [NOAA’s interior view by Heather Knowles](https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-11-600.jpg) and [Northern Atlantic Dive Expeditions’ closer view](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6311b.jpg). The latter file’s camera timestamp reads August 25, 2012. Two slender shapes with rounded ends appear to the right of the wheel. The [2015 angle](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_0853b.jpg) helps place them in the house. These dates come from camera metadata, without time zones.
 
 [NOAA’s account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) describes a surviving helm, throttle controls and radio equipment. We could not read a model, call sign or maker. Which part did divers recognize as the radio? A wider, sharper frame showing the nearby console or bulkhead would help.

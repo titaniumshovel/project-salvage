@@ -22,6 +22,14 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
+## Could you recognize this equipment?
+
+[![A pale coil beside a rectangular object on the sand by the wheelhouse. Photo by Heather Knowles.](dives/photos/K39.jpg)](https://titaniumshovel.github.io/project-salvage/dives/)
+
+*K39, August 25, 2012. Photograph © Heather Knowles, used with permission.*
+
+[Inspect five details from six dives](https://titaniumshovel.github.io/project-salvage/dives/). Can you see where the cord ends? Does the wheelhouse have a separate side entrance? Check your own impression before revealing the AI notes. [Read the evidence and limits](notes/six-dives.md) or [review all 85 observations](analysis/six-dives.csv).
+
 ## What might the trawler have looked like?
 
 [Print the two-page comparison](https://titaniumshovel.github.io/project-salvage/model/Stellwagen-trawler.pdf). For an independent opinion, show page one first. It has three NOAA photographs. Page two shows the unverified AI models.
