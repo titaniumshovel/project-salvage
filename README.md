@@ -22,6 +22,10 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
+## How could the boat have reached the bank?
+
+[Compare six possible approaches](https://titaniumshovel.github.io/project-salvage/voyage/) against the old Boston traffic lanes. Switch between transit directions, fishing passes and two water movements based on USGS records. These are unverified AI scenarios. No departure, destination or final course is known. [Check the calculations](voyage/compare.py).
+
 ## Could you recognize this equipment?
 
 [![A pale coil beside a rectangular object on the sand by the wheelhouse. Photo by Heather Knowles.](dives/photos/K39.jpg)](https://titaniumshovel.github.io/project-salvage/dives/)
