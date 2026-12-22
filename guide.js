@@ -1,72 +1,113 @@
 'use strict';
 
-const photos = [
-  {
-    caption: 'Detached wheelhouse',
-    file: 'images/wheelhouse.jpg',
-    alt: 'Four dark window openings visible across a detached wheelhouse. A diver shines a light on the sand.'
-  },
-  {
-    caption: 'Wheelhouse detail',
-    file: 'images/detail.jpg',
-    alt: 'Close view of openings 2, 3 and 4. A thin dark sliver at the far left may be the visible edge of 1.'
-  },
-  {
-    caption: 'Net reel',
-    file: 'images/net-reel.jpg',
-    alt: 'A diver beside a detached reel with two large ends and a smaller plate between them.'
+(() => {
+  const byId = id => document.getElementById(id);
+  const photo = byId('photo');
+  const inspect = byId('inspect');
+  const view = byId('view');
+  const credit = view.querySelector('.credit');
+  const viewer = byId('viewer');
+  const buttons = [...document.querySelectorAll('[data-photo]')];
+  const noaa = 'NOAA / Stellwagen Bank NMS';
+  const noaaLink = 'https://stellwagen.noaa.gov/maritime/unidentified-trawler.html';
+  const heather = '© Heather Knowles';
+  const photos = [
+    {caption: byId('caption').textContent, file: photo.getAttribute('src'), alt: photo.alt, by: credit.textContent, source: credit.href},
+    {caption: 'Window detail', file: 'images/detail.jpg', by: noaa, source: noaaLink,
+      alt: 'Three clear window openings and a thin sliver along the far left curve.'},
+    {caption: 'K64 · Rounded opening', file: 'dives/photos/K64.jpg', by: heather, source: 'dives/index.html#openings',
+      alt: 'Green light beyond a tall curved rim on the right and a torn edge on the left.'},
+    {caption: 'K61 · From the helm', file: 'dives/photos/K61.jpg', by: heather, source: 'dives/index.html#openings',
+      alt: 'The helm and controls inside a near rim, with a second tall opening beyond the diagonal support.'},
+    {caption: 'K71 · Reel divider', by: heather},
+    {caption: 'K39 · Coil at the sill', by: heather},
+    {caption: 'Detached net reel', by: noaa}
+  ];
+  let current = 0;
+
+  function choose(index) {
+    current = (index + buttons.length) % buttons.length;
+    const item = photos[current];
+    photo.src = item.file;
+    photo.alt = item.alt;
+    inspect.href = item.file;
+    inspect.setAttribute('aria-label', 'Enlarge photograph · ' + item.caption);
+    byId('caption').textContent = item.caption;
+    credit.textContent = item.by;
+    credit.href = item.source;
+    buttons.forEach((button, n) => button.setAttribute('aria-pressed', String(n === current)));
+    photo.classList.remove('changing');
+    requestAnimationFrame(() => photo.classList.add('changing'));
   }
-];
 
-const byId = id => document.getElementById(id);
-let current = 0;
-function move(step) {
-  current = (current + step + photos.length) % photos.length;
-  const photo = photos[current];
-  byId('photo').src = photo.file;
-  byId('photo').alt = photo.alt;
-  byId('inspect').href = photo.file;
-  byId('inspect').setAttribute('aria-label', 'Enlarge photograph · ' + photo.caption);
-  const number = document.createElement('span');
-  number.className = 'mono';
-  number.textContent = '0' + (current + 1) + ' / 03';
-  byId('view').replaceChildren(number, ' ' + photo.caption);
-}
-
-byId('prev').addEventListener('click', () => move(-1));
-byId('next').addEventListener('click', () => move(1));
-document.querySelector('.gallery').addEventListener('keydown', event => {
-  if (event.altKey || event.metaKey || event.ctrlKey) return;
-  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+  for (const button of buttons) {
+    button.addEventListener('click', () => choose(Number(button.dataset.photo)));
+  }
+  byId('prev').addEventListener('click', () => choose(current - 1));
+  byId('next').addEventListener('click', () => choose(current + 1));
+  document.querySelector('.gallery').addEventListener('keydown', event => {
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     event.preventDefault();
-    move(event.key === 'ArrowLeft' ? -1 : 1);
+    choose(current + (event.key === 'ArrowLeft' ? -1 : 1));
+    if (buttons.includes(event.target)) buttons[current].focus();
+  });
+
+  if (typeof viewer.showModal === 'function') {
+    for (const link of document.querySelectorAll('#inspect,[data-plate]')) {
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const item = photos[link === inspect ? current : Number(link.dataset.plate)];
+        byId('large').src = link.href;
+        byId('large').alt = link.querySelector('img').alt;
+        byId('original').href = link.href;
+        byId('plate-title').textContent = item.caption;
+        byId('viewer-credit').textContent = item.by;
+        viewer.showModal();
+      });
+    }
+    byId('close').addEventListener('click', () => viewer.close());
+    viewer.addEventListener('click', event => {
+      if (event.target === viewer) viewer.close();
+    });
   }
-});
 
-const viewer = byId('viewer');
-function inspect(event) {
-  if (!viewer.showModal || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-  event.preventDefault();
-  const item = photos[Number(event.currentTarget.dataset.plate ?? current)];
-  byId('large').src = item.file;
-  byId('large').alt = item.alt;
-  byId('plate-title').textContent = item.caption;
-  byId('original').href = item.file;
-  byId('viewer-credit').textContent = item === photos[0] ? 'Matthew Lawrence / NOAA, SBNMS' : 'NOAA / SBNMS';
-  viewer.showModal();
-}
+  const labels = byId('labels');
+  labels.addEventListener('click', () => {
+    const hidden = byId('pair').classList.toggle('clean');
+    labels.textContent = hidden ? 'Show markings' : 'Hide markings';
+    labels.setAttribute('aria-pressed', String(!hidden));
+  });
 
-for (const link of document.querySelectorAll('#inspect, .frame')) link.addEventListener('click', inspect);
-byId('close').addEventListener('click', () => viewer.close());
-viewer.addEventListener('click', event => {
-  if (event.target !== viewer) return;
-  const box = viewer.getBoundingClientRect();
-  if (event.clientX < box.left || event.clientX > box.right ||
-      event.clientY < box.top || event.clientY > box.bottom) viewer.close();
-});
-byId('labels').addEventListener('click', event => {
-  const show = !byId('pair').classList.toggle('clean');
-  event.currentTarget.setAttribute('aria-pressed', String(show));
-  event.currentTarget.textContent = show ? 'Hide markings' : 'Show markings';
-});
-document.documentElement.classList.add('enhanced');
+  // A saved guide link may point inside one or two collapsed sections.
+  function reveal(hash) {
+    const target = byId(hash === '#evidence' ? 'windows' : hash.slice(1));
+    if (!target) return;
+    let opened = false;
+    for (let el = target; el; el = el.parentElement) {
+      if (el.tagName === 'DETAILS' && !el.open) {
+        el.open = true;
+        opened = true;
+      }
+    }
+    if (opened) requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
+  }
+  const prompts = {
+    boat: 'Which boat does it remind you of? Include the port, a rough date and where you saw the photo or refit record.',
+    reel: 'In K71, what suggests how the reel was used? A maker, drawing or similar example would help.',
+    cord: 'In K39, what can you see at either end of the cord?',
+    footage: 'Which part of the wreck is visible? Include a date, filename or video timestamp if you can.'
+  };
+  const message = byId('clue');
+  const fallback = message.placeholder;
+  for (const link of document.querySelectorAll('a[href^="#"]')) {
+    link.addEventListener('click', () => {
+      if (link.hash === '#contact') message.placeholder = prompts[link.dataset.topic] || fallback;
+      reveal(link.hash);
+    });
+  }
+  window.addEventListener('hashchange', () => reveal(location.hash));
+  reveal(location.hash);
+  document.documentElement.classList.add('enhanced');
+})();

@@ -1,0 +1,43 @@
+# Project Salvage · Stellwagen Bank
+
+> Unidentified. AI analysis awaiting human review.
+
+The 55 ft estimate comes from the 19 ft beam. The dive team’s wreck page and NOAA both give about 65 ft. We do not know if their estimates are independent. A physical fit does not identify a vessel. Use the source links to check each claim. The reconstructions are illustrations.
+
+The most useful clue would be a dated photograph or a refit record showing the wheelhouse and working deck.
+
+Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine Sanctuary. K photographs © Heather Knowles, used with permission. Ask Heather Knowles before reuse. Credit the original photographer for each image. This edition links to the images.
+
+## Reading editions
+
+- [Complete Markdown](https://titaniumshovel.github.io/project-salvage/site.md)
+- [Text and structured records](https://titaniumshovel.github.io/project-salvage/site.json)
+- [Source repository](https://github.com/titaniumshovel/project-salvage)
+- [Share a clue](https://titaniumshovel.github.io/project-salvage/#contact)
+
+## Public pages
+
+- [Do you know this trawler?](https://titaniumshovel.github.io/project-salvage/)
+- [Six dives at Stellwagen Bank](https://titaniumshovel.github.io/project-salvage/dives/)
+- [Reading the wreck](https://titaniumshovel.github.io/project-salvage/review/)
+- [One trawler, two lengths](https://titaniumshovel.github.io/project-salvage/model/)
+- [Would this hull fit?](https://titaniumshovel.github.io/project-salvage/hulls/)
+- [What the records show](https://titaniumshovel.github.io/project-salvage/map/)
+- [How did the trawler get here?](https://titaniumshovel.github.io/project-salvage/voyage/)
+
+## Research notes and project guides
+
+- [Which openings appear in both views?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md)
+- [What can we tell from the trawler images?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md)
+- [What six dives reveal about the Stellwagen Bank trawler](https://github.com/titaniumshovel/project-salvage/blob/main/notes/six-dives.md)
+- [Where the wheelhouse photographs meet](https://github.com/titaniumshovel/project-salvage/blob/main/notes/second-look.md)
+- [The 2009 trawler video and the Plymouth screening](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md)
+- [Reconstructing the Stellwagen Bank trawler](https://github.com/titaniumshovel/project-salvage/blob/main/notes/reconstruction.md)
+- [Can we measure the boat from the divers?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/scale-check.md)
+- [When the pilothouse moved forward](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md)
+- [What can three measurements tell us?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md)
+- [Which boats were still afloat after the dive?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+- [One hull, three names and a different wreck](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
+- [How to read the exclusion map](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md)
+- [Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
+- [Share a clue](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)

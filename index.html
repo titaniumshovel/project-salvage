@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Stellwagen Bank’s Unidentified Trawler Shipwreck · Project Salvage</title>
-  <meta name="description" content="Help identify the steel trawler wreck on Stellwagen Bank off Cape Cod. Watch the 2009 dive, compare NOAA photos and sonar, or share a clue.">
+  <meta name="description" content="Do you have a dated photo or a refit record for this unidentified steel trawler on Stellwagen Bank? Compare the wheelhouse and net reel, or share a clue.">
   <meta name="google-site-verification" content="OT9duIq66Y-9I6k5pX6SkoBQmZUQcUBYS0dqGku0O54">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#103a34">
@@ -13,60 +13,138 @@
   <meta property="og:image" content="https://titaniumshovel.github.io/project-salvage/images/wheelhouse.jpg">
   <meta property="og:image:alt" content="A diver beside a detached trawler wheelhouse. Photo by Matthew Lawrence / NOAA, Stellwagen Bank National Marine Sanctuary.">
   <meta property="og:url" content="https://titaniumshovel.github.io/project-salvage/">
+  <link rel="alternate" type="text/markdown" href="site.md" title="Full guide in Markdown">
+  <link rel="alternate" type="application/json" href="site.json" title="Public guide and evidence in JSON">
   <link rel="canonical" href="https://titaniumshovel.github.io/project-salvage/">
   <link rel="icon" type="image/svg+xml" href="images/mark.svg">
-  <link rel="stylesheet" href="guide.css">
+  <link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="homepage.css">
   <script defer src="guide.js"></script>
   <script defer src="contact.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to the field guide</a>
+<svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+  <path id="i-arrow" d="M4 12h16m-7-7 7 7-7 7"/>
+  <path id="i-external" d="M6 18 18 6M7 6h11v11"/>
+  <path id="i-back" d="M20 12H4m7-7-7 7 7 7"/>
+  <path id="i-open" d="M9 4H4v5m11-5h5v5m0 6v5h-5M9 20H4v-5"/>
+  <path id="i-down" d="M12 4v16m-7-7 7 7 7-7"/>
+  <path id="i-close" d="M5 5l14 14M5 19 19 5"/>
+  <path id="i-plus" d="M4 12h16m-8-8v16"/>
+  <path id="i-mail" d="M3 5.5h18v13H3Zm0 .5 9 7L21 6"/>
+  <path id="i-play" d="M7 4.5 20 12 7 19.5Z"/>
+  <path id="i-next" d="M9 5l7 7-7 7"/>
+</svg>
+<a class="skip" href="#main">Skip to the questions</a>
 <header class="mast">
   <div class="width">
-    <a class="brand" href="./"><img src="images/mark.svg" alt="" width="48" height="44">Project Salvage</a>
-    <nav aria-label="Field guide"><a href="#evidence">Evidence</a><a href="hulls/index.html">Hulls</a><a href="map/index.html">Map</a><a href="#contact">Contact</a></nav>
-    <a class="out" href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Research log <span aria-hidden="true">↗</span></a>
+    <a class="brand" href="./"><img src="images/mark.svg" alt="" width="46" height="42">Project Salvage</a>
+    <nav aria-label="Field guide">
+      <a href="#questions">Open questions</a>
+      <a href="dives/index.html">Dive photos</a>
+      <a href="#reference-heading">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="log-link" href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Research log <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a>
   </div>
 </header>
 <main id="main">
 <section class="hero width" aria-labelledby="question">
-  <div class="lead">
-    <p class="eyebrow loc"><span class="beacon" aria-hidden="true"></span>Stellwagen Bank · Massachusetts</p>
-    <h1 id="question">Can you name <em>this trawler?</em></h1>
-    <p class="brief">A steel fishing boat lies in pieces on Stellwagen Bank off Cape Cod. Do you recognize the wheelhouse or have a photo of the boat afloat?</p>
-    <div class="actions"><a class="action" href="#help">Share a clue <span aria-hidden="true">↓</span></a><a class="under" href="#evidence">Examine the evidence</a></div>
-    <p class="review-link"><a href="model/index.html">Turn the model ↗</a> &nbsp;·&nbsp; <a href="review/index.html">Photos ↗</a> &nbsp;·&nbsp; <a href="#film">2009 dive ↓</a><br>The AI analysis and reconstructions still need independent human review.</p>
-  </div>
-  <figure class="gallery" aria-label="Photographs of the wreck">
-    <a id="inspect" href="images/wheelhouse.jpg" aria-label="Enlarge photograph of the wheelhouse">
-      <img id="photo" src="images/wheelhouse.jpg" width="1000" height="564" alt="Four dark window openings visible across a detached wheelhouse. A diver shines a light on the sand." fetchpriority="high">
-      <span aria-hidden="true" class="full"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  <h1 id="question">Do you know <span>this trawler?</span></h1>
+  <figure class="gallery" aria-label="Photographs of the wheelhouse">
+    <a id="inspect" href="images/wheelhouse.jpg" aria-label="Enlarge the wheelhouse photograph">
+      <img id="photo" src="images/wheelhouse.jpg" width="1000" height="564" alt="A diver beside a detached wheelhouse with four dark openings and a small triangle above them." fetchpriority="high">
+      <span class="full"><svg class="icon open" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-open"/></svg></span>
     </a>
     <figcaption>
+      <div class="pictures js" role="group" aria-label="Choose a wheelhouse photograph">
+        <button type="button" data-photo="0" aria-label="Wide view of the wheelhouse" aria-pressed="true"><img src="images/wheelhouse.jpg" alt="" width="100" height="56"></button>
+        <button type="button" data-photo="1" aria-label="Window detail" aria-pressed="false"><img src="images/detail.jpg" alt="" width="100" height="56"></button>
+        <button type="button" data-photo="2" aria-label="A rounded opening in the wheelhouse" aria-pressed="false"><img src="dives/photos/K64.jpg" alt="" width="100" height="56"></button>
+        <button type="button" data-photo="3" aria-label="View from inside" aria-pressed="false"><img src="dives/photos/K61.jpg" alt="" width="100" height="56"></button>
+      </div>
       <div class="viewrow">
-        <span aria-live="polite" aria-atomic="true" id="view"><span class="mono">01 / 03</span> Detached wheelhouse</span>
-        <div role="group" class="arrows js" aria-label="Choose a photograph">
-          <button type="button" id="prev" aria-label="Previous photograph">←</button><button type="button" id="next" aria-label="Next photograph">→</button>
+        <div id="view" aria-live="polite" aria-atomic="true">
+          <span id="caption">Detached wheelhouse</span>
+          <a class="credit" href="https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1">Matthew Lawrence / NOAA, SBNMS</a>
+        </div>
+        <div class="arrows js" role="group" aria-label="Step through photographs">
+          <button type="button" id="prev" aria-label="Previous photograph"><svg class="icon back" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-back"/></svg></button>
+          <button type="button" id="next" aria-label="Next photograph"><svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
         </div>
       </div>
-      <p class="credit">Photos by <a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA / Stellwagen Bank National Marine Sanctuary</a>. Wide view by <a href="https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1">Matthew Lawrence</a>.</p>
-      <noscript><a href="images/detail.jpg">Close view</a> · <a href="images/net-reel.jpg">Net reel</a></noscript>
+      <noscript><a href="images/detail.jpg">Window detail</a> · <a href="dives/photos/K64.jpg">A rounded opening</a> · <a href="dives/photos/K61.jpg">Inside</a> · <a href="images/net-reel.jpg">Net reel</a></noscript>
     </figcaption>
   </figure>
-</section>
-<section class="strip" aria-label="Vessel profile">
-  <dl class="width">
-    <div><dt>Hull</dt><dd>Steel<span>Light blue and white</span></dd></div>
-    <div><dt>Length estimates</dt><dd>55 or 65 ft<span>Estimates, not measurements</span></dd></div>
-    <div><dt>Breadth near stern</dt><dd>About 19 ft<span>Maximum beam unknown</span></dd></div>
-    <div><dt>Water depth</dt><dd>105–110 ft<span>Loss date unknown</span></dd></div>
-  </dl>
-</section>
-<section class="chapter width" id="evidence">
-  <div class="kicker"><span class="eyebrow">01 &nbsp; / &nbsp; Photographic evidence</span></div>
-  <div class="sectionhead"><h2>Which windows line up?</h2>
-    <p>Two photographs show the same detached house from different angles. Trace the openings across both views before comparing a dockside photograph.</p>
+  <div class="lead">
+    <p>By August 2009, this steel fishing boat lay in pieces on Stellwagen Bank, off Cape Cod. We still don’t know its name or when it sank.</p>
+    <p><strong>A dated photograph or a shipyard refit record</strong> could help. Look for the curved wheelhouse and the little triangle above the windows.</p>
+    <div class="actions">
+      <a class="action" href="#contact" data-topic="boat">Share a clue <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+      <a class="under" href="#questions">More questions <svg class="icon down" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-down"/></svg></a>
+    </div>
+    <p class="disclosure">AI analysis awaiting human review. The <a href="model/index.html">reconstructions</a> show two possible lengths.</p>
   </div>
+</section>
+<section class="questions" id="questions" aria-labelledby="question-title">
+  <div class="width chapter">
+    <div class="sectionhead">
+      <h2 id="question-title">Do you recognize the gear?</h2>
+      <p>Look closely at two details from Heather Knowles’s dives. A part name, a drawing or a photo of similar gear in use could help.</p>
+    </div>
+    <div class="objects">
+      <article id="reel">
+        <figure>
+          <a class="still" href="dives/photos/K71.jpg" data-plate="4" aria-label="Enlarge the 2015 reel photograph"><img src="dives/photos/K71.jpg" loading="lazy" width="2160" height="1436" alt="A small round plate divides the barrel between two larger end plates. A diver hovers behind it."><span class="full"><svg class="icon open" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-open"/></svg></span></a>
+          <figcaption><span>K71 · 22 Aug 2015</span> <span>© Heather Knowles</span></figcaption>
+        </figure>
+        <h3>What did the middle plate do?</h3>
+        <p>A smaller plate divides the reel. Could it have carried two nets? Look for a mark on the hub or barrel that might tell us how it worked.</p>
+        <div class="links"><a href="dives/index.html#reel">Compare three views <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a><a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#what-did-the-smaller-plate-do">Period gear photos <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a></div>
+        <a class="tell" href="#contact" data-topic="reel">Share a reel detail <svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-mail"/></svg></a>
+      </article>
+      <article id="cord">
+        <figure>
+          <a class="still" href="dives/photos/K39.jpg" data-plate="5" aria-label="Enlarge the photograph of the cord at the sill"><img src="dives/photos/K39.jpg" loading="lazy" width="2160" height="1436" alt="A pale coiled cord on the sand leads toward a box at the wheelhouse sill."><span class="full"><svg class="icon open" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-open"/></svg></span></a>
+          <figcaption><span>K39 · 25 Aug 2012</span> <span>© Heather Knowles</span></figcaption>
+        </figure>
+        <h3>What did this cord connect to?</h3>
+        <p>A pale coil lies beside a case at the wheelhouse sill. Trace it from the case to the sand. Can you see a connector, a broken end or something lying behind it?</p>
+        <div class="links"><a href="dives/index.html#sill">Magnify both ends <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a><a href="dives/index.html#openings">Look through the doorway <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a></div>
+        <a class="tell" href="#contact" data-topic="cord">Share a cord detail <svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-mail"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="film" id="film" aria-labelledby="film-heading">
+  <div class="width chapter film-grid">
+    <div class="film-text">
+      <h2 id="film-heading">Did your camera catch a name?</h2>
+      <p>We’re looking for existing footage of the helm, exposed beams or a maker’s plate. Even a few seconds before or after a familiar shot could reveal lettering.</p>
+      <p id="photo-file">One <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#a-filename-for-the-2016-pilothouse-photo">2016 photo record</a> points to <strong>DSC_2118.NEF</strong>, June 11 at 12:03. Do you have the frames beside it?</p>
+      <a class="under" href="#contact" data-topic="footage">Tell us about footage <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    </div>
+    <nav class="dive-scenes" aria-label="Scenes in the 2009 sanctuary video on YouTube">
+      <a class="play" href="https://www.youtube.com/watch?v=oQ1LG955zWY"><span class="play-icon"><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-play"/></svg></span>Watch the 2009 dive <span class="duration">03:05 <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></span></a>
+      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=32s"><span class="timecode">00:32</span><span>Inside the wheelhouse</span></a>
+      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=69s"><span class="timecode">01:09</span><span>Windows around the corner</span></a>
+      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=116s"><span class="timecode">01:56</span><span>Triangular fitting</span></a>
+      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=150s"><span class="timecode">02:30</span><span>Ribbed panel and beam</span></a>
+      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=172s"><span class="timecode">02:52</span><span>Net reel and divider</span></a>
+    </nav>
+    <p class="film-credit">Video by Stellwagen Bank National Marine Sanctuary. The <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=183s">closing credits</a> name Matthew Lawrence and Heather Knowles. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#checking-for-lettering">Check the AI frame analysis</a>.</p>
+  </div>
+</section>
+<section class="width chapter reference" id="evidence" aria-labelledby="reference-heading">
+  <div class="sectionhead">
+    <h2 id="reference-heading">Check the evidence</h2>
+    <p>The <a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">2009 dive report</a> estimated 55 feet from a width of 19 feet. The <a href="https://northernatlanticdive.com/shipwrecks/unidentified-trawler/">dive team’s wreck page</a> and <a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA</a> give 65 feet. We don’t know whether the sources for 65 feet are independent. The full length remains unknown.</p>
+  </div>
+  <div class="shelf">
+    <details id="windows">
+      <summary>Wheelhouse photos and window markings <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+      <div class="inside">
+        <p>The two NOAA photographs show the same house. Use the numbered openings to compare the windows with a picture of a working boat. Four are visible in the wide view. The total around the house is unknown.</p>
   <div class="pair" id="pair">
     <figure>
       <a href="images/wheelhouse.jpg" class="frame" aria-label="Enlarge wide view" data-plate="0"><img src="images/wheelhouse.jpg" alt="Wide view with four visible wheelhouse openings, numbered from left to right." width="1000" height="564" loading="lazy">
@@ -91,7 +169,7 @@
   <div class="analysis">
     <button id="labels" class="js" type="button" aria-pressed="true" aria-controls="pair">Hide markings</button>
     <p>In B, follow the arrow to the sliver of <strong>1</strong> at the far left. The opening on the right is <strong>4</strong>. Surface texture gives the strongest matches for <strong>2 and 3</strong>. <a href="model/index.html#fit">Compare the AI model</a>.</p>
-    <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md">Check the method ↗</a>
+    <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md">Check the method <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a>
   </div>
   <details class="edge-detail" id="left-edge">
     <summary>Look closer at opening 1 in B</summary>
@@ -102,62 +180,76 @@
       <figcaption>Look along the curve of the wall, just left of opening 2. A viewer identified the thin dark line as the edge of 1. Only a sliver is visible, so we left its corners unmarked. The full window count around the house remains unknown.</figcaption>
     </figure>
   </details>
-  <aside class="review-row"><h3>Where does the reel axle point?</h3><div><p>Mark the reel hubs on the photo, then compare your line with the two unverified AI overlays. You can also check the sonar views and length estimates.</p><a href="review/index.html" class="under">Open the image review ↗</a></div></aside>
-</section>
-<section class="findings" id="findings">
-  <div class="width chapter">
-    <div class="kicker"><span class="eyebrow">02 &nbsp; / &nbsp; Research findings</span></div>
-    <div class="sectionhead"><h2>Following a boat through three names</h2><p>A 1977 launch photo looked promising. The boat had a forward wheelhouse, a stern reel and a 19-foot beam. One official number let us follow the hull to a different wreck.</p></div>
+        <p><a href="dives/index.html#openings">Compare K34 and K61</a> to check for a second doorway. The position of the doors and the purpose of a smaller round opening still need a diver’s confirmation. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/second-look.md">See where two stills overlap in the film</a> and how the weaker match changes under a stricter test.</p>
+      </div>
+    </details>
+    <details id="dimensions">
+      <summary>Hull measurements, net reel and sonar <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+      <div class="inside reference-pair">
+        <div>
+          <h3>What the divers saw</h3>
+          <p>The steel hull, detached wheelhouse, inverted stern and reel lie in 105–110 feet of water. The breadth near the stern was about 19 feet. That measurement may differ from the widest part of the boat. The reported paint colors are light blue and white. A refit or repaint could change that detail.</p>
+          <p><a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA’s account</a> · <a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">2009 dive report</a></p>
+          <p><a href="review/index.html">Mark the reel hubs and compare sonar</a> before viewing the AI overlays.</p>
+        </div>
+        <figure>
+          <a href="images/net-reel.jpg" class="still" data-plate="6" aria-label="Enlarge NOAA’s net reel photo"><img src="images/net-reel.jpg" width="600" height="338" alt="A diver by the reel with a smaller plate between its two outer ends." loading="lazy"><span class="full"><svg class="icon open" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-open"/></svg></span></a>
+          <figcaption>Detached reel · NOAA / Stellwagen Bank NMS</figcaption>
+        </figure>
+      </div>
+    </details>
+    <details id="trade">
+      <summary>Shipyard refits and equipment from the 1970s <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+      <div class="inside reference-pair">
+        <div>
+          <h3>Did the wheelhouse move?</h3>
+          <p>When a Fairhaven yard converted the steel trawler <em>Lark</em> for stern fishing, the crew moved the wheelhouse forward. The reel went where the house had stood. A picture taken at launch could miss changes like these.</p>
+          <p><a href="https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n57/mode/1up">See the 1975 refit photos</a> · <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md">Read the archive review</a></p>
+        </div>
+        <div>
+          <h3>Is there a listing photo?</h3>
+          <p>A <a href="https://archive.org/download/nf-1976-03.v-56n-11-mar-76-ocr/page/n97/mode/1up">March 1976 ad</a> describes a 65 ft Army T-boat converted for stern fishing in 1974. An Athearn listing sheet could put a name to the conversion. We have no link between that boat and the wreck.</p>
+          <p><a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-sources.csv">Check all 50 source pages</a></p>
+        </div>
+      </div>
+    </details>
+    <details id="findings">
+      <summary><span>How one official number ruled out <em>Miss Shirley</em></span> <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+      <div class="inside">
+        <p>A 1977 launch photograph showed a forward wheelhouse and a stern reel. The museum record lists a 19-foot beam. The same official number, <strong>588781</strong>, followed the boat through three names.</p>
     <ol class="timeline">
       <li><span class="mono">1977–79</span><h3>Miss Shirley</h3><p>The <a href="https://penobscotmarinemuseum.historyit.com/items/view/digital-collection/293152/search">museum record</a> lists 58 feet overall. The <a href="https://babel.hathitrust.org/cgi/pt?id=osu.32435027129659&amp;seq=982">federal register</a> lists 52.3 feet and gives official number <strong>588781</strong>.</p></li>
       <li><span class="mono">1989–97</span><h3>Heidi Anne</h3><p>Four <a href="https://catalog.archives.gov/id/1900012">Coast Guard entries</a> and a radio license carry the same number under a new name.</p></li>
       <li><span class="mono">6 June 2000</span><h3>Infinity</h3><p>Coast Guard records tie this number to <em>Infinity</em>. A <a href="https://fishsafewest.info/PDFs/CFVCasualties92to2010.pdf#page=37">Coast Guard report</a> places the loss off Maine without giving the number.</p></li>
     </ol>
-    <p class="time-test"><strong>314 of the 475</strong> records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md">Check the dates and activity IDs ↗</a></p>
+    <p class="time-test"><strong>314 of the 475</strong> records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md">Check the dates and activity IDs <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a></p>
     <div class="actions match">
-      <a class="action" href="hulls/index.html">Compare 475 records <span aria-hidden="true">→</span></a>
-      <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md">Read the full trace for hull 268 ↗</a>
+      <a class="action" href="hulls/index.html">Compare 475 records <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+      <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md">Read the full trace for hull 268 <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a>
     </div>
-  </div>
-</section>
-<section class="chapter width records" id="records">
-  <div>
-    <div class="kicker"><span class="eyebrow">03 &nbsp; / &nbsp; Exclusion map</span></div>
-    <h2>What can the reports rule out?</h2>
+      </div>
+    </details>
+    <details id="records">
+      <summary>Nearby loss reports and the exclusion map <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+      <div class="inside reference-pair">
+        <div>
     <p>In the 1980–91 file, none of the 31 steel fishing-vessel entries placed within 15 nautical miles is coded as a loss. Three vessels are coded lost between 15 and 20 miles. About half the file has no usable distance, and it has little before late 1980. This does not rule out any vessel.</p>
     <p>The map separates 144 vessel entries from 18 later investigations. Select a point to read the original codes and our assessment.</p>
     <p><a href="voyage/">Compare six possible approaches to the wreck</a> against the old shipping lanes. These AI scenarios await human review.</p>
-    <a class="action" href="map/index.html">Explore the map <span aria-hidden="true">→</span></a>
+    <a class="action" href="map/index.html">Explore the map <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
   </div>
   <a class="chart" aria-label="Open interactive map of 162 nearby reports" href="map/index.html"><img src="images/reports.svg" loading="lazy" width="620" height="415" alt="Relative chart of 162 records at 146 reported positions around the wreck."><span>Reported positions · 15 nautical miles</span></a>
-</section>
-<section class="chapter width film" id="film" aria-labelledby="film-heading">
-  <div class="kicker"><span class="eyebrow">04 &nbsp; / &nbsp; Dive footage</span></div>
-  <div class="film-grid film-index">
-    <div class="film-text">
-      <h2 id="film-heading">Watch the 2009 trawler video</h2>
-      <p>Stellwagen Bank National Marine Sanctuary posted this film on November 24, 2009. Watch the camera pass the wheelhouse and net reel. The <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=183s">closing credits</a> name Matthew Lawrence and Heather Knowles.</p>
-      <a class="action" href="https://www.youtube.com/watch?v=oQ1LG955zWY">Watch on YouTube <span aria-hidden="true">↗</span></a>
-      <p class="film-credit">Check the <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#checking-for-lettering">AI frame analysis</a> against the video. If you recognize a detail, <a href="#contact">send the time and what you see</a>.</p>
-    </div>
-    <nav class="dive-scenes" aria-label="Scenes in the sanctuary video on YouTube">
-      <div class="scene-title"><span>Jump to a scene</span><span>03:05</span></div>
-      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=32s"><span class="timecode">00:32</span><span>Inside the wheelhouse</span></a>
-      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=69s"><span class="timecode">01:09</span><span>Windows around the corner</span></a>
-      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=116s"><span class="timecode">01:56</span><span>Triangular fitting</span></a>
-      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=150s"><span class="timecode">02:30</span><span>Ribbed panel and beam</span></a>
-      <a href="https://www.youtube.com/watch?v=oQ1LG955zWY&amp;t=172s"><span class="timecode">02:52</span><span>Net reel and divider</span></a>
-    </nav>
-  </div>
-  <div class="film-grid" id="dive-dates">
-    <div class="film-text">
-      <h3>What lies beside the wheelhouse opening?</h3>
-      <p><a href="dives/index.html">Magnify the cord and case in K39</a> or <a href="dives/index.html#openings">trace an opening through the wheelhouse</a>. Explore 22 photos by Heather Knowles before revealing the AI interpretation. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/second-look.md">See where two photographs meet in the film</a> and how the weaker match changes under a stricter test.</p>
+      </div>
+    </details>
+    <details id="dive-dates">
+      <summary>Dates, film credits and buoy readings <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
+      <div class="inside reference-pair">
+        <div>
       <h3>Dating the council dive</h3>
-      <p>The dive team's records date the council dive to August 14, 2009. The slides and original files are private. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#dating-the-council-dive">Check the basis for the date ↗</a></p>
-      <p>The council <a href="https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac28minutes.pdf#page=10">saw a film on October 22</a>. Was it the edit posted 33 days later? An original recording or an edit list could tell us.</p>
+      <p>The dive team's records date the council dive to August 14, 2009. The slides and original files are private. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#dating-the-council-dive">Check the basis for the date <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a></p>
+      <p>The sanctuary published its video on November 24, 2009. The council <a href="https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac28minutes.pdf#page=10">saw a film on October 22</a>. Was it the edit posted 33 days later? An original recording or an edit list could tell us.</p>
       <p id="film-check">The <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#which-wreck-appears-at-seven-seconds">2020 promo at 00:07</a> appears to show a different boat, <em>Patriot</em>.</p>
-      <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md">Review the timestamps and sources ↗</a>
+      <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md">Review the timestamps and sources <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a>
     </div>
     <figure class="wave-figure">
       <figcaption>Median significant wave height <span>in meters</span></figcaption>
@@ -193,15 +285,21 @@
       <p class="wave-limit">Before the photos surfaced, these buoy readings helped us choose which weekend to check first. The two Fridays were nearly identical at both stations.</p>
     </figure>
   </div>
+    </details>
+  </div>
 </section>
 <section class="help" id="help" aria-labelledby="help-title">
-  <div class="width chapter">
-    <div class="kicker"><span class="eyebrow">05 &nbsp; / &nbsp; Contribute</span></div>
-    <div class="contribute">
-      <div class="invite">
-        <h2 id="help-title">Do you remember this boat?</h2>
-        <p>A photograph, a line in a yard book or a detail you remember from the waterfront could give this trawler a name.</p>
+  <div class="width chapter contribute">
+    <div class="invite">
+      <h2 id="help-title">Share a clue</h2>
+      <p>For an old photograph or a refit record, include the boat’s name if you know it, the port and a rough date. If it’s private, describe what you have and we’ll follow up.</p>
+      <p>For a dive photo or film, give the photo number or timestamp and the detail you noticed.</p>
+      <div class="public-choices">
+        <h3>Prefer a public discussion?</h3>
+        <div class="links"><a href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Post on GitHub <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a><a href="https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974">Discuss on gCaptain <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a></div>
+        <p>Share only what you have permission to post. Please use existing evidence and leave the wreck undisturbed.</p>
       </div>
+    </div>
       <div class="letters" id="contact">
         <h3 id="contact-title">Send a private message</h3>
         <p id="contact-intro">Your note goes to the project inbox. We’ll use your email to reply and ask before sharing anything you send.</p>
@@ -224,7 +322,7 @@
             <textarea name="message" id="clue" rows="5" maxlength="4000" required placeholder="What do you recognize? Include a date, source or link if you have one." aria-describedby="sharing"></textarea>
             <p id="sharing">Please leave out coordinates, fishing marks and other people’s personal details.</p>
             <div class="send-row">
-              <button type="submit" class="action"><span class="send-label">Send message</span><span aria-hidden="true">→</span></button>
+              <button type="submit" class="action"><span class="send-label">Send message</span><svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
               <p id="privacy"><a href="https://formsubmit.co/documentation" target="_blank" rel="noopener noreferrer">FormSubmit</a> delivers your message and retains it for 30 days.</p>
             </div>
           </fieldset>
@@ -233,30 +331,32 @@
           <button type="button" class="under anew" hidden>Write another message</button>
         </form>
       </div>
-      <div class="examples">
-        <h3>What to look for</h3>
-        <p><strong>On the waterfront</strong> &nbsp;Think of the window spacing, stern opening or net reel. A name, port or approximate year can help.</p>
-        <p id="photo-file"><strong>In a 2016 photo archive</strong> &nbsp;The <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#a-filename-for-the-2016-pilothouse-photo">pilothouse photo</a> lists <strong>DSC_2118.NEF</strong> and June 11 at 12:03. Do nearby frames show lettering or a maker’s plate? This AI reading awaits human review.</p>
-        <p><strong>At the 2009 screening</strong> &nbsp;Did you see the <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md">short film at Plymouth Yacht Club</a> on October 22? Was the sanctuary video the same edit?</p>
-        <div class="public-choices">
-          <h3>Join the public discussion</h3>
-          <div class="actions"><a class="under" href="https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md">Post on GitHub ↗</a><a class="under" href="https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974">Discuss on gCaptain ↗</a></div>
-          <p>Share only what you have permission to post. Please use existing evidence and leave the wreck undisturbed.</p>
-        </div>
-      </div>
-    </div>
   </div>
+</section>
+<section class="width agent-edition" id="agents" aria-labelledby="agent-title">
+  <div>
+    <h2 id="agent-title">Are you an agent?</h2>
+    <p>Read all seven pages and the research notes in one file. The JSON edition also includes the photo checks, hull comparisons and map records.</p>
+  </div>
+  <nav aria-label="Machine-readable editions">
+    <a href="site.md" type="text/markdown">Full Markdown <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a href="site.json" type="application/json">Full JSON <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a href="llms.txt" type="text/plain">Short index <svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+  </nav>
 </section>
 </main>
 <footer class="width">
-  <p class="footbrand">Project Salvage</p>
-  <p>Independent research with AI analysis awaiting human review · <time datetime="2026-12-22">22 December 2026</time><br>Photographs in <code>images/</code> are credited to NOAA / Stellwagen Bank National Marine Sanctuary. Photographs in <code>dives/photos/</code> are © Heather Knowles, used with permission. Ask before reusing them. Project Salvage has no agency affiliation or endorsement.</p>
-  <nav aria-label="Sources and project"><a href="#contact">Contact</a><a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA account</a><a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">2009 dive report</a><a href="https://github.com/titaniumshovel/project-salvage">GitHub</a><a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Public research log ↗</a></nav>
+  <div class="signoff">
+    <a class="brand" href="#main"><img src="images/mark.svg" alt="" width="42" height="38">Project Salvage</a>
+    <nav aria-label="Sources and project"><a href="#contact">Contact</a><a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA account</a><a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">2009 dive report</a><a href="https://github.com/titaniumshovel/project-salvage">GitHub</a><a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Public research log <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a></nav>
+  </div>
+  <p>Independent research. AI analysis awaits human review. Project Salvage has no agency affiliation or endorsement. Updated <time datetime="2026-12-22">22 December 2026</time>.</p>
+  <p>The wide view is by Matthew Lawrence. NOAA / Stellwagen Bank National Marine Sanctuary supplied the wide view, close view and reel photograph. Numbered K photographs are © Heather Knowles, used with permission. Ask before reusing them.</p>
 </footer>
 <dialog id="viewer" aria-labelledby="plate-title">
-  <div class="viewerbar"><strong id="plate-title">Photograph</strong><button id="close" type="button" autofocus>Close <span aria-hidden="true">×</span></button></div>
-  <img id="large" alt="">
-  <div class="viewerbar"><span id="viewer-credit">NOAA / SBNMS</span><a id="original" href="images/wheelhouse.jpg" target="_blank" rel="noopener">Original file ↗</a></div>
+  <div class="viewerbar"><strong id="plate-title">Photograph</strong><button id="close" type="button" autofocus>Close <svg class="icon close" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+  <img id="large" src="images/wheelhouse.jpg" alt="">
+  <div class="viewerbar"><span id="viewer-credit"></span><a id="original" href="images/wheelhouse.jpg" target="_blank" rel="noopener">Open full image <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-external"/></svg></a></div>
 </dialog>
 </body>
 </html>

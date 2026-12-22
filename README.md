@@ -22,11 +22,15 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
+**Are you an agent?** The [full Markdown guide](https://titaniumshovel.github.io/project-salvage/site.md), [JSON edition](https://titaniumshovel.github.io/project-salvage/site.json) and [short index](https://titaniumshovel.github.io/project-salvage/llms.txt) include links to the original evidence. AI analysis awaits human review. The wreck is still unidentified.
+
 ## How could the boat have reached the bank?
 
 [Compare six possible approaches](https://titaniumshovel.github.io/project-salvage/voyage/) against the old Boston traffic lanes. Switch between transit directions, fishing passes and two water movements based on USGS records. These are unverified AI scenarios. No departure, destination or final course is known. [Check the calculations](voyage/compare.py).
 
 ## Could you recognize this equipment?
+
+[Period photographs and refit records](notes/trade-evidence.md) show how one Fairhaven yard moved a wheelhouse and how fishermen used a divided reel. A dated picture of this trawler before or after a refit could help someone recognize it.
 
 [![A pale coil beside a rectangular object on the sand by the wheelhouse. Photo by Heather Knowles.](dives/photos/K39.jpg)](https://titaniumshovel.github.io/project-salvage/dives/)
 
@@ -112,6 +116,8 @@ Please use existing material. Leave the site undisturbed. Keep private details, 
 ---
 
 ### Check the work
+
+To rebuild the text editions locally, run `python3 -B analysis/site_text.py` from the repository root. Run it with `--check` to compare the published files with their sources. The script uses the Python standard library and reads only the public project files.
 
 | Resource | Contents |
 | --- | --- |
