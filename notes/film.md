@@ -36,6 +36,8 @@ We found no legible vessel name, official number or maker’s plate in the sampl
 
 ## Comparing the windows
 
+[Compare the AI reconstruction and both NOAA photographs at the roof edge](https://titaniumshovel.github.io/project-salvage/model/#fit). The [camera test](reconstruction.md#checking-the-roof) uses the window marks. The video at 01:56 lacks a wide view tying the triangle to those openings.
+
 **AI interpretation only. No human has verified the marks.** The two broad openings in [the moving view at 01:07](https://www.youtube.com/watch?v=oQ1LG955zWY&t=67s) most closely resemble the middle pair in [photo A](../images/wheelhouse.jpg) among its three adjacent pairs. Count from the left. Compare the same pair with the first two openings in [photo B](../images/detail.jpg). This agrees with an [earlier comparison of surface texture](photo-review.md#wheelhouse-and-hull). It gives us a pair to look for in a yard photo. The total number of windows remains open.
 
 Try following the growth that hangs from the upper right of the left opening, then the pale double patch below it. They move with that window at [01:09](https://www.youtube.com/watch?v=svJXzH0tMAQ&t=69s). These two times sample one camera pass. Only the spacing enters the calculation.
@@ -82,6 +84,8 @@ Calculate the fraction as `(middle − left) / (right − left)`. The [reproduci
 **For a second opinion**, use the unmarked video first. Please include the time, which features you used and any equipment catalog or comparison photograph that supports your reading. Keep locations and private details out of public replies.
 
 ## How the accounts fit
+
+**A separate lecture six years later.** The listing for [Matthew Lawrence’s recorded lecture, 53:58–54:32](https://www.youtube.com/watch?v=osptSxj0nho&t=3238s) gives October 22, 2015. At about 54:05 the automatic captions convey his tentative estimate of a sinking in the late 1970s or 1980s. He still calls the vessel unidentified. This broadly overlaps the [divers’ estimate](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/). Its source and precision are unknown. We keep other loss dates open. The Plymouth screening below was October 22, **2009**.
 
 | When | What the source establishes |
 | --- | --- |
@@ -227,6 +231,19 @@ The optional edit check looks for groups of frames with at most two consistent t
 Compare [00:32–00:39](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s), [NOAA’s interior view by Heather Knowles](https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-11-600.jpg) and [Northern Atlantic Dive Expeditions’ closer view](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6311b.jpg). The latter file’s camera timestamp reads August 25, 2012. Two slender shapes with rounded ends appear to the right of the wheel. The [2015 angle](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_0853b.jpg) helps place them in the house. These dates come from camera metadata, without time zones.
 
 [NOAA’s account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) describes a surviving helm, throttle controls and radio equipment. We could not read a model, call sign or maker. Which part did divers recognize as the radio? A wider, sharper frame showing the nearby console or bulkhead would help.
+
+### Two photographs taken 89 seconds apart
+
+The [archived August 25–26, 2012 dive report](https://web.archive.org/web/20150930213930/http://www.northernatlanticdive.com/dive-reports-12.htm) captions a row of five photographs. It identifies the close-up as the throttle and shifter and the neighboring view as the wooden helm. The writer’s impression of the gear position cannot establish the machinery’s state at the time of loss.
+
+| Linked image | Camera time on August 25, 2012 | What to compare |
+| --- | --- | --- |
+| [DSC_6308b.jpg](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6308b.jpg) | 11:16:17 | Wheel, spokes and console |
+| [DSC_6311b.jpg](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6311b.jpg) | 11:17:46 | Lever bases, pivots and surroundings |
+
+The filenames and clock readings give an archive search a narrow interval. Both files report a Nikon D70s. The time zone and clock accuracy are unknown. A camera roll could contain other angles between or beside them. We have no evidence that any intervening photographs were taken or kept. A frame that links the levers to a radio face, label or mounting plate would help.
+
+### Comparing controls
 
 **Why the opening alone cannot identify a control.** A [December 1994 Hamilton Marine advertisement, p. 75](https://lobstermen.com/PDF/1994/December-1994.pdf#page=75) offers a Kobelt control to fit a Morse opening. Compare the [Morse drawing](https://www.plaisance-pratique.com/IMG/pdf/Morse-Selection.pdf#page=23) and [Kobelt drawing](https://controlmastersinc.com/pdf/kobelt_push_pull_controls.pdf#page=13). Look for the underside, bracket shape and lever pivots together. These are comparisons only. The advertisement cannot date the wreck.
 

@@ -8,6 +8,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
   <a href="https://titaniumshovel.github.io/project-salvage/"><strong>Stellwagen Bank shipwreck guide</strong></a> &nbsp; · &nbsp;
   <a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/"><strong>Public research log on ChatGPT</strong></a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/review/">Image review</a> &nbsp; · &nbsp;
+  <a href="https://titaniumshovel.github.io/project-salvage/model/">Reconstruction</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/hulls/">Hull comparison</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/map/">Exclusion map</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/#contact">Send a private message</a>
@@ -20,6 +21,18 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 *The detached wheelhouse. Photograph by [NOAA / Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).*
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
+
+## What might the trawler have looked like?
+
+[![AI reconstruction awaiting human review. A possible 65-foot trawler with a pale blue hull and white wheelhouse afloat.](model/views/65-afloat.webp)](https://titaniumshovel.github.io/project-salvage/model/)
+
+*An unverified AI illustration of the 65-foot possibility. Neither the hull lines nor the deck gear are established.*
+
+[Turn the 55- and 65-foot models](https://titaniumshovel.github.io/project-salvage/model/) · [Inspect the four pieces](https://titaniumshovel.github.io/project-salvage/model/#wreck) · [Slide the model over two photographs](https://titaniumshovel.github.io/project-salvage/model/#fit)
+
+**Can you place the small triangle above the front windows?** Its tip lines up better near the front edge of the roof in both model views. A side photograph showing its attachment points could test that interpretation. [Review the assumptions and numbers](notes/reconstruction.md#checking-the-roof) or [build the scenes in Blender](notes/reconstruction.md#reproducing-the-models).
+
+## What does the film show?
 
 > **[Watch the sanctuary’s 2009 trawler film](https://www.youtube.com/watch?v=oQ1LG955zWY)**
 >

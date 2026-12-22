@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stellwagen Bank trawler reconstruction · Project Salvage</title>
+  <meta name="description" content="Turn two possible reconstructions of the unidentified Stellwagen Bank trawler, inspect the scattered wreck and compare the wheelhouse with NOAA dive photographs.">
+  <meta name="theme-color" content="#103a34">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="What did the Stellwagen Bank trawler look like?">
+  <meta property="og:description" content="Two lengths, four wreck sections and two photo comparisons. AI reconstructions awaiting human review.">
+  <meta property="og:image" content="https://titaniumshovel.github.io/project-salvage/model/views/65-hero.webp">
+  <meta property="og:image:alt" content="An unverified AI reconstruction of a light blue steel fishing boat, with a forward wheelhouse and a net reel at the stern.">
+  <link rel="canonical" href="https://titaniumshovel.github.io/project-salvage/model/">
+  <link rel="icon" type="image/svg+xml" href="../images/mark.svg">
+  <link rel="stylesheet" href="../guide.css">
+  <link rel="stylesheet" href="model.css">
+  <script defer src="model.js"></script>
+</head>
+<body>
+<a class="skip" href="#boat">Skip to the model</a>
+<header class="mast">
+  <div class="width">
+    <a class="brand" href="../index.html"><img src="../images/mark.svg" width="48" height="44" alt="">Project Salvage</a>
+    <nav aria-label="Reconstruction"><a href="#boat">Boat</a><a href="#wreck">Wreck</a><a href="#fit">Photos</a><a href="#sources">Sources</a></nav>
+    <a class="out" href="../index.html#contact">Share a clue <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+  <section class="width opening" id="boat" aria-labelledby="boat-title">
+    <div class="introduction">
+      <p class="eyebrow loc"><span class="beacon" aria-hidden="true"></span>Stellwagen Bank · Model study</p>
+      <h1 id="boat-title">One trawler,<em>two lengths</em></h1>
+      <p class="copy">Divers estimated <a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">55 feet from the beam</a>. NOAA estimates <a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">65 feet</a>. Neither could measure end to end. Switch lengths to see how much deck remains behind the same wheelhouse.</p>
+      <p class="disclosure"><strong>AI reconstruction.</strong> No human has verified these models. The boat remains unidentified.</p>
+    </div>
+    <div class="choose boat-control">
+      <p class="eyebrow">Overall length</p>
+      <div role="group" aria-label="Choose the overall length" class="lengths">
+        <button data-length="55" aria-pressed="false">55 ft</button>
+        <button data-length="65" aria-pressed="true">65 ft</button>
+      </div>
+    </div>
+    <figure class="studio">
+      <div class="frame" id="turn" data-spin="on">
+        <img id="boat-img" width="1152" height="720" fetchpriority="high" draggable="false" src="spin/65-00.webp" alt="AI reconstruction of a 65-foot steel fishing boat with a blue hull, a white forward wheelhouse and a net reel aft.">
+        <div class="plate-label"><span id="boat-size">65 ft</span> · AI model</div>
+        <a id="enlarge" class="expand" href="spin/65-00.webp" target="_blank" rel="noopener" aria-label="Open this rendering in a new tab" title="Open full image">
+          <svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.65" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg>
+        </a>
+      </div>
+      <div class="turn-controls boat-control" id="turn-controls">
+        <button id="prev" aria-label="Turn back ten degrees"><span aria-hidden="true">←</span></button>
+        <label for="turn-angle">Rotate</label>
+        <input id="turn-angle" type="range" min="0" max="35" step="1" value="0" aria-label="Rotate the model in ten-degree steps" aria-valuetext="0 degrees from the starting view">
+        <span id="angle" aria-hidden="true">000&deg;</span>
+        <button id="next" aria-label="Turn forward ten degrees"><span aria-hidden="true">→</span></button>
+      </div>
+      <div class="angles boat-control" role="group" aria-label="Boat view">
+        <button data-view="spin" aria-pressed="true">Rotate</button>
+        <button data-view="beam" aria-pressed="false">Profile</button>
+        <button data-view="afloat" aria-pressed="false">Afloat</button>
+        <button data-view="above" aria-pressed="false">Overhead</button>
+        <button data-view="stern" aria-pressed="false">Stern</button>
+        <button data-view="deck" aria-pressed="false">Deck</button>
+        <button data-view="roof" aria-pressed="false">Roof</button>
+        <button data-view="hero" aria-pressed="false">Bow</button>
+      </div>
+      <figcaption id="boat-caption" aria-live="polite">Drag the boat to turn it. Switch lengths to compare the same angle at the same scale.</figcaption>
+      <p class="error" id="boat-error" role="alert" hidden></p>
+    </figure>
+    <noscript><p>With scripts off, open the <a href="views/55-beam.webp">55-foot</a> and <a href="views/65-beam.webp">65-foot</a> profiles, <a href="views/site-hero.webp">wreck</a> or <a href="views/site-house.webp">wheelhouse</a> directly.</p></noscript>
+  </section>
+  <section class="depth" id="wreck" aria-labelledby="wreck-title">
+    <div class="width bottom-study">
+      <div class="intro-wreck">
+        <p class="eyebrow">On the seabed</p>
+        <h2 id="wreck-title">Four pieces of the wreck</h2>
+        <p>The wheelhouse stands upright. The stern lies upside down. Choose a number to examine each section.</p>
+      </div>
+      <div class="select-wreck boat-control" role="group" aria-label="Wreck views">
+        <button data-piece="plan" aria-pressed="true">Plan</button><button data-piece="hero" aria-pressed="false">Oblique</button>
+        <button data-piece="house" aria-pressed="false"><b>1</b> House</button><button data-piece="plate" aria-pressed="false"><b>2</b> Hull</button>
+        <button data-piece="stern" aria-pressed="false"><b>3</b> Stern</button><button data-piece="gear" aria-pressed="false"><b>4</b> Reel</button>
+        <button data-piece="door" aria-pressed="false">Aft door</button><button data-piece="helm" aria-pressed="false">Helm</button>
+      </div>
+      <figure id="site-figure">
+        <div class="frame" id="wreck-frame">
+          <img id="wreck-img" width="2240" height="1400" loading="lazy" src="views/site-plan.webp" alt="AI plan view with the upright wheelhouse at lower left, hull near center, inverted stern above and detached net reel to the right.">
+          <div class="plate-label">AI model · <span id="site-name">Plan</span></div>
+          <a id="wreck-large" class="expand" href="views/site-plan.webp" target="_blank" rel="noopener" aria-label="Open this wreck rendering in a new tab" title="Open full image">
+            <svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.65" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg>
+          </a>
+          <div id="pins" class="boat-control">
+            <button class="pin" data-go="house" style="left:24.7%;top:85.4%" aria-label="1. Upright wheelhouse">1</button>
+            <button class="pin" data-go="plate" style="left:43%;top:39.5%" aria-label="2. Partly buried hull">2</button>
+            <button class="pin" data-go="stern" style="left:59.2%;top:16.5%" aria-label="3. Inverted stern">3</button>
+            <button class="pin" data-go="gear" style="left:78.3%;top:47.1%" aria-label="4. Detached reel">4</button>
+          </div>
+          <button id="return" class="boat-control" hidden>← Back to plan</button>
+        </div>
+        <figcaption id="site-caption" aria-live="polite">North is up. Positions follow NOAA’s sketch. The scattered fragments, sand and distance between pieces are illustrative.</figcaption>
+        <p class="error" id="site-error" role="alert" hidden></p>
+      </figure>
+      <p class="map-note"><a href="https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_unid_trawl_mooring.pdf#page=2">NOAA site drawing, page 2 ↗</a><br>For comparison only. Do not use this view for navigation or dive planning.</p>
+    </div>
+  </section>
+  <section class="width comparisons" id="fit" aria-labelledby="fit-title">
+    <div class="fit-intro">
+      <div><p class="eyebrow loc">Photo comparison</p>
+      <h2 id="fit-title">Does the house line up?</h2></div>
+      <p>Move the divider across the windows and follow the roof edge. The same digital house appears from two different angles. The opening shapes and camera positions were adjusted using these photographs.</p>
+    </div>
+    <div class="photos">
+      <figure>
+        <div class="comparison-label"><span>A &nbsp; / &nbsp; Wide view</span><a href="../images/wheelhouse.jpg">Photograph ↗</a></div>
+        <div class="compare" style="--cut:50%">
+          <img src="../images/wheelhouse.jpg" width="1000" height="564" loading="lazy" alt="NOAA photograph. A front corner, four openings and the low triangular feature above the roof.">
+          <img class="render" src="views/site-A.webp" width="1000" height="564" loading="lazy" alt="Unverified AI rendering of the same angle, with a simplified roof and window arrangement.">
+          <div class="split" aria-hidden="true"><span>↔</span></div>
+          <input type="range" aria-label="A, wide view. Portion showing NOAA photograph" min="0" max="100" value="50" aria-valuetext="50 percent NOAA photograph, 50 percent AI model">
+        </div>
+        <div class="reveal boat-control"><button data-show="100" aria-label="Show only NOAA photograph A">NOAA photo</button><button data-show="50" aria-label="Split view A equally">Split</button><button data-show="0" aria-label="Show only AI model A">AI model</button></div>
+        <figcaption>Follow the center pillar up to the roof. The roofline departs from the photograph near the corners. <a href="views/site-A.webp">Full rendering ↗</a></figcaption>
+      </figure>
+      <figure>
+        <div class="comparison-label"><span>B &nbsp; / &nbsp; Close view</span><a href="../images/detail.jpg">Photograph ↗</a></div>
+        <div class="compare" style="--cut:50%">
+          <img src="../images/detail.jpg" width="600" height="338" loading="lazy" alt="NOAA photograph. A closer view of the wheelhouse with three openings beneath an angled roof edge.">
+          <img class="render" src="views/site-B.webp" width="600" height="338" loading="lazy" alt="Unverified AI rendering of the same angle, with a simplified roof and window arrangement.">
+          <div class="split" aria-hidden="true"><span>↔</span></div>
+          <input type="range" aria-label="B, close view. Portion showing NOAA photograph" min="0" max="100" value="50" aria-valuetext="50 percent NOAA photograph, 50 percent AI model">
+        </div>
+        <div class="reveal boat-control"><button data-show="100" aria-label="Show only NOAA photograph B">NOAA photo</button><button data-show="50" aria-label="Split view B equally">Split</button><button data-show="0" aria-label="Show only AI model B">AI model</button></div>
+        <figcaption>The far right opening and roof edge show how much shape and camera angle still matter. <a href="views/site-B.webp">Full rendering ↗</a></figcaption>
+      </figure>
+    </div>
+    <p class="attribution">Photographs courtesy of <a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA / Stellwagen Bank National Marine Sanctuary</a>. All model views are AI interpretations awaiting human review.</p>
+    <aside class="result">
+      <h3>Why the small triangle matters</h3>
+      <div>
+        <p>Placing its tip near the front rim put it about 4 to 11 pixels from our marks in both photographs. Moving it back at the same height missed by over 100 pixels. Letting the height and sideways position change still favored the front in these tests. We used a simplified lens and assumed wall angles.</p>
+        <p><strong>Can you find a side view that shows where its feet attach?</strong> That would help distinguish a roof fitting from something farther behind it. Its purpose and the vessel’s length remain open.</p>
+        <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/reconstruction.md#checking-the-roof">Check the camera assumptions and errors ↗</a>
+      </div>
+    </aside>
+  </section>
+  <section class="method" id="sources" aria-labelledby="sources-title">
+    <div class="width">
+      <p class="eyebrow loc">Reading the models</p>
+      <h2 id="sources-title">What did we fill in?</h2>
+      <div class="columns">
+        <div><h3>Reported</h3><p><a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">NOAA</a> describes blue and white paint and scattered sections. Its <a href="https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_unid_trawl_mooring.pdf#page=2">guide</a> describes a bent shaft and missing propeller. The <a href="https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8">divers</a> report a steel hull.</p></div>
+        <div><h3>Interpreted</h3><p>We used the <a href="../review/index.html#house">window openings</a>, aft entrance, wheel and controls, and the <a href="../review/index.html#reel">reel’s two apparent bays</a> to build the model. Wear, sand and perspective obscure details.</p></div>
+        <div><h3>Imagined</h3><p>The hull lines, rigging, deck layout, equipment, paint pattern and underwater colors are illustrative. We gave both versions the same house and beam, then added ten feet to the middle of one hull.</p></div>
+      </div>
+      <div class="actions">
+        <a class="action" href="../index.html#contact">Share a correction <span aria-hidden="true">↗</span></a>
+        <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/reconstruction.md">Read the model notes ↗</a>
+        <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/analysis/trawler_blender.py">Blender source ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="width">
+  <a class="footbrand" href="../index.html">Project Salvage</a>
+  <p>Stellwagen Bank, Massachusetts<br>Independent AI study awaiting human review · December 2026</p>
+  <nav aria-label="Project links"><a href="../review/index.html">Review photos</a><a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Research log ↗</a><a href="https://github.com/titaniumshovel/project-salvage">GitHub ↗</a></nav>
+</footer>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # Can we measure the boat from the divers?
 
+[Compare the two illustrative lengths](https://titaniumshovel.github.io/project-salvage/model/) and [inspect the model assumptions](reconstruction.md). The same digital wheelhouse can sit on either hull.
+
 **AI analysis only. No human has verified these readings.** A proposed reconstruction put the pilothouse at about 11 feet across and a net reel end plate at 4.4 feet across. We could reproduce those numbers from the proposed marks. We could also move them substantially without changing anything about the boat. Please use the shapes to compare photographs and keep these dimensions out of exclusion rules.
 
 [Try the arithmetic](../analysis/apparent_scale.py) · [Check the hull length model](../analysis/length_test.py) · [Review the original pictures](photo-review.md#length) · [Look at the video](film.md#matching-a-patch-across-two-shots)
