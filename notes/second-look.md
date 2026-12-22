@@ -4,6 +4,8 @@
 
 [Inspect the photos](https://titaniumshovel.github.io/project-salvage/dives/#overlap) · [Watch at 01:22](https://www.youtube.com/watch?v=oQ1LG955zWY&t=82s) · [Open the NOAA guide at PDF page 53](https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/docs/2014-sbnms-maritime-heritage-activity.pdf#page=53) · [Review all 85 observations](../analysis/six-dives.csv)
 
+[Compare the 2011 album](#what-the-2011-photographs-add) · [See dated deck photographs and yard drawings](#working-boats-to-compare)
+
 ## Follow the patches low on the wall
 
 Pause as the diver approaches. On the lower left, two areas of growth line up with different photographs. The patch farther left appears in [K14](../dives/photos/K14.jpg). Its neighbor appears in [K01](../dives/photos/K01.jpg). The [first comparison](six-dives.md#comparing-the-movie) failed to find a frame shared by both. A second pass at higher detail found three in the same shot.
@@ -40,6 +42,29 @@ The original photo stays visible when you brighten the magnified detail. [Send t
 [K50](../dives/photos/K50.jpg) and [K62](../dives/photos/K62.jpg) each show three clear openings from their angles. A separate [four-opening reading](https://titaniumshovel.github.io/project-salvage/review/) includes edge views. We have yet to place the turns of the wall. K50 and K74 alone do not demonstrate which exact panels disappeared. The single centered aft door, window spacing, roof, color placement and rigging in the [models](reconstruction.md) remain hypotheses.
 
 Both versions use the same wheelhouse and net reel. The extra length changes the working deck, boom span and frame count. The modeled trawl winch is a separate object. A diver next to the house cannot determine the length of that missing deck. A scaled measurement between known surviving stations, a dated broadside or a builder’s plan would carry more weight. The 55 and 65 foot versions remain available for comparison.
+
+## What the 2011 photographs add
+
+The [July 2 trip report](https://web.archive.org/web/20120824061808/http://www.northernatlanticdive.com/dive-reports-11.htm) describes a diver alongside the pilothouse, a loose frame and the reel. Corresponding captions appear in the sanctuary diving album. Some links may require a Facebook account. The captions support a dive date and a subject. They do not establish an original camera filename.
+
+- **Where does the wall turn?** Compare the [NADE corner view](https://www.facebook.com/photo/?fbid=215338685175226) with [K52](../dives/photos/K52.jpg). A tall opening and a smaller rectangle on the adjoining surface appear together. The [broad wall photographed by Matthew Lawrence](https://www.facebook.com/photo/?fbid=216067788435649) has a different arrangement, with an irregular gap high to the left of a tall rounded opening. Compare [K64](../dives/photos/K64.jpg). A continuous view around this corner could distinguish the two entrances better than another window count.
+- **Which frame is brass?** The [album photograph](https://www.facebook.com/photo/?fbid=215338438508584) shows a rectangular frame with rounded corners and two fittings. The caption calls it brass. Compare the loop near the bottom of K52. We cannot establish that these are the same object. The caption says nothing about the material of the separate circular ring in K35 and K36.
+- **Which pieces belong to the gear?** Compare the reel [across the barrel](https://www.facebook.com/photo/?fbid=215338605175234) and [from one end](https://www.facebook.com/photo/?fbid=216067695102325). The smaller dividing plate is easier to place in the first view. The second shows why a dark spot alone cannot establish a through-hole. In another image the [caption describes divers handling a chain](https://www.facebook.com/photo/?fbid=216067811768980) during recovery of a line. A chain in a dive photograph could belong to later site activity.
+
+The [wide front](https://www.facebook.com/photo/?fbid=216067761768985) and [reel with a diver](https://www.facebook.com/photo/?fbid=216067715102323) closely resemble NOAA’s A and G. Fish and growth at the house and the position of the glove by the reel agree. We have treated those two as likely repeat exposures.
+
+## Working boats to compare
+
+These historical references show how real crews arranged the gear. All comparisons are **AI interpretations awaiting human review**. None identifies the wreck.
+
+| Source in *National Fisherman* | What to look at | Why it matters |
+| --- | --- | --- |
+| [Gloucester, January 1977, 3-C](https://archive.org/download/nf-1977-01.v-57n-09-jan-77-ocr/page/n70/mode/1up) and [34-C](https://archive.org/download/nf-1977-01.v-57n-09-jan-77-ocr/page/n101/mode/1up) | Working deck of the 83 ft steel *Vincie & Josephine*. The caption names the winches, gallows and reel. | The name Hathaway applies to the winches. The reel maker remains unspecified. The house sits nearly amidships. An earlier wooden boat carried the same name. |
+| [Caraquet, September 1976, 1-C](https://archive.org/download/nf-1976-09.v-57n-05-sep-76-ocr/page/n68/mode/1up) | *Sormany*, 64 ft 11 in by 22 ft. Use the profile and deck plan for the split winches and net drum. The launch photograph shows the bow. | The article distinguishes the steel hull from an aluminum house. Hull material alone cannot settle the construction of a detached house. |
+| [Cape Cod, October 1976, 28-C](https://archive.org/download/nf-1976-10.v-57n-06-oct-76-ocr/page/n98/mode/1up) and [January 1977, 30-C](https://archive.org/download/nf-1977-01.v-57n-09-jan-77-ocr/page/n97/mode/1up) | Athearn advertised an unnamed 55 ft steel stern dragger with the pilothouse above the forward deckhouse in October. A January ad matches the length, type and price. | October lists 375 hp and a 4½ to 1 gear. January says 300 hp and 3 to 1. The ads cannot safely be combined. The graphic over the ads is generic. |
+| [Cape Cod, December 1976, 32-C](https://archive.org/download/nf-1976-12.v-57n-08-dec-76-ocr/page/n95/mode/1up) | The same broker describes a 65 ft 1964 Blount steel trawler with hydraulic split winches and a Scandia net reel. | There is a named reel to look for in period catalogs. We have no readable plate tying it to this wreck. |
+
+The strongest next comparison would be a dated view of a named boat’s side and working deck showing the house corner, reel supports and hub together. [Share a reference or correction](https://titaniumshovel.github.io/project-salvage/#contact).
 
 ## How to check the result
 
