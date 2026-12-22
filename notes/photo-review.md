@@ -1,6 +1,6 @@
 # What can we tell from the trawler images?
 
-**21 December 2026 · AI analysis only. No human has verified these interpretations.** The photographs, survey illustrations and dive accounts belong to their credited sources. AI systems proposed the markings and interpretations. AI also performed the checks below. Agreement between those systems does not count as independent confirmation.
+**21 December 2026 · AI analysis awaiting human verification.** The [window labels](photographs.md) incorporate a viewer’s observation from December 22. The photographs, survey illustrations and dive accounts belong to their credited sources. AI systems proposed the markings and interpretations. AI also performed the checks below. Agreement between those systems does not count as independent confirmation.
 
 [Try the unmarked image first](https://titaniumshovel.github.io/project-salvage/review/) · [Numerical results](../analysis/photo-review.json) · [Python](../analysis/photo_review.py) · [Send a correction](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md)
 
@@ -61,7 +61,7 @@ The divider looks smaller than the outer plates. In an earlier example the ratio
 
 ## Wheelhouse and hull
 
-Number A’s visible openings 1–4 from the left. The best-supported pairings are **B left → A2** and **B middle → A3**. B right → A4 is plausible by adjacency. A1 has no reliable counterpart. A central pair with flanking windows is a useful search pattern. Four visible openings do not establish a total of four.
+Number A’s visible openings 1–4 from the left. A viewer traced 1 to a sliver at the far left of B and identified the rightmost opening as 4. B has three openings with enough visible corners to compare, numbered 2, 3 and 4 in the [marked guide](https://titaniumshovel.github.io/project-salvage/#evidence). **2 and 3** have the strongest texture matches. The full window count around the house is unknown.
 
 The [2009 film comparison](film.md#comparing-the-windows) also favors A2 and A3. Moving the estimated edges farther makes the other adjacent pairs plausible.
 
@@ -69,9 +69,9 @@ The [first test](photographs.md) used 112 matched texture patches, then 59 away 
 
 | B opening | Largest shift in 16 full fits | Largest shift in 9 fits away from windows | Distance to nearest retained match center in B |
 | --- | ---: | ---: | ---: |
-| Left | 1.56 px | 4.43 px | 58.05 px |
-| Middle | 0.53 px | 4.84 px | 72.80 px |
-| Right | 5.95 px | 19.51 px | 88.51 px |
+| 2 · Left | 1.56 px | 4.43 px | 58.05 px |
+| 3 · Middle | 0.53 px | 4.84 px | 72.80 px |
+| 4 · Right | 5.95 px | 19.51 px | 88.51 px |
 
 The first two columns of numbers are changes from the respective full-sample prediction, measured in A. The right opening in B is outside the convex hull of the 59 match centers. Changing the polynomial from quadratic to cubic puts its predicted x at 590.2 or 670.3 in A, straddling the marked 638.75. These fits reuse the images used to develop the method. They cannot recover physical dimensions.
 

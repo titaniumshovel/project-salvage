@@ -35,7 +35,7 @@
     <h1 id="question">Can you name <em>this trawler?</em></h1>
     <p class="brief">A steel fishing boat lies in pieces on Stellwagen Bank off Cape Cod. Do you recognize the wheelhouse or have a photo of the boat afloat?</p>
     <div class="actions"><a class="action" href="#help">Share a clue <span aria-hidden="true">↓</span></a><a class="under" href="#evidence">Examine the evidence</a></div>
-    <p class="review-link"><a href="model/index.html">Turn the model ↗</a> &nbsp;·&nbsp; <a href="review/index.html">Photos ↗</a> &nbsp;·&nbsp; <a href="#film">2009 dive ↓</a><br>No human has verified the AI analysis or reconstructions on this site.</p>
+    <p class="review-link"><a href="model/index.html">Turn the model ↗</a> &nbsp;·&nbsp; <a href="review/index.html">Photos ↗</a> &nbsp;·&nbsp; <a href="#film">2009 dive ↓</a><br>The AI analysis and reconstructions still need independent human review.</p>
   </div>
   <figure class="gallery" aria-label="Photographs of the wreck">
     <a id="inspect" href="images/wheelhouse.jpg" aria-label="Enlarge photograph of the wheelhouse">
@@ -71,28 +71,37 @@
     <figure>
       <a href="images/wheelhouse.jpg" class="frame" aria-label="Enlarge wide view" data-plate="0"><img src="images/wheelhouse.jpg" alt="Wide view with four visible wheelhouse openings, numbered from left to right." width="1000" height="564" loading="lazy">
         <svg class="marks" viewBox="0 0 1000 564" aria-hidden="true">
-          <path class="faint" d="M175 156 246 150 239 199 180 204Z"/><path d="M344 151 431 154 431 207 337 197Z M490 168 559 176 570 223 490 214Z"/><path class="faint" d="M625 199 646 211 657 248 627 233Z"/>
+          <path d="M175 156 246 150 239 199 180 204Z"/><path d="M344 151 431 154 431 207 337 197Z M490 168 559 176 570 223 490 214Z"/><path d="M625 199 646 211 657 248 627 233Z"/>
         </svg>
-        <span aria-hidden="true" class="pin maybe one">1</span><span aria-hidden="true" class="pin two">2</span><span aria-hidden="true" class="pin three">3</span><span aria-hidden="true" class="pin maybe four">4</span>
+        <span aria-hidden="true" class="pin one">1</span><span aria-hidden="true" class="pin two">2</span><span aria-hidden="true" class="pin three">3</span><span aria-hidden="true" class="pin four">4</span>
       </a>
       <figcaption><span class="mono">A</span> Wide view · Four openings visible</figcaption>
     </figure>
     <figure>
-      <a href="images/detail.jpg" class="frame" aria-label="Enlarge close view" data-plate="1"><img src="images/detail.jpg" alt="Three openings from a closer angle. The left two match the central two in the wide photograph." width="600" height="338" loading="lazy">
+      <a href="images/detail.jpg" class="frame" aria-label="Enlarge close view" data-plate="1"><img src="images/detail.jpg" alt="Close view of openings 2, 3 and 4. A thin dark sliver at the far left is marked as the visible edge of 1." width="600" height="338" loading="lazy">
         <svg class="marks" viewBox="0 0 600 338" aria-hidden="true">
-          <path d="M194 94 245 96 226 146 181 136Z M289 104 365 116 347 175 270 155Z"/><path class="faint" d="M463 143 516 156 515 209 456 195Z"/>
+          <path class="edge-leader" d="M108 84 122 109H154 M148 105 154 109 148 113"/>
+          <path d="M194 94 245 96 226 146 181 136Z M289 104 365 116 347 175 270 155Z"/><path d="M463 143 516 156 515 209 456 195Z"/>
         </svg>
-        <span aria-hidden="true" class="pin two">2</span><span aria-hidden="true" class="pin three">3</span><span aria-hidden="true" class="pin maybe four">4?</span>
+        <span aria-hidden="true" class="pin one">1</span><span aria-hidden="true" class="pin two">2</span><span aria-hidden="true" class="pin three">3</span><span aria-hidden="true" class="pin four">4</span>
       </a>
-      <figcaption><span class="mono">B</span> Close view · Three openings visible</figcaption>
+      <figcaption><span class="mono">B</span> Close view · 1 partly hidden, 2–4 clear</figcaption>
     </figure>
   </div>
   <div class="analysis">
     <button id="labels" class="js" type="button" aria-pressed="true" aria-controls="pair">Hide markings</button>
-    <p>Surface texture around the house supports the pairing of openings <strong>2 and 3</strong>. The match for 4 is tentative. We found no reliable second view of 1. Neither photo establishes the full window count.</p>
-    <p><a href="model/index.html#fit">Compare the photos with the unverified AI model</a>. Where do the roof edge and center pillar line up?</p>
+    <p>In B, follow the arrow to the sliver of <strong>1</strong> at the far left. The opening on the right is <strong>4</strong>. Surface texture gives the strongest matches for <strong>2 and 3</strong>. <a href="model/index.html#fit">Compare the AI model</a>.</p>
     <a class="under" href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md">Check the method ↗</a>
   </div>
+  <details class="edge-detail" id="left-edge">
+    <summary>Look closer at opening 1 in B</summary>
+    <figure>
+      <svg viewBox="107 66 153 104" role="img" aria-label="Magnified left edge of B. A thin dark diagonal runs along the outer curve just left of the clearly visible second opening.">
+        <image href="images/detail.jpg" width="600" height="338"/>
+      </svg>
+      <figcaption>Look along the curve of the wall, just left of opening 2. A viewer identified the thin dark line as the edge of 1. Only a sliver is visible, so we left its corners unmarked. The full window count around the house remains unknown.</figcaption>
+    </figure>
+  </details>
   <aside class="review-row"><h3>Where does the reel axle point?</h3><div><p>Mark the reel hubs on the photo, then compare your line with the two unverified AI overlays. You can also check the sonar views and length estimates.</p><a href="review/index.html" class="under">Open the image review ↗</a></div></aside>
 </section>
 <section class="findings" id="findings">

@@ -9,7 +9,7 @@ const photos = [
   {
     caption: 'Wheelhouse detail',
     file: 'images/detail.jpg',
-    alt: 'Closer view of the wheelhouse showing three openings at an angle.'
+    alt: 'Close view of openings 2, 3 and 4. A thin dark sliver at the far left may be the visible edge of 1.'
   },
   {
     caption: 'Net reel',

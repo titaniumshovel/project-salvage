@@ -14,7 +14,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
   <a href="https://titaniumshovel.github.io/project-salvage/#contact">Send a private message</a>
 </p>
 
-> **AI analysis only. No human has verified these interpretations.** The original photographs and accounts come from the credited sources. Please point out mistakes with a public source or a frame reference.
+> **The AI analysis and reconstructions still need independent human review.** The [window comparison](notes/photographs.md) distinguishes a viewer’s observation from the automated tests. The original photographs and accounts come from the credited sources. Please point out mistakes with a public source or a frame reference.
 
 [![A diver examines the detached wheelhouse with four dark openings visible across the front.](images/wheelhouse.jpg)](https://titaniumshovel.github.io/project-salvage/#evidence)
 
@@ -74,7 +74,7 @@ The [review](notes/photo-review.md) separates published observations from AI inf
 
 A deckhand might remember the view from inside. A yard worker might recognize how the front was built. A diver may already have footage of lettering on the stern.
 
-[Compare the two views](https://titaniumshovel.github.io/project-salvage/#evidence) with the markings on or off. The two middle openings in the wide photograph line up with the left and center openings in the closer view. The last pairing is less certain.
+[Compare the two views](https://titaniumshovel.github.io/project-salvage/#evidence) with the markings on or off. In the closer view, look for the sliver of opening 1 on the far left. The three clear openings are 2, 3 and 4. The strongest texture matches are around 2 and 3.
 
 | What we can see | What still needs checking |
 | --- | --- |

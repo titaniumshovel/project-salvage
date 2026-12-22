@@ -85,14 +85,20 @@ h3 {font-size:clamp(1.7rem,2.26vw,2.7rem);line-height:1.12;letter-spacing:-.035e
 .pair .mono {font-size:.85em;color:var(--deep);border:1px solid #99b1a3;border-radius:2px;width:1.72em;text-align:center}
 .marks {position:absolute;inset:0;pointer-events:none;fill:#ddff8712;stroke:var(--lime);stroke-width:2px;width:100%;height:100%}
 .marks path {vector-effect:non-scaling-stroke}
-.marks .faint {fill:none;stroke:#fff;stroke-dasharray:4 4}
+.marks .edge-leader {fill:none;stroke-width:1.6px;stroke-linecap:round;stroke-linejoin:round}
 .pin {position:absolute;transform:translate(-50%,-100%);font:600 clamp(.7rem,1.1vw,1.05rem)/1 var(--mono);padding:.36em .48em;border-radius:3px;color:var(--deep);background:var(--lime);pointer-events:none}
-.maybe {color:white;background:var(--dark);border:1px dashed #fff}
 .one {left:21%;top:24%}.two {left:38.6%;top:24%}.three {left:52.7%;top:27%}.four {left:63.9%;top:33%}
+[data-plate="1"] .one {left:18%;top:25%}
 [data-plate="1"] .two {left:35%;top:25%}
 [data-plate="1"] .three {left:53%;top:29%}
 [data-plate="1"] .four {left:81%;top:40%}
 .clean .marks,.clean .pin,html:not(.enhanced) .js {display:none}
+.edge-detail {margin-top:1.15rem;color:var(--deep)}
+.edge-detail summary {width:fit-content;cursor:pointer;font-size:.97rem;font-weight:550;padding:.6rem 0}
+.edge-detail summary:hover {text-decoration:underline;text-underline-offset:.2em}
+.edge-detail figure {display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,3rem);align-items:center;padding:1rem 0}
+.edge-detail svg {width:100%;overflow:hidden}
+.edge-detail figcaption {max-width:43ch;color:var(--tone)}
 .analysis {display:flex;align-items:center;gap:clamp(1.3rem,3vw,3.3rem);border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1.65rem}
 .analysis p {max-width:72ch;color:var(--tone);font-size:1rem}
 .analysis .under {flex-shrink:0;margin-left:auto}
@@ -193,7 +199,7 @@ html:has(dialog[open]) {overflow:hidden}
   dt {font-size:.73rem}
   dd {font-size:clamp(1.7rem,5vw,2.2rem)}
   dd span {font-size:.9rem}
-  .sectionhead,.records,.pair,.timeline {grid-template-columns:1fr;gap:1.3rem}
+  .sectionhead,.records,.pair,.timeline,.edge-detail figure {grid-template-columns:1fr;gap:1.3rem}
   .records {gap:1.95rem}
   .kicker {margin-bottom:1.15rem}
   .analysis {gap:1rem}
