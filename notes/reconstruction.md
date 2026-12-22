@@ -4,6 +4,8 @@
 
 [Turn the boat](https://titaniumshovel.github.io/project-salvage/model/) · [Inspect the wreck](https://titaniumshovel.github.io/project-salvage/model/#wreck) · [Compare the photographs](https://titaniumshovel.github.io/project-salvage/model/#fit) · [Read the field notes](photo-review.md) · [Send a correction](https://titaniumshovel.github.io/project-salvage/#contact)
 
+**For someone who might recognize this boat**, [download the comparison sheet](../model/Stellwagen-trawler.pdf). Show the photographs on page one before the models on page two. Write down what they noticed before offering any candidate names.
+
 | AI study · nominal 55 ft | AI study · nominal 65 ft |
 | --- | --- |
 | [![Possible shorter hull at the fixed profile scale](../model/views/55-beam.webp)](../model/views/55-beam.webp) | [![Possible longer hull at the same profile scale](../model/views/65-beam.webp)](../model/views/65-beam.webp) |

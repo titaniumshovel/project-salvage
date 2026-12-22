@@ -24,6 +24,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 ## What might the trawler have looked like?
 
+[Print the two-page comparison](https://titaniumshovel.github.io/project-salvage/model/Stellwagen-trawler.pdf). For an independent opinion, show page one first. It has three NOAA photographs. Page two shows the unverified AI models.
+
 [![AI reconstruction awaiting human review. A possible 65-foot trawler with a pale blue hull and white wheelhouse afloat.](model/views/65-afloat.webp)](https://titaniumshovel.github.io/project-salvage/model/)
 
 *An unverified AI illustration of the 65-foot possibility. Neither the hull lines nor the deck gear are established.*
