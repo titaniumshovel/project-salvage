@@ -24,6 +24,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 > **[Watch the sanctuary’s 2009 trawler film](https://www.youtube.com/watch?v=oQ1LG955zWY)**
 >
 > Start at [00:32 for the interior](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s), [01:09 for the windows](https://www.youtube.com/watch?v=oQ1LG955zWY&t=69s) or [02:52 for the net reel](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s). [Read the scene guide](notes/film.md#check-the-footage) and [test the reel estimates](analysis/reel_video.py).
+>
+> The [closing card](https://www.youtube.com/watch?v=oQ1LG955zWY&t=183s) credits Matthew Lawrence of NOAA/SBNMS and Heather Knowles of Northern Atlantic Dive Expeditions for video and images.
 
 **Were you at Plymouth Yacht Club on October 22, 2009?** The sanctuary uploaded the film 33 days later. We don’t know if the council saw this edit. [Compare the accounts](notes/film.md#how-the-accounts-fit) or [tell us what you remember](https://titaniumshovel.github.io/project-salvage/#contact).
 

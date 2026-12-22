@@ -7,6 +7,8 @@
 
 **Looking for the original files?** The [opening frame](https://www.youtube.com/watch?v=oQ1LG955zWY&t=0s) reads **Broken Trawler Shipwreck on Stellwagen Bank**. The upload title uses *Unidentified Trawler*. Both are useful search terms for the same film. Neither gives the vessel’s name.
 
+**Film credit.** The [closing card at 03:03–03:05](https://www.youtube.com/watch?v=oQ1LG955zWY&t=183s) jointly credits **Matthew Lawrence, NOAA/SBNMS** and **Heather Knowles, Northern Atlantic Dive Expeditions** for video and images. The card comes after a fade to black. It gives no assignments for individual shots.
+
 **Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. Neither the upload description nor the meeting minutes establish that the same edit was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
 
 [Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
@@ -23,10 +25,12 @@ Pause at a time below, then look a second or two either way. These are approxima
 | [01:09](https://www.youtube.com/watch?v=oQ1LG955zWY&t=69s) | Two broad openings and a narrower apparent opening around the right corner. Compare the frame edges and the post between them with A and B. Camera angle can make the same window look narrower. A total window count remains open. |
 | [01:32](https://www.youtube.com/watch?v=oQ1LG955zWY&t=92s) | Close view of a rim. Around 01:37 a bright irregular patch sits above an opening. We cannot read it as lettering. |
 | [01:56](https://www.youtube.com/watch?v=oQ1LG955zWY&t=116s) | A triangular fitting projects above an edge. Compare the silhouette at the top of A and B. Its function is unresolved. |
-| [02:14](https://www.youtube.com/watch?v=oQ1LG955zWY&t=134s) | Plate edge, then upright strips and a small cutout around 02:28. A diver passes a sloping member with a raised loop at [02:38](https://www.youtube.com/watch?v=oQ1LG955zWY&t=158s). The edit alone cannot join the pieces. |
+| [02:14](https://www.youtube.com/watch?v=oQ1LG955zWY&t=134s) | A diver passes the plate edge. In a later view, follow the dark opening beside a pale patch on the ribbed panel. The opening and a sloping member above it share the frame at [02:30](https://www.youtube.com/watch?v=oQ1LG955zWY&t=150s). Their attachment and function are unclear. |
 | [02:49](https://www.youtube.com/watch?v=oQ1LG955zWY&t=169s) | Look at the net reel through [02:52](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s) and [02:54](https://www.youtube.com/watch?v=oQ1LG955zWY&t=174s). Both outer plates and the smaller divider are in view together before the left edge crops out. Dark patches on the barrel could be recesses, shadow or growth. |
 
 We found no legible vessel name, official number or maker’s plate in the sampled views. An original frame, even a few seconds before or after a cut, might change this.
+
+**Correction at 02:38.** We previously described a raised loop above the beam. [Watch from 02:36](https://www.youtube.com/watch?v=oQ1LG955zWY&t=156s). A fin passes behind the beam, then the diver’s bent leg and split fin appear above it just before the dissolve to the sea star. We withdrew the loop as a structural clue. The beam itself remains visible.
 
 ## Comparing the windows
 
