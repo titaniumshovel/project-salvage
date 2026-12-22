@@ -7,6 +7,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 <p align="center">
   <a href="https://titaniumshovel.github.io/project-salvage/"><strong>Stellwagen Bank shipwreck guide</strong></a> &nbsp; · &nbsp;
   <a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/"><strong>Public research log on ChatGPT</strong></a> &nbsp; · &nbsp;
+  <a href="https://titaniumshovel.github.io/project-salvage/sonar/">1994 sonar</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/review/">Image review</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/model/">Reconstruction</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/hulls/">Hull comparison</a> &nbsp; · &nbsp;
@@ -23,6 +24,16 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
 **Are you an agent?** The [full Markdown guide](https://titaniumshovel.github.io/project-salvage/site.md), [JSON edition](https://titaniumshovel.github.io/project-salvage/site.json) and [short index](https://titaniumshovel.github.io/project-salvage/llms.txt) include links to the original evidence. AI analysis awaits human review. The wreck is still unidentified.
+
+## Was the wreck there in 1994?
+
+[Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](notes/sonar.md) explain why these peaks cannot date the wreck.
+
+## What changed after checking the sources?
+
+- [Newspaper reports](notes/newspapers.md) place *Sue C. II* south of Nantucket and *Rebecca Ann II* still on a Maine ledge in July 1989. A recovered float leaves the loss position of *Alligator* uncertain. The reported search for *Atlantis* concerned a much deeper wreck. All four remain unlikely.
+- [Period drawings and working boats](notes/trade-evidence.md#how-a-divided-reel-could-work) show how two nets could turn together. Some drums separated lines instead. A dated refit record or photograph of the bare reel could help tell them apart.
+- [Film and photograph comparisons](notes/field-review.md) include a viewer’s observations on two shapes, duplicate exposures and an open question about an earlier visit. A small sample of fishing records gave no local match under the interpretation tested.
 
 ## How could the boat have reached the bank?
 
@@ -62,7 +73,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **Were you at Plymouth Yacht Club on October 22, 2009?** The sanctuary uploaded the film 33 days later. We don’t know if the council saw this edit. [Compare the accounts](notes/film.md#how-the-accounts-fit) or [tell us what you remember](https://titaniumshovel.github.io/project-salvage/#contact).
 
-The dive team's records date the council dive to August 14, 2009. The slides and original files are private. [Check the public evidence and its limits](notes/film.md#dating-the-council-dive). A filename and running time for an original clip or the Plymouth screening would help compare the edits.
+The dive team’s records date the council dive to August 14, 2009. The [additional films](notes/field-review.md) share certain scenes. [Check the public evidence and its limits](notes/film.md#dating-the-council-dive). A screening program or a dated edit list would help identify which cut the audience saw.
 
 **Do you have the 2016 dive photos?** A [published pilothouse photo](notes/film.md#a-filename-for-the-2016-pilothouse-photo) records `DSC_2118.NEF` and June 11 at 12:03 on the camera clock. A neighboring frame could show the other side of the helm. [Check the metadata](analysis/check_photo_source.py) or [contact the project](https://titaniumshovel.github.io/project-salvage/#contact). AI found this clue. Human verification is pending.
 
@@ -73,7 +84,7 @@ The dive team's records date the council dive to August 14, 2009. The slides and
 [**Mark the reel yourself**](https://titaniumshovel.github.io/project-salvage/review/) · [Full review of images A–K](notes/photo-review.md) · [Code](analysis/photo_review.py) · [Results](analysis/photo-review.json)
 
 - **Reel.** A bright spot once interpreted as a straight axle tip misses two proposed hub lines by 87 and 98 pixels. What does an end-on view show?
-- **Sonar.** Three large pieces have a plausible order. The predicted reel location shifts by over 37 pixels as the reference points change.
+- **Later side-scan imagery.** Three large pieces have a plausible order. The predicted reel location shifts by over 37 pixels as the reference points change.
 - **Length.** Changing how much hull might be hidden flips the model’s preference between 55 and 65 feet. Both estimates remain open.
 
 The [review](notes/photo-review.md) separates published observations from AI inferences and gives a specific check for each. No new vessel identification follows from them.
@@ -122,7 +133,10 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | Resource | Contents |
 | --- | --- |
 | [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/) | Sources, research notes and open questions |
-| [Photo and sonar review](notes/photo-review.md) | AI-only interpretations, eleven source images, [drawing checks](analysis/check_sheet.py), and a length sensitivity test |
+| [1994 survey](notes/sonar.md) | [Echo samples](analysis/sonar-excerpts.csv), [ranks](analysis/sonar-ranks.csv), [setting changes](analysis/sonar-settings.csv) and [plot verification](analysis/sonar_excerpt.py) |
+| [Newspaper checks](notes/newspapers.md) | Rescue chronology, grounding reports, period gear advertisements and surveys |
+| [Film and field records](notes/field-review.md) | Repeated frames, two shape comparisons and fishing record limits |
+| [Photo and sonar review](notes/photo-review.md) | Eleven source images, a viewer’s window observation, [drawing checks](analysis/check_sheet.py), and a length sensitivity test |
 | [Photo comparison](notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](analysis/compare.py) |
 | [Coast Guard records](notes/records.md) | Counting rules, coverage and export instructions |
 | [Hull comparison](notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](analysis/hulls.py) |

@@ -2,6 +2,8 @@
 
 **21 December 2026 · AI analysis awaiting human verification.** The [window labels](photographs.md) incorporate a viewer’s observation from December 22. The photographs, survey illustrations and dive accounts belong to their credited sources. AI systems proposed the markings and interpretations. AI also performed the checks below. Agreement between those systems does not count as independent confirmation.
 
+The [1994 sonar check](sonar.md) uses separate measurements from the published wreck images below. The [film comparison](field-review.md) distinguishes repeated exposures from new angles.
+
 [Try the unmarked image first](https://titaniumshovel.github.io/project-salvage/review/) · [Numerical results](../analysis/photo-review.json) · [Python](../analysis/photo_review.py) · [Send a correction](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md)
 
 **The boat remains unidentified.** The most useful result concerns a proposed axle tip. It misses the projected axle line by a large margin in both sets of markings. The windows offer two useful pairings for comparison with a dated photograph. Neither sonar display settles the length or shows an unambiguous reel. We found no readable vessel name, permanent number or builder mark in these views.

@@ -4,6 +4,8 @@
 
 The map covers two specific samples within **15 nautical miles** of [NOAA’s reference for the unidentified trawler](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). We use that circle to describe the records we checked. A tow, an imprecise report or a missing position could put the right vessel outside it.
 
+The [newspaper follow-up](newspapers.md) checks three existing records. We kept the original recorded values and the plotted samples unchanged. The [1994 echo samples](sonar.md) do not establish that the trawler was present during either reporting period.
+
 The map displays a reported position. A rescue, a distress call and a sinking can happen in different places. The offsets on this map are for historical comparison only. Do not use them for navigation.
 
 ## Two different units

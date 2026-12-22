@@ -1,6 +1,6 @@
 # What six dives reveal about the Stellwagen Bank trawler
 
-**AI analysis only. No human has verified these interpretations.** The 85 photographs are by Heather Knowles. Twenty-two review copies appear here with her permission. Please credit Heather Knowles and ask before reusing her images. The vessel’s name, length and loss date remain unresolved.
+**AI analysis awaiting human review.** A viewer compared [K49 and K67 with footage](field-review.md) after this first pass. The 85 photographs are by Heather Knowles. Twenty-two review copies appear here with her permission. Please credit Heather Knowles and ask before reusing her images. The vessel’s name, length and loss date remain unresolved.
 
 [Inspect eight details before reading](https://titaniumshovel.github.io/project-salvage/dives/) · [Read all 85 observations](../analysis/six-dives.csv) · [Watch the sanctuary film](https://www.youtube.com/watch?v=oQ1LG955zWY) · [Send a correction](https://titaniumshovel.github.io/project-salvage/#contact)
 

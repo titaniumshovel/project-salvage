@@ -24,6 +24,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Would this hull fit?](https://titaniumshovel.github.io/project-salvage/hulls/)
 - [What the records show](https://titaniumshovel.github.io/project-salvage/map/)
 - [How did the trawler get here?](https://titaniumshovel.github.io/project-salvage/voyage/)
+- [Did the sonar pick up the trawler in 1994?](https://titaniumshovel.github.io/project-salvage/sonar/)
 
 ## Research notes and project guides
 
@@ -39,5 +40,8 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Which boats were still afloat after the dive?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
 - [One hull, three names and a different wreck](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
 - [How to read the exclusion map](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md)
+- [Did the 1994 survey see the wreck?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md)
+- [What the newspapers changed](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
+- [Which observations are independent?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md)
 - [Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 - [Share a clue](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)

@@ -124,6 +124,23 @@ p+p {margin-top:1rem}
 .tell {font-weight:500;color:var(--water);text-decoration:none}
 .tell:hover {text-decoration:underline}
 .tell .icon {width:1.05em;height:1.05em}
+.survey,.press {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.6rem,3.7vw,4rem);align-items:center}
+.survey h2 {max-width:16ch;margin-bottom:1.2rem}
+.survey p,.press p {max-width:52ch;font-size:clamp(1rem,1.2vw,1.23rem);line-height:1.55;letter-spacing:-.006em}
+.survey .under,.press .under {margin-top:.85rem}
+.echo {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ink);padding:clamp(1rem,2.5vw,2.5rem) clamp(.6rem,1.4vw,1.4rem);gap:1.8%;text-decoration:none;color:var(--lime);font:600 .92rem/1.25 ui-monospace,monospace;text-align:center}
+.echo:hover {background:var(--deep)}
+.echo img,.no-samples {width:100%;margin-top:1.15rem}
+.no-samples {display:grid;place-items:center;aspect-ratio:310/198;font:400 clamp(.75rem,1.06vw,1rem)/1.2 var(--sans);color:var(--page);border-inline:1px dashed #86a19a}
+.survey figcaption {margin-top:.6rem;color:var(--tone);font-size:.9rem;line-height:1.5;max-width:63ch}
+.press {border-top:1px solid var(--line);padding-block:clamp(1.5rem,2.6vw,2.75rem);align-items:baseline}
+.press h3 {max-width:20ch}
+@media (max-width:52rem) {
+  .survey,.press {grid-template-columns:minmax(0,1fr)}
+  .survey h2,.press h3 {max-width:24ch}
+  .press {gap:.9rem}
+}
+
 .film {background:#093634;--focus:var(--lime)}
 .film,.film p a,.film strong {color:var(--page)}
 .film p {color:#d3e4dc}

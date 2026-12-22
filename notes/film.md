@@ -1,6 +1,6 @@
 # The 2009 trawler video and the Plymouth screening
 
-**AI analysis only. No human has verified these interpretations.** The wreck is still unidentified. We found two official uploads of a short video about this trawler.
+**AI analysis awaiting human review.** A viewer compared two additional shapes in the [follow-up film review](field-review.md). The wreck is still unidentified. We found two official uploads of a short video about this trawler.
 
 [Window match](#matching-a-patch-across-two-shots) · [Helm comparisons](#equipment-beside-the-helm) · [Lettering](#checking-for-lettering) · [Reel details](#two-dark-areas-on-the-reel) · [Diver scale](scale-check.md)
 
@@ -13,7 +13,7 @@
 
 **Film credit.** The [closing card at 03:03–03:05](https://www.youtube.com/watch?v=oQ1LG955zWY&t=183s) jointly credits **Matthew Lawrence, NOAA/SBNMS** and **Heather Knowles, Northern Atlantic Dive Expeditions** for video and images. The card comes after a fade to black. It gives no assignments for individual shots.
 
-**Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. Neither the upload description nor the meeting minutes establish that the same edit was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
+**Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. The [additional edits](field-review.md) share some sequences but differ in length. Neither the upload description nor the meeting minutes establish which exact cut was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
 
 [Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 

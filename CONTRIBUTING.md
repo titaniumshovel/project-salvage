@@ -8,7 +8,11 @@ Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#e
 
 ## Check an image
 
-[Try the original reel and sonar views](https://titaniumshovel.github.io/project-salvage/review/). AI produced the analysis. No human has verified the interpretations. Look at the unmarked image first. Give the image letter, a pixel position or timecode, and a reason you agree or disagree. A public reference to an original frame is especially helpful.
+[Try the original reel and sonar views](https://titaniumshovel.github.io/project-salvage/review/). AI analysis awaiting human review. [Two shape comparisons](notes/field-review.md) include observations from a viewer. Look at the unmarked image first. Give the image letter, a pixel position or timecode, and a reason you agree or disagree. A public reference to an original frame is especially helpful.
+
+## Check the November 1994 sonar
+
+[Compare the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) with the [sample table](analysis/sonar-excerpts.csv). If you have worked with EM 1000 or SwathEd records, what would cause strong returns on an outer beam around a change of settings? A reference to an instrument manual, a test using the table or a description of a similar pattern would help. Please keep locations out of public comments.
 
 ## What makes a useful report
 

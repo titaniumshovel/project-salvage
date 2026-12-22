@@ -24,13 +24,15 @@ CREDIT = ('Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank Nati
           'K photographs © Heather Knowles, used with permission. Ask Heather Knowles before reuse. '
           'Credit the original photographer for each image. This edition links to the images.')
 PAGES = ['index.html', 'dives/index.html', 'review/index.html', 'model/index.html',
-         'hulls/index.html', 'map/index.html', 'voyage/index.html']
+         'hulls/index.html', 'map/index.html', 'voyage/index.html', 'sonar/index.html']
 NOTES = ['photographs', 'photo-review', 'six-dives', 'second-look', 'film', 'reconstruction',
-         'scale-check', 'trade-evidence', 'comparison', 'boardings', 'hull-268', 'records']
+         'scale-check', 'trade-evidence', 'comparison', 'boardings', 'hull-268', 'records',
+         'sonar', 'newspapers', 'field-review']
 DOCUMENTS = ['notes/' + n + '.md' for n in NOTES] + ['README.md', 'CONTRIBUTING.md']
 TABLES = ('Pilothouse-points august-2009 boardings brightness-control dive-checks dive-copies '
           'dive-matches fit-inputs guide-areas guide-overlap guide-photo hull-tilt last-109-events '
-          'last-109-lengths lengths position-review six-dives shot-tests wall-motion wall-points wall-tests')
+          'last-109-lengths lengths position-review six-dives shot-tests wall-motion wall-points wall-tests '
+          'sonar-excerpts sonar-ranks sonar-settings')
 DATA = ['analysis/' + n + '.csv' for n in TABLES.split()] + [
     'analysis/Pilothouse.json', 'analysis/photo-review.json', 'analysis/review-outlines.json',
     'analysis/sheet-review.json', 'images/sources.json', 'notes/trade-sources.csv',

@@ -24,6 +24,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Would this hull fit?](https://titaniumshovel.github.io/project-salvage/hulls/)
 - [What the records show](https://titaniumshovel.github.io/project-salvage/map/)
 - [How did the trawler get here?](https://titaniumshovel.github.io/project-salvage/voyage/)
+- [Did the sonar pick up the trawler in 1994?](https://titaniumshovel.github.io/project-salvage/sonar/)
 
 ## Research notes and project guides
 
@@ -39,6 +40,9 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Which boats were still afloat after the dive?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
 - [One hull, three names and a different wreck](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
 - [How to read the exclusion map](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md)
+- [Did the 1994 survey see the wreck?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md)
+- [What the newspapers changed](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
+- [Which observations are independent?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md)
 - [Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 - [Share a clue](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)
 
@@ -56,7 +60,7 @@ The interactive settings remain on the linked pages. The report index omits map 
 
 Detached wheelhouse [Matthew Lawrence / NOAA, SBNMS](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1)
 
-By August 2009, this steel fishing boat lay in pieces on Stellwagen Bank, off Cape Cod. We still don’t know its name or when it sank.
+This steel fishing boat lies in pieces on Stellwagen Bank, off Cape Cod. Divers photographed it in 2009. Its name and the date it sank are still unknown.
 
 A dated photograph or a shipyard refit record could help. Look for the curved wheelhouse and the little triangle above the windows.
 
@@ -74,9 +78,9 @@ K71 · 22 Aug 2015 © Heather Knowles
 
 ### What did the middle plate do?
 
-A smaller plate divides the reel. Could it have carried two nets? Look for a mark on the hub or barrel that might tell us how it worked.
+Some crews wound two nets on a single reel. Others used plates to keep lines apart. What would you look for on this empty reel to tell the difference?
 
-[Compare three views](https://titaniumshovel.github.io/project-salvage/dives/#reel) [Period gear photos](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#what-did-the-smaller-plate-do)
+[Compare three views](https://titaniumshovel.github.io/project-salvage/dives/#reel) [Compare reel designs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work)
 
 [Share a reel detail](https://titaniumshovel.github.io/project-salvage/#contact)
 
@@ -91,6 +95,18 @@ A pale coil lies beside a case at the wheelhouse sill. Trace it from the case to
 [Magnify both ends](https://titaniumshovel.github.io/project-salvage/dives/#sill) [Look through the doorway](https://titaniumshovel.github.io/project-salvage/dives/#openings)
 
 [Share a cord detail](https://titaniumshovel.github.io/project-salvage/#contact)
+
+## Was the wreck here in 1994?
+
+One sonar beam recorded three unusually strong echoes in less than a second. The recorded settings changed at the first peak. Another pass the day before showed no clear repeat.
+
+We’ve asked a survey specialist what could explain the pattern. For now, it can’t tell us when the boat sank.
+
+[Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/)
+
+[APeak +7 B No data CPeak +5 DPeak −1](https://titaniumshovel.github.io/project-salvage/sonar/#trace-heading)
+
+USGS survey · November 14, 1994. Each plot shows part of one echo. The same beam has no samples at B.
 
 ## Did your camera catch a name?
 
@@ -107,6 +123,12 @@ Video by Stellwagen Bank National Marine Sanctuary. The [closing credits](https:
 ## Check the evidence
 
 The [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimated 55 feet from a width of 19 feet. The [dive team’s wreck page](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) give 65 feet. We don’t know whether the sources for 65 feet are independent. The full length remains unknown.
+
+### What happened after the rescue?
+
+A May 1989 news caption said crews refloated Rebecca Ann II. A July report still had the boat on its side, secured to a ledge off Maine. That conflict led us back to the original reports. We also checked three other boats.
+
+[Read the reports on four boats](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
 
 ### Wheelhouse photos and window markings
 
@@ -204,6 +226,8 @@ The dive team's records date the council dive to August 14, 2009. The slides and
 
 The sanctuary published its video on November 24, 2009. The council [saw a film on October 22](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac28minutes.pdf#page=10). Was it the edit posted 33 days later? An original recording or an edit list could tell us.
 
+We compared three more edits. Two share the same 16 seconds of a diver beside an opening. A viewer recognized that rim and a separate curve in Heather Knowles’s photographs. [See which details still need a second look](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md).
+
 The [2020 promo at 00:07](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#which-wreck-appears-at-seven-seconds) appears to show a different boat, Patriot.
 
 [Review the timestamps and sources](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md)
@@ -236,7 +260,7 @@ Before the photos surfaced, these buoy readings helped us choose which weekend t
 
 For an old photograph or a refit record, include the boat’s name if you know it, the port and a rough date. If it’s private, describe what you have and we’ll follow up.
 
-For a dive photo or film, give the photo number or timestamp and the detail you noticed.
+For a dive photo or film, give the photo number or timestamp and the detail you noticed. For the sonar, mention the ping or setting. Please leave out coordinates and private fishing marks.
 
 ### Prefer a public discussion?
 
@@ -299,6 +323,8 @@ The pale branching patch just above the opening. The low part of K01 matches the
 ## What would change the model?
 
 A continuous view around the corner could help place the entrances on [both reconstructions](https://titaniumshovel.github.io/project-salvage/model/#fit). Both use the same house. A measured run of the working deck or a dated broadside of the original boat would help distinguish them.
+
+A viewer recognized a rim and a curve when comparing K49 and K67 with film. Read the [two comparisons](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) and see why the joints remain uncertain.
 
 If you know this gear, [send the photo ID and the feature you recognize](https://titaniumshovel.github.io/project-salvage/#contact). Please keep site positions and personal details private.
 
@@ -446,7 +472,7 @@ Stellwagen Bank · 21 December 2026
 
 [Inspect Heather Knowles’s photographs from six dives](https://titaniumshovel.github.io/project-salvage/dives/) and compare three views with the film.
 
-AI analysis only. No human has verified these interpretations.
+AI analysis awaiting human review. A viewer helped trace the windows.
 
 The vessel remains unidentified. Compare the AI’s markings with the original survey and dive images, or make your own marks first.
 
@@ -472,7 +498,7 @@ G · NOAA / SBNMS [Open original](https://titaniumshovel.github.io/project-salva
 
 ### A moving view of the reel
 
-Watch [the reel at 02:52](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s). The divider looks close to the middle in this view. Compare the [three estimates](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#the-reel-in-motion) with [guide photo 5](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_unid_trawl_mooring.pdf#page=2) and a [2015 dive newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue8_2015-5944.pdf#page=3). The apparent spacing changes with the camera angle and the chosen centers. The maker and drive side remain unknown.
+Watch [the reel at 02:52](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s). The divider looks close to the middle in this view. [Compare reels built for nets and lines](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work). Compare the [three estimates](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#the-reel-in-motion) with [guide photo 5](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_unid_trawl_mooring.pdf#page=2) and a [2015 dive newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue8_2015-5944.pdf#page=3). The apparent spacing changes with the camera angle and the chosen centers. The maker and drive side remain unknown.
 
 02 / Wheelhouse
 
@@ -506,7 +532,7 @@ Follow the slant of the pillar up toward the triangular fitting. Its tip is clos
 
 ## Three large pieces, one elusive reel
 
-The drawing fits the side-scan best with stern, hull and wheelhouse from left to right. Try moving the three reference marks. The predicted reel position shifts even when the large pieces keep their order.
+The drawing fits the side-scan best with stern, hull and wheelhouse from left to right. Try moving the three reference marks. The predicted reel position shifts even when the large pieces keep their order. For the earlier multibeam survey, [inspect the November 1994 pings](https://titaniumshovel.github.io/project-salvage/sonar/).
 
 [Three prominent areas interrupt the rippled seabed in the grayscale sonar display.](https://titaniumshovel.github.io/project-salvage/images/side-scan.jpg)
 
@@ -578,7 +604,7 @@ NOAA calls F the rudder post. Is the arch in [Heather Knowles’s photo](https:/
 
 ## What do you see?
 
-AI produced the analysis, markings and code. No human has verified the interpretations. A correction is most useful with the image letter, the feature, and a pixel position, page or timecode. Say what else it could be.
+AI produced the analysis, markings and code. A viewer also [compared two shapes with film](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md). A correction is most useful with the image letter, the feature, and a pixel position, page or timecode. Say what else it could be.
 
 [Send a private message](https://titaniumshovel.github.io/project-salvage/#contact) [Post a correction on GitHub](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) [Read the full analysis](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) [Python code](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/photo_review.py) [All results (JSON)](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)
 
@@ -600,7 +626,7 @@ Stellwagen Bank · Model study
 
 The dive team's [2009 newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimated 55 feet from the beam. Its [wreck page](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) both give 65 feet. Nobody has measured the full length. Switch lengths to see how much deck remains behind the same wheelhouse.
 
-AI reconstruction. No human has verified these models. The boat remains unidentified.
+AI reconstruction awaiting human review. The boat remains unidentified.
 
 Overall length
 
@@ -666,7 +692,7 @@ Reading the models
 
 ### Interpreted
 
-[Photographs](https://titaniumshovel.github.io/project-salvage/dives/#openings) appear to show a round-ended doorway on each side, just behind the front, and a round port on one side. The wreck model does not show them. A person still needs to confirm this.
+[Photographs](https://titaniumshovel.github.io/project-salvage/dives/#openings) appear to show a round-ended doorway on each side, just behind the front, and a round port on one side. The wreck model does not show them. The [additional views](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md#what-the-public-pictures-repeat) leave the layout uncertain. We’re waiting for someone familiar with the wreck to confirm it.
 
 Photos K34, K52, K60 and K61 © Heather Knowles, used with permission.
 
@@ -736,7 +762,7 @@ Every point measures physical agreement. The dates and places tell a separate st
 
 ### 16 full fits
 
-Three reached 100 points at 55 feet. Thirteen did at 65 feet. Ten had subsequent Coast Guard boardings. Five have evidence of losses elsewhere. The last contact for Atlantis leaves its final position uncertain.
+Three reached 100 points at 55 feet. Thirteen did at 65 feet. Ten had subsequent Coast Guard boardings. Five have evidence of losses elsewhere. The [reported underwater inspection](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-separate-atlantis-search) of a possible Atlantis wreck leaves its identity uncertain.
 
 ### 234 unknown layouts
 
@@ -745,6 +771,8 @@ Missing evidence earns no points. We also show how high a score could go if thos
 ### One open question
 
 Was the [unnamed 1979 dragger](https://titaniumshovel.github.io/project-salvage/hulls/#example) a separate boat? A yard order, delivery photograph or contemporary register could settle that. A second listing alone cannot.
+
+Scope. We’ve paused expansion at 475 boats. The [newspaper checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) concern existing leads and equipment. They do not change the scores.
 
 Coverage. This list favours boats that survived into modern records. In one test it held 12 of 43 comparable known losses. The wreck may not be on it. The list omits 37 records with registered lengths from 43 to under 55 ft and no reported length in the main range. It also omits Derecktor hull 116, which lacks an official number in the yard table. These are gaps in coverage. [Check the selection rules](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#which-records-entered-the-comparison)
 
@@ -1012,7 +1040,9 @@ These layers include only the two reviewed sets within 15 nautical miles. An abs
 
 The separate comparison beyond 15 and through 20 nautical miles counts four reports for three vessels. The closest rounds to 15.24 nautical miles. No outer-ring or suspect positions were added to this map. [Check the source lines and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md#limits-of-the-radius)
 
-AI-assisted analysis of public records, awaiting human review.
+[Later newspaper checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) place a grounding off Maine and a sinking south of Nantucket. Both are separate from the plotted samples. A [1994 survey](https://titaniumshovel.github.io/project-salvage/sonar/) asks a different question about when the wreck was present.
+
+AI analysis awaiting human review.
 
 Distances are WGS84 geodesics from NOAA’s published point, rounded for display. North and east offsets use the initial bearing. Equal reported positions share one symbol. The simplified land mask gives context only.
 
@@ -1415,7 +1445,7 @@ These counts are not odds. Consecutive intervals share five hours. We deliberate
 
 ## What would narrow the search?
 
-A dated log naming a boat and giving two timed positions could distinguish a fishing pass from a transit. Even one fix plus a reported heading or tow pickup would help. Keep the first distress call, last sighting and sinking separate. A later net snag dates an obstruction at best.
+A dated log naming a boat and giving two timed positions could distinguish a fishing pass from a transit. Even one fix plus a reported heading or tow pickup would help. Keep the first distress call, last sighting and sinking separate. A later net snag dates an obstruction at best. The [sample fishing records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md#fishing-records) gave no local match under the interpretation tested.
 
 [Describe a record privately](https://titaniumshovel.github.io/project-salvage/#contact). Please keep exact locations and personal details out of public comments.
 
@@ -1434,6 +1464,105 @@ E–F use the complete hourly [USGS 439 record](https://stellwagen.er.usgs.gov/D
 [Reproduce the calculations](https://github.com/titaniumshovel/project-salvage/blob/main/voyage/compare.py) with Python, NumPy, netCDF4 and pyproj. The script checks both file hashes and also prints one-, three- and twelve-hour tests.
 
 [Field guide](https://titaniumshovel.github.io/project-salvage/) · [Exclusion map](https://titaniumshovel.github.io/project-salvage/map/) · [Public research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
+
+---
+
+[Source · Did the sonar pick up the trawler in 1994?](https://titaniumshovel.github.io/project-salvage/sonar/)
+
+# Did the sonar pick up the trawler in 1994?
+
+On November 14, one beam at the edge of a survey swath recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. We can’t yet tell what caused the peaks.
+
+AI analysis awaiting human review. The boat and the date of its loss remain unknown.
+
+## Four consecutive pings
+
+One outer beam · November 14, 1994
+
+### Ping A +7
+
+[Ping A rises sharply to +7, 11 sample positions before the recorded center.](https://titaniumshovel.github.io/project-salvage/sonar/ping-A.svg)
+
+256 samples
+
+### Ping B Missing
+
+This beam has no samples. The other 59 beams recorded the ping.
+
+No depth pick
+
+### Ping C +5
+
+[Ping C reaches +5, 12 sample positions before the recorded center.](https://titaniumshovel.github.io/project-salvage/sonar/ping-C.svg)
+
+251 samples
+
+### Ping D −1
+
+[Ping D reaches −1, six sample positions before the recorded center.](https://titaniumshovel.github.io/project-salvage/sonar/ping-D.svg)
+
+226 samples
+
+Each plot shows the same 43 sample positions around the recorded center, marked by a dashed line. The white dot marks the highest sample in the full trace. The horizontal guides mark 0, −40 and −80 in stored units, from top to bottom.
+
+[Download the plotted samples (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv) [Rebuild the plots](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/sonar_excerpt.py)
+
+## How much of each echo stands out?
+
+The sounder stores a short run of numbers for each beam. We ranked the largest value in each run, then repeated the comparison using longer averages. The peaks lose much of their distinction when we average a full trace.
+
+The bytes are signed, so −1 ranks above −18. We can’t translate them into material, object height or calibrated sound levels.
+
+Rank among 8,399 pings with samples on this beam
+
+| Measure | A | C | D |
+| --- | --- | --- | --- |
+| Highest sample | 1 | 2 | 3 |
+| Best 5 in a row | 13–15 | 1 | 21 |
+| Best 9 in a row | 18–23 | 2 | 64 |
+| Full trace mean | 595 | 862 | 1,108 |
+
+Rank 1 is highest. Ranges show ties. Each moving average uses the full trace to find its strongest window. We kept the gap at B.
+
+[Check the values and ranks (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv)
+
+## Could the sounder explain it?
+
+At A the stored power and time-varying gain (TVG) fields changed together, from 238 and 202 to 240 and 204. They returned to their earlier values after five pings. The physical effect of that change is still open.
+
+We found 99 transitions between those same pairs of values on this survey line. We took the third-highest peak in the first four slots after each change, so one spike alone couldn’t win the comparison.
+
+Here the third peak was −1. The strongest third peak anywhere else in that test was −18. Only two other transitions matched the full five-ping timing. They gave −25 and −26.
+
+The beam next to this one stayed below its own top tenth. At the opposite edge of the swath, all four readings landed in that beam’s top tenth. That also happened at ten other transitions.
+
+We chose these tests after spotting the peaks. They show what makes this patch unusual, but don’t give odds that it was a wreck.
+
+[Compare the three selection rules (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv)
+
+## What the older maps can tell us
+
+A [November 1994 newspaper story](https://www.newspapers.com/image/1332245218/) led to the [original USGS survey archive](https://pubs.usgs.gov/publication/ofr98222). Its individual passes have dates. The [regional maps](https://pubs.usgs.gov/of/2000/of00-410/) combine several cruises.
+
+The Frederick G. Creed recorded 209 usable depth readings in our 30 m comparison area on November 13 and 71 on November 14. Their medians were 29.18 and 29.21 m. The depths at the three peaks were close to the surrounding bottom. The earlier pass showed no clear repeat.
+
+A [1999 article](https://www.newspapers.com/image/1346184353/) gives a figure of four inches for resolution. The survey manual distinguishes horizontal detail from vertical precision. At the stated speed, its rule of thumb for horizontal detail here gives roughly three meters. The actual footprint varies, especially near the edge of the swath.
+
+Even the known wreck [Josephine Marie](https://stellwagen.noaa.gov/maritime/josephine-marie.html), sunk in 1992, left little relief in two related depth grids. [NOAA cautions about small features](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=23). A smooth patch cannot put the sinking after 1994, and the peaks cannot put it before 1994.
+
+[Read the methods, comparison and limitations](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) or [follow the newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#from-the-newspaper-to-dated-data).
+
+## Worked with a Simrad EM 1000?
+
+We’ve asked a survey specialist how to check the gain change. A manual, processing note or field example showing how the outer beams behave would help. Please leave out coordinates and fishing marks.
+
+[Send a technical note](https://titaniumshovel.github.io/project-salvage/#contact) [Compare the wreck images](https://titaniumshovel.github.io/project-salvage/review/#sonar) [More evidence](https://titaniumshovel.github.io/project-salvage/#evidence)
+
+[Project Salvage](https://titaniumshovel.github.io/project-salvage/)
+
+[Contact](https://titaniumshovel.github.io/project-salvage/#contact) [GitHub](https://github.com/titaniumshovel/project-salvage) [Markdown](https://titaniumshovel.github.io/project-salvage/site.md) [JSON](https://titaniumshovel.github.io/project-salvage/site.json)
+
+Project Salvage is independent. AI analysis awaiting human review. Updated 22 December 2026.
 
 ---
 
@@ -1503,6 +1632,8 @@ The [program](https://github.com/titaniumshovel/project-salvage/blob/main/analys
 # What can we tell from the trawler images?
 
 **21 December 2026 · AI analysis awaiting human verification.** The [window labels](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md) incorporate a viewer’s observation from December 22. The photographs, survey illustrations and dive accounts belong to their credited sources. AI systems proposed the markings and interpretations. AI also performed the checks below. Agreement between those systems does not count as independent confirmation.
+
+The [1994 sonar check](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) uses separate measurements from the published wreck images below. The [film comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) distinguishes repeated exposures from new angles.
 
 [Try the unmarked image first](https://titaniumshovel.github.io/project-salvage/review/) · [Numerical results](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json) · [Python](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/photo_review.py) · [Send a correction](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md)
 
@@ -1685,7 +1816,7 @@ python3 analysis/compare.py window-check --controls
 
 # What six dives reveal about the Stellwagen Bank trawler
 
-**AI analysis only. No human has verified these interpretations.** The 85 photographs are by Heather Knowles. Twenty-two review copies appear here with her permission. Please credit Heather Knowles and ask before reusing her images. The vessel’s name, length and loss date remain unresolved.
+**AI analysis awaiting human review.** A viewer compared [K49 and K67 with footage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) after this first pass. The 85 photographs are by Heather Knowles. Twenty-two review copies appear here with her permission. Please credit Heather Knowles and ask before reusing her images. The vessel’s name, length and loss date remain unresolved.
 
 [Inspect eight details before reading](https://titaniumshovel.github.io/project-salvage/dives/) · [Read all 85 observations](https://titaniumshovel.github.io/project-salvage/analysis/six-dives.csv) · [Watch the sanctuary film](https://www.youtube.com/watch?v=oQ1LG955zWY) · [Send a correction](https://titaniumshovel.github.io/project-salvage/#contact)
 
@@ -1837,7 +1968,7 @@ The photo key refers to this project’s working copies. Please direct requests 
 
 # The 2009 trawler video and the Plymouth screening
 
-**AI analysis only. No human has verified these interpretations.** The wreck is still unidentified. We found two official uploads of a short video about this trawler.
+**AI analysis awaiting human review.** A viewer compared two additional shapes in the [follow-up film review](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md). The wreck is still unidentified. We found two official uploads of a short video about this trawler.
 
 [Window match](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#matching-a-patch-across-two-shots) · [Helm comparisons](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#equipment-beside-the-helm) · [Lettering](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#checking-for-lettering) · [Reel details](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#two-dark-areas-on-the-reel) · [Diver scale](https://github.com/titaniumshovel/project-salvage/blob/main/notes/scale-check.md)
 
@@ -1850,7 +1981,7 @@ The photo key refers to this project’s working copies. Please direct requests 
 
 **Film credit.** The [closing card at 03:03–03:05](https://www.youtube.com/watch?v=oQ1LG955zWY&t=183s) jointly credits **Matthew Lawrence, NOAA/SBNMS** and **Heather Knowles, Northern Atlantic Dive Expeditions** for video and images. The card comes after a fade to black. It gives no assignments for individual shots.
 
-**Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. Neither the upload description nor the meeting minutes establish that the same edit was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
+**Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. The [additional edits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) share some sequences but differ in length. Neither the upload description nor the meeting minutes establish which exact cut was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
 
 [Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
@@ -2271,6 +2402,19 @@ The [continuation on 21-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-
 
 One use for a divided reel appears in a National Marine Fisheries Service survey account. On *Anna Marie*, the crew put a Norwegian trawl and an eastern trawl on one split reel. The nets suited different bottoms. See the [1975 yearbook, page 34](https://archive.org/download/nf-1975-04.v-55n-13-apr-75/page/n37/mode/1up) for the Alaskan survey and [page 35, second column](https://archive.org/download/nf-1975-04.v-55n-13-apr-75/page/n38/mode/1up) for the gear. The authors describe the operation without showing a comparable exposed center plate. This gives us a question for someone who worked with these reels. **What would you see on an empty reel that carried two nets, and how would you tell it from a wire winch?** A photo with the line stripped off, a parts drawing or a maker and model to look up would help.
 
+## How a divided reel could work
+
+The plate’s position is worth comparing with drawings. Its apparent height in a single underwater photograph is a poor way to estimate what the reel held.
+
+- **Two complete nets.** William L. High’s [1968 account and Figure 3](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr3063.pdf#page=2) describe the *Westness* crew securing the idle net and letting it turn with the working one. A common barrel could serve both nets. The partly loaded reel hides too much of the core to compare plate heights reliably.
+- **Groundlines on one reel.** High’s Figures 1 and 2 show two extra plates near the ends. One middle plate looks different. The passage notch and adjustable half circles belong to this example. We cannot see a reliable notch or seam on the wreck.
+- **Separating bridles.** A [1973 Canadian engineering report, printed p. 88](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/10113.pdf#page=126) proposes a small center flange on each sweep-line drum to separate bridles. That design is for much larger vessels. We have no evidence that this is one of a pair of sweep drums.
+- **Later modification.** The [British accident report on *Our Boy Andrew*, §1.4.2](https://assets.publishing.service.gov.uk/media/547c6f93ed915d4c0d00003b/OurBoyAndrewReport.pdf#page=12) describes dividing a reel to carry two nets and enlarging the ends. The crew still had trouble with gear crossing the divider. This later example explains why spillover alone cannot rule out two nets.
+
+Two projecting tips in the additional footage move roughly with an end plate. The tips fall outside the area used to estimate the motion. Growth or debris could move that way too. No later still confirms them as fittings. None of these comparisons supplies a reliable probability, maker or vessel name. The [auction notices](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-the-deck-advertisements-tell-us) also show why a reel and a winch should be identified separately.
+
+## Other period fittings
+
 | Period comparison | What the page lets us check |
 | --- | --- |
 | [*Irene & Hilda II*, April 1975, 10-C](https://archive.org/download/nf-1975-04.v-55n-12-apr-75-ocr/page/n73/mode/1up) | The converted shrimper carried a single-spool stern net drum and a separate twin-drum winch for wire and doors. Both came from Neptune Winch. Two drums by themselves do not establish what they hauled. |
@@ -2331,19 +2475,19 @@ The review examined 50 scan images, including neighboring pages and misleading m
 | [*Nemesis*, 942391](https://titaniumshovel.github.io/project-salvage/hulls/?boat=942391&feet=65#example) | The Coast Guard describes a stern trawler. Two overall dimension records give 65 × 19 feet. | USCG vessel ID 321524 has a boarding dated 12 February 2023, activity 7635764. The Stellwagen wreck was already in pieces in 2009. |
 | [*Miss Shirley*, 588781](https://titaniumshovel.github.io/project-salvage/hulls/?boat=588781&feet=55#example) | The museum photograph and catalog give a 58-foot stern trawler with a 19-foot beam. The 52.3-foot register entry would have made it easy to miss. | The number follows the hull to *Heidi Anne* and *Infinity*. A federal report places the loss in Maine. [See the records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md). |
 
-Ten of the 16 had Coast Guard boardings after the wreck was photographed. Five have evidence of losses elsewhere. The accounts for [*Atlantis*, 529716](https://titaniumshovel.github.io/project-salvage/hulls/?boat=529716#example) describe a last contact or search off Nantucket. They leave the final wreck position uncertain. That uncertainty contributes no points.
+Ten of the 16 had Coast Guard boardings after the wreck was photographed. Five have evidence of losses elsewhere. The accounts for [*Atlantis*, 529716](https://titaniumshovel.github.io/project-salvage/hulls/?boat=529716#example) describe a last contact or search off Nantucket. The [1992 search account and 1993 report of an underwater inspection](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-separate-atlantis-search) place the search elsewhere. The later identification remains tentative. That uncertainty contributes no points.
 
 Open **Sources and record IDs** on a boat to find its references. The Coast Guard links describe service operations. They do not open a saved result. Use the displayed **PSIX vessel ID** in [particulars](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselParticulars), [dimensions](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDimensions) and [cases](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases). The last query spanned 01/01/1977 to 12/21/2026. Check the official number before joining records. A boarding is evidence of activity. A registry status, permit renewal or missing return alone is much weaker.
 
 ### Why Alligator remains unlikely
 
-[*Alligator*, 529506](https://titaniumshovel.github.io/project-salvage/hulls/?boat=529506#example) is a separate example outside the 475. The [registry](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129659&seq=86) gives a breadth of 16.6 ft. Registered breadth is 2.4 ft below a stern measurement of unknown error. This weighs against Alligator but does not exclude it. The [dive newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) gives no measurement uncertainty.
+[*Alligator*, 529506](https://titaniumshovel.github.io/project-salvage/hulls/?boat=529506#example) is a separate example outside the 475. The [recovered float](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#alligator-and-the-recovered-float) does not place the sinking. The [registry](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129659&seq=86) gives a breadth of 16.6 ft. Registered breadth is 2.4 ft below a stern measurement of unknown error. This weighs against Alligator but does not exclude it. The [dive newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) gives no measurement uncertainty.
 
 The drift test is inconclusive and carries no weight in this assessment. Some modeled paths ended early. A cutter’s weather report does not establish the raft recovery position, and a raft position alone would not locate the hull. A dated image showing the working deck would be more useful.
 
 ## Which records entered the comparison?
 
-We started with 82 New England yard tables and other sources, including museum catalogs, contemporary registers and registry supplements. The wider review retrieved 395 of 397 selected yard lists. These sets can overlap. The [Naval Marine Archive index](https://navalmarinearchive.com/sbh/shipbuildersindex.html), [small builders](https://navalmarinearchive.com/sbh/shipyards/small.html), [large yacht yards](https://navalmarinearchive.com/sbh/shipyards/yachtlarge.html) and [December Coast Guard file](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip) are starting points.
+We started with 82 New England yard tables and other sources, including museum catalogs, contemporary registers and registry supplements. The wider review retrieved 395 of 397 selected yard lists. These sets can overlap. The [Naval Marine Archive index](https://navalmarinearchive.com/sbh/shipbuildersindex.html), [small builders](https://navalmarinearchive.com/sbh/shipyards/small.html), [large yacht yards](https://navalmarinearchive.com/sbh/shipyards/yachtlarge.html) and [December Coast Guard file](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip) are starting points. If the dated ZIP is unavailable, consult the [Coast Guard publication page](https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Inspections-Compliance-CG-5PC-/Office-of-Investigations-Casualty-Analysis/Merchant-Vessels-of-the-United-States/). A newer edition can differ from the December 2026 snapshot.
 
 1. Keep steel fishing records with at least one reported length from 55 through 80 feet. Use construction years through 2008 and retain unresolved years. Eight of the 475 lack a year. A boat built earlier in 2009 could escape this screen.
 2. Look for a regional connection through a yard, construction or hailing location, Massachusetts records, Cape Wind material, a New England permit port or a Northwest Atlantic fleet list. These indicators extend well beyond Stellwagen. A yard location cannot establish where a boat fished.
@@ -2528,6 +2672,8 @@ The yard-to-number link rests on converging records. The name changes and the lo
 
 The map covers two specific samples within **15 nautical miles** of [NOAA’s reference for the unidentified trawler](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). We use that circle to describe the records we checked. A tow, an imprecise report or a missing position could put the right vessel outside it.
 
+The [newspaper follow-up](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) checks three existing records. We kept the original recorded values and the plotted samples unchanged. The [1994 echo samples](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) do not establish that the trawler was present during either reporting period.
+
 The map displays a reported position. A rescue, a distress call and a sinking can happen in different places. The offsets on this map are for historical comparison only. Do not use them for navigation.
 
 ## Two different units
@@ -2572,6 +2718,180 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 ---
 
+[Source · Did the 1994 survey see the wreck?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md)
+
+# Did the 1994 survey see the wreck?
+
+**AI analysis awaiting human review · December 22, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
+
+[Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) · [Compare the other sonar images](https://titaniumshovel.github.io/project-salvage/review/#sonar) · [Newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
+
+## How to read the survey
+
+The [November 1994 USGS release, Open-File Report 98-222](https://pubs.usgs.gov/publication/ofr98222) includes processed soundings and echo samples. On the first disc, see the survey description in README.HTM. The Canadian survey ship *Frederick G. Creed* used a 95 kHz Simrad EM 1000 with 60 beams. A ping is one sound transmission. We examined the sequence of samples recorded for each beam after that transmission.
+
+The project compared beam centers within 30 m of the reference for the unidentified trawler. The table separates ordinary depth picks from those marked 22. A flag needs interpretation. It cannot identify the source of an echo.
+
+| Pass | Ordinary picks | Minimum / median / maximum depth, m | Flag 22 |
+| --- | ---: | --- | ---: |
+| November 13 | 209 | 28.92 / 29.18 / 29.36 | 5 |
+| November 14 | 71 | 28.92 / 29.21 / 29.74 | 2 |
+
+The reported depths at A, C and D are 29.23, 29.27 and 29.45 m. A strong sample can lie away from the picked depth and from the beam center. On November 13, overlapping 5 m neighborhoods around those three projected centers had 5, 7 and 8 usable traces. Their largest signed samples were −24, −24 and −26. We found no clear repeat, including in a wider 10 m comparison. Crossing angle, footprint, navigation and instrument settings differ between passes.
+
+## The four pings
+
+We interpreted the version 2 HDCS files using the [MB-System reader](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbr_omghdcsj.c) and [HDCS definitions](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.h). We compared stored signed bytes. We made no conversion to decibels and no correction for gain. These numbers cannot identify steel.
+
+For each ping on the first stored beam of one November 14 line, take its largest sample. Out of 8,600 slots, 8,399 have samples. Three peaks occupy four consecutive slots across 0.90 seconds. The second slot is empty on this beam. All 59 other beams have samples for that transmission.
+
+| Slot | Samples | Peak | Position relative to recorded center | Best five-sample mean | Full mean |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A | 256 | +7 | −11 | −21.2 | −49.04 |
+| B | 0 | — | — | — | — |
+| C | 251 | +5 | −12 | −13.4 | −49.82 |
+| D | 226 | −1 | −6 | −22.0 | −50.45 |
+
+The [plotted data](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv) use offsets −30 to +12 around the stored center. That excerpt includes all three single-sample maxima. The [ranks and moving averages](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv) use complete traces, so some best windows fall outside the plots. The mean ranks fall to 595, 862 and 1,108. If several traces have the same score the table gives the first and last possible rank. Run `python3 -B analysis/sonar_excerpt.py --check` to verify the plots against the excerpts.
+
+## What happened at similar instrument changes?
+
+The fields labeled power and TVG switched from 238/202 to 240/204 at A and returned five slots later. The field names describe the file layout. The physical meaning of the transition remains open. We have asked a hydrographic specialist how to test for an acquisition effect.
+
+A second reader implemented in Python checked the archived byte ranges and the summary values. For every instance of that same change on the line, keep the next four slots including the first changed record. Take the third-largest per-ping maximum, counting an empty slot as missing. All 99 windows had at least three values. The test asks whether three large values occur together.
+
+| Subset, each including the observed change | Cases | Observed third peak | Strongest other third peak |
+| --- | ---: | ---: | ---: |
+| Same pair of fields before and after | 99 | −1 | −18 |
+| Changed state persists for at least four slots | 82 | −1 | −19 |
+| Same five-slot duration and return to the prior pair | 3 | −1 | −25 |
+
+In the last row the only two alternatives scored −25 and −26. Each row narrows the first group. The totals overlap. Holding the same pair of stored fields without requiring a transition leaves 1,442 nonempty records. A, C and D still rank first, second and third by peak. Selecting ordinary returns with 200–275 samples within that subset leaves 1,163 records and the same three leaders.
+
+One reason to be cautious is the opposite edge of the swath. All four of its maxima were in the top tenth of that beam’s nonempty readings. This happened at 11 of the 99 changes, including the one here. The adjacent beam on the original side had zero of four readings in its own top tenth. For this check we count ties conservatively, requiring at most 10% of the beam’s nonempty readings to be as high or higher. [Settings comparison](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv)
+
+On four selected lines we also checked all 60 beams, for 240 combinations. Two combinations had exactly three peaks meeting the third-place threshold within four consecutive slots. Allowing extra ties at the threshold gave four combinations. The other strict example was away from the target. The selection followed inspection of the data. It gives no false-alarm rate.
+
+## What would change the conclusion?
+
+The [1994–96 map series](https://pubs.usgs.gov/of/2000/of00-410/) combines dates. See the [shaded relief](https://pubs.usgs.gov/of/2000/of00-410/pdf/sunillum.pdf) and [backscatter](https://pubs.usgs.gov/of/2000/of00-410/pdf/pseudo.pdf). A high-contrast patch in either composite cannot establish activity in a particular year.
+
+The survey manual gives horizontal resolution on the order of one tenth of water depth at 16 knots. At 29 m depth that works out to roughly 2.9 m. The vertical figure is about 1% or better. These are general specifications. They cannot determine the footprint of a particular outer beam. The manual reports ship positioning to 10 m or better. Replacing the processed ship positions with interpolation between navigation records changed the projected distances by several meters.
+
+The [survey evaluation on PDF page 23](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=23) warns that finding small features such as wrecks was outside the survey design. Two related 5 m grids at [*Josephine Marie*](https://stellwagen.noaa.gov/maritime/josephine-marie.html), a known 1992 loss, show just 0.32 and 0.30 m between the local median and shallowest cell. The comparable differences near the unidentified trawler were 0.12 and 0.11 m. These are checks on map sensitivity. The two grids share underlying observations.
+
+A dated independent pass with recognizable structure or a survey note linking an object to a recorded observation could establish that it was there by a particular date. A better explanation of the instrument settings could also retire this clue. The historical survey and the later [published wreck imagery](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) have separate provenance.
+
+**Scope of this release.** The tables omit the line identifier, record numbers, navigation and time of day. The excerpts support checking the plots. They cannot reproduce a search across the entire archive. Please use the [private contact form](https://titaniumshovel.github.io/project-salvage/#contact) for technical corrections and leave out position information.
+
+---
+
+[Source · What the newspapers changed](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
+
+# What the newspapers changed
+
+**AI analysis awaiting human review · December 22, 2026.** The Stellwagen trawler remains unidentified. The four boats whose losses or groundings we checked are earlier comparisons, all rated **Unlikely**. These articles help check where events happened and what equipment was available. The [475-boat comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) remains paused.
+
+The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. We checked the printed pages and cite the ones that change the interpretation.
+
+## Sue C. II and the midnight boundary
+
+The most specific contemporary report places this scalloper **about 22 miles south of Nantucket**. The newspaper gives no unit beyond miles. We have no reason to move that reported loss north to Stellwagen.
+
+| Record | What it contributes |
+| --- | --- |
+| [Coast Guard vessel file](https://catalog.archives.gov/id/1900010), Y6380, physical line 83,383 | Serial 01680, official number 610467, November 1979, Boston office, nighttime, progressive flooding and foundering. The file records the month. It does not give a day here. |
+| [1981 Coast Guard loss list, p. 2480](https://books.google.com/books?id=VfePKp7clo0C&pg=PA2480#v=onepage&q=610467&f=false) | The name and number appear together with a 1979 build and November 27 loss date. We leave the latitude minutes unresolved. |
+| [Athol Daily News, November 28, p. 1](https://www.newspapers.com/image/841887454/) and [Daily Hampshire Gazette, p. 30](https://www.newspapers.com/image/833659686/) | The AP describes a rescue early Wednesday. The story places the loss south of Nantucket and names two responding boats. |
+| [Newport News Daily Press, November 29, p. 1](https://www.newspapers.com/image/234197575/) and [Boston Globe, p. 67](https://www.newspapers.com/image/436852361/) | The AP versions describe a distress call shortly before midnight. The Daily Press reports eight people. The Globe gives ten but names eight. Variants of the same wire story count as one reporting chain. |
+| [Daily Press, November 30, p. 16](https://www.newspapers.com/image/234199776/) | The follow-up gives 11:49 pm Tuesday for the first observed list. Flooding and a capsize followed. It reports eight aboard, a very new boat on its third voyage and a Texas build. |
+
+November 27 was Tuesday. The reported onset late that night and rescue early Wednesday could explain the date difference. The minute of the first observed list cannot establish the minute the boat went down. The Globe gives 75 ft. The Gazette reports a broad range. Neither figure is a measured length for this wreck. The papers name Jackson Seafood. The [Coast Guard managing-owner index](https://books.google.com/books?id=-9ouqaIsgmsC&pg=PA2375#v=onepage&q=610467&f=false) associates the number with Carlisle. Those roles and dates need reconciliation.
+
+The name, timing, new construction, flooding and location make a strong connection. None of the newspaper reports we read prints 610467. The [NTSB index, printed p. 72](https://www.ntsb.gov/safety/safety-studies/Documents/SS8702.pdf#page=78) lists a capsize under DCA80AM012. A report naming both the official number and rescue vessels could settle the documentary link.
+
+## Rebecca Ann II remained on the rocks in July
+
+The May 1 grounding belongs off **Richmond Island, Maine**. A later account places the hull at **Watts Ledge** off the island’s southeast corner. Earlier coverage used Adams Head. Keep the two references distinct and don’t substitute an exact position in the original record.
+
+- [Portland Press Herald, May 3, p. 31](https://www.newspapers.com/image/1310649746/). The rescue account places the boat off Cape Elizabeth. Early estimates of the damage were tentative.
+- [May 4, p. 41](https://www.newspapers.com/image/1310650885/) and [Evening Express, p. 4](https://www.newspapers.com/image/853473228/). A salvage assessment and ways to refloat the boat were under discussion.
+- [May 6, p. 13](https://www.newspapers.com/image/1310651877/) and [p. 14](https://www.newspapers.com/image/1310651885/). A closer inspection reportedly found a hole roughly three feet across near the keel. A plan to move the vessel does not establish a completed tow.
+- [Daily Sentinel, May 4, p. 1](https://www.newspapers.com/image/1128118261/) and [Indiana Gazette, May 8, p. 3](https://www.newspapers.com/image/14680194/). Variants of the same AP photograph turn a possible refloating into a claimed one. Neither photograph shows the hull afloat.
+- [Portland Press Herald, July 6, p. 29](https://www.newspapers.com/image/1310527978/). A local report drawing on the harbor master and Coast Guard describes the hull still on its side and secured to the ledge. This is stronger evidence for the July condition than the earlier caption. The nearby story about a dragger freeing itself concerns another incident.
+
+The [1980–91 vessel file](https://catalog.archives.gov/id/1900012), line 53,032, records MC89002382, D583695, a steel boat, grounding, Portland office and May 1. The evidence weighs against an earlier suggestion that a one-digit change could put this grounding near Stellwagen. The July report leaves the hull’s eventual fate open. A dated removal record or later inspection would help.
+
+## Alligator and the recovered float
+
+The [October 3, 1978 Boston Globe, p. 5](https://www.newspapers.com/image/436994023/) describes the cutter *Duane* recovering an empty raft during the search. The [October 5 Evening Globe, p. 24](https://www.newspapers.com/image/437001495/) calls it a life float. Separate the recovered object from reports about another inflatable. Even a reliable position for a drifting float would leave the sinking position unresolved.
+
+The [registered breadth comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#why-alligator-remains-unlikely) has unknown measurement error. The exploratory drift calculation adds no weight. A dated dockside view or refit record linking the names *Martha M.* and *Alligator* to number 529506 would help compare the house and gear.
+
+## The separate Atlantis search
+
+The [November 3, 1992 Herald News, p. 2](https://www.newspapers.com/image/1307390048/) says the New Bedford dragger was last seen a week earlier, which points to October 27. The initial search began about 25 miles east of Nantucket and expanded substantially. A sighting and an overdue report can fall on different days. The [Millicent Library](https://www.lostfishermen.com/vessel/14/Atlantis) uses October 30 for the disappearance. Lloyd’s *Casualty Returns*, 1992, scan 18, gives a last report 45 miles southeast of Nantucket. The positions still differ. The original Lloyd’s download may require archive access.
+
+The [October 10, 1993 Boston Sunday Globe, p. 33](https://www.newspapers.com/image/440555915/) and [continuation on p. 40](https://www.newspapers.com/image/440556081/) describe a possible wreck in about **300 ft of water**. After fishermen reported snagged gear, a private team used a remotely operated vehicle. Its sponsor cited the boom, dimensions and three sonar soundings. A Coast Guard official still planned to review the tape. We have no independent confirmation of that identification.
+
+Those soundings concern a different search. The [three peaks near the Stellwagen trawler](https://titaniumshovel.github.io/project-salvage/sonar/) come from a November 1994 mapping survey in much shallower water. The later reporting about *Atlantis* changes none of the physical scores in the [existing comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md).
+
+## What the deck advertisements tell us
+
+A [December 9, 1990 Maine Sunday Telegram auction notice, p. 79](https://www.newspapers.com/image/1311506663/) describes a 1975 western-rig trawler. It lists 52 ft overall and 46.7 ft registered. The equipment list mentions forward trawl winches on both sides, a hydraulic net reel at center deck and one above the stern ramp. The [November 27 notice](https://www.newspapers.com/image/1310565004/) repeats the description. It may describe two installations, but the ad has no deck plan. A single detached reel at a wreck tells us little about the original count.
+
+The [Boston Globe, October 20, 1982, pp. 49](https://www.newspapers.com/image/437254934/) and [61](https://www.newspapers.com/image/437254972/) shows the working deck on *Christopher Andrew*. A [June 19, 1983 auction notice, p. 128](https://www.newspapers.com/image/437260968/) lists an overhead reel and a separate split deck winch. The McElroy 503 designation belongs to the winch. [Compare the period drawings and fittings](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work).
+
+## From the newspaper to dated data
+
+- A [November 30, 1994 Patriot Ledger feature, p. 53](https://www.newspapers.com/image/1332245218/) led us to the [November survey archive](https://pubs.usgs.gov/publication/ofr98222). The dates on individual lines let us check the [three sonar peaks](https://titaniumshovel.github.io/project-salvage/sonar/).
+- The [February 4, 1997 Patriot Ledger, p. 17](https://www.newspapers.com/image/1346114201/) points to an earlier underwater camera. [MIT’s November 1995 report](https://news.mit.edu/1995/sub-1108) confirms Odyssey IIB collected bottom video and acoustics at Stellwagen. It describes a 65 m dive near the seafloor, much deeper than this wreck. No track or frame links that deployment to the trawler.
+- A [February 8, 1999 follow-up, p. 18](https://www.newspapers.com/image/1346184353/) mentions fine resolution. We used the [survey specifications and limitations](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-would-change-the-conclusion) for interpretation.
+
+## Limits of this search
+
+A blank keyword search can reflect gaps in coverage, indexing errors or a missing edition. The New Bedford Standard-Times calendar we saw skipped from 1969 to 2021. This search cannot rule out notices in the interval. No subscription scans, private correspondence or exact wreck positions are included here.
+
+---
+
+[Source · Which observations are independent?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md)
+
+# Which observations are independent?
+
+**AI analysis awaiting human review · December 22, 2026.** A human viewer compared two shapes. The rest of this analysis still needs independent review. The vessel remains unidentified.
+
+[Watch the public film](https://www.youtube.com/watch?v=oQ1LG955zWY) · [Compare the dive photographs](https://titaniumshovel.github.io/project-salvage/dives/) · [Film sources and timestamps](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md)
+
+## Two shapes worth recognizing
+
+We compared three additional film edits with the publicly posted film and Heather Knowles’s photographs. A viewer compared the following pairs directly.
+
+| Visible feature | What the viewer recognized | What still needs a check |
+| --- | --- | --- |
+| Opening beside a diver | The rim, break and long edge near the foreground of K49 appear to match the opening shown in the film. | A cut follows the diver. The next shot cannot tell us what lies beside the opening. Its purpose is unknown. |
+| Curved member by a ribbed face | The curve and the short upright beside it look the same in the returning camera view and [K67](https://titaniumshovel.github.io/project-salvage/dives/photos/K67.jpg). | Growth and the angle obscure the junction. We cannot tell whether the two pieces join or a gap separates them. |
+
+The viewing copies offer more time to examine both features. Their file names and running times differ. A 16-second run with the diver aligned across all 480 frames in two edits. It counts as one observation. We excluded a damaged interval near the beginning of the 2012 copy. Neither shape depends on that interval.
+
+The automated comparison found at most four consistent feature pairs on either of these matches. Other unrelated photographs scored about as well. Three known overlapping views gave 28, 11 and 78 pairs. The viewer’s observations are useful leads. The automated check could neither confirm them nor establish a joint, a measurement or an identity.
+
+## What the public pictures repeat
+
+- **Reel.** The archived sanctuary photograph credited to Matthew Lawrence, NOAA/SBNMS, closely matches a moment in all four edits. In the [public film around 02:53](https://www.youtube.com/watch?v=oQ1LG955zWY&t=173s), compare growth on the rim and the background. Repeated footage adds no new angle. [Compare the proposed reel functions](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work).
+- **Doorway and fish.** Two research images match the [cod by the doorway](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) and the sea raven on the [archived sanctuary page](https://web.archive.org/web/20100527153425/http://stellwagen.noaa.gov/maritime/uidtrawler.html). To test for the same exposure, we aligned the left half and checked the right. Of the points held back, 316 of 316 for the cod and 125 of 129 for the sea raven landed within two pixels. A different diver-at-door photograph failed the test. The points are features of two images, not hundreds of independent sightings.
+- **Dates.** A possible 2008 visit needs a dated public record tied to the images. The [August 2009 account, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) documents a dive. We cannot call it the first visit. A publication date does not date every shot in a film.
+- **House.** An additional view shows a tall opening with rounded ends. A ragged loss of material higher up could have several explanations. NOAA captions the cod image as a stern door. [Compare the different sightlines](https://github.com/titaniumshovel/project-salvage/blob/main/notes/second-look.md) before assigning the side entrances, round port or aft opening. The [two reconstructions](https://titaniumshovel.github.io/project-salvage/model/) retain their earlier assumptions pending review by someone who knows the wreck.
+
+The K photographs are © Heather Knowles, used with permission. Please ask her before reuse. The public film credits Matthew Lawrence, NOAA/SBNMS, and Heather Knowles, Northern Atlantic Dive Expeditions. The end card does not assign every shot. The public cod image carries NOAA/SBNMS credit. The archived page credits Doug Costa, NOAA/SBNMS, for the sea raven. No additional private film, photographs or correspondence are distributed here.
+
+## Fishing records
+
+A separate check covered four undated cards that list places where gear caught on the bottom. They contain 81 paired readings. Only 14 pairs are written in full. Under the LORAN-C interpretation tested, none fell within the local range. That includes two entries marked as wrecks. The radio chain, shorthand and fishing grounds still need confirmation. This small sample cannot tell us whether the trawler appears elsewhere in the books.
+
+A dated index covering the relevant grounds could direct a closer check. Please share an archive citation or the title of a volume and leave out private fishing marks.
+
+---
+
 [Source · Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 
 # Project Salvage
@@ -2585,6 +2905,16 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
 **Are you an agent?** The [full Markdown guide](https://titaniumshovel.github.io/project-salvage/site.md), [JSON edition](https://titaniumshovel.github.io/project-salvage/site.json) and [short index](https://titaniumshovel.github.io/project-salvage/llms.txt) include links to the original evidence. AI analysis awaits human review. The wreck is still unidentified.
+
+## Was the wreck there in 1994?
+
+[Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) explain why these peaks cannot date the wreck.
+
+## What changed after checking the sources?
+
+- [Newspaper reports](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) place *Sue C. II* south of Nantucket and *Rebecca Ann II* still on a Maine ledge in July 1989. A recovered float leaves the loss position of *Alligator* uncertain. The reported search for *Atlantis* concerned a much deeper wreck. All four remain unlikely.
+- [Period drawings and working boats](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work) show how two nets could turn together. Some drums separated lines instead. A dated refit record or photograph of the bare reel could help tell them apart.
+- [Film and photograph comparisons](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) include a viewer’s observations on two shapes, duplicate exposures and an open question about an earlier visit. A small sample of fishing records gave no local match under the interpretation tested.
 
 ## How could the boat have reached the bank?
 
@@ -2624,7 +2954,7 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 **Were you at Plymouth Yacht Club on October 22, 2009?** The sanctuary uploaded the film 33 days later. We don’t know if the council saw this edit. [Compare the accounts](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#how-the-accounts-fit) or [tell us what you remember](https://titaniumshovel.github.io/project-salvage/#contact).
 
-The dive team's records date the council dive to August 14, 2009. The slides and original files are private. [Check the public evidence and its limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#dating-the-council-dive). A filename and running time for an original clip or the Plymouth screening would help compare the edits.
+The dive team’s records date the council dive to August 14, 2009. The [additional films](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) share certain scenes. [Check the public evidence and its limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#dating-the-council-dive). A screening program or a dated edit list would help identify which cut the audience saw.
 
 **Do you have the 2016 dive photos?** A [published pilothouse photo](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#a-filename-for-the-2016-pilothouse-photo) records `DSC_2118.NEF` and June 11 at 12:03 on the camera clock. A neighboring frame could show the other side of the helm. [Check the metadata](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_photo_source.py) or [contact the project](https://titaniumshovel.github.io/project-salvage/#contact). AI found this clue. Human verification is pending.
 
@@ -2635,7 +2965,7 @@ The dive team's records date the council dive to August 14, 2009. The slides and
 [**Mark the reel yourself**](https://titaniumshovel.github.io/project-salvage/review/) · [Full review of images A–K](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) · [Code](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/photo_review.py) · [Results](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)
 
 - **Reel.** A bright spot once interpreted as a straight axle tip misses two proposed hub lines by 87 and 98 pixels. What does an end-on view show?
-- **Sonar.** Three large pieces have a plausible order. The predicted reel location shifts by over 37 pixels as the reference points change.
+- **Later side-scan imagery.** Three large pieces have a plausible order. The predicted reel location shifts by over 37 pixels as the reference points change.
 - **Length.** Changing how much hull might be hidden flips the model’s preference between 55 and 65 feet. Both estimates remain open.
 
 The [review](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) separates published observations from AI inferences and gives a specific check for each. No new vessel identification follows from them.
@@ -2684,7 +3014,10 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | Resource | Contents |
 | --- | --- |
 | [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/) | Sources, research notes and open questions |
-| [Photo and sonar review](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) | AI-only interpretations, eleven source images, [drawing checks](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_sheet.py), and a length sensitivity test |
+| [1994 survey](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) | [Echo samples](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv), [ranks](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv), [setting changes](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv) and [plot verification](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/sonar_excerpt.py) |
+| [Newspaper checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) | Rescue chronology, grounding reports, period gear advertisements and surveys |
+| [Film and field records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) | Repeated frames, two shape comparisons and fishing record limits |
+| [Photo and sonar review](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) | Eleven source images, a viewer’s window observation, [drawing checks](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_sheet.py), and a length sensitivity test |
 | [Photo comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/compare.py) |
 | [Coast Guard records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md) | Counting rules, coverage and export instructions |
 | [Hull comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/hulls.py) |
@@ -2710,7 +3043,11 @@ Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#e
 
 ## Check an image
 
-[Try the original reel and sonar views](https://titaniumshovel.github.io/project-salvage/review/). AI produced the analysis. No human has verified the interpretations. Look at the unmarked image first. Give the image letter, a pixel position or timecode, and a reason you agree or disagree. A public reference to an original frame is especially helpful.
+[Try the original reel and sonar views](https://titaniumshovel.github.io/project-salvage/review/). AI analysis awaiting human review. [Two shape comparisons](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) include observations from a viewer. Look at the unmarked image first. Give the image letter, a pixel position or timecode, and a reason you agree or disagree. A public reference to an original frame is especially helpful.
+
+## Check the November 1994 sonar
+
+[Compare the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) with the [sample table](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv). If you have worked with EM 1000 or SwathEd records, what would cause strong returns on an outer beam around a change of settings? A reference to an instrument manual, a test using the table or a description of a similar pattern would help. Please keep locations out of public comments.
 
 ## What makes a useful report
 
@@ -2759,6 +3096,9 @@ A well-supported correction should include the previous reading, the new reading
 - [analysis/wall-motion.csv](https://titaniumshovel.github.io/project-salvage/analysis/wall-motion.csv)
 - [analysis/wall-points.csv](https://titaniumshovel.github.io/project-salvage/analysis/wall-points.csv)
 - [analysis/wall-tests.csv](https://titaniumshovel.github.io/project-salvage/analysis/wall-tests.csv)
+- [analysis/sonar-excerpts.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv)
+- [analysis/sonar-ranks.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv)
+- [analysis/sonar-settings.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv)
 - [analysis/Pilothouse.json](https://titaniumshovel.github.io/project-salvage/analysis/Pilothouse.json)
 - [analysis/photo-review.json](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)
 - [analysis/review-outlines.json](https://titaniumshovel.github.io/project-salvage/analysis/review-outlines.json)

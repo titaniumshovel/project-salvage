@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 198" fill="none">
+  <title>Ping A, largest signed sample +7</title>
+  <path stroke="#4f7870" d="M8 28H302M8 108H302M8 188H302"/>
+  <path stroke="#acd0c7" stroke-dasharray="4 5" d="M218 8V188"/>
+  <polyline points="8,104 15,92 22,144 29,170 36,108 43,114 50,120 57,108 64,122 71,110 78,112 85,94 92,154 99,152 106,104 113,80 120,100 127,116 134,56 141,14 148,110 155,82 162,90 169,110 176,100 183,86 190,116 197,164 204,124 211,174 218,112 225,124 232,162 239,144 246,158 253,118 260,118 267,96 274,128 281,146 288,118 295,142 302,132" stroke="#dcfb98" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="141" cy="14" r="5" fill="#fbfaf5" stroke="#0c3532" stroke-width="2"/>
+</svg>

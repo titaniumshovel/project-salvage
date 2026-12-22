@@ -18,6 +18,19 @@ The [continuation on 21-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-
 
 One use for a divided reel appears in a National Marine Fisheries Service survey account. On *Anna Marie*, the crew put a Norwegian trawl and an eastern trawl on one split reel. The nets suited different bottoms. See the [1975 yearbook, page 34](https://archive.org/download/nf-1975-04.v-55n-13-apr-75/page/n37/mode/1up) for the Alaskan survey and [page 35, second column](https://archive.org/download/nf-1975-04.v-55n-13-apr-75/page/n38/mode/1up) for the gear. The authors describe the operation without showing a comparable exposed center plate. This gives us a question for someone who worked with these reels. **What would you see on an empty reel that carried two nets, and how would you tell it from a wire winch?** A photo with the line stripped off, a parts drawing or a maker and model to look up would help.
 
+## How a divided reel could work
+
+The plate’s position is worth comparing with drawings. Its apparent height in a single underwater photograph is a poor way to estimate what the reel held.
+
+- **Two complete nets.** William L. High’s [1968 account and Figure 3](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr3063.pdf#page=2) describe the *Westness* crew securing the idle net and letting it turn with the working one. A common barrel could serve both nets. The partly loaded reel hides too much of the core to compare plate heights reliably.
+- **Groundlines on one reel.** High’s Figures 1 and 2 show two extra plates near the ends. One middle plate looks different. The passage notch and adjustable half circles belong to this example. We cannot see a reliable notch or seam on the wreck.
+- **Separating bridles.** A [1973 Canadian engineering report, printed p. 88](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/10113.pdf#page=126) proposes a small center flange on each sweep-line drum to separate bridles. That design is for much larger vessels. We have no evidence that this is one of a pair of sweep drums.
+- **Later modification.** The [British accident report on *Our Boy Andrew*, §1.4.2](https://assets.publishing.service.gov.uk/media/547c6f93ed915d4c0d00003b/OurBoyAndrewReport.pdf#page=12) describes dividing a reel to carry two nets and enlarging the ends. The crew still had trouble with gear crossing the divider. This later example explains why spillover alone cannot rule out two nets.
+
+Two projecting tips in the additional footage move roughly with an end plate. The tips fall outside the area used to estimate the motion. Growth or debris could move that way too. No later still confirms them as fittings. None of these comparisons supplies a reliable probability, maker or vessel name. The [auction notices](newspapers.md#what-the-deck-advertisements-tell-us) also show why a reel and a winch should be identified separately.
+
+## Other period fittings
+
 | Period comparison | What the page lets us check |
 | --- | --- |
 | [*Irene & Hilda II*, April 1975, 10-C](https://archive.org/download/nf-1975-04.v-55n-12-apr-75-ocr/page/n73/mode/1up) | The converted shrimper carried a single-spool stern net drum and a separate twin-drum winch for wire and doors. Both came from Neptune Winch. Two drums by themselves do not establish what they hauled. |

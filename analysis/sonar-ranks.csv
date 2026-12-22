@@ -1,0 +1,5 @@
+slot,samples,peak_value,peak_rank_first,peak_rank_last,best5_value,best5_rank_first,best5_rank_last,best9_value,best9_rank_first,best9_rank_last,mean_value,mean_rank_first,mean_rank_last
+A,256,7,1,1,-21.2,13,15,-26.5556,18,23,-49.0352,595,595
+B,0,,,,,,,,,,,,
+C,251,5,2,2,-13.4,1,1,-21.0,2,2,-49.8207,862,862
+D,226,-1,3,3,-22.0,21,21,-28.7778,64,64,-50.4513,1108,1108

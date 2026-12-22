@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Three sonar peaks in the 1994 Stellwagen Bank survey · Project Salvage</title>
+  <meta name="description" content="Inspect four pings from the November 1994 USGS survey. An outer beam recorded three unusually high peaks near the unidentified trawler. Could the sounder explain them?">
+  <meta name="theme-color" content="#0c3532">
+  <link rel="canonical" href="https://titaniumshovel.github.io/project-salvage/sonar/">
+  <link rel="icon" type="image/svg+xml" href="../images/mark.svg">
+  <link rel="stylesheet" href="../homepage.css">
+  <link rel="stylesheet" href="sonar.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the survey</a>
+<header class="mast">
+  <div class="width">
+    <a class="brand" href="../"><img src="../images/mark.svg" alt="" width="46" height="42">Project Salvage</a>
+    <nav aria-label="Field guide"><a href="../#questions">Open questions</a><a href="../dives/">Dive photos</a><a href="../#evidence">Research</a></nav>
+    <a class="log-link" href="../#contact">Share a clue</a>
+  </div>
+</header>
+<main id="main">
+  <section class="width opening" aria-labelledby="title">
+    <h1 id="title">Did the sonar pick up the trawler in 1994?</h1>
+    <div>
+      <p>On November 14, one beam at the edge of a survey swath recorded its three strongest peaks in <strong>0.90 seconds</strong>. The stored power and gain fields changed at the first peak. We can’t yet tell what caused the peaks.</p>
+      <p class="verdict">AI analysis awaiting human review. The boat and the date of its loss remain unknown.</p>
+    </div>
+  </section>
+  <section class="scope" aria-labelledby="trace-heading">
+    <div class="width">
+      <div class="trace-head">
+        <h2 id="trace-heading">Four consecutive pings</h2>
+        <p>One outer beam · November 14, 1994</p>
+      </div>
+      <figure>
+        <div class="traces">
+          <div><h3>Ping A <span>+7</span></h3><img src="ping-A.svg" alt="Ping A rises sharply to +7, 11 sample positions before the recorded center." width="310" height="198"><p>256 samples</p></div>
+          <div class="gap"><h3>Ping B <span>Missing</span></h3><div class="empty"><p>This beam has no samples. The other 59 beams recorded the ping.</p></div><p>No depth pick</p></div>
+          <div><h3>Ping C <span>+5</span></h3><img src="ping-C.svg" alt="Ping C reaches +5, 12 sample positions before the recorded center." width="310" height="198"><p>251 samples</p></div>
+          <div><h3>Ping D <span>−1</span></h3><img src="ping-D.svg" alt="Ping D reaches −1, six sample positions before the recorded center." width="310" height="198"><p>226 samples</p></div>
+        </div>
+        <figcaption>Each plot shows the same 43 sample positions around the recorded center, marked by a dashed line. The white dot marks the highest sample in the full trace. The horizontal guides mark 0, −40 and −80 in stored units, from top to bottom.</figcaption>
+      </figure>
+      <p class="trace-link"><a href="../analysis/sonar-excerpts.csv">Download the plotted samples (CSV)</a> <a href="https://github.com/titaniumshovel/project-salvage/blob/main/analysis/sonar_excerpt.py">Rebuild the plots</a></p>
+    </div>
+  </section>
+  <section class="width reading" aria-labelledby="peak-heading">
+    <div><h2 id="peak-heading">How much of each echo stands out?</h2>
+      <p>The sounder stores a short run of numbers for each beam. We ranked the largest value in each run, then repeated the comparison using longer averages. The peaks lose much of their distinction when we average a full trace.</p>
+      <p>The bytes are signed, so −1 ranks above −18. We can’t translate them into material, object height or calibrated sound levels.</p>
+    </div>
+    <div>
+      <table>
+        <caption>Rank among 8,399 pings with samples on this beam</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">A</th><th scope="col">C</th><th scope="col">D</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Highest sample</th><td>1</td><td>2</td><td>3</td></tr>
+          <tr><th scope="row">Best 5 in a row</th><td>13–15</td><td>1</td><td>21</td></tr>
+          <tr><th scope="row">Best 9 in a row</th><td>18–23</td><td>2</td><td>64</td></tr>
+          <tr><th scope="row">Full trace mean</th><td>595</td><td>862</td><td>1,108</td></tr>
+        </tbody>
+      </table>
+      <p class="fine">Rank 1 is highest. Ranges show ties. Each moving average uses the full trace to find its strongest window. We kept the gap at B.</p>
+      <p><a href="../analysis/sonar-ranks.csv">Check the values and ranks (CSV)</a></p>
+    </div>
+  </section>
+  <section class="contrast" id="settings" aria-labelledby="settings-title">
+    <div class="width reading">
+      <div>
+        <h2 id="settings-title">Could the sounder explain it?</h2>
+        <p>At A the stored power and time-varying gain (TVG) fields changed together, from 238 and 202 to 240 and 204. They returned to their earlier values after five pings. The physical effect of that change is still open.</p>
+        <p>We found <strong>99 transitions</strong> between those same pairs of values on this survey line. We took the third-highest peak in the first four slots after each change, so one spike alone couldn’t win the comparison.</p>
+      </div>
+      <div>
+        <p>Here the third peak was <strong>−1</strong>. The strongest third peak anywhere else in that test was <strong>−18</strong>. Only two other transitions matched the full five-ping timing. They gave −25 and −26.</p>
+        <p>The beam next to this one stayed below its own top tenth. At the opposite edge of the swath, <strong>all four</strong> readings landed in that beam’s top tenth. That also happened at ten other transitions.</p>
+        <p>We chose these tests after spotting the peaks. They show what makes this patch unusual, but don’t give odds that it was a wreck.</p>
+        <p><a href="../analysis/sonar-settings.csv">Compare the three selection rules (CSV)</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="width reading" aria-labelledby="date-title">
+    <div>
+      <h2 id="date-title">What the older maps can tell us</h2>
+      <p>A <a href="https://www.newspapers.com/image/1332245218/">November 1994 newspaper story</a> led to the <a href="https://pubs.usgs.gov/publication/ofr98222">original USGS survey archive</a>. Its individual passes have dates. The <a href="https://pubs.usgs.gov/of/2000/of00-410/">regional maps</a> combine several cruises.</p>
+      <p>The <em>Frederick G. Creed</em> recorded 209 usable depth readings in our 30 m comparison area on November 13 and 71 on November 14. Their medians were 29.18 and 29.21 m. The depths at the three peaks were close to the surrounding bottom. The earlier pass showed no clear repeat.</p>
+    </div>
+    <div>
+      <p>A <a href="https://www.newspapers.com/image/1346184353/">1999 article</a> gives a figure of four inches for resolution. The survey manual distinguishes horizontal detail from vertical precision. At the stated speed, its rule of thumb for horizontal detail here gives roughly <strong>three meters</strong>. The actual footprint varies, especially near the edge of the swath.</p>
+      <p>Even the known wreck <a href="https://stellwagen.noaa.gov/maritime/josephine-marie.html"><em>Josephine Marie</em></a>, sunk in 1992, left little relief in two related depth grids. <a href="https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=23">NOAA cautions about small features</a>. A smooth patch cannot put the sinking after 1994, and the peaks cannot put it before 1994.</p>
+      <p><a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md">Read the methods, comparison and limitations</a> or <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#from-the-newspaper-to-dated-data">follow the newspaper trail</a>.</p>
+    </div>
+  </section>
+  <section class="width reply" aria-labelledby="help">
+    <h2 id="help">Worked with a Simrad EM 1000?</h2>
+    <p>We’ve asked a survey specialist how to check the gain change. A manual, processing note or field example showing how the outer beams behave would help. Please leave out coordinates and fishing marks.</p>
+    <div class="links"><a href="../#contact">Send a technical note</a><a href="../review/#sonar">Compare the wreck images</a><a href="../#evidence">More evidence</a></div>
+  </section>
+</main>
+<footer class="width">
+  <div class="signoff"><a class="brand" href="../"><img src="../images/mark.svg" alt="" width="42" height="38">Project Salvage</a><nav aria-label="Project"><a href="../#contact">Contact</a><a href="https://github.com/titaniumshovel/project-salvage">GitHub</a><a href="../site.md">Markdown</a><a href="../site.json">JSON</a></nav></div>
+  <p>Project Salvage is independent. AI analysis awaiting human review. Updated <time datetime="2026-12-22">22 December 2026</time>.</p>
+</footer>
+</body>
+</html>
