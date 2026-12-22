@@ -18,6 +18,7 @@ function lens(){
   $('amount').value=z;$('readout').textContent=Number(z.toFixed(2))+'×';
 }
 $('photo').onload=lens;
+$('light').onchange=()=>{ $('loupe').classList.toggle('brighter',$('light').checked); };
 $('pick').addEventListener('click',e=>{
   if(e.detail===0)return;
   const r=e.currentTarget.getBoundingClientRect();
@@ -39,11 +40,13 @@ function resetDetail(){
   const [,x,y,z]=checks[chapter].images[view];
   Object.assign(center,{x,y,z});lens();
 }
-$('reset').onclick=resetDetail;
+$('reset').onclick=()=>{resetDetail();$('light').checked=false;$('loupe').classList.remove('brighter');};
 function show(i){
   view=i;
   const [k]=checks[chapter].images[i],info=photos[k];
-  const src='photos/'+k+'.jpg';
+  const src=info.src || 'photos/'+k+'.jpg';
+  $('light').checked=false;
+  $('loupe').classList.remove('brighter');
   $('photo').src=src;$('photo').alt=info.alt;
   $('loupe').src=src;$('full').href=src;
   $('caption').textContent=k+' · '+info.day;
@@ -56,11 +59,28 @@ function openCheck(i,go=false){
   chapter=i;view=0;
   tabs.forEach((t,n)=>{if(n===i)t.setAttribute('aria-current','step');else t.removeAttribute('aria-current')});
   $('reveal').open=false;
+  const link=$('film-links');
+  link.replaceChildren();
+  const times={openings:[34,'00:34'],stern:[150,'02:30'],overlap:[82,'01:22'],reel:[172,'02:52']};
+  const match=times[ck.slug];
+  link.hidden=!match;
+  if(match){
+    const a=document.createElement('a');
+    a.href='https://www.youtube.com/watch?v=oQ1LG955zWY&t='+match[0]+'s';
+    a.textContent='Watch at '+match[1];
+    link.append(a);
+    if(ck.slug==='overlap'){
+      const pdf=document.createElement('a');
+      pdf.href='https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/docs/2014-sbnms-maritime-heritage-activity.pdf#page=53';
+      pdf.textContent='NOAA guide, page 53';
+      link.append(pdf);
+    }
+  }
   $('views').replaceChildren(...ck.images.map(([k,x,y],j)=>{
     const b=document.createElement('button'),im=document.createElement('img'),l=document.createElement('span');
     im.src='photos/'+k+'.jpg';im.alt='';
-    const twice=ck.images.filter(a=>a[0]===k).length>1;
-    l.textContent=k+(twice?(y>65?' low':x>40?' mark':x<25?' edge':' high'):'');
+    const detail=ck.images[j][4] || (ck.slug==='reel' && k==='K71' ? (y>65?'Low':'High') : '');
+    l.textContent=detail ? k+' '+detail : k;
     b.append(im,l);b.title=l.textContent+' · '+photos[k].day;
     b.onclick=()=>show(j);return b;
   }));

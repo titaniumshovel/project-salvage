@@ -4,6 +4,8 @@
 
 [Window match](#matching-a-patch-across-two-shots) · [Helm comparisons](#equipment-beside-the-helm) · [Lettering](#checking-for-lettering) · [Reel details](#two-dark-areas-on-the-reel) · [Diver scale](scale-check.md)
 
+**December 22 follow-up.** [Compare two photographs in the same film frame, an additional NOAA view and the remaining questions about the entrances and working deck](second-look.md).
+
 - [Stellwagen Bank National Marine Sanctuary, November 24, 2009](https://www.youtube.com/watch?v=oQ1LG955zWY). The title and description name the unidentified trawler and describe the same four pieces as the [sanctuary’s current account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).
 - [NOAA Sanctuaries, February 14, 2017](https://www.youtube.com/watch?v=svJXzH0tMAQ). The title, player duration and views at 00:18, 01:32 and 02:52 match, with a logo on this copy. We count one sequence. We did not compare every frame.
 

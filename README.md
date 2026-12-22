@@ -32,7 +32,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 *K39, August 25, 2012. Photograph © Heather Knowles, used with permission.*
 
-[Inspect five details from six dives](https://titaniumshovel.github.io/project-salvage/dives/). Can you see where the cord ends? Does the wheelhouse have a separate side entrance? Check your own impression before revealing the AI notes. [Read the evidence and limits](notes/six-dives.md) or [review all 85 observations](analysis/six-dives.csv).
+[Inspect eight details from six dives](https://titaniumshovel.github.io/project-salvage/dives/). Can you see where the cord ends? Does the wheelhouse have a separate side entrance? You can brighten the magnified detail before revealing the AI notes. [Compare the two photographs that meet in the film and a NOAA guide](notes/second-look.md). [Read the evidence and limits](notes/six-dives.md) or [review all 85 observations](analysis/six-dives.csv).
 
 ## What might the trawler have looked like?
 
