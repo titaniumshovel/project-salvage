@@ -32,7 +32,7 @@ DOCUMENTS = ['notes/' + n + '.md' for n in NOTES] + ['README.md', 'CONTRIBUTING.
 TABLES = ('Pilothouse-points august-2009 boardings brightness-control dive-checks dive-copies '
           'dive-matches fit-inputs guide-areas guide-overlap guide-photo hull-tilt last-109-events '
           'last-109-lengths lengths position-review six-dives shot-tests wall-motion wall-points wall-tests '
-          'sonar-excerpts sonar-ranks sonar-settings')
+          'sonar-excerpts sonar-ranks sonar-settings camera-coverage')
 DATA = ['analysis/' + n + '.csv' for n in TABLES.split()] + [
     'analysis/Pilothouse.json', 'analysis/photo-review.json', 'analysis/review-outlines.json',
     'analysis/sheet-review.json', 'images/sources.json', 'notes/trade-sources.csv',

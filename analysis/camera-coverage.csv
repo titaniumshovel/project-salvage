@@ -1,0 +1,5 @@
+release,years,geometry,records,segments,nearest_m_approx,source,scope
+DS 469,1994-2004,still photo point,10624,,1430,https://pubs.usgs.gov/ds/469/html/DataCatalog.html,AI analysis awaiting human review. Positions only.
+SIM 2840,1993-2004,video track,2894,97456,185,https://pubs.usgs.gov/sim/2840/HTML/CONTENTS.HTM,AI analysis awaiting human review. Positions only.
+R/V Auk,2016-2019,video track,233,47347,754,https://doi.org/10.5066/P9ERNGJ2,AI analysis awaiting human review. Positions only.
+R/V Auk,2020-2021,video track,168,12678,937,https://doi.org/10.5066/P9G7QARQ,AI analysis awaiting human review. Positions only.

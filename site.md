@@ -1546,6 +1546,8 @@ A [November 1994 newspaper story](https://www.newspapers.com/image/1332245218/) 
 
 The Frederick G. Creed recorded 209 usable depth readings in our 30 m comparison area on November 13 and 71 on November 14. Their medians were 29.18 and 29.21 m. The depths at the three peaks were close to the surrounding bottom. The earlier pass showed no clear repeat.
 
+Could a seabed camera settle the question? The closest of [10,624 mapped photographs](https://pubs.usgs.gov/ds/469/html/DataCatalog.html) was about 1.43 km away. The nearest video track we checked passed about 185 m away. Those distances come from survey indexes. We still need a dated view of the wreck itself. [See which surveys we checked](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get).
+
 A [1999 article](https://www.newspapers.com/image/1346184353/) gives a figure of four inches for resolution. The survey manual distinguishes horizontal detail from vertical precision. At the stated speed, its rule of thumb for horizontal detail here gives roughly three meters. The actual footprint varies, especially near the edge of the swath.
 
 Even the known wreck [Josephine Marie](https://stellwagen.noaa.gov/maritime/josephine-marie.html), sunk in 1992, left little relief in two related depth grids. [NOAA cautions about small features](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=23). A smooth patch cannot put the sinking after 1994, and the peaks cannot put it before 1994.
@@ -2772,6 +2774,23 @@ One reason to be cautious is the opposite edge of the swath. All four of its max
 
 On four selected lines we also checked all 60 beams, for 240 combinations. Two combinations had exactly three peaks meeting the third-place threshold within four consecutive slots. Allowing extra ties at the threshold gave four combinations. The other strict example was away from the target. The selection followed inspection of the data. It gives no false-alarm rate.
 
+## How close did the cameras get?
+
+A [2005 newspaper report](https://www.newspapers.com/image/842323004/) led to a separate test. Could a picture taken on one of the mapping cruises give us a date by which the wreck was already on the bottom?
+
+| USGS collection | What we compared | Closest mapped approach |
+| --- | ---: | ---: |
+| [Data Series 469](https://pubs.usgs.gov/ds/469/html/DataCatalog.html), 1994–2004 | 10,624 still photo positions | 1.43 km |
+| [SIM 2840](https://pubs.usgs.gov/sim/2840/HTML/CONTENTS.HTM), 1993–2004 | 2,894 video tracks | 185 m |
+| [R/V Auk](https://doi.org/10.5066/P9ERNGJ2), 2016–19 | 233 video tracks | 754 m |
+| [R/V Auk](https://doi.org/10.5066/P9G7QARQ), 2020–21 | 168 video tracks | 937 m |
+
+The nearest indexed still was taken in 1996. Its [downward view](https://pubs.usgs.gov/ds/469/html/SeabedPhotos.html) covered only about **76 × 51 cm**. We checked the distances using both sets of position fields in the photo release and repeated the calculation on a projected map. All three checks picked the same frame.
+
+We measured to the closest point along each of 157,481 video track segments, including the stretches between recorded fixes. The closest approach was also in 1996. These are rounded distances to mapped positions. Navigation errors and the camera’s offset from the vessel can affect them. We reviewed the indexes, without inspecting the underlying tapes or photos for this test. None of these collections establishes whether the wreck was present in 1994. Other surveys may have followed different paths.
+
+[Download the four coverage totals](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv) · [Follow the newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#from-the-newspaper-to-dated-data)
+
 ## What would change the conclusion?
 
 The [1994–96 map series](https://pubs.usgs.gov/of/2000/of00-410/) combines dates. See the [shaded relief](https://pubs.usgs.gov/of/2000/of00-410/pdf/sunillum.pdf) and [backscatter](https://pubs.usgs.gov/of/2000/of00-410/pdf/pseudo.pdf). A high-contrast patch in either composite cannot establish activity in a particular year.
@@ -2840,13 +2859,14 @@ Those soundings concern a different search. The [three peaks near the Stellwagen
 
 A [December 9, 1990 Maine Sunday Telegram auction notice, p. 79](https://www.newspapers.com/image/1311506663/) describes a 1975 western-rig trawler. It lists 52 ft overall and 46.7 ft registered. The equipment list mentions forward trawl winches on both sides, a hydraulic net reel at center deck and one above the stern ramp. The [November 27 notice](https://www.newspapers.com/image/1310565004/) repeats the description. It may describe two installations, but the ad has no deck plan. A single detached reel at a wreck tells us little about the original count.
 
-The [Boston Globe, October 20, 1982, pp. 49](https://www.newspapers.com/image/437254934/) and [61](https://www.newspapers.com/image/437254972/) shows the working deck on *Christopher Andrew*. A [June 19, 1983 auction notice, p. 128](https://www.newspapers.com/image/437260968/) lists an overhead reel and a separate split deck winch. The McElroy 503 designation belongs to the winch. [Compare the period drawings and fittings](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work).
+A feature in the [Boston Globe, October 20, 1982, pp. 49](https://www.newspapers.com/image/437254934/) and [61](https://www.newspapers.com/image/437254972/) shows the working deck on *Christopher Andrew*. A [June 19, 1983 auction notice, p. 128](https://www.newspapers.com/image/437260968/) lists an overhead reel and a separate split deck winch. The McElroy 503 designation belongs to the winch. [Compare the period drawings and fittings](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work).
 
 ## From the newspaper to dated data
 
 - A [November 30, 1994 Patriot Ledger feature, p. 53](https://www.newspapers.com/image/1332245218/) led us to the [November survey archive](https://pubs.usgs.gov/publication/ofr98222). The dates on individual lines let us check the [three sonar peaks](https://titaniumshovel.github.io/project-salvage/sonar/).
 - The [February 4, 1997 Patriot Ledger, p. 17](https://www.newspapers.com/image/1346114201/) points to an earlier underwater camera. [MIT’s November 1995 report](https://news.mit.edu/1995/sub-1108) confirms Odyssey IIB collected bottom video and acoustics at Stellwagen. It describes a 65 m dive near the seafloor, much deeper than this wreck. No track or frame links that deployment to the trawler.
 - A [February 8, 1999 follow-up, p. 18](https://www.newspapers.com/image/1346184353/) mentions fine resolution. We used the [survey specifications and limitations](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-would-change-the-conclusion) for interpretation.
+- In [The Recorder, July 23, 2005, p. 7](https://www.newspapers.com/image/842323004/), Jay Lindsay reported that the regional survey had revealed dozens of wrecks. The story does not identify this trawler. It prompted a [check of the USGS camera coverage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get). The nearest indexed photograph and video track both fell short of the wreck.
 
 ## Limits of this search
 
@@ -3017,6 +3037,7 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | [1994 survey](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) | [Echo samples](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv), [ranks](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv), [setting changes](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv) and [plot verification](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/sonar_excerpt.py) |
 | [Newspaper checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) | Rescue chronology, grounding reports, period gear advertisements and surveys |
 | [Film and field records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) | Repeated frames, two shape comparisons and fishing record limits |
+| [Seabed camera coverage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get) | [Four USGS collections](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv) covering 10,624 still photo positions and 3,295 video tracks |
 | [Photo and sonar review](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) | Eleven source images, a viewer’s window observation, [drawing checks](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_sheet.py), and a length sensitivity test |
 | [Photo comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/compare.py) |
 | [Coast Guard records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md) | Counting rules, coverage and export instructions |
@@ -3099,6 +3120,7 @@ A well-supported correction should include the previous reading, the new reading
 - [analysis/sonar-excerpts.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv)
 - [analysis/sonar-ranks.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv)
 - [analysis/sonar-settings.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv)
+- [analysis/camera-coverage.csv](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv)
 - [analysis/Pilothouse.json](https://titaniumshovel.github.io/project-salvage/analysis/Pilothouse.json)
 - [analysis/photo-review.json](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)
 - [analysis/review-outlines.json](https://titaniumshovel.github.io/project-salvage/analysis/review-outlines.json)

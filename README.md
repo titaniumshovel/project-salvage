@@ -136,6 +136,7 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | [1994 survey](notes/sonar.md) | [Echo samples](analysis/sonar-excerpts.csv), [ranks](analysis/sonar-ranks.csv), [setting changes](analysis/sonar-settings.csv) and [plot verification](analysis/sonar_excerpt.py) |
 | [Newspaper checks](notes/newspapers.md) | Rescue chronology, grounding reports, period gear advertisements and surveys |
 | [Film and field records](notes/field-review.md) | Repeated frames, two shape comparisons and fishing record limits |
+| [Seabed camera coverage](notes/sonar.md#how-close-did-the-cameras-get) | [Four USGS collections](analysis/camera-coverage.csv) covering 10,624 still photo positions and 3,295 video tracks |
 | [Photo and sonar review](notes/photo-review.md) | Eleven source images, a viewer’s window observation, [drawing checks](analysis/check_sheet.py), and a length sensitivity test |
 | [Photo comparison](notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](analysis/compare.py) |
 | [Coast Guard records](notes/records.md) | Counting rules, coverage and export instructions |

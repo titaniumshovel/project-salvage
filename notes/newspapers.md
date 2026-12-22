@@ -50,13 +50,14 @@ Those soundings concern a different search. The [three peaks near the Stellwagen
 
 A [December 9, 1990 Maine Sunday Telegram auction notice, p. 79](https://www.newspapers.com/image/1311506663/) describes a 1975 western-rig trawler. It lists 52 ft overall and 46.7 ft registered. The equipment list mentions forward trawl winches on both sides, a hydraulic net reel at center deck and one above the stern ramp. The [November 27 notice](https://www.newspapers.com/image/1310565004/) repeats the description. It may describe two installations, but the ad has no deck plan. A single detached reel at a wreck tells us little about the original count.
 
-The [Boston Globe, October 20, 1982, pp. 49](https://www.newspapers.com/image/437254934/) and [61](https://www.newspapers.com/image/437254972/) shows the working deck on *Christopher Andrew*. A [June 19, 1983 auction notice, p. 128](https://www.newspapers.com/image/437260968/) lists an overhead reel and a separate split deck winch. The McElroy 503 designation belongs to the winch. [Compare the period drawings and fittings](trade-evidence.md#how-a-divided-reel-could-work).
+A feature in the [Boston Globe, October 20, 1982, pp. 49](https://www.newspapers.com/image/437254934/) and [61](https://www.newspapers.com/image/437254972/) shows the working deck on *Christopher Andrew*. A [June 19, 1983 auction notice, p. 128](https://www.newspapers.com/image/437260968/) lists an overhead reel and a separate split deck winch. The McElroy 503 designation belongs to the winch. [Compare the period drawings and fittings](trade-evidence.md#how-a-divided-reel-could-work).
 
 ## From the newspaper to dated data
 
 - A [November 30, 1994 Patriot Ledger feature, p. 53](https://www.newspapers.com/image/1332245218/) led us to the [November survey archive](https://pubs.usgs.gov/publication/ofr98222). The dates on individual lines let us check the [three sonar peaks](https://titaniumshovel.github.io/project-salvage/sonar/).
 - The [February 4, 1997 Patriot Ledger, p. 17](https://www.newspapers.com/image/1346114201/) points to an earlier underwater camera. [MIT’s November 1995 report](https://news.mit.edu/1995/sub-1108) confirms Odyssey IIB collected bottom video and acoustics at Stellwagen. It describes a 65 m dive near the seafloor, much deeper than this wreck. No track or frame links that deployment to the trawler.
 - A [February 8, 1999 follow-up, p. 18](https://www.newspapers.com/image/1346184353/) mentions fine resolution. We used the [survey specifications and limitations](sonar.md#what-would-change-the-conclusion) for interpretation.
+- In [The Recorder, July 23, 2005, p. 7](https://www.newspapers.com/image/842323004/), Jay Lindsay reported that the regional survey had revealed dozens of wrecks. The story does not identify this trawler. It prompted a [check of the USGS camera coverage](sonar.md#how-close-did-the-cameras-get). The nearest indexed photograph and video track both fell short of the wreck.
 
 ## Limits of this search
 

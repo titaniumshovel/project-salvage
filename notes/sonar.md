@@ -50,6 +50,23 @@ One reason to be cautious is the opposite edge of the swath. All four of its max
 
 On four selected lines we also checked all 60 beams, for 240 combinations. Two combinations had exactly three peaks meeting the third-place threshold within four consecutive slots. Allowing extra ties at the threshold gave four combinations. The other strict example was away from the target. The selection followed inspection of the data. It gives no false-alarm rate.
 
+## How close did the cameras get?
+
+A [2005 newspaper report](https://www.newspapers.com/image/842323004/) led to a separate test. Could a picture taken on one of the mapping cruises give us a date by which the wreck was already on the bottom?
+
+| USGS collection | What we compared | Closest mapped approach |
+| --- | ---: | ---: |
+| [Data Series 469](https://pubs.usgs.gov/ds/469/html/DataCatalog.html), 1994–2004 | 10,624 still photo positions | 1.43 km |
+| [SIM 2840](https://pubs.usgs.gov/sim/2840/HTML/CONTENTS.HTM), 1993–2004 | 2,894 video tracks | 185 m |
+| [R/V Auk](https://doi.org/10.5066/P9ERNGJ2), 2016–19 | 233 video tracks | 754 m |
+| [R/V Auk](https://doi.org/10.5066/P9G7QARQ), 2020–21 | 168 video tracks | 937 m |
+
+The nearest indexed still was taken in 1996. Its [downward view](https://pubs.usgs.gov/ds/469/html/SeabedPhotos.html) covered only about **76 × 51 cm**. We checked the distances using both sets of position fields in the photo release and repeated the calculation on a projected map. All three checks picked the same frame.
+
+We measured to the closest point along each of 157,481 video track segments, including the stretches between recorded fixes. The closest approach was also in 1996. These are rounded distances to mapped positions. Navigation errors and the camera’s offset from the vessel can affect them. We reviewed the indexes, without inspecting the underlying tapes or photos for this test. None of these collections establishes whether the wreck was present in 1994. Other surveys may have followed different paths.
+
+[Download the four coverage totals](../analysis/camera-coverage.csv) · [Follow the newspaper trail](newspapers.md#from-the-newspaper-to-dated-data)
+
 ## What would change the conclusion?
 
 The [1994–96 map series](https://pubs.usgs.gov/of/2000/of00-410/) combines dates. See the [shaded relief](https://pubs.usgs.gov/of/2000/of00-410/pdf/sunillum.pdf) and [backscatter](https://pubs.usgs.gov/of/2000/of00-410/pdf/pseudo.pdf). A high-contrast patch in either composite cannot establish activity in a particular year.
