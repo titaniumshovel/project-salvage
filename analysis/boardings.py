@@ -37,6 +37,10 @@ def category(row):
     assert activity.isdecimal() and int(row["activity_rows"]) > 0
     assert date(1977, 1, 1) <= day <= LAST
     assert (day >= FIRST) == (int(count) > 0)
+    if row["official_number"] == "585098":
+        # Preserve the underlying PSIX observation. See notes/boardings.md.
+        assert (row["psix_vessel_id"], last, activity, count) == ("151917", "2012-05-15", "4312204", "1")
+        return "conflict"
     return "later" if day >= FIRST else "only earlier"
 
 
@@ -76,7 +80,12 @@ def recount():
             final[outcome] += 1
         else:
             assert row["batch"] == "prior"
-    assert total == {"later": 315, "only earlier": 27, "no closed boarding": 63, "no usable response": 70}
+    assert total == {"later": 314, "conflict": 1, "only earlier": 27, "no closed boarding": 63, "no usable response": 70}
+    assert total["later"] - final["later"] == 219
+    assert len(samples) - total["later"] == 161
+    assert sum(bool(r["last_closed_boarding"]) and int(r["closed_boardings_since_2009_09_01"]) > 0 for r in samples) == 315
+    stern = [r for r, values in zip(samples, info["sample"]) if values[0] == "stern"]
+    assert len(stern) == 93 and sum(r["result"] == "later" for r in stern) == 72
     assert final == {"later": 95, "only earlier": 7, "no closed boarding": 7}
     lengths = read("last-109-lengths.csv")
     assert len({v["sample_index"] for v in lengths}) == len(lengths) == 14

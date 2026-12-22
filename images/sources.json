@@ -1,9 +1,10 @@
 [
   {
     "file": "images/wheelhouse.jpg",
-    "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
+    "credit": "Matthew Lawrence / NOAA, Stellwagen Bank National Marine Sanctuary",
     "url": "https://stellwagen.noaa.gov/media/img/20200731-unidentified-trawler-1-1000.jpg",
-    "sha256": "88c7e320446788b69616f1dcb41dbe3c2a7b405da2b3c5fc18dcae878f187e63"
+    "sha256": "88c7e320446788b69616f1dcb41dbe3c2a7b405da2b3c5fc18dcae878f187e63",
+    "credit_source": "https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1"
   },
   {
     "file": "images/detail.jpg",
@@ -52,5 +53,203 @@
     "credit": "NOAA / Stellwagen Bank National Marine Sanctuary",
     "url": "https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-scan-2-600.jpg",
     "sha256": "abdb6064b0b8010f0cfb342d88e0396bbcfa5db7451ab180e98a68993a5242f7"
+  },
+  {
+    "file": "dives/photos/K01.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K01",
+    "sha256": "ae26d23d66078236668a0351fdf8473325c82d0da0067905c243dce983dcb41e",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K01.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K04.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K04",
+    "sha256": "0814bfc456189b523f890f3a5b74fdd37ab1abe00c6259a87a307dc96c7c915d",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K04.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K06.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K06",
+    "sha256": "7ac1099371c06eb8de6d908dd0d1538bfd29529440cb7d64c3a9265f04f35e36",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K06.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K08.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K08",
+    "sha256": "04d4804a159f71b3e730ce3fdcb119034a21ea805f63ccff8c1f3c47cfdda87e",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K08.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K11.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K11",
+    "sha256": "401d758ca3f3923acde263492af3cc9c5957adc1adb5dbea0207f295bb6d7ef1",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K11.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K14.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K14",
+    "sha256": "143c9d8ffa6ff23cc5fbcb165922072abf6c07499568b952b92a9975f559c782",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K14.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K15.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K15",
+    "sha256": "99f5a9f0229dbf0571194cfdf60f248acc644de939d2135e537b9bf5322e86ac",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K15.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K20.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K20",
+    "sha256": "c960a70fa8ab0e9f5651042b12296c681bef8fbe50ba0ab85217066467051774",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K20.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K34.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K34",
+    "sha256": "95fa6a39b0e76b786e5b99b59a0c6c274073f2b7ca98aa67e328776058b116f5",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K34.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K39.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K39",
+    "sha256": "faa46755ac977faff2ef0fe54a02c38a70be73c91d57fd0cab53fd44818394da",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K42.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K42",
+    "sha256": "158204795c26eef84d0329ecfab2040958171958d2db0450674b7d417ccd9346",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K42.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K48.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K48",
+    "sha256": "eba57e415034b84a64e8a9786ab4ec2c7d89d08aaa6479948e1a4ccd33cc0803",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K48.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K50.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K50",
+    "sha256": "f8b155fdcbd18733055d89e050c7e7085b05b01dfa021866e1596222b6e05031",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K50.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K52.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K52",
+    "sha256": "793014fc3b6dc3d69aa1cfdf6ef6b2161a041b48829652832d362e7b21a8e8d7",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K52.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K60.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K60",
+    "sha256": "cec07be23ef8248319bafed87ae26e46b11f63088b19be563793a06140ea2244",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K60.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K61.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K61",
+    "sha256": "7b0accd113342e50d7748508f54845b24626c9de581041c40026af5ae0f904ea",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K61.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K62.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K62",
+    "sha256": "fce1450448e9d9ceea1281aeaf3f1a4705f8e28070a1dffa1c26d3660424502a",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K62.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K64.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K64",
+    "sha256": "c5cf95ad53ed1334e4382465ce6e337922a4caa5edd099b703ee7c8f19325d8f",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K64.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K67.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K67",
+    "sha256": "4c0a1b1d54c06525be54027883dd44c5ca71c3312f9c3589ed758b951e51cbf8",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K67.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K71.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K71",
+    "sha256": "af7551ed9299ad861fa67467b76e994ccee9c701ca2a6d4b497d13aa954970f4",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K71.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K74.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K74",
+    "sha256": "1496ab3fc406eb08740feca5bd7fcab262f93417ca8e59c21740402bb8befcf7",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K74.jpg",
+    "source": "Project review copy. Original held privately."
+  },
+  {
+    "file": "dives/photos/K85.jpg",
+    "credit": "© Heather Knowles, used with permission. Ask before reuse.",
+    "reference": "analysis/six-dives.csv",
+    "id": "K85",
+    "sha256": "210471067efefa82b6686e110ffd6de513cbfe525f9937774adeac2d176407ec",
+    "url": "https://titaniumshovel.github.io/project-salvage/dives/photos/K85.jpg",
+    "source": "Project review copy. Original held privately."
   }
 ]

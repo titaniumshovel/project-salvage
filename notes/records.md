@@ -18,7 +18,15 @@ A position can recur in both sets. The 25 flagged records share 24 distinct posi
 
 ### Vessel rows
 
-We reviewed the `RG026.VSCAS.Y8091` file using the [field definitions](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=27). Of 68,595 rows, 34,096 lacked a usable distance. The 144 nearby rows represent 136 case and date pairs. Twelve rows carry the total-loss code and 17 carry the foundering code. Eleven have both, giving **18 rows in 17 cases**.
+We reviewed the `RG026.VSCAS.Y8091` file using the [field definitions](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=7). Of 68,595 rows, 34,098 lacked a usable distance under a strict reading of the coordinates. That includes one zero pair and one irregular minute field the original parser accepted. The 144 nearby rows represent 136 case and date pairs. Twelve rows carry the total-loss code and 17 carry the foundering code. Eleven have both, giving **18 rows in 17 cases**.
+
+### Limits of the radius
+
+In the 1980–91 file, none of the 31 steel fishing-vessel entries placed within 15 nautical miles is coded as a loss. Three vessels are coded lost between 15 and 20 miles. About half the file has no usable distance, and it has little before late 1980. This does not rule out any vessel.
+
+Of the 68,595 source lines, 33,976 have neither field, 79 have only one, 42 fail strict degree/minute checks and one has two zero values. That leaves 34,497 distances. The 31 local entries represent 25 distinct recorded identifiers. The outer band, beyond 15 and through 20 nautical miles, contains four total-loss entries for three steel fishing vessels. Source lines 845 and 48,881 are separate vessels. Lines 50,992 and 51,146 share an identifier at the same reported position, about 15.24 nautical miles away. This is distance to a reported point. It cannot locate a loss precisely.
+
+The [position review](../analysis/position-review.csv) separates ten unplaceable reports from five more with readable coordinates inconsistent with the regional screen. We used cases or units coded Boston, Portland or Providence, or waterways beginning 01, with the same fishing and steel tests and either loss flag. The five are outside a deliberately broad regional rectangle, 38 to 46 degrees north and 64 to 72.6 degrees west. A conflict could reflect the reporting office, waterway or position. We did not relocate these cases or add them as candidates. One of them, line 5572, also appears in the [separate histories](boardings.md#a-second-check-on-eleven-other-boats).
 
 We counted a fishing classification in either the service or use field. The 31 nearby steel fishing rows have neither flag. The only two flagged steel rows concern the tug *Mary A* and barge *Mary P* in the same case. The flags by themselves cannot tell us how many hulls remained on the seabed.
 

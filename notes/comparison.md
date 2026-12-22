@@ -4,7 +4,7 @@
 
 **First comparison, 21 December 2026.** We used a list of steel fishing boats to test which ones could resemble the broken trawler photographed on Stellwagen Bank. Sixteen records earned all 100 points under one of two length estimates. We know of no positive identification among them.
 
-**Later chronology check.** In this same sample, 315 had closed Coast Guard boardings after the August 2009 dive. [Check the dates and the next 14 overall lengths](boardings.md). These observations are separate from the points displayed in the guide. AI produced the analysis. It awaits human verification.
+**Later chronology check.** 314 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. [Review the 161 outside the accepted count and the next 14 overall lengths](boardings.md). These observations do not affect the points. **AI analysis awaiting human review.**
 
 ## Two ways a perfect fit can fail
 
@@ -17,6 +17,12 @@ Ten of the 16 had Coast Guard boardings after the wreck was photographed. Five h
 
 Open **Sources and record IDs** on a boat to find its references. The Coast Guard links describe service operations. They do not open a saved result. Use the displayed **PSIX vessel ID** in [particulars](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselParticulars), [dimensions](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDimensions) and [cases](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases). The last query spanned 01/01/1977 to 12/21/2026. Check the official number before joining records. A boarding is evidence of activity. A registry status, permit renewal or missing return alone is much weaker.
 
+### Why Alligator remains unlikely
+
+[*Alligator*, 529506](https://titaniumshovel.github.io/project-salvage/hulls/?boat=529506#example) is a separate example outside the 475. The [registry](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129659&seq=86) gives a breadth of 16.6 ft. Registered breadth is 2.4 ft below a stern measurement of unknown error. This weighs against Alligator but does not exclude it. The [dive newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) gives no measurement uncertainty.
+
+The drift test is inconclusive and carries no weight in this assessment. Some modeled paths ended early. A cutter’s weather report does not establish the raft recovery position, and a raft position alone would not locate the hull. A dated image showing the working deck would be more useful.
+
 ## Which records entered the comparison?
 
 We started with 82 New England yard tables and other sources, including museum catalogs, contemporary registers and registry supplements. The wider review retrieved 395 of 397 selected yard lists. These sets can overlap. The [Naval Marine Archive index](https://navalmarinearchive.com/sbh/shipbuildersindex.html), [small builders](https://navalmarinearchive.com/sbh/shipyards/small.html), [large yacht yards](https://navalmarinearchive.com/sbh/shipyards/yachtlarge.html) and [December Coast Guard file](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip) are starting points.
@@ -27,11 +33,17 @@ We started with 82 New England yard tables and other sources, including museum c
 4. Attach service information only after checking the vessel number and identity. A Coast Guard service description may apply to a different time from a launch photograph. Keep other uses and layout conflicts visible.
 5. Freeze the inputs before testing alternate weights. The public file contains the physical inputs for all 475 and linked histories for 23 of them, including every full fit. Three additional examples are marked † and excluded from all counts.
 
+This list favours boats that survived into modern records. In one test it held 12 of 43 comparable known losses. The wreck may not be on it.
+
+The test used the [1980–91 Coast Guard file](https://catalog.archives.gov/id/1900012). We selected steel fishing total losses of 50–80 ft bearing a documented number, with Boston, Portland or Providence office codes in the case or unit field. We joined distinct official numbers to the 475. Restricting the test to 50–70 ft gives 5 of 23. An office is a regional proxy. This small comparison has different selection rules and dates from the yard list. It cannot estimate the chance that our wreck is included.
+
+The list omits 37 records with registered lengths from 43 to under 55 ft and no reported length in the main range. It also omits [Derecktor hull 116](https://navalmarinearchive.com/sbh/shipyards/yachtlarge/derecktor.html), which lacks an official number in the yard table. These are gaps in coverage. The 37 are qualifying boundary records with a federal length of 43.8–54.6 ft. A registered length can understate length overall.
+
 The 475 are a comparison sample. Other work covers additional regions, unnumbered entries, boundary sizes, competing identities and conversions. This screen cannot measure how many qualifying boats were missed.
 
 ## How we counted points
 
-The [divers’ newsletter, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) motivate two estimates. The 19-foot measurement near the stern may be smaller than the maximum beam. We specified the following rules before ranking. They are judgments about resemblance. There is no confirmed example of the target under a known name with which to calibrate probabilities.
+The dive team's [2009 newsletter, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimated about 55 ft from the 19 ft beam. The team's [wreck page](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) both give about 65 ft. We do not know whether those two figures are independent. Nobody has measured the full length. The beam was taken near the stern. Its error and the maximum beam are unknown. The default score assigns 35 points to length and 25 to breadth. At 55 ft those 60 points can reflect a single underlying observation. Neither the score nor a model built around that beam is a separate length check.
 
 | Component | Default points | What earns them |
 | --- | ---: | --- |
@@ -54,7 +66,21 @@ The first number in each pair counts rows scoring at least 90 with the length al
 | 55 ft | 12 / 12 | 19 / 19 | 9 / 9 | 3 | 6 |
 | 65 ft | 42 / 41 | 51 / 50 | 39 / 36 | 13 | 21 |
 
-Full fits are stable by construction. All components must earn full credit under any of these positive weights. The two groups of full fits do not overlap. The [named wrecks *Acme II*](https://stellwagen.noaa.gov/maritime/acme-II.html) and [*Josephine Marie*](https://stellwagen.noaa.gov/maritime/josephine-marie.html) remain separate, whatever their scores.
+Sixteen boats fit under one set of assumptions. Other reasonable choices keep between 4 and 16 of them, and some add others. The scores are not probabilities.
+
+[Run the full-score checks](../analysis/fit_limits.py) with [source categories for the 93 stern or western records](../analysis/fit-inputs.csv). Indices start at zero, as in the boarding extract. The other 382 records cannot reach full points under these tests.
+
+| One change to the first comparison | Of the original 16 retained | Additional records |
+| --- | ---: | ---: |
+| Treat yard-list lengths as registered lengths | 4 | 0 |
+| Give full beam credit only from 18 to 20 ft | 6 | 0 |
+| Remove the undated Coast Guard stern subtype but keep generic dragger descriptions | 9 | 0 |
+| Also withhold full rig credit for a generic dragger description alone | 7 | 0 |
+| Allow 5 ft either side of each length estimate | 16 | 6 |
+
+The 5 ft test adds seven instead of six if the [eleven later length checks](../analysis/lengths.csv) are used. A generic dragger description does not establish how gear went overboard. The subtype is also unevenly documented. Of 73 with a stern-trawler subtype, 68 have an accepted later boarding, compared with 246 of 402 others. Documented non-matches can score 100. Only dated evidence can place equipment on a boat at a particular time.
+
+Changing only the positive weights leaves the full fits unchanged. All components must earn full credit under any of these positive weights. The two groups of full fits do not overlap. The [named wrecks *Acme II*](https://stellwagen.noaa.gov/maritime/acme-II.html) and [*Josephine Marie*](https://stellwagen.noaa.gov/maritime/josephine-marie.html) remain separate, whatever their scores.
 
 ## Checking 11 lengths
 

@@ -29,7 +29,7 @@ The [swim past the windows](https://www.youtube.com/watch?v=oQ1LG955zWY&t=82s) d
 
 ## Why 59 feet is a model result
 
-The [2009 dive account, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimates 55 feet. [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) estimates 65 feet. Their common figure of about 19 feet describes a width near the stern. It does not establish the boat’s widest point.
+The dive team's [2009 newsletter, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimated about 55 ft from the 19 ft beam. The team's [wreck page](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) both give about 65 ft. We do not know whether those two figures are independent. Nobody has measured the full length. The width near the stern does not establish the widest point. Any calculation that uses that width shares an input with the shorter estimate.
 
 The proposed model scores lengths from 45 to 85 feet using assumed spans on a sonar display, visibility, a width distribution, the remaining length and a length-to-width rule. The wheelhouse, fitted map rotation, reel position and video supply **no independent term** in that calculation. We reproduced the proposed result using the second of the [two rules for missing length](photo-review.md#why-changing-the-assumptions-changes-the-answer). The slider on the review page uses the first rule.
 

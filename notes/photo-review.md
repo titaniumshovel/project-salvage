@@ -6,7 +6,7 @@
 
 **The boat remains unidentified.** The most useful result concerns a proposed axle tip. It misses the projected axle line by a large margin in both sets of markings. The windows offer two useful pairings for comparison with a dated photograph. Neither sonar display settles the length or shows an unambiguous reel. We found no readable vessel name, permanent number or builder mark in these views.
 
-[Six dives, 2009–2021](six-dives.md) adds 85 photo observations. Two of the NOAA images below also appear in the photographer’s dated sequence.
+[Six dives, 2009–2021](six-dives.md) adds 85 photo observations. Two NOAA gallery images also appear in Heather Knowles’s dated sequence. Credit her for the [interior and shaft exposures](six-dives.md#which-exposures-repeat) as well as the K photographs. The wide view in A is by [Matthew Lawrence](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1) / NOAA, Stellwagen Bank National Marine Sanctuary.
 
 ## Source key
 
@@ -15,13 +15,13 @@ All letters here refer to images in [NOAA’s gallery](https://stellwagen.noaa.g
 | Images | What to inspect | What is missing |
 | --- | --- | --- |
 | [A](../images/wheelhouse.jpg) and [B](../images/detail.jpg) | Front openings, central pillar and roof fitting | Both corners in one undistorted view |
-| [C](../images/aft-door.jpg) and [D](https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-11-600.jpg) | Aft doorway, helm, throttle and radios | Interior beam, faceplates and lower mountings |
+| [C](../images/aft-door.jpg) and [D](https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-11-600.jpg) | Rounded opening, position uncertain, helm, throttle and radios | Interior beam, faceplates and lower mountings |
 | [E](../images/hull-opening.jpg) and [I](../images/netting.jpg) | Plate edges, openings and ribs | A continuous view between features |
 | [F](../images/rudder-post.jpg) and [H](https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-8-600.jpg) | Post, curved member and skeg area | Both ends of the curve and their attachments |
 | [G](../images/net-reel.jpg) | Drum, divider and end plates | An end-on view, maker or drive mounting |
 | [J](../images/side-scan.jpg) and [K](../images/multibeam.jpg) | Three large returns on two displays | Survey identifiers, scale, acquisition geometry and a labelled mosaic |
 
-The [nine files in this repository](../images/sources.json) are credited to NOAA / Stellwagen Bank National Marine Sanctuary. The manifest lists original URLs and SHA-256 digests. D and H are credited to **Heather Knowles** and linked at the source. We have included no unpublished photographs. The project has no agency endorsement. Image coordinates below are pixels measured rightward and downward from the upper left of each named image.
+This review page uses nine NOAA files. The repository also contains photographs © Heather Knowles in `dives/photos/`, used with permission. Some may not have been published before. Ask Heather Knowles before reusing them. The [manifest](../images/sources.json) lists both sets separately. The nine files in `images/` are credited to NOAA / Stellwagen Bank National Marine Sanctuary. The [wide view](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1) is by Matthew Lawrence, SBNMS. D and H in the NOAA gallery are credited to Heather Knowles. The project has no agency endorsement. Image coordinates below are pixels measured rightward and downward from the upper left of each named image.
 
 ## Reel
 
@@ -77,7 +77,7 @@ The first two columns of numbers are changes from the respective full-sample pre
 
 **Roof.** The triangular fitting’s peak appears close to the extension of the center pillar. Average the facing jambs at top and bottom, then extend their line to the height of the peak. A’s peak is about 5.5 pixels left of the projected center. In B a line through (267,100) and (248,150.5) reaches x = 302.7 at row 5. The peak near x = 294 differs by 8.7 pixels. A large apparent offset shrinks when we account for tilt. The peak alone cannot locate the fitting’s base or measure parallax.
 
-**Door and controls.** Compare the rounded roof transition, pillar spacing, corner treatment and aft opening in C as a group. The internal header is obscured. Seeing green through an opening does not establish an open rear wall. D shows part of the controls. The [2009 and 2010 publications and NOAA crop](film.md) appear to reuse one exposure. A [2016 view, p. 5](https://northernatlanticdive.com/wp-content/uploads/2017/02/The-Lookout-Issue-9-2016.pdf#page=5) shows a different angle but the lower assembly is still obscured. We found no reliable serial, lettering or date.
+**Door and controls.** Compare the rounded roof transition, pillar spacing, corner treatment and the tall opening in C as a group. The face of the wheelhouse it belongs to is uncertain. The internal header is obscured. Seeing green through an opening does not establish an open rear wall. D shows part of the controls. The [2009 and 2010 publications and NOAA crop](film.md) appear to reuse one exposure. A [2016 view, p. 5](https://northernatlanticdive.com/wp-content/uploads/2017/02/The-Lookout-Issue-9-2016.pdf#page=5) shows a different angle but the lower assembly is still obscured. We found no reliable serial, lettering or date.
 
 **Hull.** E shows an elongated opening beside a raised plate edge. I shows a round dark area near two ribs and netting. A connecting sequence could establish whether they belong together. There is no demonstrated pipe run, specific weld pattern, rivet pattern or equipment function. The [divers’ description](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) mentions brass frames and ports and suggests a western rig with reservations. The steel hull does not settle what the wheelhouse was made of. Color, growth, apparent window rake and the fittings alone cannot establish a yard, build decade, service in heavy weather or a conversion.
 
@@ -120,7 +120,7 @@ A direct comparison of J and K, assuming a square bottom, gives an initial best 
 
 See the [diver scale and full length tests](scale-check.md) for the apparent equipment sizes and the proposed 59-foot peak.
 
-The [2009 dive account, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) reports a width near the stern of about 19 feet and a length estimate around 55 feet. The separated remains prevented an end-to-end measurement. [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) gives about 65 feet. The maximum beam is unknown. Adding the detached house to the hull length would double count space it occupied on deck.
+The dive team's [2009 newsletter, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimated about 55 ft from the 19 ft beam. The team's [wreck page](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) both give about 65 ft. We do not know whether those two figures are independent. Nobody has measured the full length. The measurement was near the stern. Its error and the maximum beam are unknown. Adding the detached house to the hull length would double count space it occupied on deck.
 
 ### Drawing scale and a failed cross-check
 

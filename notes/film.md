@@ -123,18 +123,9 @@ Ten of the 18 entries in the publisher’s *Totals* sheet use an `STB-` label. T
 
 ## Dating the council dive
 
-**Friday, August 14, 2009** is the best documented date for the Sanctuary Advisory Council dive. The evidence comes from the dive team. AI read the records below and the comparison awaits human review.
+The dive team's privately held records date the dive to August 14, 2009. The slides and original files are private. This is an AI reading awaiting human review.
 
-- **Presentation.** Heather Knowles and Matt Lawrence, *Recreational Diving in the Sanctuary and the SAC Dive*, Plymouth, October 22, 2009. Slide 4 dates the dive to August 14. Slide 5 describes documenting an unidentified fishing vessel with measurements, stills and video. The [meeting minutes, page 10](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac28minutes.pdf#page=10) record the screening.
-- **Photographs by Heather Knowles.** All 25 JPEGs in the 2009 folder have August 14 in the EXIF field `DateTimeOriginal`. The first reading is 10:34:47 and the last is 10:59:02 on a Nikon D70s. These are 25 files from one camera. The clock’s time zone and accuracy are unknown.
-
-| Image in the sequence | Camera date | Camera time |
-| --- | --- | --- |
-| DSC_2811a | 2009-08-14 | 10:34:47 |
-| DSC_2835a | 2009-08-14 | 10:41:54 |
-| DSC_2866a | 2009-08-14 | 10:59:02 |
-
-The [fall dive report, pages 7–8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) connects the trip to the trawler. The slide deck and photo collection are held by the project. The date of the loss remains unknown. Dating the dive also leaves open when each video shot was recorded and whether the sanctuary’s November upload matches the October screening.
+The [fall dive report, pages 7–8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) connects the trip to the trawler. The date of the loss remains unknown. Dating the dive also leaves open when each video shot was recorded and whether the sanctuary’s November upload matches the October screening.
 
 ## Where to look in an August dive log
 

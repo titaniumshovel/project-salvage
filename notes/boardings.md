@@ -1,20 +1,25 @@
 # Which boats were still afloat after the dive?
 
-**315 of the 475 records have a later Coast Guard boarding.** That is strong evidence against those identities if the recorded numbers are correct. The remaining 160 include gaps in coverage, known losses elsewhere and unresolved histories. They do not form a shortlist.
+**314 of the 475 records have a later Coast Guard boarding that we accept.** We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. The other 161 include that conflict, gaps and losses elsewhere. Even an accepted boarding depends on a correct identity link.
 
-**AI analysis only, 21 December 2026. No human has verified these conclusions.** [Source table](../analysis/boardings.csv) · [Final batch of activities](../analysis/last-109-events.csv) · [Offline recount](../analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
+**AI analysis awaiting human review. Updated December 22, 2026.** [Source table](../analysis/boardings.csv) · [Final batch of activities](../analysis/last-109-events.csv) · [Offline recount](../analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
 
 ## The time test
 
-The [divers’ account, pp. 7–8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) places the trawler on the bottom in August 2009. We allow the full month because the exact day is unknown. Each line below counts official numbers, even if the Coast Guard boarded one vessel several times.
+The [divers’ account, pp. 7–8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) places the trawler on the bottom in August 2009. The dive team's records date the dive to August 14, 2009. We kept a September 1 cutoff as a margin. Each line below counts official numbers, even if the Coast Guard boarded one vessel several times.
 
 | Evidence returned | Earlier checks | Final 109 | All 475 |
 | --- | ---: | ---: | ---: |
-| Closed boarding starting September 1, 2009 or later | 220 | 95 | **315** |
+| Accepted closed boarding from September 1, 2009 | 219 | 95 | **314** |
+| Later boarding held out because the identity conflicts | 1 | 0 | 1 |
 | Closed boarding only before the cutoff | 20 | 7 | 27 |
 | Data returned without a dated closed boarding | 56 | 7 | 63 |
 | No usable activity response in this review | 70 | 0 | 70 |
 | **Total** | **366** | **109** | **475** |
+
+**Why we held one out.** Search [Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) for official number 585098. The extract retains a May 15, 2012 boarding, activity 4312204, under vessel ID 151917. A [rescue account](https://wrussellwebster.com/articles/coast-guard-tape-of-harrowing-1980-rescue-off-massachusetts-resurfaces) describes *Hattie Rose* sinking during the night of February 7–8, 1980. We cannot tell why the records conflict. We kept the date, activity ID and raw activity count, marked the result `conflict` and gave it no weight. The original activity report could resolve the discrepancy. This does not make the boat a candidate.
+
+Of the 315 rows with later dates, 314 count. That includes 72 of the 93 stern or western records. The other 21 in that group include this conflict. The number of later activities in the final 109 is unchanged.
 
 Of the 63 responses without a qualifying boarding of any date, 32 contained no activities and 31 contained other records. Five of the 70 gaps lacked a verified vessel ID. A zero and an empty cell mean different things. No date of sinking follows from either.
 
@@ -33,7 +38,7 @@ The last batch also supplied 14 formal [overall measurements](../analysis/last-1
 
 ## A second check on eleven other boats
 
-These histories lie outside the 475. We used independent public records to test whether a name, an incident or a later piece of paperwork could be misleading.
+These histories lie outside the 475. One is excluded, two are probably reefed elsewhere, two are weakened but open and six are unresolved. We used independent public records to test whether a name, an incident or a later piece of paperwork could be misleading.
 
 | Vessel and U.S. number | What the records support | What remains uncertain |
 | --- | --- | --- |

@@ -52,6 +52,7 @@ function inspect(event) {
   byId('large').alt = item.alt;
   byId('plate-title').textContent = item.caption;
   byId('original').href = item.file;
+  byId('viewer-credit').textContent = item === photos[0] ? 'Matthew Lawrence / NOAA, SBNMS' : 'NOAA / SBNMS';
   viewer.showModal();
 }
 

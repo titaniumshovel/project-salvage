@@ -20,11 +20,11 @@
   const wreckViews = {
     plan: ["Plan", "North is up. Positions follow NOAA’s sketch. The scattered fragments, sand and distance between pieces are illustrative."],
     hero: ["Oblique", "An angled view across the same model. The roof, overturned stern and reel stand clear of the sand. Their heights are uncertain."],
-    house: ["Wheelhouse", "Four openings wrap around the front. The small triangle is modeled near the roof edge. Check it against both photographs below."],
+    house: ["Wheelhouse", "The model groups four openings around the front. Their placement on the wreck is uncertain. The small triangle is modeled near the roof edge. Check it against both photographs below."],
     plate: ["Hull", "Part of the hull projects from the sand. The extent of burial, the opening, the broken edges and the internal structure are uncertain."],
     stern: ["Stern", "NOAA describes an inverted stern with a bent shaft and no propeller. The amount of bending and the shape of the break are guesses."],
     gear: ["Reel", "Two end plates and a smaller divider suggest two bays. The drive, winding arrangement and real dimensions remain unknown."],
-    door: ["Aft door", "Looking forward at the rear of the wheelhouse. The rounded opening and loose fittings are interpretations of the dive imagery."],
+    door: ["Assumed entry", "The AI model puts an entrance at the back. Photos suggest possible side entrances. The arrangement remains unconfirmed."],
     helm: ["Helm", "A partial wheel and possible control levers. Their mountings and positions are illustrative. No maker, radio model or gear setting has been established."]
   };
   const orbit = (length, index) => "spin/" + length + "-" + String((index + 36) % 36).padStart(2, "0") + ".webp";

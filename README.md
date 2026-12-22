@@ -18,7 +18,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 [![A diver examines the detached wheelhouse with four dark openings visible across the front.](images/wheelhouse.jpg)](https://titaniumshovel.github.io/project-salvage/#evidence)
 
-*The detached wheelhouse. Photograph by [NOAA / Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).*
+*The detached wheelhouse. Photograph by [Matthew Lawrence](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1) / [NOAA, Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).*
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
@@ -58,7 +58,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **Were you at Plymouth Yacht Club on October 22, 2009?** The sanctuary uploaded the film 33 days later. We don’t know if the council saw this edit. [Compare the accounts](notes/film.md#how-the-accounts-fit) or [tell us what you remember](https://titaniumshovel.github.io/project-salvage/#contact).
 
-**Friday, August 14, 2009.** Slide 4 of Heather Knowles and Matt Lawrence’s council presentation dates the dive. The camera dates in all 25 photographs from Knowles’s 2009 sequence agree. [Check the sources and limits](notes/film.md#dating-the-council-dive). If you have an original clip or a copy of the Plymouth screening, a filename and running time would help us compare the edits.
+The dive team's records date the council dive to August 14, 2009. The slides and original files are private. [Check the public evidence and its limits](notes/film.md#dating-the-council-dive). A filename and running time for an original clip or the Plymouth screening would help compare the edits.
 
 **Do you have the 2016 dive photos?** A [published pilothouse photo](notes/film.md#a-filename-for-the-2016-pilothouse-photo) records `DSC_2118.NEF` and June 11 at 12:03 on the camera clock. A neighboring frame could show the other side of the helm. [Check the metadata](analysis/check_photo_source.py) or [contact the project](https://titaniumshovel.github.io/project-salvage/#contact). AI found this clue. Human verification is pending.
 
@@ -84,18 +84,18 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 | --- | --- |
 | A steel hull with traces of light blue and white paint | Paint changes over a boat’s working life. A dated image of the same structure is more useful. |
 | About 19 feet across near the stern | The widest part of the hull may have been broader. |
-| The [dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) give rough lengths of 55 and 65 feet | Neither is an intact measurement. A register can give a shorter length than a builder. |
+| The [2009 newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimates 55 ft from a 19 ft beam. The [dive team’s page](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) give about 65 ft. | No end-to-end measurement exists. The beam and 55 ft estimate share one observation. The two 65 ft sources may also be related. |
 | A net reel separated from the hull | The maker, installation and exact working arrangement remain open questions. |
 
 ## What the records changed
 
 **A very good physical match sank elsewhere.** A 1977 photograph led from *Miss Shirley* to *Heidi Anne* and *Infinity* through official number **588781**. The Coast Guard places that sinking off Maine. [Follow one hull through three names](notes/hull-268.md).
 
-**The loss reports leave gaps.** We reviewed 144 nearby vessel entries from 1980–91. None of the 31 steel fishing entries carries a total loss or foundering code. A second, incomplete sample adds 18 investigations. [Explore all 162 records](https://titaniumshovel.github.io/project-salvage/map/) or [check how they were counted](notes/records.md).
+**The loss reports leave gaps.** In the 1980–91 file, none of the 31 steel fishing-vessel entries placed within 15 nautical miles is coded as a loss. Three vessels are coded lost between 15 and 20 miles. About half the file has no usable distance, and it has little before late 1980. This does not rule out any vessel. [Explore the 144 nearby entries and 18 investigations from a separate sample](https://titaniumshovel.github.io/project-salvage/map/) or [check the scope and position exceptions](notes/records.md).
 
-**Can the hull shape identify the boat?** We compared 475 steel fishing records. Sixteen earned full points at 55 or 65 feet. Ten had later Coast Guard boardings, five have evidence of losses elsewhere and one still lacks a confirmed final position. [Try both estimates](https://titaniumshovel.github.io/project-salvage/hulls/) or [check how the points work](notes/comparison.md).
+**Can the hull shape identify the boat?** We compared 475 steel fishing records. Sixteen boats fit under one set of assumptions. Other reasonable choices keep between 4 and 16 of them, and some add others. The scores are not probabilities. Of the original sixteen, ten had later Coast Guard boardings, five have evidence of losses elsewhere and one still lacks a confirmed final position. [Try both estimates](https://titaniumshovel.github.io/project-salvage/hulls/) or [check how the points work](notes/comparison.md).
 
-**Which boats were still afloat?** Of the final 109 checks, 95 turned up Coast Guard boardings after the August 2009 dive. That makes **315 of 475** in the full comparison. A missing record leaves the question open. [Check the dates, see the limitations and follow eleven separate histories](notes/boardings.md).
+**Which later records hold up?** 314 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. Of the final 109 checks, 95 qualify. The other 161 across the full sample include known losses and gaps. [Check the dates and eleven separate histories](notes/boardings.md).
 
 ## How to help
 
@@ -126,4 +126,4 @@ Please use existing material. Leave the site undisturbed. Keep private details, 
 
 The [field guide](https://titaniumshovel.github.io/project-salvage/) has no build step. Serve the folder over HTTP for the image review to load its bundled results. To preview it from a clone, run `python3 -m http.server 8000 --bind 127.0.0.1` and open <http://127.0.0.1:8000/>.
 
-AI produced the analysis for this independent research project. Human verification is still needed. NOAA and the other cited institutions have not endorsed the project. The nine images bundled with the guide are credited to NOAA / Stellwagen Bank National Marine Sanctuary. See the [photo credits and source files](images/sources.json). Please follow each archive’s terms when sharing its material.
+**AI analysis awaiting human review.** The project is independent of NOAA and the other institutions cited. Photographs in `images/` are credited to NOAA / Stellwagen Bank National Marine Sanctuary. Photographs in `dives/photos/` are © Heather Knowles, used with permission. Ask before reusing them. See the [image credits, sources and checksums](images/sources.json).

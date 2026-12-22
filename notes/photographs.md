@@ -10,7 +10,7 @@
 | --- | --- |
 | ![The wheelhouse from farther away](../images/wheelhouse.jpg) | ![Oblique view with a partly hidden opening on the left and three clear openings](../images/detail.jpg) |
 
-Both photographs and the [net reel control](../images/net-reel.jpg) are by [NOAA / Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). Each original file is unchanged. The colored outlines in the guide sit on a separate layer. The [source manifest](../images/sources.json) gives the full attribution, direct URL and SHA-256 checksum of each file. See [the sanctuary’s photography page](https://stellwagen.noaa.gov/pgallery/photography.html).
+Both photographs and the [net reel control](../images/net-reel.jpg) are by [NOAA / Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). The [February 2015 guide, p. 1](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1) credits the wide view to Matthew Lawrence, SBNMS. Each original file is unchanged. The colored outlines in the guide sit on a separate layer. The [source manifest](../images/sources.json) gives the full attribution, direct URL and SHA-256 checksum of each file. See [the sanctuary’s photography page](https://stellwagen.noaa.gov/pgallery/photography.html).
 
 ## A test away from the windows
 
