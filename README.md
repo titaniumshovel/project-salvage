@@ -27,6 +27,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 >
 > The [closing card](https://www.youtube.com/watch?v=oQ1LG955zWY&t=183s) credits Matthew Lawrence of NOAA/SBNMS and Heather Knowles of Northern Atlantic Dive Expeditions for video and images.
 
+**Can you recognize the controls?** Compare [the 2012 photograph](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6311b.jpg) with [the film and equipment drawings](notes/film.md#equipment-beside-the-helm). We also tested a [window match across a cut](notes/film.md#matching-a-patch-across-two-shots) and [why the divers cannot establish scale](notes/scale-check.md).
+
 **Were you at Plymouth Yacht Club on October 22, 2009?** The sanctuary uploaded the film 33 days later. We don’t know if the council saw this edit. [Compare the accounts](notes/film.md#how-the-accounts-fit) or [tell us what you remember](https://titaniumshovel.github.io/project-salvage/#contact).
 
 **Can you date a trip on *Gauntlet*?** The divers also visited *Paul Palmer* the same weekend. Look for a mid-August 2009 log or a folder marked “The SAC Dive.” We checked the [18-wreck study](notes/film.md#what-the-18-wreck-study-leaves-open). The three 2009 samples are wood. The separate video index could still contain this trawler. [Compare the weekends](https://titaniumshovel.github.io/project-salvage/#dive-dates).

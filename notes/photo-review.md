@@ -116,6 +116,8 @@ A direct comparison of J and K, assuming a square bottom, gives an initial best 
 
 ## Length
 
+See the [diver scale and full length tests](scale-check.md) for the apparent equipment sizes and the proposed 59-foot peak.
+
 The [2009 dive account, p. 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) reports a width near the stern of about 19 feet and a length estimate around 55 feet. The separated remains prevented an end-to-end measurement. [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) gives about 65 feet. The maximum beam is unknown. Adding the detached house to the hull length would double count space it occupied on deck.
 
 ### Drawing scale and a failed cross-check

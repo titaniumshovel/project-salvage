@@ -2,6 +2,8 @@
 
 **AI analysis only. No human has verified these interpretations.** The wreck is still unidentified. We found two official uploads of a short video about this trawler.
 
+[Window match](#matching-a-patch-across-two-shots) · [Helm comparisons](#equipment-beside-the-helm) · [Lettering](#checking-for-lettering) · [Reel details](#two-dark-areas-on-the-reel) · [Diver scale](scale-check.md)
+
 - [Stellwagen Bank National Marine Sanctuary, November 24, 2009](https://www.youtube.com/watch?v=oQ1LG955zWY). The title and description name the unidentified trawler and describe the same four pieces as the [sanctuary’s current account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).
 - [NOAA Sanctuaries, February 14, 2017](https://www.youtube.com/watch?v=svJXzH0tMAQ). The title, player duration and views at 00:18, 01:32 and 02:52 match, with a logo on this copy. We count one sequence. We did not compare every frame.
 
@@ -193,3 +195,47 @@ The [2009 helm image](https://northernatlanticdive.com/wp-content/uploads/2016/0
 An existing shot of the transom, a structural number, the inside of the wheelhouse doorway or the reverse of the helm would give us a new test. A serial on replaceable equipment also needs an installation record.
 
 If you remember the screening, a **public link, title or timecode** is enough. Please leave out wreck coordinates, fishing marks, private contact information and material you do not have permission to share. No new dive or disturbance is requested.
+
+## Matching a patch across two shots
+
+**AI analysis only. No human has verified this match.** Watch [01:21](https://www.youtube.com/watch?v=oQ1LG955zWY&t=81s) just as a diver enters from the right. A pale patch with a dark U-shaped break sits between the openings. At [01:38](https://www.youtube.com/watch?v=oQ1LG955zWY&t=98s) look just above and to the left of the opening. The detail and the texture around it agree. This puts the close-up on the opening immediately to the right of the patch in the wider view.
+
+The same test **failed at [01:09](https://www.youtube.com/watch?v=oQ1LG955zWY&t=69s)**. The earlier shot has a similar patch, but its center does not line up well. The sequence includes transitions around 01:20 and 01:32. The result cannot carry an opening number across both edits.
+
+| Wider frame compared with 2352 | Surrounding ring | Center omitted from fit | Largest center score among 74 other starts | Raw center after masking the target |
+| --- | ---: | ---: | ---: | ---: |
+| 1944 · 01:21.081 | 0.859 | 0.777 | 0.483 | 0.679 |
+| 1668 · 01:09.570 | 0.645 | 0.110 | 0.478 | 0.269 |
+
+The scores measure brightness correlation, from −1 to 1. We picked the spots after seeing them. The comparison is exploratory, and the neighboring frames are part of the same camera movement. No probability of a match follows from the scores.
+
+<details>
+<summary>Repeat the comparison on a local copy</summary>
+
+Use [dive_video.py](../analysis/dive_video.py) with Python, NumPy, SciPy, FFmpeg and ffprobe. Run `python3 analysis/dive_video.py film.mp4 --cuts`. The script reads a file you already have and checks its timing and decoded samples. Our 1920 × 1080 copy has 4,452 frames numbered from zero. Divide a frame number by 24,000 and multiply by 1,001 for seconds. Other edits or encodes may differ.
+
+We used a six-parameter affine transform to line up texture near (595,375) in frame 2352 with (559,365) in 1944 and (1515,418) in 1668. Coordinates run right and down from the upper left. The fit uses a ring of radius 80–175 pixels in the reference. With that transform fixed we scored a central disk of radius 50. For frame 1944, moving the inner ring radius from 70 to 100 gives center scores from 0.813 to 0.731. Starting eight pixels away in each direction gives 0.777 to three decimals. Frames 1956 and 1968 give 0.775 and 0.768. The grid trials use the same alignment limits at other points.
+
+For a stricter test we replaced a 24-pixel-radius disk in each target with uniform gray before smoothing or fitting. We then compared raw pixel values inside the predicted center with the original reference disk of radius 40. All interpolated target samples fell inside the hidden area. No other part of the boat was projected with this local transform.
+
+The optional edit check looks for groups of frames with at most two consistent texture matches over about one second in a smaller copy. We inspected all 15 flagged groups. A blend around [01:03](https://www.youtube.com/watch?v=oQ1LG955zWY&t=63s) is easy to miss. A weak match can also reflect camera motion, sand or low contrast.
+
+</details>
+
+## Equipment beside the helm
+
+Compare [00:32–00:39](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s), [NOAA’s interior view by Heather Knowles](https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-11-600.jpg) and [Northern Atlantic Dive Expeditions’ closer view](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6311b.jpg). The latter file’s camera timestamp reads August 25, 2012. Two slender shapes with rounded ends appear to the right of the wheel. The [2015 angle](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_0853b.jpg) helps place them in the house. These dates come from camera metadata, without time zones.
+
+[NOAA’s account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) describes a surviving helm, throttle controls and radio equipment. We could not read a model, call sign or maker. Which part did divers recognize as the radio? A wider, sharper frame showing the nearby console or bulkhead would help.
+
+**Why the opening alone cannot identify a control.** A [December 1994 Hamilton Marine advertisement, p. 75](https://lobstermen.com/PDF/1994/December-1994.pdf#page=75) offers a Kobelt control to fit a Morse opening. Compare the [Morse drawing](https://www.plaisance-pratique.com/IMG/pdf/Morse-Selection.pdf#page=23) and [Kobelt drawing](https://controlmastersinc.com/pdf/kobelt_push_pull_controls.pdf#page=13). Look for the underside, bracket shape and lever pivots together. These are comparisons only. The advertisement cannot date the wreck.
+
+## Checking for lettering
+
+Apple Vision processed every frame of the local copy with language correction off. Between frames 58 and 4389 it returned 320 regions in 319 frames. Of these, 221 read **VIKING** exactly. The lettering moves with the diver. The rest supplied no reliable vessel lettering. A second pass with Tesseract on 371 smaller images at twelve-frame intervals missed even that clear suit marking. Three apparent strings of at least three digits in the underwater scenes fell on growth or seabed at frames 2388, 3864 and 3948. They did not hold up in nearby frames. A negative machine reading cannot rule out a mark in the original footage.
+
+To repeat the full pass on a Mac with Swift and Vision available, compile [video_text.swift](../analysis/video_text.swift) with `swiftc -O analysis/video_text.swift -o video_text`, then run `./video_text film.mp4 > reads.jsonl`. We got the same 1,128 frame and text pairs, including title and credit cards, in a single pass and two complementary passes. Recognition can change across software versions.
+
+## Two dark areas on the reel
+
+[02:51–02:54](https://www.youtube.com/watch?v=oQ1LG955zWY&t=171s) shows two separate dark areas near the top of the barrel on the left of the divider. A third dark area appears on the other side near a pale cluster. The rims are irregular and obscured. Compare [G](../images/net-reel.jpg) and the [2015 dive team photograph](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_0884b.jpg). We could not reliably trace two round holes through the barrel or establish that the camera faces the same side each time. An oblique close-up of the edges would be useful. The [proposed dimensions](scale-check.md) remain uncalibrated.
