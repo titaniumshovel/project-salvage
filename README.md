@@ -46,7 +46,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **Were you at Plymouth Yacht Club on October 22, 2009?** The sanctuary uploaded the film 33 days later. We don’t know if the council saw this edit. [Compare the accounts](notes/film.md#how-the-accounts-fit) or [tell us what you remember](https://titaniumshovel.github.io/project-salvage/#contact).
 
-**Can you date a trip on *Gauntlet*?** The divers also visited *Paul Palmer* the same weekend. Look for a mid-August 2009 log or a folder marked “The SAC Dive.” We checked the [18-wreck study](notes/film.md#what-the-18-wreck-study-leaves-open). The three 2009 samples are wood. The separate video index could still contain this trawler. [Compare the weekends](https://titaniumshovel.github.io/project-salvage/#dive-dates).
+**Friday, August 14, 2009.** Slide 4 of Heather Knowles and Matt Lawrence’s council presentation dates the dive. The camera dates in all 25 photographs from Knowles’s 2009 sequence agree. [Check the sources and limits](notes/film.md#dating-the-council-dive). If you have an original clip or a copy of the Plymouth screening, a filename and running time would help us compare the edits.
 
 **Do you have the 2016 dive photos?** A [published pilothouse photo](notes/film.md#a-filename-for-the-2016-pilothouse-photo) records `DSC_2118.NEF` and June 11 at 12:03 on the camera clock. A neighboring frame could show the other side of the helm. [Check the metadata](analysis/check_photo_source.py) or [contact the project](https://titaniumshovel.github.io/project-salvage/#contact). AI found this clue. Human verification is pending.
 

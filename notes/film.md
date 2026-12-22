@@ -89,12 +89,12 @@ Calculate the fraction as `(middle − left) / (right − left)`. The [reproduci
 
 | When | What the source establishes |
 | --- | --- |
-| August 2009 | The [divers’ account, p. 7](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) names the unknown trawler and the intended October presentation. [Page 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) describes video, still photographs and a measurement taken during the mid-August visit. |
+| [August 14, 2009](#dating-the-council-dive) | The [divers’ account, p. 7](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) names the unknown trawler and the intended October presentation. [Page 8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) describes video, still photographs and a measurement taken during the mid-August visit. |
 | October 22, 2009 | [Stellwagen Bank Sanctuary Advisory Council, meeting 28, p. 10, section VII.iv](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac28minutes.pdf#page=10) records a short screening at Plymouth Yacht Club. Heather Knowles and Matthew Lawrence presented a joint summer dive on an unnamed wreck. The minutes do not identify the type of vessel. |
 | November 24, 2009 | The [sanctuary upload](https://www.youtube.com/watch?v=oQ1LG955zWY) places an edited trawler video in public circulation that year. The page supplies no screening reference. |
 | January 27, 2010 | [Meeting 29, PDF 4](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac29minutes.pdf#page=4) describes a proposal for a summit case study. Selection and reuse of the footage remain unconfirmed. |
 
-Two useful catalog phrases are **The SAC Dive** and **Stellwagen SAC Dive**. The dive team, purpose, season and planned meeting connect the records. A slide, filename, dated reel or copy of the presentation could settle the attribution.
+Two useful catalog phrases are **The SAC Dive** and **Stellwagen SAC Dive**. The meeting and trip dates now narrow the search for an original file or edit list.
 
 The [Spring/Summer 2011 issue of *Banknotes*, p. 2](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/banknotes_sprsum2011.pdf#page=2) captions Heather Knowles’s photo of Matthew Lawrence filming an unidentified trawler. The [March 2013 council report, p. 14](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/38_sac_minutes.pdf#page=14) identifies Lawrence and Deborah Marx as the sanctuary’s video production team at that time. Neither source assigns individual credits for the 2009 edit. The most useful archive record would tie the opening title to the original clips or a dated edit list.
 
@@ -119,11 +119,26 @@ Ten of the 18 entries in the publisher’s *Totals* sheet use an `STB-` label. T
 
 [NOAA’s management plan, activity MH 3.3 on PDF page 42](https://stellwagen.noaa.gov/media/docs/2023-sbnms-final-management-plan.pdf#page=42) describes an inventory of sites and survey targets. We have no verified link between those inventory records and the study labels. A public catalog reference or a staff-confirmed search term could help locate older images. Please keep locations and restricted records private.
 
+## Dating the council dive
+
+**Friday, August 14, 2009** is the best documented date for the Sanctuary Advisory Council dive. The evidence comes from the dive team. AI read the records below and the comparison awaits human review.
+
+- **Presentation.** Heather Knowles and Matt Lawrence, *Recreational Diving in the Sanctuary and the SAC Dive*, Plymouth, October 22, 2009. Slide 4 dates the dive to August 14. Slide 5 describes documenting an unidentified fishing vessel with measurements, stills and video. The [meeting minutes, page 10](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/sac28minutes.pdf#page=10) record the screening.
+- **Photographs by Heather Knowles.** All 25 JPEGs in the 2009 folder have August 14 in the EXIF field `DateTimeOriginal`. The first reading is 10:34:47 and the last is 10:59:02 on a Nikon D70s. These are 25 files from one camera. The clock’s time zone and accuracy are unknown.
+
+| Image in the sequence | Camera date | Camera time |
+| --- | --- | --- |
+| DSC_2811a | 2009-08-14 | 10:34:47 |
+| DSC_2835a | 2009-08-14 | 10:41:54 |
+| DSC_2866a | 2009-08-14 | 10:59:02 |
+
+The [fall dive report, pages 7–8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) connects the trip to the trawler. The slide deck and photo collection are held by the project. The date of the loss remains unknown. Dating the dive also leaves open when each video shot was recorded and whether the sanctuary’s November upload matches the October screening.
+
 ## Where to look in an August dive log
 
 The [dive newsletter, pp. 7–8](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=7) describes a Friday in mid-August 2009. It also says *Gauntlet* visited *Paul Palmer* the same weekend. A dated entry for either trip could help find the other. There is no statement that the second visit fell on Sunday.
 
-**Try August 14–16 first, then August 21–23.** The Friday readings are very similar. Sunday is what separates these weekends in two regional buoy records. August 7–9 was calm too. We kept all four full Friday-to-Sunday weekends in the data.
+Our earlier weather comparison put August 14–16 first and August 21–23 second. Sunday separated those weekends at both regional buoys. Friday readings were very similar. The dated slides and camera records now give a direct check on that search order.
 
 | Weekend | NOAA 44013 Fri / Sat / Sun | NERACOOS A01 Fri / Sat / Sun |
 | --- | --- | --- |
@@ -241,7 +256,7 @@ The [archived August 25–26, 2012 dive report](https://web.archive.org/web/2015
 | [DSC_6308b.jpg](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6308b.jpg) | 11:16:17 | Wheel, spokes and console |
 | [DSC_6311b.jpg](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6311b.jpg) | 11:17:46 | Lever bases, pivots and surroundings |
 
-The filenames and clock readings give an archive search a narrow interval. Both files report a Nikon D70s. The time zone and clock accuracy are unknown. A camera roll could contain other angles between or beside them. We have no evidence that any intervening photographs were taken or kept. A frame that links the levers to a radio face, label or mounting plate would help.
+The corresponding files DSC_6308a and DSC_6311a in Heather Knowles’s 2012 collection record the same two times. Both are 3008 × 2000 pixels. The 11 files from that dive include neither 6309 nor 6310. We do not know whether those frames were taken or kept. A wider view linking the levers to a radio face, label or mounting plate would help.
 
 ### Comparing controls
 
