@@ -21,7 +21,7 @@ Open **Sources and record IDs** on a boat to find its references. The Coast Guar
 
 [*Alligator*, 529506](https://titaniumshovel.github.io/project-salvage/hulls/?boat=529506#example) is a separate example outside the 475. The [recovered float](newspapers.md#alligator-and-the-recovered-float) does not place the sinking. The [registry](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129659&seq=86) gives a breadth of 16.6 ft. Registered breadth is 2.4 ft below a stern measurement of unknown error. This weighs against Alligator but does not exclude it. The [dive newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) gives no measurement uncertainty.
 
-The drift test is inconclusive and carries no weight in this assessment. Some modeled paths ended early. A cutter’s weather report does not establish the raft recovery position, and a raft position alone would not locate the hull. A dated image showing the working deck would be more useful.
+The drift test is inconclusive and carries no weight in this assessment. Some modeled paths ended early. A cutter’s weather report does not establish the raft recovery position, and a raft position alone would not locate the hull. A dated image showing the working deck would be more useful. The [Palatka yard reports](newspapers.md#who-built-martha-m) suggest where to look for a launch photograph.
 
 ## Which records entered the comparison?
 

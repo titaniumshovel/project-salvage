@@ -2,6 +2,8 @@
 
 **AI analysis awaiting human review · December 22, 2026.** The Stellwagen trawler remains unidentified. The four boats whose losses or groundings we checked are earlier comparisons, all rated **Unlikely**. These articles help check where events happened and what equipment was available. The [475-boat comparison](comparison.md) remains paused.
 
+Jump to the [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
+
 The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. We checked the printed pages and cite the ones that change the interpretation.
 
 ## Sue C. II and the midnight boundary
@@ -38,6 +40,20 @@ The [October 3, 1978 Boston Globe, p. 5](https://www.newspapers.com/image/436994
 
 The [registered breadth comparison](comparison.md#why-alligator-remains-unlikely) has unknown measurement error. The exploratory drift calculation adds no weight. A dated dockside view or refit record linking the names *Martha M.* and *Alligator* to number 529506 would help compare the house and gear.
 
+The [Lynn Daily Item, October 4, p. 6](https://www.newspapers.com/image/947781452/) puts the discovery of debris at 2 am Tuesday, October 3. The [Daily Hampshire Gazette, October 5, p. 28](https://www.newspapers.com/image/833647893/) says the recovery was Monday, October 2. The reports may describe different observations. The cutter’s log could help distinguish sightings from recoveries. Neither account fixes the loss position.
+
+### Who built Martha M.?
+
+The [Coast Guard name index](https://books.google.com/books?id=p3GCc9KDuV0C&pg=PA1793#v=onepage&q=529506&f=true) connects *Martha M.* to *Alligator*, official number 529506. The [1976 register](https://books.google.com/books?id=utksmoKGzUYC&pg=PA60#v=onepage&q=529506&f=true) puts the build in Palatka, Florida, in 1970. [BoatInfoWorld](https://www.boatinfoworld.com/registration.asp?vn=8801) attributes the boat to Southern Marine Corp. That attribution still needs a builder’s record.
+
+We can now place the yard there before 1970. The [Daytona Beach Morning Journal, August 2, 1968, p. 3](https://www.newspapers.com/image/1238435499/) reports that Kennedy Brown’s crew built the steel clam boat *Valerie E* at Stokes Landing. Read the last paragraph of “Outlook Bright For Area Boat Building Enterprise.” Brown names Southern Marine Corp. and describes a proposed move to Brown’s Landing.
+
+The [Florida Times-Union, May 13, 1973, section B](https://www.newspapers.com/image/1262092958/) puts the yard at Stokes Landing and describes an earlier operation at Brown’s Landing. Evelyn Long photographed Kennedy Brown and his son in a wheelhouse. Her story describes the clam boat *Cora Jean Snow II*. The [Florida corporate record](https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domp-322358-0a843e56-23b2-4167-83b7-7fb042c58862&directionType=Initial&inquirytype=EntityName&listNameOrder=SOUTHERNMARINE+2150970&searchNameOrder=SOUTHERNMARINE+3223580&searchTerm=SOUTHERN+MARINE+INC.) lists the Brown family and a 1975 address change. The reports leave the sequence of moves uncertain. Neither launch account names *Martha M.*
+
+[Jacksonville Public Library](https://jaxpubliclibrary.org/research/collections/florida-times-union-editorial-archive-collection) holds the paper’s original photographs, negatives and subject files. The May 1973 feature gives us a date and byline to search. We have yet to locate a file for the yard or this boat.
+
+**Can you help?** A 1970 delivery book, yard photograph or builder’s certificate naming *Martha M.*, 529506 or the [1971 managing owner](https://books.google.com/books?id=Rt0jAQAAIAAJ&pg=PA1387#v=onepage&q=529506&f=true), Aries Fishing Corp., could test the attribution. A builder match would still leave the wreck’s identity open.
+
 ## The separate Atlantis search
 
 The [November 3, 1992 Herald News, p. 2](https://www.newspapers.com/image/1307390048/) says the New Bedford dragger was last seen a week earlier, which points to October 27. The initial search began about 25 miles east of Nantucket and expanded substantially. A sighting and an overdue report can fall on different days. The [Millicent Library](https://www.lostfishermen.com/vessel/14/Atlantis) uses October 30 for the disappearance. Lloyd’s *Casualty Returns*, 1992, scan 18, gives a last report 45 miles southeast of Nantucket. The positions still differ. The original Lloyd’s download may require archive access.
@@ -45,6 +61,10 @@ The [November 3, 1992 Herald News, p. 2](https://www.newspapers.com/image/130739
 The [October 10, 1993 Boston Sunday Globe, p. 33](https://www.newspapers.com/image/440555915/) and [continuation on p. 40](https://www.newspapers.com/image/440556081/) describe a possible wreck in about **300 ft of water**. After fishermen reported snagged gear, a private team used a remotely operated vehicle. Its sponsor cited the boom, dimensions and three sonar soundings. A Coast Guard official still planned to review the tape. We have no independent confirmation of that identification.
 
 Those soundings concern a different search. The [three peaks near the Stellwagen trawler](https://titaniumshovel.github.io/project-salvage/sonar/) come from a November 1994 mapping survey in much shallower water. The later reporting about *Atlantis* changes none of the physical scores in the [existing comparison](comparison.md).
+
+## What a refit can change
+
+[Launch and refit photographs of *Lark*](trade-evidence.md#a-refit-worth-seeing) show how a steel side trawler could become a stern boat. Other records describe plans or the reverse change. A [1967 photograph of *Ouingondy*](https://www.newspapers.com/image/1260679658/) shows a deck the paper says could be converted for stern trawling. The [August fleet report](https://www.newspapers.com/image/1260749053/) repeats that possibility. Neither establishes a completed conversion. A [1994 sale notice for *Zelia*, 584492](https://www.newspapers.com/image/440614078/) describes a scalloper converted **from** a stern dragger.
 
 ## What the deck advertisements tell us
 
@@ -70,7 +90,28 @@ The useful distinction is how the crew stored the idle net. A drawing or a worki
 - A [November 30, 1994 Patriot Ledger feature, p. 53](https://www.newspapers.com/image/1332245218/) led us to the [November survey archive](https://pubs.usgs.gov/publication/ofr98222). The dates on individual lines let us check the [three sonar peaks](https://titaniumshovel.github.io/project-salvage/sonar/).
 - The [February 4, 1997 Patriot Ledger, p. 17](https://www.newspapers.com/image/1346114201/) points to an earlier underwater camera. [MIT’s November 1995 report](https://news.mit.edu/1995/sub-1108) confirms Odyssey IIB collected bottom video and acoustics at Stellwagen. It describes a 65 m dive near the seafloor, much deeper than this wreck. No track or frame links that deployment to the trawler.
 - A [February 8, 1999 follow-up, p. 18](https://www.newspapers.com/image/1346184353/) mentions fine resolution. We used the [survey specifications and limitations](sonar.md#what-would-change-the-conclusion) for interpretation.
-- In [The Recorder, July 23, 2005, p. 7](https://www.newspapers.com/image/842323004/), Jay Lindsay reported that the regional survey had revealed dozens of wrecks. The story does not identify this trawler. It prompted a [check of the USGS camera coverage](sonar.md#how-close-did-the-cameras-get). The nearest indexed photograph and video track both fell short of the wreck.
+- In [The Recorder, July 23, 2005, p. 7](https://www.newspapers.com/image/842323004/), Jay Lindsay reported that the regional survey had revealed dozens of wrecks. The story does not identify this trawler. It prompted a [check of the USGS camera coverage](sonar.md#how-close-did-the-cameras-get). The closest USGS photo position and mapped video track both fell short of the wreck.
+
+## Does an early survey establish a sinking date?
+
+**We found no early report tying this particular hull to a survey target.** The date a paper printed a picture, the date a crew recorded it and the date someone recognized a wreck can be years apart.
+
+| Report | What it establishes |
+| --- | --- |
+| [Patriot Ledger, May 2, 1995, p. 4](https://www.newspapers.com/image/1346780819/) | Researchers proposed comparing areas open and closed to fishing. The article leaves the sites undecided. The later [photography study](sonar.md#two-other-camera-projects) needs its own coverage check. |
+| [Boston Globe, August 30, 2002, p. 43](https://www.newspapers.com/image/442674687/) | The Globe reported 50 other anomalies when officials announced the identification of *Portland*. [NOAA’s announcement](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease08_29_02.html) counted more than 50 unusual features, including the *Portland* target. |
+| [Boston Globe, April 15, 2004, Globe South, p. 7](https://www.newspapers.com/image/443554986/) | The program described 16 investigations and 12 historic wrecks. The [sanctuary action plan, p. 1](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/workinggroups/wgpdf/mhraction.pdf#page=1) also reports 12 wrecks located. Researchers drew on tips as well as the map. |
+| [Patriot Ledger, July 11, 2005, p. 1](https://www.newspapers.com/image/1346291496/) and [p. 2](https://www.newspapers.com/image/1346291503/) | Dan DeLeo describes work begun in 1994. [Another edition](https://www.newspapers.com/image/1332569652/) carries the same story. Its count of more than 50 wrecks gives no individual survey date or attribution for this trawler. |
+| [Boston Globe, July 10, 2006, p. 24](https://www.newspapers.com/image/443822295/) and [July 15, B1](https://www.newspapers.com/image/443639132/) and [B3](https://www.newspapers.com/image/443639163/) | The expedition report mentions wooden upright pieces and a separate sailing wreck carrying granite. [NOAA’s broadcast notice](https://sanctuaries.noaa.gov/news/press/2006/pr051506.html) names *Frank A. Palmer* and *Louise B. Crary*. The [fall account, p. 3](https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/archive/news/pdfs/sanctuarywatch/sw7_3.pdf#page=3) confirms the broadcast focused on *Frank A. Palmer*. |
+| [Patriot Ledger, June 5, 2007, p. 12](https://www.newspapers.com/image/1332760436/) | The story concerns *Paul Palmer*, a different coal schooner lost in 1913. The [2007 condition report, pp. 5–6](https://www.govinfo.gov/content/pkg/GOVPUB-C55-PURL-gpo183757/pdf/GOVPUB-C55-PURL-gpo183757.pdf#page=11) counts 18 historic wreck sites, five identified by name. |
+
+These totals cover different things. We cannot subtract one from another to count undiscovered wrecks. The [team’s methods, section H, pp. 35–36](https://npgallery.nps.gov/GetAsset/2c6e6977-e299-421c-8d78-a1c9038c7bd9#page=37) explain how fishermen’s snags, reported losses and features picked out on the shaded relief map led to sonar searches for eastern-rig draggers. Some map features proved to be geology or errors. A field sheet connecting a dated survey line to a recognizable feature of the unidentified trawler would change what we can say.
+
+### Did a fishing crew record it by accident?
+
+A [June 2007 news brief](https://www.newspapers.com/image/444410657/) and [NOAA’s project description](https://sanctuaries.noaa.gov/news/press/2007/pr061207.html) identify the Scituate crew of *Barbara L. Peters*. They recorded where and when they recovered lost gear. [The August report](https://www.newspapers.com/image/1332732705/) and [its continuation](https://www.newspapers.com/image/1332732710/) describe a trip. [The July 2008 follow-up](https://www.newspapers.com/image/444346025/) reports a total weight across 14 months. Recovery of loose netting cannot establish a wreck below it.
+
+[NOAA described a proposed camera tow](https://sanctuaries.noaa.gov/news/features/0108_marine_debris.html). [The February 2009 council minutes, pp. 7–8](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/26th_sac_minutes.pdf#page=7) say the crew tried to keep the towed camera clear of wrecks because it responded slowly to steering. We have no tow or recovery entry linked to this hull. A dated note describing a fixed steel obstruction, a detached house or a reel would be worth comparing. Please leave location details out of public comments.
 
 ## Limits of this search
 

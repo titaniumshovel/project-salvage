@@ -124,11 +124,11 @@ Video by Stellwagen Bank National Marine Sanctuary. The [closing credits](https:
 
 The [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimated 55 feet from a width of 19 feet. The [dive team’s wreck page](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) give 65 feet. We don’t know whether the sources for 65 feet are independent. The full length remains unknown.
 
-### What happened after the rescue?
+### Do you have a Palatka yard photo?
 
-A May 1989 news caption said crews refloated Rebecca Ann II. A July report still had the boat on its side, secured to a ledge off Maine. That conflict led us back to the original reports. We also checked three other boats.
+We’re looking for a 1970 photo or delivery record for Martha M., later Alligator. A 1968 article places Southern Marine at Stokes Landing in Florida. The boat remains an unlikely match, but a photo could show how its wheelhouse and gear compare.
 
-[Read the reports on four boats](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
+[Read the yard reports](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m)
 
 ### Wheelhouse photos and window markings
 
@@ -1546,7 +1546,7 @@ A [November 1994 newspaper story](https://www.newspapers.com/image/1332245218/) 
 
 The Frederick G. Creed recorded 209 usable depth readings in our 30 m comparison area on November 13 and 71 on November 14. Their medians were 29.18 and 29.21 m. The depths at the three peaks were close to the surrounding bottom. The earlier pass showed no clear repeat.
 
-Could a seabed camera settle the question? The closest of [10,624 mapped photographs](https://pubs.usgs.gov/ds/469/html/DataCatalog.html) was about 1.43 km away. The nearest video track we checked passed about 185 m away. Those distances come from survey indexes. We still need a dated view of the wreck itself. [See which surveys we checked](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get).
+The closest of [10,624 USGS photo positions](https://pubs.usgs.gov/ds/469/html/DataCatalog.html) was about 1.43 km away. The nearest mapped video track passed about 185 m away. NOAA recorded a bottom photograph at a station about 650 m away in June 2008. The camera looked at sediment directly beneath a sampler. [Compare the six surveys](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get).
 
 A [1999 article](https://www.newspapers.com/image/1346184353/) gives a figure of four inches for resolution. The survey manual distinguishes horizontal detail from vertical precision. At the stated speed, its rule of thumb for horizontal detail here gives roughly three meters. The actual footprint varies, especially near the edge of the swath.
 
@@ -2386,15 +2386,19 @@ Run `python3 analysis/apparent_scale.py` with standard Python. Run `python3 anal
 
 # When the pilothouse moved forward
 
-*Project Salvage · National Fisherman, 1975–76 · Reviewed December 22, 2026*
+*Project Salvage · A 1962 launch and National Fisherman, 1975–76 · Reviewed December 22, 2026*
 
-**AI research awaiting independent human review.** These are comparisons with other boats. The trawler on Stellwagen Bank remains unidentified. The page links open the original scans at the Internet Archive. The last column of the [source index](https://titaniumshovel.github.io/project-salvage/notes/trade-sources.csv) records the image checksums.
+**AI research awaiting independent human review.** These are comparisons with other boats. The trawler on Stellwagen Bank remains unidentified. The [source index](https://titaniumshovel.github.io/project-salvage/notes/trade-sources.csv) gives checksums for the *National Fisherman* scans at the Internet Archive. The 1962 newspaper photograph may require subscriber access.
 
 ## A refit worth seeing
 
-In February 1975, Henry S. Galus described the conversion of *Lark*, a New Bedford steel side trawler launched in 1962. She measured 50 × 16 ft. Look at the broadside before the work, then the two photographs on the right of [February 1975, 10-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n57/mode/1up). At D.N. Kelley & Sons in Fairhaven, the crew moved the wheelhouse forward. **The net reel went where the wheelhouse used to stand.** The crew cut the stern rail down to deck level, put a section of six-inch pipe at the opening as a roller, and replated the old wheelhouse footprint.
+Start with [Bill McGee’s launch photograph, May 1, 1962, p. 13](https://www.newspapers.com/image/1266822723/). The New Bedford *Standard-Times* identifies a 48-foot steel dragger named *Lark*, built by Gladding-Hearn in Somerset for Gerald McCarthy. The [1965 federal register, scan 379](https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=379) lists *Lark* 288251 at 46 × 16 ft. Several boats share the name on that page. Look for Somerset and 1962.
+
+In his February 1975 account, Henry S. Galus names the same builder, town, year and captain. He gives 50 × 16 ft. Look at the broadside before the work, then the two photographs on the right of [February 1975, 10-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n57/mode/1up). At D.N. Kelley & Sons in Fairhaven, the crew moved the wheelhouse forward. **The net reel went where the wheelhouse used to stand.** The crew cut the stern rail down to deck level, put a section of six-inch pipe at the opening as a roller, and replated the old wheelhouse footprint.
 
 The [continuation on 21-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n68/mode/1up) describes how Hathaway fitted the winching machinery into the remaining space, with a unit on either side of the relocated house. Its 5 × 7 ft figure refers to the **interior** of *Lark*’s house. The net covers the middle of the reel in the photograph. That view shows a support and an end plate, but it cannot answer the question about our smaller center plate.
+
+The [yard list, hull 68](https://navalmarinearchive.com/sbh/shipyards/small/gladdinghearn.html) connects the captain and the official number. The three reports give lengths of 46, 48 and 50 ft. They don’t establish that the yard lengthened the hull or give a conversion factor for other boats. The [NTSB citation, PDF p. 4](https://www.ntsb.gov/safety/safety-recs/recletters/M88_52_57.pdf#page=4) places the loss near Nantucket in October 1987. We use *Lark* to understand refits.
 
 **What to look for in a family album.** Two dated photos of one boat, taken before and after a refit, could explain why a launch photo looks wrong. Look for the position of the house relative to the mast, a changed stern rail, where the net crosses it, and what supports the reel. A yard invoice or a date penciled on the back would help establish the sequence.
 
@@ -2487,7 +2491,7 @@ Open **Sources and record IDs** on a boat to find its references. The Coast Guar
 
 [*Alligator*, 529506](https://titaniumshovel.github.io/project-salvage/hulls/?boat=529506#example) is a separate example outside the 475. The [recovered float](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#alligator-and-the-recovered-float) does not place the sinking. The [registry](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129659&seq=86) gives a breadth of 16.6 ft. Registered breadth is 2.4 ft below a stern measurement of unknown error. This weighs against Alligator but does not exclude it. The [dive newsletter](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) gives no measurement uncertainty.
 
-The drift test is inconclusive and carries no weight in this assessment. Some modeled paths ended early. A cutter’s weather report does not establish the raft recovery position, and a raft position alone would not locate the hull. A dated image showing the working deck would be more useful.
+The drift test is inconclusive and carries no weight in this assessment. Some modeled paths ended early. A cutter’s weather report does not establish the raft recovery position, and a raft position alone would not locate the hull. A dated image showing the working deck would be more useful. The [Palatka yard reports](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m) suggest where to look for a launch photograph.
 
 ## Which records entered the comparison?
 
@@ -2732,7 +2736,7 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 ## How to read the survey
 
-The [November 1994 USGS release, Open-File Report 98-222](https://pubs.usgs.gov/publication/ofr98222) includes processed soundings and echo samples. On the first disc, see the survey description in README.HTM. The Canadian survey ship *Frederick G. Creed* used a 95 kHz Simrad EM 1000 with 60 beams. A ping is one sound transmission. We examined the sequence of samples recorded for each beam after that transmission.
+The [USGS archive of the November 1994 survey, Open-File Report 98-222](https://pubs.usgs.gov/publication/ofr98222) includes processed soundings and echo samples. On the first disc, see the survey description in README.HTM. The Canadian survey ship *Frederick G. Creed* used a 95 kHz Simrad EM 1000 with 60 beams. A ping is one sound transmission. We examined the sequence of samples recorded for each beam after that transmission.
 
 The project compared beam centers within 30 m of the reference for the unidentified trawler. The table separates ordinary depth picks from those marked 22. A flag needs interpretation. It cannot identify the source of an echo.
 
@@ -2787,11 +2791,29 @@ A [2005 newspaper report](https://www.newspapers.com/image/842323004/) led to a 
 | [R/V Auk](https://doi.org/10.5066/P9ERNGJ2), 2016–19 | 233 video tracks | 754 m |
 | [R/V Auk](https://doi.org/10.5066/P9G7QARQ), 2020–21 | 168 video tracks | 937 m |
 
-The nearest indexed still was taken in 1996. Its [downward view](https://pubs.usgs.gov/ds/469/html/SeabedPhotos.html) covered only about **76 × 51 cm**. We checked the distances using both sets of position fields in the photo release and repeated the calculation on a projected map. All three checks picked the same frame.
+The closest still in the USGS photo index was taken in 1996. Its [downward view](https://pubs.usgs.gov/ds/469/html/SeabedPhotos.html) covered only about **76 × 51 cm**. We checked the distances using both sets of position fields in the photo release and repeated the calculation on a projected map. All three checks picked the same frame.
 
 We measured to the closest point along each of 157,481 video track segments, including the stretches between recorded fixes. The closest approach was also in 1996. These are rounded distances to mapped positions. Navigation errors and the camera’s offset from the vessel can affect them. We reviewed the indexes, without inspecting the underlying tapes or photos for this test. None of these collections establishes whether the wreck was present in 1994. Other surveys may have followed different paths.
 
-[Download the four coverage totals](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv) · [Follow the newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#from-the-newspaper-to-dated-data)
+## Two other camera projects
+
+**Habitat photographs, 1998–2005.** A [1995 proposal](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date) led us to check a later study of fishing closures. We cannot establish that one became the other. We aligned [Figure 1 of NOAA report ONMS-10-05](https://repository.library.noaa.gov/view/noaa/10735/noaa_10735_DS1.pdf#page=12) to six corners of the [sanctuary boundary](https://sanctuaries.noaa.gov/library/coord_sbnms.html). The closest of eight station symbols was about **7.7 km** away. We repeated the fit in two coordinate systems, dropping each corner in turn. The closest symbol stayed over 7.5 km away. This tests the sensitivity of the map reading, without establishing an error bound.
+
+The report analyzes gravel and boulder habitats. Those stations were farther away still, at least about 11.6 km. The researchers describe taking pictures within about half a kilometer of the stations. The map also shows sand and mud sites. We cannot assume all the cruises used the same equipment or followed the same paths.
+
+**Sediment samples, June 2008.** We compared all 33 station positions in [NOAA’s Table 1](https://repository.library.noaa.gov/view/noaa/9290/noaa_9290_DS1.pdf#page=16) using distances on the WGS84 ellipsoid. The closest was about **650 m** away. Its [daily log entry](https://repository.library.noaa.gov/view/noaa/9290/noaa_9290_DS1.pdf#page=22) records bottom photography. The [camera on the sampler](https://repository.library.noaa.gov/view/noaa/9290/noaa_9290_DS1.pdf#page=8) fired just before the grab touched bottom. That photograph would show the sediment at the station. It would tell us little about a wreck hundreds of meters away.
+
+Station counts differ from picture counts. The log repeats a station number and some identifiers and dates differ between tables. The closest station agrees across the two records. We checked the published positions and methods, without examining individual frames from either project.
+
+[Download all six coverage checks](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv) · [Follow the newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date)
+
+## What did the 2003 survey add?
+
+NOAA sent the *Thomas Jefferson* to check the earlier *Creed* soundings. The reports for [W00040, p. 7](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=7) and [W00041, p. 7](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=7) each describe four check lines during September 29–October 4, 2003. A ship could cross a sheet boundary, so we have no basis for adding those counts. [The instructions, section 6.4](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/OPR-A397-TJ-03.pdf#page=11) left spacing and direction to the commanding officer.
+
+NOAA found discrepancies between the surveys and used the earlier *Creed* data for the final depth surfaces. See [W00040, p. 29](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=29) and [W00041, p. 26](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=26). The 2003 date on the catalog cannot date a shape seen in those grids.
+
+The archive lists raw and processed data for [W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html) and marks source data unavailable for [W00040](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html). The catalog does not say which vessel’s records survive. The first step is to check the file list for *Thomas Jefferson* navigation records. Those could tell us whether a usable strip reached the site. We have no confirmed crossing.
 
 ## What would change the conclusion?
 
@@ -2812,6 +2834,8 @@ A dated independent pass with recognizable structure or a survey note linking an
 # What the newspapers changed
 
 **AI analysis awaiting human review · December 22, 2026.** The Stellwagen trawler remains unidentified. The four boats whose losses or groundings we checked are earlier comparisons, all rated **Unlikely**. These articles help check where events happened and what equipment was available. The [475-boat comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) remains paused.
+
+Jump to the [Palatka boatyard](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m), [refit photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-a-refit-can-change) or [survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date).
 
 The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. We checked the printed pages and cite the ones that change the interpretation.
 
@@ -2849,6 +2873,20 @@ The [October 3, 1978 Boston Globe, p. 5](https://www.newspapers.com/image/436994
 
 The [registered breadth comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#why-alligator-remains-unlikely) has unknown measurement error. The exploratory drift calculation adds no weight. A dated dockside view or refit record linking the names *Martha M.* and *Alligator* to number 529506 would help compare the house and gear.
 
+The [Lynn Daily Item, October 4, p. 6](https://www.newspapers.com/image/947781452/) puts the discovery of debris at 2 am Tuesday, October 3. The [Daily Hampshire Gazette, October 5, p. 28](https://www.newspapers.com/image/833647893/) says the recovery was Monday, October 2. The reports may describe different observations. The cutter’s log could help distinguish sightings from recoveries. Neither account fixes the loss position.
+
+### Who built Martha M.?
+
+The [Coast Guard name index](https://books.google.com/books?id=p3GCc9KDuV0C&pg=PA1793#v=onepage&q=529506&f=true) connects *Martha M.* to *Alligator*, official number 529506. The [1976 register](https://books.google.com/books?id=utksmoKGzUYC&pg=PA60#v=onepage&q=529506&f=true) puts the build in Palatka, Florida, in 1970. [BoatInfoWorld](https://www.boatinfoworld.com/registration.asp?vn=8801) attributes the boat to Southern Marine Corp. That attribution still needs a builder’s record.
+
+We can now place the yard there before 1970. The [Daytona Beach Morning Journal, August 2, 1968, p. 3](https://www.newspapers.com/image/1238435499/) reports that Kennedy Brown’s crew built the steel clam boat *Valerie E* at Stokes Landing. Read the last paragraph of “Outlook Bright For Area Boat Building Enterprise.” Brown names Southern Marine Corp. and describes a proposed move to Brown’s Landing.
+
+The [Florida Times-Union, May 13, 1973, section B](https://www.newspapers.com/image/1262092958/) puts the yard at Stokes Landing and describes an earlier operation at Brown’s Landing. Evelyn Long photographed Kennedy Brown and his son in a wheelhouse. Her story describes the clam boat *Cora Jean Snow II*. The [Florida corporate record](https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domp-322358-0a843e56-23b2-4167-83b7-7fb042c58862&directionType=Initial&inquirytype=EntityName&listNameOrder=SOUTHERNMARINE+2150970&searchNameOrder=SOUTHERNMARINE+3223580&searchTerm=SOUTHERN+MARINE+INC.) lists the Brown family and a 1975 address change. The reports leave the sequence of moves uncertain. Neither launch account names *Martha M.*
+
+[Jacksonville Public Library](https://jaxpubliclibrary.org/research/collections/florida-times-union-editorial-archive-collection) holds the paper’s original photographs, negatives and subject files. The May 1973 feature gives us a date and byline to search. We have yet to locate a file for the yard or this boat.
+
+**Can you help?** A 1970 delivery book, yard photograph or builder’s certificate naming *Martha M.*, 529506 or the [1971 managing owner](https://books.google.com/books?id=Rt0jAQAAIAAJ&pg=PA1387#v=onepage&q=529506&f=true), Aries Fishing Corp., could test the attribution. A builder match would still leave the wreck’s identity open.
+
 ## The separate Atlantis search
 
 The [November 3, 1992 Herald News, p. 2](https://www.newspapers.com/image/1307390048/) says the New Bedford dragger was last seen a week earlier, which points to October 27. The initial search began about 25 miles east of Nantucket and expanded substantially. A sighting and an overdue report can fall on different days. The [Millicent Library](https://www.lostfishermen.com/vessel/14/Atlantis) uses October 30 for the disappearance. Lloyd’s *Casualty Returns*, 1992, scan 18, gives a last report 45 miles southeast of Nantucket. The positions still differ. The original Lloyd’s download may require archive access.
@@ -2856,6 +2894,10 @@ The [November 3, 1992 Herald News, p. 2](https://www.newspapers.com/image/130739
 The [October 10, 1993 Boston Sunday Globe, p. 33](https://www.newspapers.com/image/440555915/) and [continuation on p. 40](https://www.newspapers.com/image/440556081/) describe a possible wreck in about **300 ft of water**. After fishermen reported snagged gear, a private team used a remotely operated vehicle. Its sponsor cited the boom, dimensions and three sonar soundings. A Coast Guard official still planned to review the tape. We have no independent confirmation of that identification.
 
 Those soundings concern a different search. The [three peaks near the Stellwagen trawler](https://titaniumshovel.github.io/project-salvage/sonar/) come from a November 1994 mapping survey in much shallower water. The later reporting about *Atlantis* changes none of the physical scores in the [existing comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md).
+
+## What a refit can change
+
+[Launch and refit photographs of *Lark*](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#a-refit-worth-seeing) show how a steel side trawler could become a stern boat. Other records describe plans or the reverse change. A [1967 photograph of *Ouingondy*](https://www.newspapers.com/image/1260679658/) shows a deck the paper says could be converted for stern trawling. The [August fleet report](https://www.newspapers.com/image/1260749053/) repeats that possibility. Neither establishes a completed conversion. A [1994 sale notice for *Zelia*, 584492](https://www.newspapers.com/image/440614078/) describes a scalloper converted **from** a stern dragger.
 
 ## What the deck advertisements tell us
 
@@ -2881,7 +2923,28 @@ The useful distinction is how the crew stored the idle net. A drawing or a worki
 - A [November 30, 1994 Patriot Ledger feature, p. 53](https://www.newspapers.com/image/1332245218/) led us to the [November survey archive](https://pubs.usgs.gov/publication/ofr98222). The dates on individual lines let us check the [three sonar peaks](https://titaniumshovel.github.io/project-salvage/sonar/).
 - The [February 4, 1997 Patriot Ledger, p. 17](https://www.newspapers.com/image/1346114201/) points to an earlier underwater camera. [MIT’s November 1995 report](https://news.mit.edu/1995/sub-1108) confirms Odyssey IIB collected bottom video and acoustics at Stellwagen. It describes a 65 m dive near the seafloor, much deeper than this wreck. No track or frame links that deployment to the trawler.
 - A [February 8, 1999 follow-up, p. 18](https://www.newspapers.com/image/1346184353/) mentions fine resolution. We used the [survey specifications and limitations](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-would-change-the-conclusion) for interpretation.
-- In [The Recorder, July 23, 2005, p. 7](https://www.newspapers.com/image/842323004/), Jay Lindsay reported that the regional survey had revealed dozens of wrecks. The story does not identify this trawler. It prompted a [check of the USGS camera coverage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get). The nearest indexed photograph and video track both fell short of the wreck.
+- In [The Recorder, July 23, 2005, p. 7](https://www.newspapers.com/image/842323004/), Jay Lindsay reported that the regional survey had revealed dozens of wrecks. The story does not identify this trawler. It prompted a [check of the USGS camera coverage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get). The closest USGS photo position and mapped video track both fell short of the wreck.
+
+## Does an early survey establish a sinking date?
+
+**We found no early report tying this particular hull to a survey target.** The date a paper printed a picture, the date a crew recorded it and the date someone recognized a wreck can be years apart.
+
+| Report | What it establishes |
+| --- | --- |
+| [Patriot Ledger, May 2, 1995, p. 4](https://www.newspapers.com/image/1346780819/) | Researchers proposed comparing areas open and closed to fishing. The article leaves the sites undecided. The later [photography study](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-other-camera-projects) needs its own coverage check. |
+| [Boston Globe, August 30, 2002, p. 43](https://www.newspapers.com/image/442674687/) | The Globe reported 50 other anomalies when officials announced the identification of *Portland*. [NOAA’s announcement](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease08_29_02.html) counted more than 50 unusual features, including the *Portland* target. |
+| [Boston Globe, April 15, 2004, Globe South, p. 7](https://www.newspapers.com/image/443554986/) | The program described 16 investigations and 12 historic wrecks. The [sanctuary action plan, p. 1](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/workinggroups/wgpdf/mhraction.pdf#page=1) also reports 12 wrecks located. Researchers drew on tips as well as the map. |
+| [Patriot Ledger, July 11, 2005, p. 1](https://www.newspapers.com/image/1346291496/) and [p. 2](https://www.newspapers.com/image/1346291503/) | Dan DeLeo describes work begun in 1994. [Another edition](https://www.newspapers.com/image/1332569652/) carries the same story. Its count of more than 50 wrecks gives no individual survey date or attribution for this trawler. |
+| [Boston Globe, July 10, 2006, p. 24](https://www.newspapers.com/image/443822295/) and [July 15, B1](https://www.newspapers.com/image/443639132/) and [B3](https://www.newspapers.com/image/443639163/) | The expedition report mentions wooden upright pieces and a separate sailing wreck carrying granite. [NOAA’s broadcast notice](https://sanctuaries.noaa.gov/news/press/2006/pr051506.html) names *Frank A. Palmer* and *Louise B. Crary*. The [fall account, p. 3](https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/archive/news/pdfs/sanctuarywatch/sw7_3.pdf#page=3) confirms the broadcast focused on *Frank A. Palmer*. |
+| [Patriot Ledger, June 5, 2007, p. 12](https://www.newspapers.com/image/1332760436/) | The story concerns *Paul Palmer*, a different coal schooner lost in 1913. The [2007 condition report, pp. 5–6](https://www.govinfo.gov/content/pkg/GOVPUB-C55-PURL-gpo183757/pdf/GOVPUB-C55-PURL-gpo183757.pdf#page=11) counts 18 historic wreck sites, five identified by name. |
+
+These totals cover different things. We cannot subtract one from another to count undiscovered wrecks. The [team’s methods, section H, pp. 35–36](https://npgallery.nps.gov/GetAsset/2c6e6977-e299-421c-8d78-a1c9038c7bd9#page=37) explain how fishermen’s snags, reported losses and features picked out on the shaded relief map led to sonar searches for eastern-rig draggers. Some map features proved to be geology or errors. A field sheet connecting a dated survey line to a recognizable feature of the unidentified trawler would change what we can say.
+
+### Did a fishing crew record it by accident?
+
+A [June 2007 news brief](https://www.newspapers.com/image/444410657/) and [NOAA’s project description](https://sanctuaries.noaa.gov/news/press/2007/pr061207.html) identify the Scituate crew of *Barbara L. Peters*. They recorded where and when they recovered lost gear. [The August report](https://www.newspapers.com/image/1332732705/) and [its continuation](https://www.newspapers.com/image/1332732710/) describe a trip. [The July 2008 follow-up](https://www.newspapers.com/image/444346025/) reports a total weight across 14 months. Recovery of loose netting cannot establish a wreck below it.
+
+[NOAA described a proposed camera tow](https://sanctuaries.noaa.gov/news/features/0108_marine_debris.html). [The February 2009 council minutes, pp. 7–8](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/26th_sac_minutes.pdf#page=7) say the crew tried to keep the towed camera clear of wrecks because it responded slowly to steering. We have no tow or recovery entry linked to this hull. A dated note describing a fixed steel obstruction, a detached house or a reel would be worth comparing. Please leave location details out of public comments.
 
 ## Limits of this search
 
@@ -2947,6 +3010,8 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 
 ## What changed after checking the sources?
 
+- [A 1968 newspaper story](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m) puts Southern Marine at Stokes Landing in Palatka. A dated picture of *Martha M.* or a 1970 yard record could test the builder attribution. [Launch and refit photographs of *Lark*](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#a-refit-worth-seeing) show how much a wheelhouse position can change.
+- [The survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date) separates features seen on maps from wrecks inspected and identified. [NOAA’s 2003 check lines](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-did-the-2003-survey-add) were omitted from the final depth maps.
 - [Newspaper reports](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) place *Sue C. II* south of Nantucket and *Rebecca Ann II* still on a Maine ledge in July 1989. A recovered float leaves the loss position of *Alligator* uncertain. The reported search for *Atlantis* concerned a much deeper wreck. All four remain unlikely.
 - [Period drawings and working boats](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work) show how two nets could turn together. Some drums separated lines instead. A dated refit record or photograph of the bare reel could help tell them apart.
 - [Film and photograph comparisons](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) include a viewer’s observations on two shapes, duplicate exposures and an open question about an earlier visit. A small sample of fishing records gave no local match under the interpretation tested.
@@ -3052,7 +3117,7 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | [1994 survey](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) | [Echo samples](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv), [ranks](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv), [setting changes](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv) and [plot verification](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/sonar_excerpt.py) |
 | [Newspaper checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) | Rescue chronology, grounding reports, period gear advertisements and surveys |
 | [Film and field records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) | Repeated frames, two shape comparisons and fishing record limits |
-| [Seabed camera coverage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get) | [Four USGS collections](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv) covering 10,624 still photo positions and 3,295 video tracks |
+| [Seabed camera coverage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get) | [Six coverage checks](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv) covering 10,624 USGS still photo positions, 3,295 tracks, eight map symbols and 33 sediment stations |
 | [Photo and sonar review](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) | Eleven source images, a viewer’s window observation, [drawing checks](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_sheet.py), and a length sensitivity test |
 | [Photo comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/compare.py) |
 | [Coast Guard records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md) | Counting rules, coverage and export instructions |

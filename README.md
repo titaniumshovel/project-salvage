@@ -31,6 +31,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 ## What changed after checking the sources?
 
+- [A 1968 newspaper story](notes/newspapers.md#who-built-martha-m) puts Southern Marine at Stokes Landing in Palatka. A dated picture of *Martha M.* or a 1970 yard record could test the builder attribution. [Launch and refit photographs of *Lark*](notes/trade-evidence.md#a-refit-worth-seeing) show how much a wheelhouse position can change.
+- [The survey timeline](notes/newspapers.md#does-an-early-survey-establish-a-sinking-date) separates features seen on maps from wrecks inspected and identified. [NOAA’s 2003 check lines](notes/sonar.md#what-did-the-2003-survey-add) were omitted from the final depth maps.
 - [Newspaper reports](notes/newspapers.md) place *Sue C. II* south of Nantucket and *Rebecca Ann II* still on a Maine ledge in July 1989. A recovered float leaves the loss position of *Alligator* uncertain. The reported search for *Atlantis* concerned a much deeper wreck. All four remain unlikely.
 - [Period drawings and working boats](notes/trade-evidence.md#how-a-divided-reel-could-work) show how two nets could turn together. Some drums separated lines instead. A dated refit record or photograph of the bare reel could help tell them apart.
 - [Film and photograph comparisons](notes/field-review.md) include a viewer’s observations on two shapes, duplicate exposures and an open question about an earlier visit. A small sample of fishing records gave no local match under the interpretation tested.
@@ -136,7 +138,7 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | [1994 survey](notes/sonar.md) | [Echo samples](analysis/sonar-excerpts.csv), [ranks](analysis/sonar-ranks.csv), [setting changes](analysis/sonar-settings.csv) and [plot verification](analysis/sonar_excerpt.py) |
 | [Newspaper checks](notes/newspapers.md) | Rescue chronology, grounding reports, period gear advertisements and surveys |
 | [Film and field records](notes/field-review.md) | Repeated frames, two shape comparisons and fishing record limits |
-| [Seabed camera coverage](notes/sonar.md#how-close-did-the-cameras-get) | [Four USGS collections](analysis/camera-coverage.csv) covering 10,624 still photo positions and 3,295 video tracks |
+| [Seabed camera coverage](notes/sonar.md#how-close-did-the-cameras-get) | [Six coverage checks](analysis/camera-coverage.csv) covering 10,624 USGS still photo positions, 3,295 tracks, eight map symbols and 33 sediment stations |
 | [Photo and sonar review](notes/photo-review.md) | Eleven source images, a viewer’s window observation, [drawing checks](analysis/check_sheet.py), and a length sensitivity test |
 | [Photo comparison](notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](analysis/compare.py) |
 | [Coast Guard records](notes/records.md) | Counting rules, coverage and export instructions |

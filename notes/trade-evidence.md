@@ -1,14 +1,18 @@
 # When the pilothouse moved forward
 
-*Project Salvage · National Fisherman, 1975–76 · Reviewed December 22, 2026*
+*Project Salvage · A 1962 launch and National Fisherman, 1975–76 · Reviewed December 22, 2026*
 
-**AI research awaiting independent human review.** These are comparisons with other boats. The trawler on Stellwagen Bank remains unidentified. The page links open the original scans at the Internet Archive. The last column of the [source index](trade-sources.csv) records the image checksums.
+**AI research awaiting independent human review.** These are comparisons with other boats. The trawler on Stellwagen Bank remains unidentified. The [source index](trade-sources.csv) gives checksums for the *National Fisherman* scans at the Internet Archive. The 1962 newspaper photograph may require subscriber access.
 
 ## A refit worth seeing
 
-In February 1975, Henry S. Galus described the conversion of *Lark*, a New Bedford steel side trawler launched in 1962. She measured 50 × 16 ft. Look at the broadside before the work, then the two photographs on the right of [February 1975, 10-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n57/mode/1up). At D.N. Kelley & Sons in Fairhaven, the crew moved the wheelhouse forward. **The net reel went where the wheelhouse used to stand.** The crew cut the stern rail down to deck level, put a section of six-inch pipe at the opening as a roller, and replated the old wheelhouse footprint.
+Start with [Bill McGee’s launch photograph, May 1, 1962, p. 13](https://www.newspapers.com/image/1266822723/). The New Bedford *Standard-Times* identifies a 48-foot steel dragger named *Lark*, built by Gladding-Hearn in Somerset for Gerald McCarthy. The [1965 federal register, scan 379](https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=379) lists *Lark* 288251 at 46 × 16 ft. Several boats share the name on that page. Look for Somerset and 1962.
+
+In his February 1975 account, Henry S. Galus names the same builder, town, year and captain. He gives 50 × 16 ft. Look at the broadside before the work, then the two photographs on the right of [February 1975, 10-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n57/mode/1up). At D.N. Kelley & Sons in Fairhaven, the crew moved the wheelhouse forward. **The net reel went where the wheelhouse used to stand.** The crew cut the stern rail down to deck level, put a section of six-inch pipe at the opening as a roller, and replated the old wheelhouse footprint.
 
 The [continuation on 21-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n68/mode/1up) describes how Hathaway fitted the winching machinery into the remaining space, with a unit on either side of the relocated house. Its 5 × 7 ft figure refers to the **interior** of *Lark*’s house. The net covers the middle of the reel in the photograph. That view shows a support and an end plate, but it cannot answer the question about our smaller center plate.
+
+The [yard list, hull 68](https://navalmarinearchive.com/sbh/shipyards/small/gladdinghearn.html) connects the captain and the official number. The three reports give lengths of 46, 48 and 50 ft. They don’t establish that the yard lengthened the hull or give a conversion factor for other boats. The [NTSB citation, PDF p. 4](https://www.ntsb.gov/safety/safety-recs/recletters/M88_52_57.pdf#page=4) places the loss near Nantucket in October 1987. We use *Lark* to understand refits.
 
 **What to look for in a family album.** Two dated photos of one boat, taken before and after a refit, could explain why a launch photo looks wrong. Look for the position of the house relative to the mast, a changed stern rail, where the net crosses it, and what supports the reel. A yard invoice or a date penciled on the back would help establish the sequence.
 

@@ -6,7 +6,7 @@
 
 ## How to read the survey
 
-The [November 1994 USGS release, Open-File Report 98-222](https://pubs.usgs.gov/publication/ofr98222) includes processed soundings and echo samples. On the first disc, see the survey description in README.HTM. The Canadian survey ship *Frederick G. Creed* used a 95 kHz Simrad EM 1000 with 60 beams. A ping is one sound transmission. We examined the sequence of samples recorded for each beam after that transmission.
+The [USGS archive of the November 1994 survey, Open-File Report 98-222](https://pubs.usgs.gov/publication/ofr98222) includes processed soundings and echo samples. On the first disc, see the survey description in README.HTM. The Canadian survey ship *Frederick G. Creed* used a 95 kHz Simrad EM 1000 with 60 beams. A ping is one sound transmission. We examined the sequence of samples recorded for each beam after that transmission.
 
 The project compared beam centers within 30 m of the reference for the unidentified trawler. The table separates ordinary depth picks from those marked 22. A flag needs interpretation. It cannot identify the source of an echo.
 
@@ -61,11 +61,29 @@ A [2005 newspaper report](https://www.newspapers.com/image/842323004/) led to a 
 | [R/V Auk](https://doi.org/10.5066/P9ERNGJ2), 2016–19 | 233 video tracks | 754 m |
 | [R/V Auk](https://doi.org/10.5066/P9G7QARQ), 2020–21 | 168 video tracks | 937 m |
 
-The nearest indexed still was taken in 1996. Its [downward view](https://pubs.usgs.gov/ds/469/html/SeabedPhotos.html) covered only about **76 × 51 cm**. We checked the distances using both sets of position fields in the photo release and repeated the calculation on a projected map. All three checks picked the same frame.
+The closest still in the USGS photo index was taken in 1996. Its [downward view](https://pubs.usgs.gov/ds/469/html/SeabedPhotos.html) covered only about **76 × 51 cm**. We checked the distances using both sets of position fields in the photo release and repeated the calculation on a projected map. All three checks picked the same frame.
 
 We measured to the closest point along each of 157,481 video track segments, including the stretches between recorded fixes. The closest approach was also in 1996. These are rounded distances to mapped positions. Navigation errors and the camera’s offset from the vessel can affect them. We reviewed the indexes, without inspecting the underlying tapes or photos for this test. None of these collections establishes whether the wreck was present in 1994. Other surveys may have followed different paths.
 
-[Download the four coverage totals](../analysis/camera-coverage.csv) · [Follow the newspaper trail](newspapers.md#from-the-newspaper-to-dated-data)
+## Two other camera projects
+
+**Habitat photographs, 1998–2005.** A [1995 proposal](newspapers.md#does-an-early-survey-establish-a-sinking-date) led us to check a later study of fishing closures. We cannot establish that one became the other. We aligned [Figure 1 of NOAA report ONMS-10-05](https://repository.library.noaa.gov/view/noaa/10735/noaa_10735_DS1.pdf#page=12) to six corners of the [sanctuary boundary](https://sanctuaries.noaa.gov/library/coord_sbnms.html). The closest of eight station symbols was about **7.7 km** away. We repeated the fit in two coordinate systems, dropping each corner in turn. The closest symbol stayed over 7.5 km away. This tests the sensitivity of the map reading, without establishing an error bound.
+
+The report analyzes gravel and boulder habitats. Those stations were farther away still, at least about 11.6 km. The researchers describe taking pictures within about half a kilometer of the stations. The map also shows sand and mud sites. We cannot assume all the cruises used the same equipment or followed the same paths.
+
+**Sediment samples, June 2008.** We compared all 33 station positions in [NOAA’s Table 1](https://repository.library.noaa.gov/view/noaa/9290/noaa_9290_DS1.pdf#page=16) using distances on the WGS84 ellipsoid. The closest was about **650 m** away. Its [daily log entry](https://repository.library.noaa.gov/view/noaa/9290/noaa_9290_DS1.pdf#page=22) records bottom photography. The [camera on the sampler](https://repository.library.noaa.gov/view/noaa/9290/noaa_9290_DS1.pdf#page=8) fired just before the grab touched bottom. That photograph would show the sediment at the station. It would tell us little about a wreck hundreds of meters away.
+
+Station counts differ from picture counts. The log repeats a station number and some identifiers and dates differ between tables. The closest station agrees across the two records. We checked the published positions and methods, without examining individual frames from either project.
+
+[Download all six coverage checks](../analysis/camera-coverage.csv) · [Follow the newspaper trail](newspapers.md#does-an-early-survey-establish-a-sinking-date)
+
+## What did the 2003 survey add?
+
+NOAA sent the *Thomas Jefferson* to check the earlier *Creed* soundings. The reports for [W00040, p. 7](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=7) and [W00041, p. 7](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=7) each describe four check lines during September 29–October 4, 2003. A ship could cross a sheet boundary, so we have no basis for adding those counts. [The instructions, section 6.4](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/OPR-A397-TJ-03.pdf#page=11) left spacing and direction to the commanding officer.
+
+NOAA found discrepancies between the surveys and used the earlier *Creed* data for the final depth surfaces. See [W00040, p. 29](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=29) and [W00041, p. 26](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=26). The 2003 date on the catalog cannot date a shape seen in those grids.
+
+The archive lists raw and processed data for [W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html) and marks source data unavailable for [W00040](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html). The catalog does not say which vessel’s records survive. The first step is to check the file list for *Thomas Jefferson* navigation records. Those could tell us whether a usable strip reached the site. We have no confirmed crossing.
 
 ## What would change the conclusion?
 
