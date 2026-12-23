@@ -15,9 +15,13 @@
 
 **Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. The [additional edits](field-review.md) share some sequences but differ in length. Neither the upload description nor the meeting minutes establish which exact cut was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
 
-[Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
+[Open the frame viewer](https://titaniumshovel.github.io/project-salvage/frames/) · [Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
 ## Check the footage
+
+The [viewer](https://titaniumshovel.github.io/project-salvage/frames/) pairs scenes from the public upload with comparison photographs by Heather Knowles. These photographs come from several dives. A pairing suggests something to inspect and does not establish that the camera saw the same feature. Choose Film, then pause inside the YouTube player. On a keyboard, use the [comma and period shortcuts](https://support.google.com/youtube/answer/7631406) to step through the video. Flags for the film record approximate playback times. The longer archive edit has a different clock.
+
+The [device-only reader](https://titaniumshovel.github.io/project-salvage/frames/files.html) works with image sequences you already have. It uses numeric filename order and starts at zero. Its CSV identifies positions within that selection. The public site does not receive your files.
 
 Pause at a time below, then look a second or two either way. These are approximate player readings. Some transitions blend two views. The letters refer to the [photo key](photo-review.md#source-key).
 

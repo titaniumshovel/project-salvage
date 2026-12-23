@@ -8,6 +8,7 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
   <a href="https://titaniumshovel.github.io/project-salvage/"><strong>Stellwagen Bank shipwreck guide</strong></a> &nbsp; · &nbsp;
   <a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/"><strong>Public research log on ChatGPT</strong></a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/sonar/">1994 sonar</a> &nbsp; · &nbsp;
+  <a href="https://titaniumshovel.github.io/project-salvage/frames/">Frame viewer</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/review/">Image review</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/model/">Reconstruction</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/hulls/">Hull comparison</a> &nbsp; · &nbsp;
@@ -64,6 +65,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 **Can you place the small triangle above the front windows?** Its tip lines up better near the front edge of the roof in both model views. A side photograph showing its attachment points could test that interpretation. [Review the assumptions and numbers](notes/reconstruction.md#checking-the-roof) or [build the scenes in Blender](notes/reconstruction.md#reproducing-the-models).
 
 ## What does the film show?
+
+[Inspect the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/) alongside 22 photographs by Heather Knowles. Flag a timestamp or a photo, export the list, or open a private message with the reference filled in. The [local sequence viewer](https://titaniumshovel.github.io/project-salvage/frames/files.html) steps through images you choose on your device. No images are uploaded.
 
 > **[Watch the sanctuary’s 2009 trawler film](https://www.youtube.com/watch?v=oQ1LG955zWY)**
 >

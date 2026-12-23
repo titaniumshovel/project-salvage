@@ -24,7 +24,8 @@ CREDIT = ('Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank Nati
           'K photographs © Heather Knowles, used with permission. Ask Heather Knowles before reuse. '
           'Credit the original photographer for each image. This edition links to the images.')
 PAGES = ['index.html', 'dives/index.html', 'review/index.html', 'model/index.html',
-         'hulls/index.html', 'map/index.html', 'voyage/index.html', 'sonar/index.html']
+         'hulls/index.html', 'map/index.html', 'voyage/index.html', 'sonar/index.html',
+         'frames/index.html', 'frames/files.html']
 NOTES = ['photographs', 'photo-review', 'six-dives', 'second-look', 'film', 'reconstruction',
          'scale-check', 'trade-evidence', 'comparison', 'boardings', 'hull-268', 'records',
          'sonar', 'newspapers', 'field-review']

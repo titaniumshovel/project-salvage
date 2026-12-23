@@ -25,6 +25,8 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [What the records show](https://titaniumshovel.github.io/project-salvage/map/)
 - [How did the trawler get here?](https://titaniumshovel.github.io/project-salvage/voyage/)
 - [Did the sonar pick up the trawler in 1994?](https://titaniumshovel.github.io/project-salvage/sonar/)
+- [Inspect the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/)
+- [Review your own frames](https://titaniumshovel.github.io/project-salvage/frames/files.html)
 
 ## Research notes and project guides
 

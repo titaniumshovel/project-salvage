@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; media-src 'none'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Review a local image sequence · Project Salvage</title>
+<meta name="description" content="Inspect and flag a sequence of PNG, JPEG or WebP images in your browser. Images stay on your device.">
+<link rel="canonical" href="https://titaniumshovel.github.io/project-salvage/frames/files.html">
+<link rel="icon" href="../images/mark.svg"><link rel="stylesheet" href="../homepage.css">
+<link rel="stylesheet" href="frames.css"><link rel="stylesheet" href="files.css">
+<script defer src="tools.js"></script><script defer src="files.js"></script>
+</head>
+<body>
+<header class="mast"><div class="width">
+  <a class="brand" href="../"><img src="../images/mark.svg" width="46" height="42" alt="">Project Salvage</a>
+  <nav aria-label="Field guide"><a href="./">2009 dive</a><a href="../dives/">Dive photos</a></nav>
+  <a href="./" class="log-link">Public viewer</a>
+</div></header>
+<main class="width" id="main">
+  <div class="opening"><div>
+    <h1>Review your own frames</h1>
+    <p>Open a sequence of PNG, JPEG or WebP files. The images and their filenames stay on this device.</p>
+  </div><a class="files" href="./">Use the public collection</a></div>
+  <noscript><p>Enable JavaScript to review local images.</p></noscript>
+  <div class="pick" id="pick">
+    <div class="row js">
+      <input type="file" id="images" accept="image/png,image/jpeg,image/webp" multiple hidden>
+      <input type="file" id="folder" webkitdirectory multiple hidden>
+      <button class="choose" id="choose">Choose images</button>
+      <button class="tool" id="directory">Open folder</button>
+    </div>
+    <p id="read" role="status">Choose just the folder of full-size frames. Keep thumbnail previews in a separate folder.</p>
+  </div>
+  <div class="bench" id="work" hidden>
+    <section class="screen" aria-label="Local frame viewer">
+      <div class="barline"><span id="file-name"></span><span class="ref" id="ref"></span></div>
+      <div id="surface" class="surface" tabindex="0" role="button" aria-label="Zoom into image. Drag to pan when zoomed.">
+        <img id="picture" alt="Selected local frame" draggable="false">
+        <span hidden id="missing">This image couldn’t be displayed. Check the file or step to another frame.</span>
+      </div>
+      <input type="range" id="slider" min="0" max="0" value="0" aria-label="Frame index">
+      <div class="barline">
+        <div class="row">
+          <button class="tool" data-step="-1">← Previous</button>
+          <button class="tool" data-step="1">Next →</button>
+        </div>
+        <button id="zoom" class="tool">Zoom 2×</button>
+      </div>
+      <div id="strip" class="strip" aria-label="Neighboring images"></div>
+      <p class="cue">Click a detail to enlarge it. Drag to pan. Use the arrows to step through the same area in adjacent frames. Escape fits the image.</p>
+    </section>
+    <aside class="panel">
+      <h2>Frame <span id="counter"></span></h2>
+      <form id="jump">
+        <label for="number">Go to index</label>
+        <div class="row"><input type="number" id="number" min="0" step="1" value="0" required><button class="tool">Go</button></div>
+      </form>
+      <div class="row tools"><button class="tool flag-view" id="flag" aria-pressed="false">Flag frame</button><button class="tool" disabled id="export">Export CSV</button></div>
+      <div id="flags" class="row"></div>
+      <p id="saved" role="status"></p>
+      <button class="tool" id="clear">Close sequence</button>
+    </aside>
+  </div>
+  <div class="notes local-help">
+    <div><h2>Compare adjacent frames</h2>
+      <p>Images appear in numeric filename order, starting at index zero. The viewer keeps every selected frame, including repeats. Press ← or → to move one frame. Hold Shift to move ten. Press F to add or remove a flag.</p>
+      <p>Zoom keeps the same position while you step. If the camera moves, follow the feature itself. Look for a consistent shape across several angles.</p></div>
+    <div><h2>Keep your place</h2>
+      <p>Export your flags before leaving. The CSV contains only position numbers and the length of the sequence. Reopen the same selection in the same order to find them again.</p>
+      <p>The browser may use the word “upload” when granting access to a folder. This page reads files locally. It sends no photos, names or flags to the project.</p></div>
+  </div>
+</main><footer class="width foot"><a href="./">Back to the 2009 dive</a><a href="../#contact">Share an observation</a></footer>
+</body></html>

@@ -25,6 +25,8 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [What the records show](https://titaniumshovel.github.io/project-salvage/map/)
 - [How did the trawler get here?](https://titaniumshovel.github.io/project-salvage/voyage/)
 - [Did the sonar pick up the trawler in 1994?](https://titaniumshovel.github.io/project-salvage/sonar/)
+- [Inspect the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/)
+- [Review your own frames](https://titaniumshovel.github.io/project-salvage/frames/files.html)
 
 ## Research notes and project guides
 
@@ -46,7 +48,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 - [Share a clue](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)
 
-Text edition · 2026-12-22
+Text edition · 2026-12-23
 
 The interactive settings remain on the linked pages. The report index omits map geometry. Source files are linked below. The separate public research log is not part of this snapshot.
 
@@ -116,9 +118,9 @@ One [2016 photo record](https://github.com/titaniumshovel/project-salvage/blob/m
 
 [Tell us about footage](https://titaniumshovel.github.io/project-salvage/#contact)
 
-[Watch the 2009 dive 03:05](https://www.youtube.com/watch?v=oQ1LG955zWY) [00:32 Inside the wheelhouse](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s) [01:09 Windows around the corner](https://www.youtube.com/watch?v=oQ1LG955zWY&t=69s) [01:56 Triangular fitting](https://www.youtube.com/watch?v=oQ1LG955zWY&t=116s) [02:30 Ribbed panel and beam](https://www.youtube.com/watch?v=oQ1LG955zWY&t=150s) [02:52 Net reel and divider](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s)
+[Inspect the 2009 dive 8 scenes](https://titaniumshovel.github.io/project-salvage/frames/) [00:32 Inside the wheelhouse](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s) [01:09 Windows around the corner](https://www.youtube.com/watch?v=oQ1LG955zWY&t=69s) [01:56 Triangular fitting](https://www.youtube.com/watch?v=oQ1LG955zWY&t=116s) [02:30 Ribbed panel and beam](https://www.youtube.com/watch?v=oQ1LG955zWY&t=150s) [02:52 Net reel and divider](https://www.youtube.com/watch?v=oQ1LG955zWY&t=172s)
 
-Video by Stellwagen Bank National Marine Sanctuary. The [closing credits](https://www.youtube.com/watch?v=oQ1LG955zWY&t=183s) name Matthew Lawrence and Heather Knowles. [Check the AI frame analysis](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#checking-for-lettering).
+[Compare the film with 22 dive photos](https://titaniumshovel.github.io/project-salvage/frames/) and flag a detail. The times above open the [sanctuary’s 3:05 film on YouTube](https://www.youtube.com/watch?v=oQ1LG955zWY). The [closing credits](https://www.youtube.com/watch?v=oQ1LG955zWY&t=183s) name Matthew Lawrence and Heather Knowles. [Check the AI frame analysis](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md#checking-for-lettering).
 
 ## Check the evidence
 
@@ -280,7 +282,7 @@ Please leave out coordinates, fishing marks and other people’s personal detail
 
 [Contact](https://titaniumshovel.github.io/project-salvage/#contact) [NOAA account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) [GitHub](https://github.com/titaniumshovel/project-salvage) [Public research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
-Independent research. AI analysis awaits human review. Project Salvage has no agency affiliation or endorsement. Updated 22 December 2026.
+Independent research. AI analysis awaits human review. Project Salvage has no agency affiliation or endorsement. Updated 23 December 2026.
 
 The wide view is by Matthew Lawrence. NOAA / Stellwagen Bank National Marine Sanctuary supplied the wide view, close view and reel photograph. Numbered K photographs are © Heather Knowles, used with permission. Ask before reusing them.
 
@@ -298,7 +300,7 @@ Photos © Heather Knowles AI analysis awaits human review.
 
 ## Two photos in one film frame
 
-Pause the [sanctuary film at 01:22](https://www.youtube.com/watch?v=oQ1LG955zWY&t=82s). Look low on the wall, left of the approaching diver. The patch further left appears in K14 and the next one in K01. A wider view on [page 53 of NOAA’s activity guide](https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/docs/2014-sbnms-maritime-heritage-activity.pdf#page=53) shows both areas. Compare K11 with the earlier shot below.
+[Compare the film and photos in the viewer](https://titaniumshovel.github.io/project-salvage/frames/#t=82). Pause the [sanctuary film at 01:22](https://www.youtube.com/watch?v=oQ1LG955zWY&t=82s). Look low on the wall, left of the approaching diver. The patch further left appears in K14 and the next one in K01. A wider view on [page 53 of NOAA’s activity guide](https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/docs/2014-sbnms-maritime-heritage-activity.pdf#page=53) shows both areas. Compare K11 with the earlier shot below.
 
 [Monochrome oblique view across a low bent lip toward a tall opening and the front window area.](https://titaniumshovel.github.io/project-salvage/dives/photos/K11.jpg)
 
@@ -1568,6 +1570,110 @@ Project Salvage is independent. AI analysis awaiting human review. Updated 22 De
 
 ---
 
+[Source · Inspect the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/)
+
+# Inspect the 2009 dive
+
+Can you trace a letter or number as the camera moves? Compare the sanctuary’s film with photographs from six dives.
+
+[Open your own frames](https://titaniumshovel.github.io/project-salvage/frames/files.html)
+
+K08
+
+[A diagonal member in front of a rounded opening inside the wheelhouse.](https://titaniumshovel.github.io/project-salvage/dives/photos/K08.jpg)
+
+14 Aug 2009 · © Heather Knowles
+
+[Full photo](https://titaniumshovel.github.io/project-salvage/dives/photos/K08.jpg)
+
+Click a detail to zoom. Drag to pan. Use ← and → to compare photographs, or select Film to watch the corresponding scene on YouTube.
+
+## Inside the wheelhouse
+
+Follow the diagonal edge toward the lower edge. Look beyond it for fittings that stay in place when the camera moves.
+
+[Share a clue](https://titaniumshovel.github.io/project-salvage/#contact)
+
+### Scene guide
+
+[0:13 Diver at the entrance](https://titaniumshovel.github.io/project-salvage/frames/#13)
+
+Watch which marks move with the diver. Check the fixed rim near the projections on the doorway.
+
+[0:32 Inside the wheelhouse](https://titaniumshovel.github.io/project-salvage/frames/#32)
+
+Follow the diagonal edge toward the lower edge. Look beyond it for fittings that stay in place when the camera moves.
+
+[0:52 Edges and fittings](https://titaniumshovel.github.io/project-salvage/frames/#52)
+
+Track the edge below the opening. Compare the later views of the sill. Marine growth and changing light can obscure the surface.
+
+[1:09 Window corners](https://titaniumshovel.github.io/project-salvage/frames/#69)
+
+Follow the lower corners from the broad windows to the narrow return. Check whether an apparent stroke changes with perspective.
+
+[1:32 Pale patch above a rim](https://titaniumshovel.github.io/project-salvage/frames/#92)
+
+At about 1:37 a bright patch comes into view above the opening. Trace its outline through the next few seconds before interpreting it.
+
+[1:56 Triangular fitting](https://titaniumshovel.github.io/project-salvage/frames/#116)
+
+Look at the fitting above the roof edge. Could you recognize the same attachment in a dated dockside photograph?
+
+[2:30 Ribs and beam](https://titaniumshovel.github.io/project-salvage/frames/#150)
+
+Check the exposed ribs around the dark opening for a stamp or a group of characters. Trace the edge of the beam as the viewpoint changes.
+
+[2:52 Reel and divider](https://titaniumshovel.github.io/project-salvage/frames/#172)
+
+Check the hub and end plates for a maker’s mark. A mark here could help date the equipment. Crews could replace a reel during a refit.
+
+## Your flags 0
+
+Flag a photo or a time to come back to it. Export a copy before closing this page.
+
+## What would help?
+
+Describe the shape and where it sits. A second angle, a few adjacent frames or a matching yard photograph would help someone else test the reading. Please leave out precise locations.
+
+The trawler is unidentified. AI analysis awaiting human review. A shape that resembles a letter could be worn paint, corrosion or marine growth.
+
+## Film and photographs
+
+The [public 2009 film](https://www.youtube.com/watch?v=oQ1LG955zWY) runs about 3:05. The [credits](https://www.youtube.com/watch?v=oQ1LG955zWY&t=183s) name Matthew Lawrence, NOAA / Stellwagen Bank National Marine Sanctuary, and Heather Knowles, Northern Atlantic Dive Expeditions. The player connects to YouTube when you choose Film.
+
+Comparison photographs © Heather Knowles, used with permission. These are separate photographs, sometimes taken years apart. Ask Heather Knowles before reuse. [Explore the six dives](https://titaniumshovel.github.io/project-salvage/dives/) or [check the film notes](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md).
+
+[Project Salvage](https://titaniumshovel.github.io/project-salvage/) [Review images on your device](https://titaniumshovel.github.io/project-salvage/frames/files.html) [Contact the project](https://titaniumshovel.github.io/project-salvage/#contact)
+
+---
+
+[Source · Review your own frames](https://titaniumshovel.github.io/project-salvage/frames/files.html)
+
+# Review your own frames
+
+Open a sequence of PNG, JPEG or WebP files. The images and their filenames stay on this device.
+
+[Use the public collection](https://titaniumshovel.github.io/project-salvage/frames/)
+
+Choose just the folder of full-size frames. Keep thumbnail previews in a separate folder.
+
+## Compare adjacent frames
+
+Images appear in numeric filename order, starting at index zero. The viewer keeps every selected frame, including repeats. Press ← or → to move one frame. Hold Shift to move ten. Press F to add or remove a flag.
+
+Zoom keeps the same position while you step. If the camera moves, follow the feature itself. Look for a consistent shape across several angles.
+
+## Keep your place
+
+Export your flags before leaving. The CSV contains only position numbers and the length of the sequence. Reopen the same selection in the same order to find them again.
+
+The browser may use the word “upload” when granting access to a folder. This page reads files locally. It sends no photos, names or flags to the project.
+
+[Back to the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/) [Share an observation](https://titaniumshovel.github.io/project-salvage/#contact)
+
+---
+
 [Source · Which openings appear in both views?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md)
 
 # Which openings appear in both views?
@@ -1985,9 +2091,13 @@ The photo key refers to this project’s working copies. Please direct requests 
 
 **Was this shown at Plymouth Yacht Club?** The first upload came 33 days after the October 22 screening. The [additional edits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) share some sequences but differ in length. Neither the upload description nor the meeting minutes establish which exact cut was shown, who filmed each shot or when each dive took place. A dated program, a participant’s recollection or the original edit would help.
 
-[Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
+[Open the frame viewer](https://titaniumshovel.github.io/project-salvage/frames/) · [Watch by scene](https://titaniumshovel.github.io/project-salvage/#film) · [Send a time and an observation](https://titaniumshovel.github.io/project-salvage/#contact) · [Research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
 ## Check the footage
+
+The [viewer](https://titaniumshovel.github.io/project-salvage/frames/) pairs scenes from the public upload with comparison photographs by Heather Knowles. These photographs come from several dives. A pairing suggests something to inspect and does not establish that the camera saw the same feature. Choose Film, then pause inside the YouTube player. On a keyboard, use the [comma and period shortcuts](https://support.google.com/youtube/answer/7631406) to step through the video. Flags for the film record approximate playback times. The longer archive edit has a different clock.
+
+The [device-only reader](https://titaniumshovel.github.io/project-salvage/frames/files.html) works with image sequences you already have. It uses numeric filename order and starts at zero. Its CSV identifies positions within that selection. The public site does not receive your files.
 
 Pause at a time below, then look a second or two either way. These are approximate player readings. Some transitions blend two views. The letters refer to the [photo key](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md#source-key).
 
@@ -3043,6 +3153,8 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 **Can you place the small triangle above the front windows?** Its tip lines up better near the front edge of the roof in both model views. A side photograph showing its attachment points could test that interpretation. [Review the assumptions and numbers](https://github.com/titaniumshovel/project-salvage/blob/main/notes/reconstruction.md#checking-the-roof) or [build the scenes in Blender](https://github.com/titaniumshovel/project-salvage/blob/main/notes/reconstruction.md#reproducing-the-models).
 
 ## What does the film show?
+
+[Inspect the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/) alongside 22 photographs by Heather Knowles. Flag a timestamp or a photo, export the list, or open a private message with the reference filled in. The [local sequence viewer](https://titaniumshovel.github.io/project-salvage/frames/files.html) steps through images you choose on your device. No images are uploaded.
 
 > **[Watch the sanctuary’s 2009 trawler film](https://www.youtube.com/watch?v=oQ1LG955zWY)**
 >

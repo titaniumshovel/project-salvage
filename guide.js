@@ -101,6 +101,19 @@
   };
   const message = byId('clue');
   const fallback = message.placeholder;
+  // Bring only a validated public reference to the form. Visitors write and send their own text.
+  const frame = new URLSearchParams(location.search).get('frame');
+  if (frame && location.hash === '#contact' && !message.value) {
+    const allowed = 'K01 K04 K06 K08 K11 K14 K15 K20 K34 K39 K42 K48 K50 K52 K60 K61 K62 K64 K67 K71 K74 K85'.split(' ');
+    let reference = '';
+    if (allowed.includes(frame)) reference = 'Photo ' + frame + ' (Heather Knowles)';
+    if (/^t=\d{1,3}(?:\.\d{1,2})?$/.test(frame) && Number(frame.slice(2)) <= 185.7) {
+      const t = Number(frame.slice(2));
+      reference = 'Public 2009 dive film, about ' + Math.floor(t / 60) + ':' +
+        (t % 60).toFixed(2).padStart(5, '0');
+    }
+    if (reference) message.value = reference + '\n\n';
+  }
   for (const link of document.querySelectorAll('a[href^="#"]')) {
     link.addEventListener('click', () => {
       if (link.hash === '#contact') message.placeholder = prompts[link.dataset.topic] || fallback;
