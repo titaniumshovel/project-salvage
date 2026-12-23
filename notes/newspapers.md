@@ -1,10 +1,46 @@
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 22, 2026.** The Stellwagen trawler remains unidentified. The four boats whose losses or groundings we checked are earlier comparisons, all rated **Unlikely**. These articles help check where events happened and what equipment was available. The [475-boat comparison](comparison.md) remains paused.
+**AI analysis awaiting human review · December 23, 2026.** The Stellwagen trawler remains unidentified. Two newspaper reports point to older records that might help date the wreck. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](comparison.md) remains paused.
 
-Jump to the [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
+Jump to the [1990 charts](#five-charts-of-massachusetts-bay), [Weymouth photograph](#the-weymouth-yard-photo), [*Challenge* register entry](#how-long-was-challenge), [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
 
-The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. We checked the printed pages and cite the ones that change the interpretation.
+The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. Each link points to the page used for that claim. A single newspaper account can suggest a record worth finding.
+
+## Five charts of Massachusetts Bay
+
+**Reported by one source.** The [Boston Globe, October 12, 1990, p. 66](https://www.newspapers.com/image/439409050/) describes five Massachusetts Bay charts with LORAN numbers for wrecks in the October 11–17 issue of *The Fisherman*. We have yet to see that issue. A library holding, regional edition, page number or chart caption would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) without any positions or fishing marks.
+
+The [September 7 Globe column, p. 68](https://www.newspapers.com/image/439421920/) describes a trip with Roger Jarvis and editor Tim Coleman and explains how dragger crews supplied marks. The first spot in the story was about 225 feet deep, far deeper than the unidentified trawler. A [June 27, 1991 Patriot Ledger column, p. 32](https://www.newspapers.com/image/1346788594/) also connects Coleman and Jarvis. A [1989 review](https://www.newspapers.com/image/532183065/) concerns the separate book *Fishable Wrecks & Rockpiles* by Coleman and Charley Soares.
+
+**How to test it.** A contemporary fishing mark could refer to a boulder, a snag or another wreck. First check the chart legend, LORAN chain and date of the original observation. Test the conversion against independently identified wrecks on the same chart. Even a close result would need a matching depth and a distinctive physical description before it could help date this wreck.
+
+### A Coast Guard chart mentioned in 1978
+
+**Reported by one source.** The [Patriot Ledger, November 13, p. 32](https://www.newspapers.com/image/1331169536/) and [November 14, p. 16](https://www.newspapers.com/image/1331169851/) quote the same Boston Coast Guard officer. He described a chart of ship and aircraft wrecks that helped crews distinguish old wreckage from new reports. He intended to record a plane off Manomet, even though it posed no navigation hazard. We have no verified title, actual entry or surviving copy. The articles say nothing about this trawler. A [records schedule, item 313](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-homeland-security/rg-0026/nc1-026-80-04_sf115.pdf#page=55) concerns marking hazards to navigation. It does not establish where this particular chart went.
+
+## The Weymouth yard photo
+
+**Inferred from two reports.** An [October 20, 1978 Patriot Ledger photograph, p. 24](https://www.newspapers.com/image/1331154867/) shows an unnamed 55 ft steel trawler under construction in Weymouth. The [March 30, 1979 launch report, p. 44](https://www.newspapers.com/image/1345564607/) names *Ocean Star*. The yard, length, two reels and 525 hp General Motors engine agree. Neither article prints an official number.
+
+**Confirmed in the records.** [Coast Guard casualty file Y8091](https://catalog.archives.gov/id/1900012), lines 9155, 25835, 25850, 25855 and 26561, lists the steel *Ocean Star* under D603128. The [December 2026 federal register](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip), row 64479, carries 603128 as *Charles Seabrook*, built in Weymouth in 1979, 48.6 ft by 17.9 ft. [USCG PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) lists a completed boarding on April 23, 2024, activity 7902339 for vessel 167892. That rules out the registered hull. Matching the photograph to that number remains an inference. The difference between the press and register lengths cannot serve as a conversion for other boats.
+
+A [March 26, 1981 account, p. 1](https://www.newspapers.com/image/1331179953/) calls a boat with the same name and skipper 26 ft long and describes a tow after an engine fire. The fire row in Y8091 lacks a date. We keep the conflicting length and leave that linkage open.
+
+**Reported by one source.** A [Globe advertisement, August 16, 1980, p. 27](https://www.newspapers.com/image/428223488/) offers an unnamed 54 ft Gilbert-designed stern dragger working from Gloucester with two winches, a net reel and two nets. The ad leaves open how the nets were stored and whether the reel had a divider.
+
+## How long was Challenge?
+
+**Confirmed.** The [1981 Merchant Vessels of the United States, vol. I, p. 551](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=563) gives *Eleanor Eileen VI*, official number 618182, **68.4 ft registered**, built in 1980 at St. Augustine. [Y8091](https://catalog.archives.gov/id/1900012) links her to *Challenge* by the same number and vessel key VN83627170. Lines 25865, 9663 and 28759 give 83, 92 and 94 ft at different dates. The 1985 casualty record gives a 1979 build. The [later register](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip), row 63191, gives 80.4 ft and a 1980 build. Her original length overall remains unknown.
+
+**Reported by one source.** The [Patriot Ledger, February 20, 1985, p. 9](https://www.newspapers.com/image/1346454769/) gives a 1978 build and enlargement to 100 ft. It mentions two unnamed sisters already lost. [The previous day’s report](https://www.newspapers.com/image/1331685744/) places the loss of *Challenge* on Georges Bank.
+
+**Inferred.** The [yard list](https://navalmarinearchive.com/sbh/shipyards/small/staugustine.html) supports St. Augustine Trawlers as the likely builder. Two possible sisters, *Eleanor Eileen VIII* (619890) and *Atlantic Princess* (622600), appear in the [NTSB loss table, p. 78 of the PDF](https://www.ntsb.gov/safety/safety-studies/Documents/SS8702.pdf#page=78). Their reported losses off Maine and New Jersey do not fit Stellwagen. Y8091 line 22922 gives VII for 619890 where the register gives VIII. Line 26457 covers 622600. The [New Jersey account](https://www.newspapers.com/image/145121472/) places the second loss near Barnegat Inlet. No document checked names the pair in the interview.
+
+## Where Sweet Sue sank after a tow
+
+**Confirmed in the reporting.** The [January 24, 1980 Patriot Ledger, p. 4](https://www.newspapers.com/image/1345559353/) places the disabled *Sweet Sue* northeast of Scituate. The [next day’s Ledger, p. 25](https://www.newspapers.com/image/1345559750/) places the sinking after a tow outside Boston Harbor. The [Globe, January 25, p. 19](https://www.newspapers.com/image/428225131/) reports it southeast of Nahant. Using the first distress position as the sinking position would put the search in the wrong area.
+
+**Inferred.** The [archive file title](https://catalog.archives.gov/id/1738510), [second catalog entry](https://catalog.archives.gov/id/85980626) and [Y6380, case 04213, line 87315](https://catalog.archives.gov/id/1900010) suggest wooden vessel 273256. The length accounts disagree. This is a separate incident from the loss of *Sue C. II*.
 
 ## Sue C. II and the midnight boundary
 

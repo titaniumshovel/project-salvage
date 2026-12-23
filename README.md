@@ -30,8 +30,15 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 [Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](notes/sonar.md) explain why these peaks cannot date the wreck.
 
+We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. Any additional tracks during the October 3–4 gap remain unverified.
+
+## Can you help find five charts?
+
+The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](notes/newspapers.md#five-charts-of-massachusetts-bay).
+
 ## What changed after checking the sources?
 
+- [A 1978 yard photo and a 1979 launch](notes/newspapers.md#the-weymouth-yard-photo) point to *Ocean Star*. A Coast Guard boarding in 2024 rules out the registered hull. [The early register for *Challenge*](notes/newspapers.md#how-long-was-challenge) gives 68.4 ft under a previous name, with conflicting figures after a refit.
 - [A 1968 newspaper story](notes/newspapers.md#who-built-martha-m) puts Southern Marine at Stokes Landing in Palatka. A dated picture of *Martha M.* or a 1970 yard record could test the builder attribution. [Launch and refit photographs of *Lark*](notes/trade-evidence.md#a-refit-worth-seeing) show how much a wheelhouse position can change.
 - [The survey timeline](notes/newspapers.md#does-an-early-survey-establish-a-sinking-date) separates features seen on maps from wrecks inspected and identified. [NOAA’s 2003 check lines](notes/sonar.md#what-did-the-2003-survey-add) were omitted from the final depth maps.
 - [Newspaper reports](notes/newspapers.md) place *Sue C. II* south of Nantucket and *Rebecca Ann II* still on a Maine ledge in July 1989. A recovered float leaves the loss position of *Alligator* uncertain. The reported search for *Atlantis* concerned a much deeper wreck. All four remain unlikely.

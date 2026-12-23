@@ -1,6 +1,6 @@
 # Did the 1994 survey see the wreck?
 
-**AI analysis awaiting human review · December 22, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
+**AI analysis awaiting human review · December 23, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) · [Compare the other sonar images](https://titaniumshovel.github.io/project-salvage/review/#sonar) · [Newspaper trail](newspapers.md)
 
@@ -83,7 +83,20 @@ NOAA sent the *Thomas Jefferson* to check the earlier *Creed* soundings. The rep
 
 NOAA found discrepancies between the surveys and used the earlier *Creed* data for the final depth surfaces. See [W00040, p. 29](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=29) and [W00041, p. 26](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=26). The 2003 date on the catalog cannot date a shape seen in those grids.
 
-The archive lists raw and processed data for [W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html) and marks source data unavailable for [W00040](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html). The catalog does not say which vessel’s records survive. The first step is to check the file list for *Thomas Jefferson* navigation records. Those could tell us whether a usable strip reached the site. We have no confirmed crossing.
+**Confirmed in the files.** We examined the four *Thomas Jefferson* lines recovered for [W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html). The counts below include every stored beam entry, even those flagged during processing. One profile is a sweep across the ship’s path. Multiple beams belong to a sweep.
+
+| 2003 log date | Lines | Position fixes | Profiles | Stored beam entries |
+|---|---:|---:|---:|---:|
+| September 30 | 1 | 8,571 | 6,672 | 740,544 |
+| October 2 | 1 | 10,295 | 8,881 | 985,692 |
+| October 4 | 2 | 13,481 | 14,351 | 1,592,840 |
+| **Total** | **4** | **32,347** | **29,904** | **3,319,076** |
+
+**Calculated by Project Salvage.** The nearest stored multibeam entry fell about **2.25 km** from the reference point. We combined profile positions and beam offsets in the CARIS HDCS records on the GRS80 ellipsoid. See the MB-System [field definitions](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.h#L297-L308) and [offsets](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.c#L393-L398). Requiring both status fields to equal zero left 1,733,180 entries and increased the nearest distance to about 2.28 km. That is a sensitivity test. NOAA may have applied different acceptance criteria. Neither calculation locates every side-scan pixel or rules out additional tracks.
+
+**Confirmed in the two inventories.** The [public project directory](https://www.ncei.noaa.gov/data/oceans/ocs/profile/OPR-A397-TJ-03/) lists 115 sound-speed profiles. None carried the W00040 or W00041 label. The survey folders contain 16 sound-speed records. Grouping them by time, position and water readings leaves five distinct casts. None matched a public cast by time or location. A cast measures the speed of sound through the water for [sonar corrections](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/NOAAShipTHOMASJEFFERSONAugNov2003.pdf#page=13). A copy can occur in several line folders.
+
+**Still open.** If an October 3 cast was made aboard the survey ship on the same clock, about two hours and 25 minutes elapsed before the first recovered October 4 fix. Routes passing over the site and routes missing it both fit. The [W00040 catalog](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html) marks source data unavailable. A separate track, soundings or the cast table in Separate III could help check what happened during the gap. The four recovered lines give no basis for moving the sinking date.
 
 ## What would change the conclusion?
 

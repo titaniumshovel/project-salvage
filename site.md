@@ -102,7 +102,7 @@ A pale coil lies beside a case at the wheelhouse sill. Trace it from the case to
 
 One sonar beam recorded three unusually strong echoes in less than a second. The recorded settings changed at the first peak. Another pass the day before showed no clear repeat.
 
-We’ve asked a survey specialist what could explain the pattern. For now, it can’t tell us when the boat sank.
+We checked [four more survey lines from 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The nearest reading fell about 2.25 km away. The sinking date is still open.
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/)
 
@@ -126,11 +126,11 @@ One [2016 photo record](https://github.com/titaniumshovel/project-salvage/blob/m
 
 The [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) estimated 55 feet from a width of 19 feet. The [dive team’s wreck page](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) and [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) give 65 feet. We don’t know whether the sources for 65 feet are independent. The full length remains unknown.
 
-### Do you have a Palatka yard photo?
+### Do you have this issue of The Fisherman?
 
-We’re looking for a 1970 photo or delivery record for Martha M., later Alligator. A 1968 article places Southern Marine at Stokes Landing in Florida. The boat remains an unlikely match, but a photo could show how its wheelhouse and gear compare.
+According to the Boston Globe, five charts of Massachusetts Bay wrecks appeared in the October 11–17, 1990 issue. Did fishermen already know this spot? [Send a library name or page number](https://titaniumshovel.github.io/project-salvage/#contact) to help us check. Please leave out coordinates and fishing marks.
 
-[Read the yard reports](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m)
+[See the newspaper clues](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay)
 
 ### Wheelhouse photos and window markings
 
@@ -174,11 +174,15 @@ Detached reel · NOAA / Stellwagen Bank NMS
 
 When a Fairhaven yard converted the steel trawler Lark for stern fishing, the crew moved the wheelhouse forward. The reel went where the house had stood. A picture taken at launch could miss changes like these.
 
+We’re also looking for a 1970 yard photo of Martha M., later Alligator, for comparison. The boat remains an unlikely match. [Read the Palatka yard reports](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m).
+
 [See the 1975 refit photos](https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n57/mode/1up) · [Read the archive review](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md)
 
 ### Is there a listing photo?
 
 A [March 1976 ad](https://archive.org/download/nf-1976-03.v-56n-11-mar-76-ocr/page/n97/mode/1up) describes a 65 ft Army T-boat converted for stern fishing in 1974. An Athearn listing sheet could put a name to the conversion. We have no link between that boat and the wreck.
+
+A second [yard photo from Weymouth](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-weymouth-yard-photo) shows a steel boat about the right size. A Coast Guard boarding in 2024 rules out the hull we traced.
 
 [Check all 50 source pages](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-sources.csv)
 
@@ -1556,6 +1560,20 @@ Even the known wreck [Josephine Marie](https://stellwagen.noaa.gov/maritime/jose
 
 [Read the methods, comparison and limitations](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) or [follow the newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#from-the-newspaper-to-dated-data).
 
+## Did the 2003 survey reach the wreck?
+
+The Thomas Jefferson returned to check the earlier survey. We traced four lines in [NOAA survey W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html), including the outermost readings on either side of the ship.
+
+Of the 3,319,076 stored multibeam readings, the nearest fell about 2.25 km away by our calculation. Those four lines leave open whether the wreck was here in 2003.
+
+## What’s missing?
+
+A sound-speed measurement on October 3 helps narrow the search. The crew used these measurements to correct the sonar for water conditions. Our next ship position comes from October 4.
+
+If both records came from the ship on the same clock, the gap was about two hours and 25 minutes. The ship had time to pass over the site or go around it. We need a navigation record and the corresponding soundings to settle that question. A second survey report may describe the same four lines.
+
+[Check the counts, assumptions and sources](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-did-the-2003-survey-add)
+
 ## Worked with a Simrad EM 1000?
 
 We’ve asked a survey specialist how to check the gain change. A manual, processing note or field example showing how the outer beams behave would help. Please leave out coordinates and fishing marks.
@@ -1566,7 +1584,7 @@ We’ve asked a survey specialist how to check the gain change. A manual, proces
 
 [Contact](https://titaniumshovel.github.io/project-salvage/#contact) [GitHub](https://github.com/titaniumshovel/project-salvage) [Markdown](https://titaniumshovel.github.io/project-salvage/site.md) [JSON](https://titaniumshovel.github.io/project-salvage/site.json)
 
-Project Salvage is independent. AI analysis awaiting human review. Updated 22 December 2026.
+Project Salvage is independent. AI analysis awaiting human review. Updated 23 December 2026.
 
 ---
 
@@ -2840,7 +2858,7 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 # Did the 1994 survey see the wreck?
 
-**AI analysis awaiting human review · December 22, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
+**AI analysis awaiting human review · December 23, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) · [Compare the other sonar images](https://titaniumshovel.github.io/project-salvage/review/#sonar) · [Newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
 
@@ -2923,7 +2941,20 @@ NOAA sent the *Thomas Jefferson* to check the earlier *Creed* soundings. The rep
 
 NOAA found discrepancies between the surveys and used the earlier *Creed* data for the final depth surfaces. See [W00040, p. 29](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=29) and [W00041, p. 26](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=26). The 2003 date on the catalog cannot date a shape seen in those grids.
 
-The archive lists raw and processed data for [W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html) and marks source data unavailable for [W00040](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html). The catalog does not say which vessel’s records survive. The first step is to check the file list for *Thomas Jefferson* navigation records. Those could tell us whether a usable strip reached the site. We have no confirmed crossing.
+**Confirmed in the files.** We examined the four *Thomas Jefferson* lines recovered for [W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html). The counts below include every stored beam entry, even those flagged during processing. One profile is a sweep across the ship’s path. Multiple beams belong to a sweep.
+
+| 2003 log date | Lines | Position fixes | Profiles | Stored beam entries |
+|---|---:|---:|---:|---:|
+| September 30 | 1 | 8,571 | 6,672 | 740,544 |
+| October 2 | 1 | 10,295 | 8,881 | 985,692 |
+| October 4 | 2 | 13,481 | 14,351 | 1,592,840 |
+| **Total** | **4** | **32,347** | **29,904** | **3,319,076** |
+
+**Calculated by Project Salvage.** The nearest stored multibeam entry fell about **2.25 km** from the reference point. We combined profile positions and beam offsets in the CARIS HDCS records on the GRS80 ellipsoid. See the MB-System [field definitions](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.h#L297-L308) and [offsets](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.c#L393-L398). Requiring both status fields to equal zero left 1,733,180 entries and increased the nearest distance to about 2.28 km. That is a sensitivity test. NOAA may have applied different acceptance criteria. Neither calculation locates every side-scan pixel or rules out additional tracks.
+
+**Confirmed in the two inventories.** The [public project directory](https://www.ncei.noaa.gov/data/oceans/ocs/profile/OPR-A397-TJ-03/) lists 115 sound-speed profiles. None carried the W00040 or W00041 label. The survey folders contain 16 sound-speed records. Grouping them by time, position and water readings leaves five distinct casts. None matched a public cast by time or location. A cast measures the speed of sound through the water for [sonar corrections](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/NOAAShipTHOMASJEFFERSONAugNov2003.pdf#page=13). A copy can occur in several line folders.
+
+**Still open.** If an October 3 cast was made aboard the survey ship on the same clock, about two hours and 25 minutes elapsed before the first recovered October 4 fix. Routes passing over the site and routes missing it both fit. The [W00040 catalog](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html) marks source data unavailable. A separate track, soundings or the cast table in Separate III could help check what happened during the gap. The four recovered lines give no basis for moving the sinking date.
 
 ## What would change the conclusion?
 
@@ -2943,11 +2974,47 @@ A dated independent pass with recognizable structure or a survey note linking an
 
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 22, 2026.** The Stellwagen trawler remains unidentified. The four boats whose losses or groundings we checked are earlier comparisons, all rated **Unlikely**. These articles help check where events happened and what equipment was available. The [475-boat comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) remains paused.
+**AI analysis awaiting human review · December 23, 2026.** The Stellwagen trawler remains unidentified. Two newspaper reports point to older records that might help date the wreck. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) remains paused.
 
-Jump to the [Palatka boatyard](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m), [refit photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-a-refit-can-change) or [survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date).
+Jump to the [1990 charts](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay), [Weymouth photograph](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-weymouth-yard-photo), [*Challenge* register entry](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#how-long-was-challenge), [Palatka boatyard](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m), [refit photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-a-refit-can-change) or [survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date).
 
-The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. We checked the printed pages and cite the ones that change the interpretation.
+The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. Each link points to the page used for that claim. A single newspaper account can suggest a record worth finding.
+
+## Five charts of Massachusetts Bay
+
+**Reported by one source.** The [Boston Globe, October 12, 1990, p. 66](https://www.newspapers.com/image/439409050/) describes five Massachusetts Bay charts with LORAN numbers for wrecks in the October 11–17 issue of *The Fisherman*. We have yet to see that issue. A library holding, regional edition, page number or chart caption would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) without any positions or fishing marks.
+
+The [September 7 Globe column, p. 68](https://www.newspapers.com/image/439421920/) describes a trip with Roger Jarvis and editor Tim Coleman and explains how dragger crews supplied marks. The first spot in the story was about 225 feet deep, far deeper than the unidentified trawler. A [June 27, 1991 Patriot Ledger column, p. 32](https://www.newspapers.com/image/1346788594/) also connects Coleman and Jarvis. A [1989 review](https://www.newspapers.com/image/532183065/) concerns the separate book *Fishable Wrecks & Rockpiles* by Coleman and Charley Soares.
+
+**How to test it.** A contemporary fishing mark could refer to a boulder, a snag or another wreck. First check the chart legend, LORAN chain and date of the original observation. Test the conversion against independently identified wrecks on the same chart. Even a close result would need a matching depth and a distinctive physical description before it could help date this wreck.
+
+### A Coast Guard chart mentioned in 1978
+
+**Reported by one source.** The [Patriot Ledger, November 13, p. 32](https://www.newspapers.com/image/1331169536/) and [November 14, p. 16](https://www.newspapers.com/image/1331169851/) quote the same Boston Coast Guard officer. He described a chart of ship and aircraft wrecks that helped crews distinguish old wreckage from new reports. He intended to record a plane off Manomet, even though it posed no navigation hazard. We have no verified title, actual entry or surviving copy. The articles say nothing about this trawler. A [records schedule, item 313](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-homeland-security/rg-0026/nc1-026-80-04_sf115.pdf#page=55) concerns marking hazards to navigation. It does not establish where this particular chart went.
+
+## The Weymouth yard photo
+
+**Inferred from two reports.** An [October 20, 1978 Patriot Ledger photograph, p. 24](https://www.newspapers.com/image/1331154867/) shows an unnamed 55 ft steel trawler under construction in Weymouth. The [March 30, 1979 launch report, p. 44](https://www.newspapers.com/image/1345564607/) names *Ocean Star*. The yard, length, two reels and 525 hp General Motors engine agree. Neither article prints an official number.
+
+**Confirmed in the records.** [Coast Guard casualty file Y8091](https://catalog.archives.gov/id/1900012), lines 9155, 25835, 25850, 25855 and 26561, lists the steel *Ocean Star* under D603128. The [December 2026 federal register](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip), row 64479, carries 603128 as *Charles Seabrook*, built in Weymouth in 1979, 48.6 ft by 17.9 ft. [USCG PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) lists a completed boarding on April 23, 2024, activity 7902339 for vessel 167892. That rules out the registered hull. Matching the photograph to that number remains an inference. The difference between the press and register lengths cannot serve as a conversion for other boats.
+
+A [March 26, 1981 account, p. 1](https://www.newspapers.com/image/1331179953/) calls a boat with the same name and skipper 26 ft long and describes a tow after an engine fire. The fire row in Y8091 lacks a date. We keep the conflicting length and leave that linkage open.
+
+**Reported by one source.** A [Globe advertisement, August 16, 1980, p. 27](https://www.newspapers.com/image/428223488/) offers an unnamed 54 ft Gilbert-designed stern dragger working from Gloucester with two winches, a net reel and two nets. The ad leaves open how the nets were stored and whether the reel had a divider.
+
+## How long was Challenge?
+
+**Confirmed.** The [1981 Merchant Vessels of the United States, vol. I, p. 551](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=563) gives *Eleanor Eileen VI*, official number 618182, **68.4 ft registered**, built in 1980 at St. Augustine. [Y8091](https://catalog.archives.gov/id/1900012) links her to *Challenge* by the same number and vessel key VN83627170. Lines 25865, 9663 and 28759 give 83, 92 and 94 ft at different dates. The 1985 casualty record gives a 1979 build. The [later register](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip), row 63191, gives 80.4 ft and a 1980 build. Her original length overall remains unknown.
+
+**Reported by one source.** The [Patriot Ledger, February 20, 1985, p. 9](https://www.newspapers.com/image/1346454769/) gives a 1978 build and enlargement to 100 ft. It mentions two unnamed sisters already lost. [The previous day’s report](https://www.newspapers.com/image/1331685744/) places the loss of *Challenge* on Georges Bank.
+
+**Inferred.** The [yard list](https://navalmarinearchive.com/sbh/shipyards/small/staugustine.html) supports St. Augustine Trawlers as the likely builder. Two possible sisters, *Eleanor Eileen VIII* (619890) and *Atlantic Princess* (622600), appear in the [NTSB loss table, p. 78 of the PDF](https://www.ntsb.gov/safety/safety-studies/Documents/SS8702.pdf#page=78). Their reported losses off Maine and New Jersey do not fit Stellwagen. Y8091 line 22922 gives VII for 619890 where the register gives VIII. Line 26457 covers 622600. The [New Jersey account](https://www.newspapers.com/image/145121472/) places the second loss near Barnegat Inlet. No document checked names the pair in the interview.
+
+## Where Sweet Sue sank after a tow
+
+**Confirmed in the reporting.** The [January 24, 1980 Patriot Ledger, p. 4](https://www.newspapers.com/image/1345559353/) places the disabled *Sweet Sue* northeast of Scituate. The [next day’s Ledger, p. 25](https://www.newspapers.com/image/1345559750/) places the sinking after a tow outside Boston Harbor. The [Globe, January 25, p. 19](https://www.newspapers.com/image/428225131/) reports it southeast of Nahant. Using the first distress position as the sinking position would put the search in the wrong area.
+
+**Inferred.** The [archive file title](https://catalog.archives.gov/id/1738510), [second catalog entry](https://catalog.archives.gov/id/85980626) and [Y6380, case 04213, line 87315](https://catalog.archives.gov/id/1900010) suggest wooden vessel 273256. The length accounts disagree. This is a separate incident from the loss of *Sue C. II*.
 
 ## Sue C. II and the midnight boundary
 
@@ -3118,8 +3185,15 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 
 [Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) explain why these peaks cannot date the wreck.
 
+We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. Any additional tracks during the October 3–4 gap remain unverified.
+
+## Can you help find five charts?
+
+The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay).
+
 ## What changed after checking the sources?
 
+- [A 1978 yard photo and a 1979 launch](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-weymouth-yard-photo) point to *Ocean Star*. A Coast Guard boarding in 2024 rules out the registered hull. [The early register for *Challenge*](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#how-long-was-challenge) gives 68.4 ft under a previous name, with conflicting figures after a refit.
 - [A 1968 newspaper story](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m) puts Southern Marine at Stokes Landing in Palatka. A dated picture of *Martha M.* or a 1970 yard record could test the builder attribution. [Launch and refit photographs of *Lark*](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#a-refit-worth-seeing) show how much a wheelhouse position can change.
 - [The survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date) separates features seen on maps from wrecks inspected and identified. [NOAA’s 2003 check lines](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-did-the-2003-survey-add) were omitted from the final depth maps.
 - [Newspaper reports](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) place *Sue C. II* south of Nantucket and *Rebecca Ann II* still on a Maine ledge in July 1989. A recovered float leaves the loss position of *Alligator* uncertain. The reported search for *Atlantis* concerned a much deeper wreck. All four remain unlikely.
