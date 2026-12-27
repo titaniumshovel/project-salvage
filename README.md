@@ -30,11 +30,11 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 [Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](notes/sonar.md) explain why these peaks cannot date the wreck.
 
-We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. Any additional tracks during the October 3–4 gap remain unverified.
+We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. A [February 2005 entry in the survey register](notes/sonar.md#where-did-the-field-files-go) shows when NOAA received the field data for the adjacent sheet, W00040. We’re looking for the list of files that arrived with it.
 
 **Can you trace an earlier search?** In 1989, John Fish described finding 12 other wrecks while searching for *Portland*. A [later NOAA report](notes/sonar.md#before-the-federal-survey) mentions about 25 possible wrecks. We’re looking for a dated survey log or a collection name that could tell us whether the team covered this site.
 
-**Do you know where the dive logs went?** We found [six nearby entries in UConn’s dive index](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives) from 1997 to 2005. On a different survey, 11 of 12 index points appeared near the beginning of the dive. We need the tracks or tape logs to learn what the cameras saw. [Repeat the comparison](notes/sonar.md#where-on-a-dive-is-the-point).
+**Do you know where the dive logs went?** We found [six nearby entries in UConn’s dive index](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives) from 1997 to 2005. On a different survey, 11 of 12 index points appeared near the beginning of the dive. We need the tracks or tape logs to learn what the cameras saw. [Repeat the comparison](notes/sonar.md#where-on-a-dive-is-the-point) or see [two documented broadcasts missing from the index](notes/sonar.md#what-the-dive-index-misses).
 
 ## Can you help find five charts?
 

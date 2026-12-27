@@ -161,6 +161,39 @@ NOAA found discrepancies between the surveys and used the earlier *Creed* data f
 
 **Still open.** If an October 3 cast was made aboard the survey ship on the same clock, about two hours and 25 minutes elapsed before the first recovered October 4 fix. Routes passing over the site and routes missing it both fit. The [W00040 catalog](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html) marks source data unavailable. A separate track, soundings or the cast table in Separate III could help check what happened during the gap. The four recovered lines give no basis for moving the sinking date.
 
+## Where did the field files go?
+
+**Confirmed in the register.** NOAA’s Atlantic Hydrographic Branch recorded receipt of field data for **W00040 and W00041 on February 3, 2005**. In the [National Archives register](https://catalog.archives.gov/id/1938201), these are data records 12,961 and 12,962. The [definition of ReceivedPC, scan 8](https://catalog.archives.gov/medialz/electronic-records/rg-370/HSRF/546_1DP.pdf#page=8) separates delivery to the processing office from later acceptance. The register gives no filenames. An inventory of the delivery could tell us whether it included navigation or the individual sonar lines.
+
+| Processing step | W00040, sheet J | W00041, sheet K |
+|---|---|---|
+| Branch received field data | February 3, 2005 | February 3, 2005 |
+| Survey approved | [September 21, 2006](https://data.ngdc.noaa.gov/platforms/ocean/nos/hsmdb/W00001-W02000/W00040_hsmdb.xml) | [September 27, 2006](https://data.ngdc.noaa.gov/platforms/ocean/nos/hsmdb/W00001-W02000/W00041_hsmdb.xml) |
+| Processed data archive date | Blank | September 27, 2007 |
+| Finished products archive date | July 20, 2010 | July 20, 2010 |
+
+**Calculated by Project Salvage.** We searched all dates in the receipt column. The 15 surveys with that date all belong to project OPR-A397-TJ-03. In [NOAA’s inventory](https://www.ngdc.noaa.gov/mgg/surveys.html) on December 27, 2026, all 15 have a product date, 13 a processed date, eight a raw date and none a field archive date. The categories overlap. Only W00040 and W00042 lack dates in all three data columns. Neither a shared receipt date nor an empty field establishes which files survive. The project has three other registry entries. W00043 and H11277 arrived earlier, and W00049 lacks a receipt date.
+
+**How to look it up.** The [2003 instructions, pp. 9–11](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/OPR-A397-TJ-03.pdf#page=10) pair W00040 with J and W00041 with K. The [W00041 report, p. 7](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=7) also uses W00041 for the adjoining western sheet J. Use both identifiers, and compare the actual line names before counting any extra passes. A [progress sketch or sheet outline](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/OPR-A397-TJ-03.pdf#page=16) could cover the older source data as well.
+
+**A misleading date for our question.** [Ward and colleagues, Appendix A, scans 19–20](https://www.boem.gov/sites/default/files/mm-research/2021-11/WardEtAl2021NEBathymetryandBackscatterCompilation.pdf#page=19) list 2003 for both surveys. NOAA’s office evaluations above explain why that year cannot date a feature on the finished maps.
+
+**Repeat the count.** [18 project rows (CSV)](../analysis/survey-receipts.csv) · [Offline comparison script](../analysis/check_survey_receipt.py) · [Original registry CSV](https://catalog.archives.gov/medialz/electronic-records/rg-370/HSRF/HYDEXMODIFIED.CSV) · [NOAA inventory JSON](https://www.ngdc.noaa.gov/mgg/json/nos-hydro-archive.json). NOAA revises its inventory. The script checks the December file hashes and includes an option to compare a later inventory separately.
+
+The [archive manifest](https://catalog.archives.gov/medialz/electronic-records/rg-370/HSRF/HSRF_TSS546.pdf) gives 13,122 records and the [user note, scan 2](https://catalog.archives.gov/medialz/electronic-records/rg-370/HSRF/546_1DP.pdf#page=2) gives 13,119. The file has 13,122 physical lines, including a header and two extra line breaks inside quoted fields on H11496 and H11076. Two CSV readers returned **13,119 data records**.
+
+## What the dive index misses
+
+**Confirmed in the published accounts.** UConn’s [July 2005 cruise report](https://web.archive.org/web/20070804205131/http://www.nurc.uconn.edu:80/About/Events/event0011/index.htm) mentions several unidentified wrecks. [NOAA describes the cameras](https://sanctuaries.noaa.gov/maritime/expeditions/aquanaut.html) and [video and still photography, p. 4](https://marineprotectedareas.noaa.gov/pdf/cultural_resources/c-n-h-news-vol2-7-0705.pdf#page=4). We need the tape index or dive log to tell which sites appear.
+
+**A check using known dives.** [NOAA documented a broadcast from *Portland* on July 10, 2005](https://sanctuaries.noaa.gov/maritime/expeditions/portland.html). [UConn’s schedule](https://web.archive.org/web/20060901214211/http://www.nurc.uconn.edu/About/Events/event0015/video.htm) and [NOAA’s fall 2006 account, p. 3](https://sanctuaries.noaa.gov/news/pdfs/sanctuarywatch/sw7_3.pdf#page=3) place the *Frank A. Palmer* broadcast on July 15, 2006. One [NOAA welcome page](https://sanctuaries.noaa.gov/missions/2006palmer/welcome.html) prints 2005 in the text. The two other accounts support 2006.
+
+Neither broadcast day appears in the date field of any of the 3,935 points in the [UConn map](https://lismap.uconn.edu/wp-content/uploads/sites/2333/2019/02/NURTEC-UConn-Total-Dives-1985-2018.kmz), even keeping every project and vehicle. Five dates are missing, and 36 disagree with the year column. We kept those 36 in the date search. The map can flag a visit worth checking. A missing entry cannot rule one out. [Repeat the date check](../analysis/check_dive_dates.py).
+
+**Reported in one season summary.** The [Winter 2004 SHA Newsletter, pp. 19–20](https://secure-sha.org/assets/documents/newsletter_archives/2004Winter.pdf#page=19) describes a possible twentieth-century fishing vessel among six new sites found by *Nancy Foster* using sonar. A separate camera trip aboard *Connecticut* examined a wooden eastern-rig fishing vessel. The latter conflicts with the steel hull here. The account does not tell us whether the two crews saw the same boat. A target list tied to dive numbers would help.
+
+**Weather log check.** [Massachusetts board minutes, p. 2](https://www.mass.gov/doc/board-of-underwater-archaeological-resources-meeting-minutes-september-2004/download#page=2) mention mid-June participation. The season summary covers June and July. The [June](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-06.gz) and [July](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-07.gz) weather archives contain 26 and 53 observations with the ship’s call sign WTER. [NOAA’s tally](https://www.vos.noaa.gov/MWL/dec_04/report.shtml) gives 26 and 55. The discrepancy is unresolved. All 79 stored positions have [precision code 0, scan 49](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=49), indicating tenths of a degree. They are too coarse to establish where the crew towed the sonar.
+
 ## What would change the conclusion?
 
 The [1994–96 map series](https://pubs.usgs.gov/of/2000/of00-410/) combines dates. See the [shaded relief](https://pubs.usgs.gov/of/2000/of00-410/pdf/sunillum.pdf) and [backscatter](https://pubs.usgs.gov/of/2000/of00-410/pdf/pseudo.pdf). A high-contrast patch in either composite cannot establish activity in a particular year.

@@ -102,7 +102,7 @@ A pale coil lies beside a case at the wheelhouse sill. Trace it from the case to
 
 One sonar beam recorded three unusually strong echoes in less than a second. The recorded settings changed at the first peak. A pass the day before showed no clear repeat. [See how the echoes compare across 44 survey lines.](https://titaniumshovel.github.io/project-salvage/sonar/#comparison)
 
-We checked [four more survey lines from 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The nearest reading fell about 2.25 km away. The sinking date is still open.
+The nearest reading on [four 2003 survey lines](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003) fell about 2.25 km away. A [2005 receipt](https://titaniumshovel.github.io/project-salvage/sonar/#receipt) gives us a place to look for other tracks.
 
 While searching for Portland, one team reported finding 12 other wrecks. [Did their 1980s survey logs survive?](https://titaniumshovel.github.io/project-salvage/sonar/#portland-search)
 
@@ -1600,17 +1600,19 @@ Even the known wreck [Josephine Marie](https://stellwagen.noaa.gov/maritime/jose
 
 ## Did the 2003 survey reach the wreck?
 
-The Thomas Jefferson returned to check the earlier survey. We traced four lines in [NOAA survey W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html), including the outermost readings on either side of the ship.
+NOAA sent the Thomas Jefferson to check the earlier survey. We traced four lines from [sheet K, W00041](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00041.html), including the outermost readings on either side of the ship.
 
 Of the 3,319,076 stored multibeam readings, the nearest fell about 2.25 km away by our calculation. Those four lines leave open whether the wreck was here in 2003.
 
-## What’s missing?
+A sound-speed measurement on October 3 and the next known position on October 4 leave a [possible gap of two hours and 25 minutes](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-did-the-2003-survey-add). The ship had time to pass over the site or go around it.
 
-A sound-speed measurement on October 3 helps narrow the search. The crew used these measurements to correct the sonar for water conditions. Our next ship position comes from October 4.
+## Who received the field data?
 
-If both records came from the ship on the same clock, the gap was about two hours and 25 minutes. The ship had time to pass over the site or go around it. We need a navigation record and the corresponding soundings to settle that question. A second survey report may describe the same four lines.
+The [National Archives register](https://catalog.archives.gov/id/1938201) gives us an office and a date. On February 3, 2005, NOAA’s Atlantic Hydrographic Branch recorded receipt of data for 15 surveys, including sheet K and its neighbor, sheet J (W00040).
 
-[Check the counts, assumptions and sources](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-did-the-2003-survey-add)
+NOAA lists an archive date for the processed data from 13 of those surveys. The entry for sheet J is blank. A list of the files NOAA received could tell us whether sheet J has tracks we haven’t seen.
+
+[Check the register and the date fields](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-did-the-field-files-go) or [download the project rows (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/survey-receipts.csv).
 
 ## What did the search for Portland turn up?
 
@@ -1630,9 +1632,11 @@ The Historical Maritime Group of New England conducted the search. [NOAA records
 
 We found six nearby entries in a University of Connecticut dive index. They date from 1997 to 2005. Each marks a point at a recorded depth of 31 to 33 meters.
 
-On a different survey, we could follow 12 dives using time-stamped fixes. Eleven map pins matched a position in the first 6% of the logged time. One matched a position 49 minutes in.
+A pin tells us little about the path of a camera. On a separate survey, 11 of 12 pins matched a position in the first 6% of the dive. One matched a position 49 minutes in.
 
-We need the navigation or tape logs for the six dives to see whether any camera crossed the wreck. [Check the method](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-on-a-dive-is-the-point) or [download the 12 comparisons (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/dive-point-controls.csv).
+We also checked [two dives broadcast live](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-the-dive-index-misses). Neither day appears in the index. A tape list from July 2005 could tell us which unidentified wrecks the crew filmed.
+
+[Check the method](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-on-a-dive-is-the-point) or [download the 12 comparisons (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/dive-point-controls.csv).
 
 ## Which boat did a 1984 crew see?
 
@@ -3132,6 +3136,39 @@ NOAA found discrepancies between the surveys and used the earlier *Creed* data f
 
 **Still open.** If an October 3 cast was made aboard the survey ship on the same clock, about two hours and 25 minutes elapsed before the first recovered October 4 fix. Routes passing over the site and routes missing it both fit. The [W00040 catalog](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html) marks source data unavailable. A separate track, soundings or the cast table in Separate III could help check what happened during the gap. The four recovered lines give no basis for moving the sinking date.
 
+## Where did the field files go?
+
+**Confirmed in the register.** NOAA’s Atlantic Hydrographic Branch recorded receipt of field data for **W00040 and W00041 on February 3, 2005**. In the [National Archives register](https://catalog.archives.gov/id/1938201), these are data records 12,961 and 12,962. The [definition of ReceivedPC, scan 8](https://catalog.archives.gov/medialz/electronic-records/rg-370/HSRF/546_1DP.pdf#page=8) separates delivery to the processing office from later acceptance. The register gives no filenames. An inventory of the delivery could tell us whether it included navigation or the individual sonar lines.
+
+| Processing step | W00040, sheet J | W00041, sheet K |
+|---|---|---|
+| Branch received field data | February 3, 2005 | February 3, 2005 |
+| Survey approved | [September 21, 2006](https://data.ngdc.noaa.gov/platforms/ocean/nos/hsmdb/W00001-W02000/W00040_hsmdb.xml) | [September 27, 2006](https://data.ngdc.noaa.gov/platforms/ocean/nos/hsmdb/W00001-W02000/W00041_hsmdb.xml) |
+| Processed data archive date | Blank | September 27, 2007 |
+| Finished products archive date | July 20, 2010 | July 20, 2010 |
+
+**Calculated by Project Salvage.** We searched all dates in the receipt column. The 15 surveys with that date all belong to project OPR-A397-TJ-03. In [NOAA’s inventory](https://www.ngdc.noaa.gov/mgg/surveys.html) on December 27, 2026, all 15 have a product date, 13 a processed date, eight a raw date and none a field archive date. The categories overlap. Only W00040 and W00042 lack dates in all three data columns. Neither a shared receipt date nor an empty field establishes which files survive. The project has three other registry entries. W00043 and H11277 arrived earlier, and W00049 lacks a receipt date.
+
+**How to look it up.** The [2003 instructions, pp. 9–11](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/OPR-A397-TJ-03.pdf#page=10) pair W00040 with J and W00041 with K. The [W00041 report, p. 7](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=7) also uses W00041 for the adjoining western sheet J. Use both identifiers, and compare the actual line names before counting any extra passes. A [progress sketch or sheet outline](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/OPR-A397-TJ-03.pdf#page=16) could cover the older source data as well.
+
+**A misleading date for our question.** [Ward and colleagues, Appendix A, scans 19–20](https://www.boem.gov/sites/default/files/mm-research/2021-11/WardEtAl2021NEBathymetryandBackscatterCompilation.pdf#page=19) list 2003 for both surveys. NOAA’s office evaluations above explain why that year cannot date a feature on the finished maps.
+
+**Repeat the count.** [18 project rows (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/survey-receipts.csv) · [Offline comparison script](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_survey_receipt.py) · [Original registry CSV](https://catalog.archives.gov/medialz/electronic-records/rg-370/HSRF/HYDEXMODIFIED.CSV) · [NOAA inventory JSON](https://www.ngdc.noaa.gov/mgg/json/nos-hydro-archive.json). NOAA revises its inventory. The script checks the December file hashes and includes an option to compare a later inventory separately.
+
+The [archive manifest](https://catalog.archives.gov/medialz/electronic-records/rg-370/HSRF/HSRF_TSS546.pdf) gives 13,122 records and the [user note, scan 2](https://catalog.archives.gov/medialz/electronic-records/rg-370/HSRF/546_1DP.pdf#page=2) gives 13,119. The file has 13,122 physical lines, including a header and two extra line breaks inside quoted fields on H11496 and H11076. Two CSV readers returned **13,119 data records**.
+
+## What the dive index misses
+
+**Confirmed in the published accounts.** UConn’s [July 2005 cruise report](https://web.archive.org/web/20070804205131/http://www.nurc.uconn.edu:80/About/Events/event0011/index.htm) mentions several unidentified wrecks. [NOAA describes the cameras](https://sanctuaries.noaa.gov/maritime/expeditions/aquanaut.html) and [video and still photography, p. 4](https://marineprotectedareas.noaa.gov/pdf/cultural_resources/c-n-h-news-vol2-7-0705.pdf#page=4). We need the tape index or dive log to tell which sites appear.
+
+**A check using known dives.** [NOAA documented a broadcast from *Portland* on July 10, 2005](https://sanctuaries.noaa.gov/maritime/expeditions/portland.html). [UConn’s schedule](https://web.archive.org/web/20060901214211/http://www.nurc.uconn.edu/About/Events/event0015/video.htm) and [NOAA’s fall 2006 account, p. 3](https://sanctuaries.noaa.gov/news/pdfs/sanctuarywatch/sw7_3.pdf#page=3) place the *Frank A. Palmer* broadcast on July 15, 2006. One [NOAA welcome page](https://sanctuaries.noaa.gov/missions/2006palmer/welcome.html) prints 2005 in the text. The two other accounts support 2006.
+
+Neither broadcast day appears in the date field of any of the 3,935 points in the [UConn map](https://lismap.uconn.edu/wp-content/uploads/sites/2333/2019/02/NURTEC-UConn-Total-Dives-1985-2018.kmz), even keeping every project and vehicle. Five dates are missing, and 36 disagree with the year column. We kept those 36 in the date search. The map can flag a visit worth checking. A missing entry cannot rule one out. [Repeat the date check](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_dive_dates.py).
+
+**Reported in one season summary.** The [Winter 2004 SHA Newsletter, pp. 19–20](https://secure-sha.org/assets/documents/newsletter_archives/2004Winter.pdf#page=19) describes a possible twentieth-century fishing vessel among six new sites found by *Nancy Foster* using sonar. A separate camera trip aboard *Connecticut* examined a wooden eastern-rig fishing vessel. The latter conflicts with the steel hull here. The account does not tell us whether the two crews saw the same boat. A target list tied to dive numbers would help.
+
+**Weather log check.** [Massachusetts board minutes, p. 2](https://www.mass.gov/doc/board-of-underwater-archaeological-resources-meeting-minutes-september-2004/download#page=2) mention mid-June participation. The season summary covers June and July. The [June](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-06.gz) and [July](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-07.gz) weather archives contain 26 and 53 observations with the ship’s call sign WTER. [NOAA’s tally](https://www.vos.noaa.gov/MWL/dec_04/report.shtml) gives 26 and 55. The discrepancy is unresolved. All 79 stored positions have [precision code 0, scan 49](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=49), indicating tenths of a degree. They are too coarse to establish where the crew towed the sonar.
+
 ## What would change the conclusion?
 
 The [1994–96 map series](https://pubs.usgs.gov/of/2000/of00-410/) combines dates. See the [shaded relief](https://pubs.usgs.gov/of/2000/of00-410/pdf/sunillum.pdf) and [backscatter](https://pubs.usgs.gov/of/2000/of00-410/pdf/pseudo.pdf). A high-contrast patch in either composite cannot establish activity in a particular year.
@@ -3427,11 +3464,11 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 
 [Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) explain why these peaks cannot date the wreck.
 
-We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. Any additional tracks during the October 3–4 gap remain unverified.
+We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. A [February 2005 entry in the survey register](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-did-the-field-files-go) shows when NOAA received the field data for the adjacent sheet, W00040. We’re looking for the list of files that arrived with it.
 
 **Can you trace an earlier search?** In 1989, John Fish described finding 12 other wrecks while searching for *Portland*. A [later NOAA report](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey) mentions about 25 possible wrecks. We’re looking for a dated survey log or a collection name that could tell us whether the team covered this site.
 
-**Do you know where the dive logs went?** We found [six nearby entries in UConn’s dive index](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives) from 1997 to 2005. On a different survey, 11 of 12 index points appeared near the beginning of the dive. We need the tracks or tape logs to learn what the cameras saw. [Repeat the comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-on-a-dive-is-the-point).
+**Do you know where the dive logs went?** We found [six nearby entries in UConn’s dive index](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives) from 1997 to 2005. On a different survey, 11 of 12 index points appeared near the beginning of the dive. We need the tracks or tape logs to learn what the cameras saw. [Repeat the comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-on-a-dive-is-the-point) or see [two documented broadcasts missing from the index](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-the-dive-index-misses).
 
 ## Can you help find five charts?
 
@@ -3641,6 +3678,7 @@ A well-supported correction should include the previous reading, the new reading
 - [analysis/record-gaps.csv](https://titaniumshovel.github.io/project-salvage/analysis/record-gaps.csv)
 - [analysis/expectation-events.csv](https://titaniumshovel.github.io/project-salvage/analysis/expectation-events.csv)
 - [analysis/sonar-comparison.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-comparison.csv)
+- [analysis/survey-receipts.csv](https://titaniumshovel.github.io/project-salvage/analysis/survey-receipts.csv)
 - [analysis/Pilothouse.json](https://titaniumshovel.github.io/project-salvage/analysis/Pilothouse.json)
 - [analysis/photo-review.json](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)
 - [analysis/review-outlines.json](https://titaniumshovel.github.io/project-salvage/analysis/review-outlines.json)
