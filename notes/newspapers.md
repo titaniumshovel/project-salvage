@@ -1,8 +1,8 @@
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 23, 2026.** The Stellwagen trawler remains unidentified. Two newspaper reports point to older records that might help date the wreck. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](comparison.md) remains paused.
+**AI analysis awaiting human review · December 27, 2026.** The Stellwagen trawler remains unidentified. Two newspaper reports point to older records that might help date the wreck. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](comparison.md) remains paused.
 
-Jump to the [1990 charts](#five-charts-of-massachusetts-bay), [Weymouth photograph](#the-weymouth-yard-photo), [*Challenge* register entry](#how-long-was-challenge), [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
+Jump to the [1982 discovery](#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](#where-sweet-sue-sank-after-a-tow), [1990 charts](#five-charts-of-massachusetts-bay), [Weymouth photograph](#the-weymouth-yard-photo), [*Challenge* register entry](#how-long-was-challenge), [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
 
 The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. Each link points to the page used for that claim. A single newspaper account can suggest a record worth finding.
 
@@ -13,6 +13,14 @@ The links open specific pages. Some require library or subscriber access. Search
 The [September 7 Globe column, p. 68](https://www.newspapers.com/image/439421920/) describes a trip with Roger Jarvis and editor Tim Coleman and explains how dragger crews supplied marks. The first spot in the story was about 225 feet deep, far deeper than the unidentified trawler. A [June 27, 1991 Patriot Ledger column, p. 32](https://www.newspapers.com/image/1346788594/) also connects Coleman and Jarvis. A [1989 review](https://www.newspapers.com/image/532183065/) concerns the separate book *Fishable Wrecks & Rockpiles* by Coleman and Charley Soares.
 
 **How to test it.** A contemporary fishing mark could refer to a boulder, a snag or another wreck. First check the chart legend, LORAN chain and date of the original observation. Test the conversion against independently identified wrecks on the same chart. Even a close result would need a matching depth and a distinctive physical description before it could help date this wreck.
+
+### What the fishing columns actually describe
+
+- The [Boston Globe, May 21, 1991, p. 33](https://www.newspapers.com/image/439712256/) discusses cod around wrecks off Greater Boston. The passage gives no individual site.
+- The [Globe, February 10, 1995, p. 86](https://www.newspapers.com/image/440741995/) describes Jarvis fishing wrecks deeper than 200 feet.
+- The [Patriot Ledger, August 26, 1999, p. 31](https://www.newspapers.com/image/1346271099/) describes two stops. Jarvis and Coleman thought they found a wreck in over 600 feet of water. They moved to about 300 feet to fish near the bank. The column never places the suspected wreck at that second stop.
+
+**Inferred.** The trips help explain the kind of information the fishermen kept. None dates this trawler.
 
 ### A Coast Guard chart mentioned in 1978
 
@@ -36,11 +44,39 @@ A [March 26, 1981 account, p. 1](https://www.newspapers.com/image/1331179953/) c
 
 **Inferred.** The [yard list](https://navalmarinearchive.com/sbh/shipyards/small/staugustine.html) supports St. Augustine Trawlers as the likely builder. Two possible sisters, *Eleanor Eileen VIII* (619890) and *Atlantic Princess* (622600), appear in the [NTSB loss table, p. 78 of the PDF](https://www.ntsb.gov/safety/safety-studies/Documents/SS8702.pdf#page=78). Their reported losses off Maine and New Jersey do not fit Stellwagen. Y8091 line 22922 gives VII for 619890 where the register gives VIII. Line 26457 covers 622600. The [New Jersey account](https://www.newspapers.com/image/145121472/) places the second loss near Barnegat Inlet. No document checked names the pair in the interview.
 
+## Where divers found Irene and Hilda
+
+**Excluded.** The [November 1, 1980 Patriot Ledger, p. 14](https://www.newspapers.com/image/1331212431/) covered the suspended search for the New Bedford trawler. The paper placed the boat northeast of Nantucket at last report. The [North Adams Transcript, August 26, 1982, p. 2](https://www.newspapers.com/image/544973679/) carried an Associated Press account of divers reporting the discovery to the Coast Guard. They put the boat in **50 feet of water in Vineyard Sound**. Both the location and depth differ from the [Stellwagen wreck at 105–110 feet](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).
+
+The [New Bedford Port Society](https://nbportsociety.org/irene-and-hilda/) describes the 1982 discovery and subsequent recovery. [Lost Fishermen](https://www.lostfishermen.com/vessel/48/Irene%20%26%20Hilda) also places the wreck in Vineyard Sound. These later accounts may draw on the same reporting.
+
+**Confirmed in the records.** Coast Guard [vessel casualty file Y8091](https://catalog.archives.gov/id/1900012), lines 5418 and 20610, carries the same vessel key and official number **530797** under two spellings. The October 25, 1980 foundering row reads “IRENE ANDHHILDA.” The steel hull and date fit the search. The discovery elsewhere settles the comparison.
+
+### Three boats in one family
+
+**Reported by the owners.** In [*National Fisherman*, April 1975, p. 10-C](https://archive.org/download/nf-1975-04.v-55n-12-apr-75-ocr/page/n73/mode/1up), Henry S. Galus interviewed the Rebello brothers about three boats bearing their wives’ names. The photograph on that page shows the third boat. The [1975 US fleet list, table 19, p. 29, rows 216–217](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=29) lists the two steel boats separately.
+
+| Which boat? | What the sources show |
+| --- | --- |
+| *Irene and Hilda*, 1964 | The [May 13 launch report](https://www.newspapers.com/image/1260439317/) credits Leonard Nix and gives 72 ft. The [July 16 arrival photograph and story](https://www.newspapers.com/image/1260466870/) give 73 ft, a 20 ft beam, an 8 ft draft and a forward pilothouse. The [1965 fleet recap](https://www.newspapers.com/image/1261232979/) repeats the yard and 73 ft. The brothers described this earlier boat as a wooden side trawler. |
+| *Irene and Hilda*, 1971, **530797** | This is the 1980 loss. The fleet list and [federal register, record 157425](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip) give 70 ft. The owners’ account and the 1980 and 1982 press reports give 77 ft. The owners described towing astern and bringing the net up the side. |
+| *Irene and Hilda II*, **505291** | The owners described converting an 80 ft Gulf shrimper to haul over the stern. The [Neptune drum and wire winch](trade-evidence.md#other-period-fittings) belong to this boat. The fleet list gives 119 gross tons, compared with 102 for 530797. |
+
+**Inferred link to the earlier boat.** [Merchant Vessels of the United States, 1965, p. 308](https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=314) records *Irene & Hilda*, **295691**, built in St. Augustine in 1964. She measured 63.8 ft in the register with a breadth of 19.9 ft and a hull depth of 8 ft. Y8091 lines 504 and 17663 carry that number on a wooden vessel under later name variants. The July article does not print the number. Hull depth and draft are different measurements.
+
+**Builder unresolved.** For the 1971 boat the register names Florida Shipbuilding Corp. and gives a 21.2 ft breadth and an 11.4 ft hull depth. The 1975 article names Putnam Shipyard. Lost Fishermen gives Leonard Nix, 73 ft and a 20 ft breadth. Those last three details also describe the 1964 predecessor in the local press. The accounts may mix the two boats. A yard record for 530797 would help settle the builder. We base the exclusion on the 1982 discovery.
+
+**What this changes for Stellwagen.** A forward house or a report of towing astern leaves a practical question open. Where did the net cross the rail? A dated view of the hauling gear and rail together would help more than a general label such as “stern trawler.”
+
 ## Where Sweet Sue sank after a tow
 
 **Confirmed in the reporting.** The [January 24, 1980 Patriot Ledger, p. 4](https://www.newspapers.com/image/1345559353/) places the disabled *Sweet Sue* northeast of Scituate. The [next day’s Ledger, p. 25](https://www.newspapers.com/image/1345559750/) places the sinking after a tow outside Boston Harbor. The [Globe, January 25, p. 19](https://www.newspapers.com/image/428225131/) reports it southeast of Nahant. Using the first distress position as the sinking position would put the search in the wrong area.
 
-**Inferred.** The [archive file title](https://catalog.archives.gov/id/1738510), [second catalog entry](https://catalog.archives.gov/id/85980626) and [Y6380, case 04213, line 87315](https://catalog.archives.gov/id/1900010) suggest wooden vessel 273256. The length accounts disagree. This is a separate incident from the loss of *Sue C. II*.
+**Inferred.** The [archive file title](https://catalog.archives.gov/id/1738510), [second catalog entry](https://catalog.archives.gov/id/85980626) and [Y6380, case 04213, line 87315](https://catalog.archives.gov/id/1900010) suggest wooden vessel 273256. This is a separate incident from the loss of *Sue C. II*.
+
+**Reported by one source.** Tim Coleman and Charley Soares, [*Fishable Wrecks & Rockpiles*](https://archive.org/details/fishablewrecksro0000cole) (MT Publications, 1989, ISBN 0929775015, *Sweet Sue* entry), place a 47 ft boat in 70 feet of water near Graves Light. The book describes an unsuccessful search southeast of Scituate. The Ledger placed the disabled boat northeast of Scituate. A search area and a call for help could refer to different stages.
+
+**Calculated from the guide.** The fishing mark falls about 26 nautical miles from the study site across the conversions we tested. The guide gives no evidence for how the wreck there was identified. The press gave 60 ft, while [PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) lists 46.6 ft for 273256 under “Pre-1990/Other.” The guide’s length is consistent with that record. We still lack a direct link to that hull.
 
 ## Sue C. II and the midnight boundary
 
@@ -120,6 +156,12 @@ A search for “two trawls” and “net reel” turned up a [May 14, 1981 sale 
 | [Lowestoft Journal, September 22, 1972, p. 5](https://www.newspapers.com/image/1269528006/) | The British trawler *Suffolk Harvester* could alternate between two nets. The account specifies **two drums**. |
 
 The useful distinction is how the crew stored the idle net. A drawing or a working-deck photograph showing what wound onto **each side of the same barrel** would help us interpret the middle plate. [Compare a documented single-reel arrangement](trade-evidence.md#how-a-divided-reel-could-work).
+
+### Checking the original advertisements
+
+The [Portland Press Herald, June 19, 1979, p. 33](https://www.newspapers.com/image/1308592999/) illustrates a misleading search result. A western-rigged 52 ft dragger was **wooden**. The reel that matched the search was in a moving sale elsewhere on the page.
+
+A [May 31, 1980 Portland Press Herald ad, p. 22](https://www.newspapers.com/image/1308786532/) lists a Hathaway winch on a 37 ft lobster boat and dragger. A [December 22, 1984 Boston Globe ad, p. 39](https://www.newspapers.com/image/437416190/) lists one on a 43 ft western-rigged scalloper and dragger. These listings show that a winch maker alone would tell us little about a particular boat. We have no verified maker for the detached reel.
 
 ## From the newspaper to dated data
 

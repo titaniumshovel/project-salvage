@@ -48,7 +48,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 - [Share a clue](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)
 
-Text edition · 2026-12-23
+Text edition · 2026-12-27
 
 The interactive settings remain on the linked pages. The report index omits map geometry. Source files are linked below. The separate public research log is not part of this snapshot.
 
@@ -131,6 +131,24 @@ The [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/
 According to the Boston Globe, five charts of Massachusetts Bay wrecks appeared in the October 11–17, 1990 issue. Did fishermen already know this spot? [Send a library name or page number](https://titaniumshovel.github.io/project-salvage/#contact) to help us check. Please leave out coordinates and fishing marks.
 
 [See the newspaper clues](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay)
+
+### Can you help trace a 1990s Coast Guard report?
+
+### Where are the earlier files?
+
+An older Coast Guard export filled gaps in 44 investigations. All 26 newly available positions fall outside our 15-nautical-mile search area. We’re still looking for the original 1992–2001 casualty tables.
+
+If you worked with those records, a file list or a guide to the field names would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) without personal details or coordinates.
+
+[Check the 44 records and the coverage gaps](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md#what-the-older-coast-guard-tables-add)
+
+### Where did the boat sink?
+
+The search for Irene and Hilda ended in 1980. Two years later divers reported finding her in 50 feet of water in Vineyard Sound. That discovery rules her out here.
+
+A fishing guide put Sweet Sue near Graves Light after a tow. We’re still checking which hull the entry describes.
+
+[Compare the accounts and the source pages](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-divers-found-irene-and-hilda)
 
 ### Wheelhouse photos and window markings
 
@@ -286,7 +304,7 @@ Please leave out coordinates, fishing marks and other people’s personal detail
 
 [Contact](https://titaniumshovel.github.io/project-salvage/#contact) [NOAA account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) [GitHub](https://github.com/titaniumshovel/project-salvage) [Public research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
-Independent research. AI analysis awaits human review. Project Salvage has no agency affiliation or endorsement. Updated 23 December 2026.
+Independent research. AI analysis awaits human review. Project Salvage has no agency affiliation or endorsement. Updated 27 December 2026.
 
 The wide view is by Matthew Lawrence. NOAA / Stellwagen Bank National Marine Sanctuary supplied the wide view, close view and reel photograph. Numbered K photographs are © Heather Knowles, used with permission. Ask before reusing them.
 
@@ -1041,6 +1059,8 @@ Loss flags apply to an activity. Other vessels may have been nearby or assisting
 [Coast Guard investigations](https://cgmix.uscg.mil/IIR/IIRSearch.aspx)
 
 ### Where the evidence stops
+
+December 27 archive check. An older Coast Guard export filled gaps in 44 Northeast investigations dated 1992–2001. All 26 additional event positions fall outside the circle. A separate nationwide search turned up a nearby collision with conflicting dates and no recorded sinking. We kept the December 21 map and download unchanged. [See the activity IDs, dates and counting rules](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md#what-the-older-coast-guard-tables-add)
 
 These layers include only the two reviewed sets within 15 nautical miles. An absence here cannot establish a loss outside the area or prove that none occurred here.
 
@@ -2553,7 +2573,7 @@ Two projecting tips in the additional footage move roughly with an end plate. Th
 
 | Period comparison | What the page lets us check |
 | --- | --- |
-| [*Irene & Hilda II*, April 1975, 10-C](https://archive.org/download/nf-1975-04.v-55n-12-apr-75-ocr/page/n73/mode/1up) | The converted shrimper carried a single-spool stern net drum and a separate twin-drum winch for wire and doors. Both came from Neptune Winch. Two drums by themselves do not establish what they hauled. |
+| [*Irene & Hilda II*, April 1975, 10-C](https://archive.org/download/nf-1975-04.v-55n-12-apr-75-ocr/page/n73/mode/1up) | The [three family boats](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#three-boats-in-one-family) had different hauling arrangements. The converted shrimper in this photograph carried a single-spool stern net drum and a separate twin-drum winch for wire and doors. Both came from Neptune Winch. Two drums by themselves do not establish what they hauled. |
 | [*Cynthia*, November 1975, 10-B](https://archive.org/download/nf-1975-11.v-56n-07-nov-75-ocr/page/n57/mode/1up) | The upper photo shows the house and tall stern gantry of a 52 × 18 ft steel boat. The lower one shows one of two Hathaway wire winches. The account distinguishes 12-inch fish-hold deck plates from 18-inch plates farther aft. Round covers of different sizes could serve different spaces on the same boat. |
 | [*Cap Pele*, May 1976, 6-C](https://archive.org/download/nf-1976-05.v-57n-01-may-76-ocr/page/n73/mode/1up) | In the lower left working-deck photo, the caption identifies the winches as Marco and the net drum as Hydro-Mac. A winch label need not identify the reel alongside it. |
 | [Gamage, February 1975, 6-C](https://archive.org/download/nf-1975-02.v-55n-10-feb-75-ocr/page/n53/mode/1up) and [*Fram*, September 1975, 9-C](https://archive.org/download/nf-1975-09-ocr/page/n72/mode/1up) | Follow the yard’s first net drum from an unnamed 76 ft build to a named boat. The later page shows the stern and the separate covered winches. Scandia supplied the 5 × 5 ft drum and Marco winches. Its [yearbook ad, p. 76](https://archive.org/download/nf-1975-04.v-55n-13-apr-75/page/n79/mode/1up) lists custom drums alongside other brands it handled. The supplier alone cannot establish who made a particular part. |
@@ -2808,7 +2828,7 @@ The yard-to-number link rests on converging records. The name changes and the lo
 
 The map covers two specific samples within **15 nautical miles** of [NOAA’s reference for the unidentified trawler](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). We use that circle to describe the records we checked. A tow, an imprecise report or a missing position could put the right vessel outside it.
 
-The [newspaper follow-up](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) checks three existing records. We kept the original recorded values and the plotted samples unchanged. The [1994 echo samples](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) do not establish that the trawler was present during either reporting period.
+The [newspaper follow-up](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) compares early reports with later discoveries. The [December 27 archive check](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md#what-the-older-coast-guard-tables-add) covers a separate export. We kept the original recorded values and the plotted samples unchanged. The [1994 echo samples](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) do not establish that the trawler was present during either reporting period.
 
 The map displays a reported position. A rescue, a distress call and a sinking can happen in different places. The offsets on this map are for historical comparison only. Do not use them for navigation.
 
@@ -2841,6 +2861,43 @@ We counted a fishing classification in either the service or use field. The 31 n
 Eight Northeast searches in the [Coast Guard export tool](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx) for 2002–09 yielded 9,077 rows and 3,372 distinct investigation activities. Some reports concern earlier incidents. The 18 nearby activities span 1992–2009. This leaves gaps in coverage of the 1990s. We could not plot 246 activities with a zero coordinate using that field.
 
 The investigation flags describe three actual and four constructive total losses. A constructive loss can involve a boat that stayed afloat. Assisting vessels can also appear in a case. Read the individual account before associating a flag with a hull.
+
+## What the older Coast Guard tables add
+
+**December 27, 2026 · AI analysis awaiting human review.** The trawler remains unidentified. An older Coast Guard export supplied missing information for **44 existing investigations**. We kept the original map intact so readers can compare the two sources.
+
+**Confirmed in the files.** The [2015 Coast Guard release and guide](https://web.archive.org/web/20220623200755id_/https://homeport.uscg.mil/Lists/Content/Attachments/211/MISLE%20DATA.zip) (ZIP, about 83 MiB) contains ten tables. All ten row counts match the guide, including 106,642 activities and 132,717 vessel events. The [public description](https://data.gov/maritime/safety-at-sea-us-coast-guard-marine-casualty-and-pollution-data-for-researchers/) explains the coverage. A single activity can describe events on several vessels.
+
+Of the 3,372 investigations in the eight Northeast workbooks, 279 have incident dates in 1992–2001. We found the same activity ID and incident date for 167 in the older release. Its case number agrees in 37 and is blank in 130. Only 136 of the 167 have vessel events in that release.
+
+| What the earlier release adds | Distinct activities |
+| --- | ---: |
+| Event position where the workbook had a zero latitude or longitude | 26 |
+| Vessel identifier where the workbook had no usable participant number | 27 |
+| Both kinds of information | 9 |
+| Either kind, counting each activity once | **44** |
+
+[Check the 44 activity IDs and dates](https://titaniumshovel.github.io/project-salvage/analysis/record-gaps.csv). Each “yes” in the two added fields means the comparison filled that gap. A “no” means we made no addition in that field. The last two columns apply only to the 26 added positions. The file omits coordinates. To repeat the comparison, match the workbook activity ID and incident day to the activity table. Follow the activity ID to vessel events, then the vessel key to the vessel table. Count each activity once. The vessel table can reflect a later name, and an identifier can belong to another participant.
+
+**Position check.** None of the 26 additional positions falls within 15 nautical miles. The closest is 24.7 nautical miles away. Two east longitudes warrant review. Testing west longitudes for those two also produced no nearby point. Three activities carry loss flags, with event positions 47.9, 82.3 and 168.2 nautical miles away. An event can mark a rescue or a fire. Its location alone cannot establish where a vessel sank.
+
+### Why two dates matter
+
+**Confirmed in the files.** A separate nationwide check found 2,165 archived activities dated 1992–2001. Only 58 fall in 1992–99. Of the 2,165, 1,373 have a recorded vessel event with a nonzero position. One activity inside the 15-mile circle, **1623132**, is absent from the eight workbooks. It carries an incident date of September 13, 2001. Both vessel events carry May 29, 2002. A search by event date instead of incident date gives zero nearby results for 1992–2001.
+
+The event rows describe a collision involving *Fugitive* (damaged) and *Josephine* (undamaged). Neither records a sinking or contact with a submerged object. This case gives us no date for the wreck.
+
+### Which position fits the account?
+
+**Confirmed in the files.** For *Sailor’s Choice* (activity 1623222), the investigation point lies about 877 metres inland on the [Massachusetts outline](https://www.mass.gov/info-details/massgis-data-state-outlines). The archived event point is 29.46 nautical miles away from that point. It falls 18.4 nautical miles from the study site and 30.2 statute miles from the nearest [mapped Massachusetts coast](https://www.mass.gov/info-details/massgis-data-coastline-125000). The [Gloucester Daily Times, December 5, 2001, p. 1](https://sawyer.historyarchives.online/viewer?i=f&d=01012001-12312002&e=Sea%20Trek&m=between&ord=e1&fn=gloucester_daily_times_usa_massachusetts_gloucester_20011205_english_1&df=1&dt=3&cid=3196) reported about 31 miles offshore without specifying the starting point or units.
+
+**Inferred.** The offshore point fits the account better. The sinking location remains uncertain. The archived vessel record for 294030 gives a wood hull, so the earlier exclusion stands.
+
+### Why we count losses by vessel
+
+**Confirmed calculation.** In the [1980–91 vessel file](https://catalog.archives.gov/id/1900012), 14,121 rows record US fishing vessels in 1981–91. Of those, 2,730 have their own [total loss code A](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=27). Assigning that code to every fishing vessel in a case where any vessel was lost would give 2,798. That would add 68 rows across 66 cases. The map already uses the code on each vessel’s own row.
+
+**Still missing.** We are looking for the historical Marine Safety Information System (MSIS) files underlying 1992–2001 casualty reports. The [National Archives catalog](https://catalog.archives.gov/id/3478075) describes the series. The 2015 export comes from the successor system, MISLE. Its sparse early coverage leaves most of the 1990s unresolved. [Published research, p. 410, note 8](https://www.whoi.edu/science/MPC/dept/meetings/Luce_presentations/TRD%202001%20Paper.pdf#page=6) names the earlier tables CIRT, CIVT and VIDT. A dated file inventory, field dictionary or accession reference would help us check the link between a case and each vessel. [Send a public reference](https://titaniumshovel.github.io/project-salvage/#contact) without personal information, fishing marks or coordinates.
 
 ## Inspect and export
 
@@ -2974,9 +3031,9 @@ A dated independent pass with recognizable structure or a survey note linking an
 
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 23, 2026.** The Stellwagen trawler remains unidentified. Two newspaper reports point to older records that might help date the wreck. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) remains paused.
+**AI analysis awaiting human review · December 27, 2026.** The Stellwagen trawler remains unidentified. Two newspaper reports point to older records that might help date the wreck. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) remains paused.
 
-Jump to the [1990 charts](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay), [Weymouth photograph](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-weymouth-yard-photo), [*Challenge* register entry](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#how-long-was-challenge), [Palatka boatyard](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m), [refit photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-a-refit-can-change) or [survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date).
+Jump to the [1982 discovery](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-sweet-sue-sank-after-a-tow), [1990 charts](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay), [Weymouth photograph](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-weymouth-yard-photo), [*Challenge* register entry](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#how-long-was-challenge), [Palatka boatyard](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m), [refit photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-a-refit-can-change) or [survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date).
 
 The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. Each link points to the page used for that claim. A single newspaper account can suggest a record worth finding.
 
@@ -2987,6 +3044,14 @@ The links open specific pages. Some require library or subscriber access. Search
 The [September 7 Globe column, p. 68](https://www.newspapers.com/image/439421920/) describes a trip with Roger Jarvis and editor Tim Coleman and explains how dragger crews supplied marks. The first spot in the story was about 225 feet deep, far deeper than the unidentified trawler. A [June 27, 1991 Patriot Ledger column, p. 32](https://www.newspapers.com/image/1346788594/) also connects Coleman and Jarvis. A [1989 review](https://www.newspapers.com/image/532183065/) concerns the separate book *Fishable Wrecks & Rockpiles* by Coleman and Charley Soares.
 
 **How to test it.** A contemporary fishing mark could refer to a boulder, a snag or another wreck. First check the chart legend, LORAN chain and date of the original observation. Test the conversion against independently identified wrecks on the same chart. Even a close result would need a matching depth and a distinctive physical description before it could help date this wreck.
+
+### What the fishing columns actually describe
+
+- The [Boston Globe, May 21, 1991, p. 33](https://www.newspapers.com/image/439712256/) discusses cod around wrecks off Greater Boston. The passage gives no individual site.
+- The [Globe, February 10, 1995, p. 86](https://www.newspapers.com/image/440741995/) describes Jarvis fishing wrecks deeper than 200 feet.
+- The [Patriot Ledger, August 26, 1999, p. 31](https://www.newspapers.com/image/1346271099/) describes two stops. Jarvis and Coleman thought they found a wreck in over 600 feet of water. They moved to about 300 feet to fish near the bank. The column never places the suspected wreck at that second stop.
+
+**Inferred.** The trips help explain the kind of information the fishermen kept. None dates this trawler.
 
 ### A Coast Guard chart mentioned in 1978
 
@@ -3010,11 +3075,39 @@ A [March 26, 1981 account, p. 1](https://www.newspapers.com/image/1331179953/) c
 
 **Inferred.** The [yard list](https://navalmarinearchive.com/sbh/shipyards/small/staugustine.html) supports St. Augustine Trawlers as the likely builder. Two possible sisters, *Eleanor Eileen VIII* (619890) and *Atlantic Princess* (622600), appear in the [NTSB loss table, p. 78 of the PDF](https://www.ntsb.gov/safety/safety-studies/Documents/SS8702.pdf#page=78). Their reported losses off Maine and New Jersey do not fit Stellwagen. Y8091 line 22922 gives VII for 619890 where the register gives VIII. Line 26457 covers 622600. The [New Jersey account](https://www.newspapers.com/image/145121472/) places the second loss near Barnegat Inlet. No document checked names the pair in the interview.
 
+## Where divers found Irene and Hilda
+
+**Excluded.** The [November 1, 1980 Patriot Ledger, p. 14](https://www.newspapers.com/image/1331212431/) covered the suspended search for the New Bedford trawler. The paper placed the boat northeast of Nantucket at last report. The [North Adams Transcript, August 26, 1982, p. 2](https://www.newspapers.com/image/544973679/) carried an Associated Press account of divers reporting the discovery to the Coast Guard. They put the boat in **50 feet of water in Vineyard Sound**. Both the location and depth differ from the [Stellwagen wreck at 105–110 feet](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).
+
+The [New Bedford Port Society](https://nbportsociety.org/irene-and-hilda/) describes the 1982 discovery and subsequent recovery. [Lost Fishermen](https://www.lostfishermen.com/vessel/48/Irene%20%26%20Hilda) also places the wreck in Vineyard Sound. These later accounts may draw on the same reporting.
+
+**Confirmed in the records.** Coast Guard [vessel casualty file Y8091](https://catalog.archives.gov/id/1900012), lines 5418 and 20610, carries the same vessel key and official number **530797** under two spellings. The October 25, 1980 foundering row reads “IRENE ANDHHILDA.” The steel hull and date fit the search. The discovery elsewhere settles the comparison.
+
+### Three boats in one family
+
+**Reported by the owners.** In [*National Fisherman*, April 1975, p. 10-C](https://archive.org/download/nf-1975-04.v-55n-12-apr-75-ocr/page/n73/mode/1up), Henry S. Galus interviewed the Rebello brothers about three boats bearing their wives’ names. The photograph on that page shows the third boat. The [1975 US fleet list, table 19, p. 29, rows 216–217](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=29) lists the two steel boats separately.
+
+| Which boat? | What the sources show |
+| --- | --- |
+| *Irene and Hilda*, 1964 | The [May 13 launch report](https://www.newspapers.com/image/1260439317/) credits Leonard Nix and gives 72 ft. The [July 16 arrival photograph and story](https://www.newspapers.com/image/1260466870/) give 73 ft, a 20 ft beam, an 8 ft draft and a forward pilothouse. The [1965 fleet recap](https://www.newspapers.com/image/1261232979/) repeats the yard and 73 ft. The brothers described this earlier boat as a wooden side trawler. |
+| *Irene and Hilda*, 1971, **530797** | This is the 1980 loss. The fleet list and [federal register, record 157425](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip) give 70 ft. The owners’ account and the 1980 and 1982 press reports give 77 ft. The owners described towing astern and bringing the net up the side. |
+| *Irene and Hilda II*, **505291** | The owners described converting an 80 ft Gulf shrimper to haul over the stern. The [Neptune drum and wire winch](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#other-period-fittings) belong to this boat. The fleet list gives 119 gross tons, compared with 102 for 530797. |
+
+**Inferred link to the earlier boat.** [Merchant Vessels of the United States, 1965, p. 308](https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=314) records *Irene & Hilda*, **295691**, built in St. Augustine in 1964. She measured 63.8 ft in the register with a breadth of 19.9 ft and a hull depth of 8 ft. Y8091 lines 504 and 17663 carry that number on a wooden vessel under later name variants. The July article does not print the number. Hull depth and draft are different measurements.
+
+**Builder unresolved.** For the 1971 boat the register names Florida Shipbuilding Corp. and gives a 21.2 ft breadth and an 11.4 ft hull depth. The 1975 article names Putnam Shipyard. Lost Fishermen gives Leonard Nix, 73 ft and a 20 ft breadth. Those last three details also describe the 1964 predecessor in the local press. The accounts may mix the two boats. A yard record for 530797 would help settle the builder. We base the exclusion on the 1982 discovery.
+
+**What this changes for Stellwagen.** A forward house or a report of towing astern leaves a practical question open. Where did the net cross the rail? A dated view of the hauling gear and rail together would help more than a general label such as “stern trawler.”
+
 ## Where Sweet Sue sank after a tow
 
 **Confirmed in the reporting.** The [January 24, 1980 Patriot Ledger, p. 4](https://www.newspapers.com/image/1345559353/) places the disabled *Sweet Sue* northeast of Scituate. The [next day’s Ledger, p. 25](https://www.newspapers.com/image/1345559750/) places the sinking after a tow outside Boston Harbor. The [Globe, January 25, p. 19](https://www.newspapers.com/image/428225131/) reports it southeast of Nahant. Using the first distress position as the sinking position would put the search in the wrong area.
 
-**Inferred.** The [archive file title](https://catalog.archives.gov/id/1738510), [second catalog entry](https://catalog.archives.gov/id/85980626) and [Y6380, case 04213, line 87315](https://catalog.archives.gov/id/1900010) suggest wooden vessel 273256. The length accounts disagree. This is a separate incident from the loss of *Sue C. II*.
+**Inferred.** The [archive file title](https://catalog.archives.gov/id/1738510), [second catalog entry](https://catalog.archives.gov/id/85980626) and [Y6380, case 04213, line 87315](https://catalog.archives.gov/id/1900010) suggest wooden vessel 273256. This is a separate incident from the loss of *Sue C. II*.
+
+**Reported by one source.** Tim Coleman and Charley Soares, [*Fishable Wrecks & Rockpiles*](https://archive.org/details/fishablewrecksro0000cole) (MT Publications, 1989, ISBN 0929775015, *Sweet Sue* entry), place a 47 ft boat in 70 feet of water near Graves Light. The book describes an unsuccessful search southeast of Scituate. The Ledger placed the disabled boat northeast of Scituate. A search area and a call for help could refer to different stages.
+
+**Calculated from the guide.** The fishing mark falls about 26 nautical miles from the study site across the conversions we tested. The guide gives no evidence for how the wreck there was identified. The press gave 60 ft, while [PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) lists 46.6 ft for 273256 under “Pre-1990/Other.” The guide’s length is consistent with that record. We still lack a direct link to that hull.
 
 ## Sue C. II and the midnight boundary
 
@@ -3094,6 +3187,12 @@ A search for “two trawls” and “net reel” turned up a [May 14, 1981 sale 
 | [Lowestoft Journal, September 22, 1972, p. 5](https://www.newspapers.com/image/1269528006/) | The British trawler *Suffolk Harvester* could alternate between two nets. The account specifies **two drums**. |
 
 The useful distinction is how the crew stored the idle net. A drawing or a working-deck photograph showing what wound onto **each side of the same barrel** would help us interpret the middle plate. [Compare a documented single-reel arrangement](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md#how-a-divided-reel-could-work).
+
+### Checking the original advertisements
+
+The [Portland Press Herald, June 19, 1979, p. 33](https://www.newspapers.com/image/1308592999/) illustrates a misleading search result. A western-rigged 52 ft dragger was **wooden**. The reel that matched the search was in a moving sale elsewhere on the page.
+
+A [May 31, 1980 Portland Press Herald ad, p. 22](https://www.newspapers.com/image/1308786532/) lists a Hathaway winch on a 37 ft lobster boat and dragger. A [December 22, 1984 Boston Globe ad, p. 39](https://www.newspapers.com/image/437416190/) lists one on a 43 ft western-rigged scalloper and dragger. These listings show that a winch maker alone would tell us little about a particular boat. We have no verified maker for the detached reel.
 
 ## From the newspaper to dated data
 
@@ -3271,6 +3370,10 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 ## What the records changed
 
+**December 27 · Can you help find the 1990s files?** An older Coast Guard export filled gaps in [44 existing Northeast investigations](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md#what-the-older-coast-guard-tables-add). All 26 additional event positions fall outside the search circle. [Check the activity IDs](https://titaniumshovel.github.io/project-salvage/analysis/record-gaps.csv) or [send a catalog reference](https://titaniumshovel.github.io/project-salvage/#contact) for the original MSIS casualty tables.
+
+**A search area can be misleading.** An [August 1982 report](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-divers-found-irene-and-hilda) places *Irene and Hilda* in Vineyard Sound. That rules her out. For [*Sweet Sue*](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-sweet-sue-sank-after-a-tow), a fishing guide and two newspaper accounts help separate the call for help from the sinking after a tow. The hull number remains uncertain.
+
 **A very good physical match sank elsewhere.** A 1977 photograph led from *Miss Shirley* to *Heidi Anne* and *Infinity* through official number **588781**. The Coast Guard places that sinking off Maine. [Follow one hull through three names](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md).
 
 **The loss reports leave gaps.** In the 1980–91 file, none of the 31 steel fishing-vessel entries placed within 15 nautical miles is coded as a loss. Three vessels are coded lost between 15 and 20 miles. About half the file has no usable distance, and it has little before late 1980. This does not rule out any vessel. [Explore the 144 nearby entries and 18 investigations from a separate sample](https://titaniumshovel.github.io/project-salvage/map/) or [check the scope and position exceptions](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md).
@@ -3306,7 +3409,7 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | [Seabed camera coverage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#how-close-did-the-cameras-get) | [Six coverage checks](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv) covering 10,624 USGS still photo positions, 3,295 tracks, eight map symbols and 33 sediment stations |
 | [Photo and sonar review](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) | Eleven source images, a viewer’s window observation, [drawing checks](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_sheet.py), and a length sensitivity test |
 | [Photo comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/compare.py) |
-| [Coast Guard records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md) | Counting rules, coverage and export instructions |
+| [Coast Guard records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md) | Counting rules, coverage, export instructions and the [44 activity checks](https://titaniumshovel.github.io/project-salvage/analysis/record-gaps.csv) |
 | [Hull comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/hulls.py) |
 | [Later boardings](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md) | [475 rows](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv), [1,272 activities in the last batch](https://titaniumshovel.github.io/project-salvage/analysis/last-109-events.csv) and [offline recount](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/boardings.py) |
 | [2009 footage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md) | Timed views, screening records, [published study check](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_study.py), [hourly buoy data](https://titaniumshovel.github.io/project-salvage/analysis/august-2009.csv) and [date comparison](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/dive_dates.py) |
@@ -3387,6 +3490,7 @@ A well-supported correction should include the previous reading, the new reading
 - [analysis/sonar-ranks.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv)
 - [analysis/sonar-settings.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv)
 - [analysis/camera-coverage.csv](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv)
+- [analysis/record-gaps.csv](https://titaniumshovel.github.io/project-salvage/analysis/record-gaps.csv)
 - [analysis/Pilothouse.json](https://titaniumshovel.github.io/project-salvage/analysis/Pilothouse.json)
 - [analysis/photo-review.json](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)
 - [analysis/review-outlines.json](https://titaniumshovel.github.io/project-salvage/analysis/review-outlines.json)

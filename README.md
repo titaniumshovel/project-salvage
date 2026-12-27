@@ -116,6 +116,10 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 ## What the records changed
 
+**December 27 · Can you help find the 1990s files?** An older Coast Guard export filled gaps in [44 existing Northeast investigations](notes/records.md#what-the-older-coast-guard-tables-add). All 26 additional event positions fall outside the search circle. [Check the activity IDs](analysis/record-gaps.csv) or [send a catalog reference](https://titaniumshovel.github.io/project-salvage/#contact) for the original MSIS casualty tables.
+
+**A search area can be misleading.** An [August 1982 report](notes/newspapers.md#where-divers-found-irene-and-hilda) places *Irene and Hilda* in Vineyard Sound. That rules her out. For [*Sweet Sue*](notes/newspapers.md#where-sweet-sue-sank-after-a-tow), a fishing guide and two newspaper accounts help separate the call for help from the sinking after a tow. The hull number remains uncertain.
+
 **A very good physical match sank elsewhere.** A 1977 photograph led from *Miss Shirley* to *Heidi Anne* and *Infinity* through official number **588781**. The Coast Guard places that sinking off Maine. [Follow one hull through three names](notes/hull-268.md).
 
 **The loss reports leave gaps.** In the 1980–91 file, none of the 31 steel fishing-vessel entries placed within 15 nautical miles is coded as a loss. Three vessels are coded lost between 15 and 20 miles. About half the file has no usable distance, and it has little before late 1980. This does not rule out any vessel. [Explore the 144 nearby entries and 18 investigations from a separate sample](https://titaniumshovel.github.io/project-salvage/map/) or [check the scope and position exceptions](notes/records.md).
@@ -151,7 +155,7 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | [Seabed camera coverage](notes/sonar.md#how-close-did-the-cameras-get) | [Six coverage checks](analysis/camera-coverage.csv) covering 10,624 USGS still photo positions, 3,295 tracks, eight map symbols and 33 sediment stations |
 | [Photo and sonar review](notes/photo-review.md) | Eleven source images, a viewer’s window observation, [drawing checks](analysis/check_sheet.py), and a length sensitivity test |
 | [Photo comparison](notes/photographs.md) | Window pairings, uncertainty, original file checksums and a reproducible [Python analysis](analysis/compare.py) |
-| [Coast Guard records](notes/records.md) | Counting rules, coverage and export instructions |
+| [Coast Guard records](notes/records.md) | Counting rules, coverage, export instructions and the [44 activity checks](analysis/record-gaps.csv) |
 | [Hull comparison](notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](analysis/hulls.py) |
 | [Later boardings](notes/boardings.md) | [475 rows](analysis/boardings.csv), [1,272 activities in the last batch](analysis/last-109-events.csv) and [offline recount](analysis/boardings.py) |
 | [2009 footage](notes/film.md) | Timed views, screening records, [published study check](analysis/check_study.py), [hourly buoy data](analysis/august-2009.csv) and [date comparison](analysis/dive_dates.py) |
