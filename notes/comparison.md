@@ -4,7 +4,7 @@
 
 **First comparison, 21 December 2026.** We used a list of steel fishing boats to test which ones could resemble the broken trawler photographed on Stellwagen Bank. Sixteen records earned all 100 points under one of two length estimates. We know of no positive identification among them.
 
-**Later chronology check.** 314 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. [Review the 161 outside the accepted count and the next 14 overall lengths](boardings.md). These observations do not affect the points. **AI analysis awaiting human review.**
+**Later chronology check.** 315 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. [Review the 160 outside the accepted count and the next 14 overall lengths](boardings.md). These observations do not affect the points. **AI analysis awaiting human review.**
 
 ## Two ways a perfect fit can fail
 

@@ -1,0 +1,32 @@
+number,xml_record,vessel_id,activity,case,date_as_filed,kind,process,later_boarding
+602888,1,167677,7651583,,2023-03-15,Vessel Inspection,Closed,other type
+602888,2,167677,7651574,,2023-03-15,Vessel Inspection,Closed,other type
+602888,3,167677,7453414,,2022-05-17,Boarding,Closed,yes
+602888,4,167677,7350152,,2021-11-13,Boarding,Closed,yes
+602888,5,167677,7329013,,2021-10-06,Boarding,Closed,yes
+602888,6,167677,7231952,1263953,2021-06-14,Incident Investigation,Closed,other type
+602888,7,167677,7111379,,2020-12-07,Boarding,Closed,yes
+602888,8,167677,6830972,,2019-10-07,Boarding,Closed,yes
+602888,9,167677,6478152,,2018-05-02,Boarding,Closed,yes
+602888,10,167677,4889215,,2014-06-15,Boarding,Closed,yes
+602888,11,167677,4692837,649738,2013-08-04,Incident Investigation,Closed,other type
+602888,12,167677,4627672,,2013-06-21,Boarding,Closed,yes
+602888,13,167677,4382554,,2012-07-17,Boarding,Closed,yes
+602888,14,167677,4133022,,2011-08-03,Boarding,Closed,yes
+602888,15,167677,3898285,,2010-11-21,Boarding,Closed,yes
+602888,16,167677,3703251,,2010-03-25,Boarding,Closed,yes
+602888,17,167677,3535650,,2009-06-02,Boarding,Closed,earlier
+602888,18,167677,3364638,,2008-11-13,Boarding,Closed,earlier
+602888,19,167677,3364480,,2008-11-13,Boarding,Closed,earlier
+602888,20,167677,3258745,,2008-06-20,Boarding,Closed,earlier
+602888,21,167677,3251115,,2008-06-28,Boarding,Closed,earlier
+602888,22,167677,2656185,,2006-05-06,Boarding,Closed,earlier
+602888,23,167677,2115427,,2004-06-21,Boarding,Closed,earlier
+602888,24,167677,1919342,,2003-10-01,Boarding,Closed,earlier
+602888,25,167677,1518432,,2000-08-16,Boarding,Closed,earlier
+602888,26,167677,660016,,1996-02-10,Enforcement,Closed,other type
+602888,27,167677,660015,,1996-04-21,Enforcement,Closed,other type
+602888,28,167677,644969,,1995-07-05,Enforcement,Closed,other type
+602888,29,167677,164840,955055,1994-11-24,Incident Investigation,Closed,other type
+602888,30,167677,123307,918480,1992-09-25,Incident Investigation,Closed,other type
+602888,31,167677,35104,840752,1997-09-10,Incident Investigation,Closed,other type

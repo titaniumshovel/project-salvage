@@ -100,7 +100,7 @@ A pale coil lies beside a case at the wheelhouse sill. Trace it from the case to
 
 ## Was the wreck here in 1994?
 
-One sonar beam recorded three unusually strong echoes in less than a second. The recorded settings changed at the first peak. Another pass the day before showed no clear repeat.
+One sonar beam recorded three unusually strong echoes in less than a second. The recorded settings changed at the first peak. A pass the day before showed no clear repeat. [See how the echoes compare across 44 survey lines.](https://titaniumshovel.github.io/project-salvage/sonar/#comparison)
 
 We checked [four more survey lines from 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The nearest reading fell about 2.25 km away. The sinking date is still open.
 
@@ -230,7 +230,7 @@ Four [Coast Guard entries](https://catalog.archives.gov/id/1900012) and a radio 
 
 Coast Guard records tie this number to Infinity. A [Coast Guard report](https://fishsafewest.info/PDFs/CFVCasualties92to2010.pdf#page=37) places the loss off Maine without giving the number.
 
-314 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. [Check the dates and activity IDs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+315 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. [Check the dates and activity IDs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
 
 [Compare 475 records](https://titaniumshovel.github.io/project-salvage/hulls/) [Read the full trace for hull 268](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
 
@@ -806,7 +806,7 @@ Coverage. This list favours boats that survived into modern records. In one test
 
 Limits of the fit. Sixteen boats fit under one set of assumptions. Other reasonable choices keep between 4 and 16 of them, and some add others. The scores are not probabilities. At 55 ft, the length and width share an observation worth up to 60 points under the default weights. [Test those assumptions](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#how-stable-is-the-result)
 
-After the dive. 314 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. The other 161 comprise that conflict, 27 earlier boardings only, 63 with no dated closed boarding and 70 without usable results. AI analysis awaiting human review. [Review the dates and final 109 checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+After the dive. 315 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. The other 160 comprise that conflict, 27 earlier boardings only, 63 with no dated closed boarding and 69 without usable results. AI analysis awaiting human review. [Review the dates and final 109 checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
 
 Length check. We reran this first comparison with 11 more Coast Guard overall measurements. Nine scores changed. The same 16 boats still earned full points. [See what changed](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#checking-11-lengths)
 
@@ -1569,6 +1569,20 @@ The beam next to this one stayed below its own top tenth. At the opposite edge o
 We chose these tests after spotting the peaks. They show what makes this patch unusual, but don’t give odds that it was a wreck.
 
 [Compare the three selection rules (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv)
+
+## How often did the pattern repeat?
+
+We checked both edges of 44 survey lines from November 13–15. Thirteen groups had three echoes at least as strong as the weakest of ours. Only our group also had all three peaks within six sample positions of one another, measured from each trace’s center.
+
+We chose that test after seeing the echoes. Lowering the strength cutoff by four units brought the number of close matches to four, including ours.
+
+## Could that date the wreck?
+
+We tried the same test near [Josephine Marie](https://stellwagen.noaa.gov/maritime/josephine-marie.html), which sank in 1992. Neither pass there produced peaks that strong. The instrument settings and viewing angles differed, so we still can’t tell what a wreck should look like in these readings.
+
+The beam moved sideways by about 7.8 metres between the last two peaks. The sounder’s usual alternating scan can explain that movement. It gives us no reliable hull width.
+
+[Check the method and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#comparing-three-survey-days) · [Daily counts (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/sonar-comparison.csv)
 
 ## What the older maps can tell us
 
@@ -2656,7 +2670,7 @@ The review examined 50 scan images, including neighboring pages and misleading m
 
 **First comparison, 21 December 2026.** We used a list of steel fishing boats to test which ones could resemble the broken trawler photographed on Stellwagen Bank. Sixteen records earned all 100 points under one of two length estimates. We know of no positive identification among them.
 
-**Later chronology check.** 314 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. [Review the 161 outside the accepted count and the next 14 overall lengths](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md). These observations do not affect the points. **AI analysis awaiting human review.**
+**Later chronology check.** 315 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. [Review the 160 outside the accepted count and the next 14 overall lengths](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md). These observations do not affect the points. **AI analysis awaiting human review.**
 
 ## Two ways a perfect fit can fail
 
@@ -2768,9 +2782,9 @@ A photograph of the stern of an older conversion, a dated image of the wheelhous
 
 # Which boats were still afloat after the dive?
 
-**314 of the 475 records have a later Coast Guard boarding that we accept.** We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. The other 161 include that conflict, gaps and losses elsewhere. Even an accepted boarding depends on a correct identity link.
+**315 of the 475 records have a later Coast Guard boarding that we accept.** We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. The other 160 include that conflict, gaps and losses elsewhere. Even an accepted boarding depends on a correct identity link.
 
-**AI analysis awaiting human review. Updated December 22, 2026.** [Source table](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv) · [Final batch of activities](https://titaniumshovel.github.io/project-salvage/analysis/last-109-events.csv) · [Offline recount](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
+**AI analysis awaiting human review. Updated December 27, 2026.** [Source table](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv) · [Final batch of activities](https://titaniumshovel.github.io/project-salvage/analysis/last-109-events.csv) · [Offline recount](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
 
 ## The time test
 
@@ -2778,20 +2792,28 @@ The [divers’ account, pp. 7–8](https://northernatlanticdive.com/wp-content/u
 
 | Evidence returned | Earlier checks | Final 109 | All 475 |
 | --- | ---: | ---: | ---: |
-| Accepted closed boarding from September 1, 2009 | 219 | 95 | **314** |
+| Accepted closed boarding from September 1, 2009 | 220 | 95 | **315** |
 | Later boarding held out because the identity conflicts | 1 | 0 | 1 |
 | Closed boarding only before the cutoff | 20 | 7 | 27 |
 | Data returned without a dated closed boarding | 56 | 7 | 63 |
-| No usable activity response in this review | 70 | 0 | 70 |
+| No usable activity response in this review | 69 | 0 | 69 |
 | **Total** | **366** | **109** | **475** |
 
 **Why we held one out.** Search [Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) for official number 585098. The extract retains a May 15, 2012 boarding, activity 4312204, under vessel ID 151917. A [rescue account](https://wrussellwebster.com/articles/coast-guard-tape-of-harrowing-1980-rescue-off-massachusetts-resurfaces) describes *Hattie Rose* sinking during the night of February 7–8, 1980. We cannot tell why the records conflict. We kept the date, activity ID and raw activity count, marked the result `conflict` and gave it no weight. The original activity report could resolve the discrepancy. This does not make the boat a candidate.
 
-Of the 315 rows with later dates, 314 count. That includes 72 of the 93 stern or western records. The other 21 in that group include this conflict. The number of later activities in the final 109 is unchanged.
+Of the 316 rows with later dates, 315 count. That includes 72 of the 93 stern or western records. The other 21 in that group include this conflict. The number of later activities in the final 109 is unchanged.
 
-Of the 63 responses without a qualifying boarding of any date, 32 contained no activities and 31 contained other records. Five of the 70 gaps lacked a verified vessel ID. A zero and an empty cell mean different things. No date of sinking follows from either.
+Of the 63 responses without a qualifying boarding of any date, 32 contained no activities and 31 contained other records. Five of the 69 gaps lacked a verified vessel ID. A zero and an empty cell mean different things. No date of sinking follows from either.
 
 The final 109 yielded **1,272 distinct later boarding activities** across 95 vessels. Among the other 14, a 2023 inspection under number 1158954 looked promising. The inspection type was administrative. A permit, renewal, enforcement entry, investigation or office inspection cannot establish a physical encounter.
+
+## Expectation and Act II
+
+**What changed on December 27.** Row 275, counting from zero, was empty in the [previous activity table](https://github.com/titaniumshovel/project-salvage/blob/34133a9cfab432a2a81740e5ed73cd6f73695bee/analysis/boardings.csv). A fresh lookup for **602888** raised the accepted count from 314 to 315. The sample, the September 2009 cutoff and the decision on *Hattie Rose* stayed the same.
+
+1. **One number under two names.** In the [1980–91 Coast Guard casualty file](https://catalog.archives.gov/id/1900012), records 5571, 39686 and 64447 of RG026.VSCAS.Y8091 give *Act II* and D602888. The [December 2026 register](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip), row 105983, gives *Expectation*, 602888 and vessel ID 167677. The [Jacksonville yard list](https://navalmarinearchive.com/sbh/shipyards/small/atlanticjax.html) connects both names at hull 4181. It gives 70 feet, the register 70.5 feet and the casualty file 83 feet. The reason for the difference remains open.
+2. **Twelve later boardings.** The [Coast Guard summary](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselSummary) and [case list](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases) return 31 activities for 167677 through December 21, 2026. Of 21 closed boardings, 12 fall between March 25, 2010 and May 17, 2022. The two 2023 entries were inspections. [Review all 31 activities by date and ID](https://titaniumshovel.github.io/project-salvage/analysis/expectation-events.csv).
+3. **A check on the identity link.** The [Coast Guard investigation workbooks](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx) for fishing vessels in all districts match the vessel name, number, activity and case in 2013 (row 1796, activity 4692837, case 649738) and 2021 (row 606, activity 7231952, case 1263953). Those two events add no boardings. The records come from the same agency. We have yet to check original boarding reports.
 
 ## Check the evidence
 
@@ -2800,7 +2822,7 @@ The final 109 yielded **1,272 distinct later boarding activities** across 95 ves
 3. Compare the latest qualifying date and activity ID with the extract. A row stores one activity on the latest date. A boarding can be strong evidence against an identity even when the registry is stale. Any error in the vessel link or date would change that inference.
 4. From the repository root run `python3 -B analysis/boardings.py`. It checks the dates, uniqueness, totals, links to published examples and all later activity IDs in the final batch. This recount uses the extracts. It does not query the live service or independently verify the original reports.
 
-The zero-based sample index follows the first 475 rows of [the hull inputs](https://github.com/titaniumshovel/project-salvage/blob/main/hulls/observations.js). It omits the three extra examples. The 70 unassessed rows have blank identifiers here. We kept this test separate from [the original physical scores](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md).
+The zero-based sample index follows the first 475 rows of [the hull inputs](https://github.com/titaniumshovel/project-salvage/blob/main/hulls/observations.js). It omits the three extra examples. The 69 unassessed rows have blank identifiers here. We kept this test separate from [the original physical scores](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md).
 
 The last batch also supplied 14 formal [overall measurements](https://titaniumshovel.github.io/project-salvage/analysis/last-109-lengths.csv). Two length values changed. Seven scores changed at one or both estimates because a measured length can also replace the allowance for a registered length. All 14 still lack an established layout in this comparison. None earns full points. The earlier [11-length exercise](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#checking-11-lengths) is separate.
 
@@ -3010,6 +3032,31 @@ In the last row the only two alternatives scored −25 and −26. Each row narro
 One reason to be cautious is the opposite edge of the swath. All four of its maxima were in the top tenth of that beam’s nonempty readings. This happened at 11 of the 99 changes, including the one here. The adjacent beam on the original side had zero of four readings in its own top tenth. For this check we count ties conservatively, requiring at most 10% of the beam’s nonempty readings to be as high or higher. [Settings comparison](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv)
 
 On four selected lines we also checked all 60 beams, for 240 combinations. Two combinations had exactly three peaks meeting the third-place threshold within four consecutive slots. Allowing extra ties at the threshold gave four combinations. The other strict example was away from the target. The selection followed inspection of the data. It gives no false-alarm rate.
+
+## Comparing three survey days
+
+**The November 14 echoes still deserve a look by a sonar specialist. They cannot establish a sinking date.** We chose the thresholds from the same pattern we were testing. We checked both outer beams across 44 usable survey lines. This tests how unusual the pattern is in these recordings. It gives no probability that an object was present.
+
+| November 1994 | Lines | Eligible windows | Windows with three strong peaks | Groups | Groups with a span of six or less |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 13 | 10 | 77,549 | 3 | 1 | 0 |
+| 14 | 12 | 197,919 | 28 | 12 | 1 |
+| 15 | 22 | 208,018 | 0 | 0 | 0 |
+| Total | 44 | 483,486 | 31 | 13 | 1 |
+
+**How to read the table.** Slide a window across four consecutive ping slots on one outer beam. Require at least three nonempty traces. Never move a later return into an empty slot. At least three maxima must equal or exceed −1, the weakest of our three peaks, in the archive’s signed sample values. Merge overlapping hits on the same beam and line. For each peak subtract the center index stored for its own trace. The smallest range across any qualifying triple in one window, allowing tied peaks, is the group’s span. A, C and D were −11, −12 and −6 samples from their own centers, giving a span of six. Sample positions do not measure distance across the seabed.
+
+**Instrument changes.** Of 1,294 eligible windows beginning at the change from 238/202 to 240/204, only the original passed the strength test. A setting change affects both edges. The two windows can therefore count the same transmission. The windows also overlap in time.
+
+**What happens if we change the test?** At −5 we get 96 groups, four with spans of six or less. One crosses a gap of 0.86 seconds. Requiring each step to take more than zero and at most half a second leaves 89 groups and three close matches. This time limit leaves all 13 groups at −1. We set the original strength test before checking the additional November 14 lines and the spacing test before checking November 15. One November 13 line had already been studied.
+
+**Why the change in beam position matters.** [Artilheiro, UNB Technical Report 192, pp. 31–32](https://gge.ext.unb.ca/Pubs/TR192.pdf#page=49) describes an alternating 1.25° offset between 2.5° beam spacings in shallow mode. We estimated the angle from vertical using across-track distance and absolute depth before the tide correction. The change from C to D was 1.287°. Excluding the four slots, 187 usable adjacent pairs in the nearest 100 slots on either side, separated by less than half a second, had a middle 80% range of 1.284° to 1.334°. The 7.8 m sideways shift fits the scan pattern and cannot tell us the vessel’s beam. See [Hammerstad, Kongsberg technical note, p. 5](https://www.kongsberg.com/contentassets/72ba5b2377d8463f8c5564ad9eb2790f/em_technical_note_web_backscatteringseabedimagereflectivity.pdf#page=5) on outer-beam corrections.
+
+**A known wreck.** NOAA dates the loss of [*Josephine Marie*](https://stellwagen.noaa.gov/maritime/josephine-marie.html) to 1992. Within 30 m of its reference position, including flagged depths, the strongest readings on two different lines were −17 among 58 nonempty traces and −15 among 240. Neither set used 240/204. Differences in geometry, instrument settings and reference position leave open whether either pass sampled the vessel itself. A weak return cannot exclude a wreck.
+
+**Reproduce the counts.** [Daily counts](https://titaniumshovel.github.io/project-salvage/analysis/sonar-comparison.csv) · [Python 3.9+ offline check](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_sonar_comparison.py) · [USGS Open-File Report 98-222, disc 1 (large ZIP)](https://pubs.usgs.gov/of/1998/0222/disk-1.zip). Run `python3 analysis/check_sonar_comparison.py` in the repository to verify the table. Add the path to disk-1.zip or its extracted directory to repeat the aggregate test on 88 source files. It reads 477,207 nonempty outer-beam traces. It does not test a particular wreck location or reproduce the angle calculation. The `time` rows apply the half-second limit. Columns ending in `change` count windows starting at the instrument change. Columns `six` and `twelve` give the two span limits. The `both` column also requires each of the three peaks in a span of six or less to be within twelve samples of its own center.
+
+**Coverage.** We left out 0102–0104 because we could not verify those file pairs intact. The cause could be in the source or the transfer. On 0121 and 0147 the recorded offsets ran beyond the available samples. We kept only the first 8,370 and 1,478 profiles respectively, omitting 8 and 5,305. No window crosses a line break or a discarded tail.
 
 ## How close did the cameras get?
 
@@ -3480,7 +3527,7 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 **Can the hull shape identify the boat?** We compared 475 steel fishing records. Sixteen boats fit under one set of assumptions. Other reasonable choices keep between 4 and 16 of them, and some add others. The scores are not probabilities. Of the original sixteen, ten had later Coast Guard boardings, five have evidence of losses elsewhere and one still lacks a confirmed final position. [Try both estimates](https://titaniumshovel.github.io/project-salvage/hulls/) or [check how the points work](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md).
 
-**Which later records hold up?** 314 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. Of the final 109 checks, 95 qualify. The other 161 across the full sample include known losses and gaps. [Check the dates and eleven separate histories](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md).
+**Which later records hold up?** 315 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. Of the final 109 checks, 95 qualify. The other 160 across the full sample include known losses and gaps. [Check the dates and eleven separate histories](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md).
 
 ## How to help
 
@@ -3592,6 +3639,8 @@ A well-supported correction should include the previous reading, the new reading
 - [analysis/camera-coverage.csv](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv)
 - [analysis/dive-point-controls.csv](https://titaniumshovel.github.io/project-salvage/analysis/dive-point-controls.csv)
 - [analysis/record-gaps.csv](https://titaniumshovel.github.io/project-salvage/analysis/record-gaps.csv)
+- [analysis/expectation-events.csv](https://titaniumshovel.github.io/project-salvage/analysis/expectation-events.csv)
+- [analysis/sonar-comparison.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-comparison.csv)
 - [analysis/Pilothouse.json](https://titaniumshovel.github.io/project-salvage/analysis/Pilothouse.json)
 - [analysis/photo-review.json](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)
 - [analysis/review-outlines.json](https://titaniumshovel.github.io/project-salvage/analysis/review-outlines.json)

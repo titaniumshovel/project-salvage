@@ -33,7 +33,8 @@ DOCUMENTS = ['notes/' + n + '.md' for n in NOTES] + ['README.md', 'CONTRIBUTING.
 TABLES = ('Pilothouse-points august-2009 boardings brightness-control dive-checks dive-copies '
           'dive-matches fit-inputs guide-areas guide-overlap guide-photo hull-tilt last-109-events '
           'last-109-lengths lengths position-review six-dives shot-tests wall-motion wall-points wall-tests '
-          'sonar-excerpts sonar-ranks sonar-settings camera-coverage dive-point-controls record-gaps')
+          'sonar-excerpts sonar-ranks sonar-settings camera-coverage dive-point-controls record-gaps '
+          'expectation-events sonar-comparison')
 DATA = ['analysis/' + n + '.csv' for n in TABLES.split()] + [
     'analysis/Pilothouse.json', 'analysis/photo-review.json', 'analysis/review-outlines.json',
     'analysis/sheet-review.json', 'images/sources.json', 'notes/trade-sources.csv',
@@ -278,7 +279,7 @@ def build():
         boards = list(csv.DictReader(f))
     accepted = sum(r['result'] == 'later' for r in boards)
     conflict = [r for r in boards if r['result'] == 'conflict']
-    assert len(boards) == 475 and accepted == 314 and len(conflict) == 1
+    assert len(boards) == 475 and accepted == 315 and len(conflict) == 1
     assert conflict[0]['official_number'] == '585098'
     stats = dict(cohort=len(boards), accepted_later_boarding=accepted,
                  without_accepted_later_boarding=len(boards) - accepted,

@@ -44,8 +44,35 @@ def category(row):
     return "later" if day >= FIRST else "only earlier"
 
 
+def check_expectation(row):
+    """Recount each returned activity without treating other event types as boardings."""
+    events = read("expectation-events.csv")
+    assert row["sample_index"] == "275" and row["batch"] == "prior"
+    assert len(events) == int(row["activity_rows"]) == 31
+    assert len({v["activity"] for v in events}) == 31
+    assert [int(v["xml_record"]) for v in events] == list(range(1, 32))
+    closed = []
+    for v in events:
+        assert v["number"] == row["official_number"] == "602888"
+        assert v["vessel_id"] == row["psix_vessel_id"] == "167677"
+        day = date.fromisoformat(v["date_as_filed"])
+        assert day <= LAST
+        if v["kind"] == "Boarding" and v["process"] == "Closed":
+            assert v["later_boarding"] == ("yes" if day >= FIRST else "earlier")
+            closed.append((day, v["activity"]))
+        else:
+            assert v["later_boarding"] == "other type"
+    later = sorted((d, a) for d, a in closed if d >= FIRST)
+    assert len(closed) == 21
+    assert len(later) == int(row["closed_boardings_since_2009_09_01"]) == 12
+    assert later[0] == (date(2010, 3, 25), "3703251")
+    assert later[-1] == (date(2022, 5, 17), "7453414")
+    assert later[-1] == (date.fromisoformat(row["last_closed_boarding"]), row["activity_id"])
+
+
 def recount():
     samples = read("boardings.csv")
+    check_expectation(samples[275])
     original = (HERE.parent / "hulls" / "observations.js").read_text(encoding="utf-8")
     info = json.loads(original.split("=", 1)[1].strip().rstrip(";"))
     assert len(samples) == info["cohort"] == 475
@@ -80,10 +107,10 @@ def recount():
             final[outcome] += 1
         else:
             assert row["batch"] == "prior"
-    assert total == {"later": 314, "conflict": 1, "only earlier": 27, "no closed boarding": 63, "no usable response": 70}
-    assert total["later"] - final["later"] == 219
-    assert len(samples) - total["later"] == 161
-    assert sum(bool(r["last_closed_boarding"]) and int(r["closed_boardings_since_2009_09_01"]) > 0 for r in samples) == 315
+    assert total == {"later": 315, "conflict": 1, "only earlier": 27, "no closed boarding": 63, "no usable response": 69}
+    assert total["later"] - final["later"] == 220
+    assert len(samples) - total["later"] == 160
+    assert sum(bool(r["last_closed_boarding"]) and int(r["closed_boardings_since_2009_09_01"]) > 0 for r in samples) == 316
     stern = [r for r, values in zip(samples, info["sample"]) if values[0] == "stern"]
     assert len(stern) == 93 and sum(r["result"] == "later" for r in stern) == 72
     assert final == {"later": 95, "only earlier": 7, "no closed boarding": 7}

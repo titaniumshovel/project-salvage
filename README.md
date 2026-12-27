@@ -130,7 +130,7 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 **Can the hull shape identify the boat?** We compared 475 steel fishing records. Sixteen boats fit under one set of assumptions. Other reasonable choices keep between 4 and 16 of them, and some add others. The scores are not probabilities. Of the original sixteen, ten had later Coast Guard boardings, five have evidence of losses elsewhere and one still lacks a confirmed final position. [Try both estimates](https://titaniumshovel.github.io/project-salvage/hulls/) or [check how the points work](notes/comparison.md).
 
-**Which later records hold up?** 314 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. Of the final 109 checks, 95 qualify. The other 161 across the full sample include known losses and gaps. [Check the dates and eleven separate histories](notes/boardings.md).
+**Which later records hold up?** 315 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. Of the final 109 checks, 95 qualify. The other 160 across the full sample include known losses and gaps. [Check the dates and eleven separate histories](notes/boardings.md).
 
 ## How to help
 

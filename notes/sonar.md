@@ -62,6 +62,31 @@ One reason to be cautious is the opposite edge of the swath. All four of its max
 
 On four selected lines we also checked all 60 beams, for 240 combinations. Two combinations had exactly three peaks meeting the third-place threshold within four consecutive slots. Allowing extra ties at the threshold gave four combinations. The other strict example was away from the target. The selection followed inspection of the data. It gives no false-alarm rate.
 
+## Comparing three survey days
+
+**The November 14 echoes still deserve a look by a sonar specialist. They cannot establish a sinking date.** We chose the thresholds from the same pattern we were testing. We checked both outer beams across 44 usable survey lines. This tests how unusual the pattern is in these recordings. It gives no probability that an object was present.
+
+| November 1994 | Lines | Eligible windows | Windows with three strong peaks | Groups | Groups with a span of six or less |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 13 | 10 | 77,549 | 3 | 1 | 0 |
+| 14 | 12 | 197,919 | 28 | 12 | 1 |
+| 15 | 22 | 208,018 | 0 | 0 | 0 |
+| Total | 44 | 483,486 | 31 | 13 | 1 |
+
+**How to read the table.** Slide a window across four consecutive ping slots on one outer beam. Require at least three nonempty traces. Never move a later return into an empty slot. At least three maxima must equal or exceed −1, the weakest of our three peaks, in the archive’s signed sample values. Merge overlapping hits on the same beam and line. For each peak subtract the center index stored for its own trace. The smallest range across any qualifying triple in one window, allowing tied peaks, is the group’s span. A, C and D were −11, −12 and −6 samples from their own centers, giving a span of six. Sample positions do not measure distance across the seabed.
+
+**Instrument changes.** Of 1,294 eligible windows beginning at the change from 238/202 to 240/204, only the original passed the strength test. A setting change affects both edges. The two windows can therefore count the same transmission. The windows also overlap in time.
+
+**What happens if we change the test?** At −5 we get 96 groups, four with spans of six or less. One crosses a gap of 0.86 seconds. Requiring each step to take more than zero and at most half a second leaves 89 groups and three close matches. This time limit leaves all 13 groups at −1. We set the original strength test before checking the additional November 14 lines and the spacing test before checking November 15. One November 13 line had already been studied.
+
+**Why the change in beam position matters.** [Artilheiro, UNB Technical Report 192, pp. 31–32](https://gge.ext.unb.ca/Pubs/TR192.pdf#page=49) describes an alternating 1.25° offset between 2.5° beam spacings in shallow mode. We estimated the angle from vertical using across-track distance and absolute depth before the tide correction. The change from C to D was 1.287°. Excluding the four slots, 187 usable adjacent pairs in the nearest 100 slots on either side, separated by less than half a second, had a middle 80% range of 1.284° to 1.334°. The 7.8 m sideways shift fits the scan pattern and cannot tell us the vessel’s beam. See [Hammerstad, Kongsberg technical note, p. 5](https://www.kongsberg.com/contentassets/72ba5b2377d8463f8c5564ad9eb2790f/em_technical_note_web_backscatteringseabedimagereflectivity.pdf#page=5) on outer-beam corrections.
+
+**A known wreck.** NOAA dates the loss of [*Josephine Marie*](https://stellwagen.noaa.gov/maritime/josephine-marie.html) to 1992. Within 30 m of its reference position, including flagged depths, the strongest readings on two different lines were −17 among 58 nonempty traces and −15 among 240. Neither set used 240/204. Differences in geometry, instrument settings and reference position leave open whether either pass sampled the vessel itself. A weak return cannot exclude a wreck.
+
+**Reproduce the counts.** [Daily counts](../analysis/sonar-comparison.csv) · [Python 3.9+ offline check](../analysis/check_sonar_comparison.py) · [USGS Open-File Report 98-222, disc 1 (large ZIP)](https://pubs.usgs.gov/of/1998/0222/disk-1.zip). Run `python3 analysis/check_sonar_comparison.py` in the repository to verify the table. Add the path to disk-1.zip or its extracted directory to repeat the aggregate test on 88 source files. It reads 477,207 nonempty outer-beam traces. It does not test a particular wreck location or reproduce the angle calculation. The `time` rows apply the half-second limit. Columns ending in `change` count windows starting at the instrument change. Columns `six` and `twelve` give the two span limits. The `both` column also requires each of the three peaks in a span of six or less to be within twelve samples of its own center.
+
+**Coverage.** We left out 0102–0104 because we could not verify those file pairs intact. The cause could be in the source or the transfer. On 0121 and 0147 the recorded offsets ran beyond the available samples. We kept only the first 8,370 and 1,478 profiles respectively, omitting 8 and 5,305. No window crosses a line break or a discarded tail.
+
 ## How close did the cameras get?
 
 A [2005 newspaper report](https://www.newspapers.com/image/842323004/) led to a separate test. Could a picture taken on one of the mapping cruises give us a date by which the wreck was already on the bottom?
