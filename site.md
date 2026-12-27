@@ -106,6 +106,8 @@ We checked [four more survey lines from 2003](https://titaniumshovel.github.io/p
 
 While searching for Portland, one team reported finding 12 other wrecks. [Did their 1980s survey logs survive?](https://titaniumshovel.github.io/project-salvage/sonar/#portland-search)
 
+A dive index lists six nearby visits from 1997 to 2005. [Where did the cameras go?](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives)
+
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/)
 
 [APeak +7 B No data CPeak +5 DPeak −1](https://titaniumshovel.github.io/project-salvage/sonar/#trace-heading)
@@ -1610,6 +1612,22 @@ The Historical Maritime Group of New England conducted the search. [NOAA records
 
 [Compare the reports and see what would count as a match](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey)
 
+## Where did the cameras go?
+
+We found six nearby entries in a University of Connecticut dive index. They date from 1997 to 2005. Each marks a point at a recorded depth of 31 to 33 meters.
+
+On a different survey, we could follow 12 dives using time-stamped fixes. Eleven map pins matched a position in the first 6% of the logged time. One matched a position 49 minutes in.
+
+We need the navigation or tape logs for the six dives to see whether any camera crossed the wreck. [Check the method](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-on-a-dive-is-the-point) or [download the 12 comparisons (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/dive-point-controls.csv).
+
+## Which boat did a 1984 crew see?
+
+A submersible crew described fishing nets still attached to a sunken boat. The team worked on both Jeffreys Ledge and Stellwagen Bank. The paper leaves out which dive it was.
+
+A [newspaper schedule](https://www.newspapers.com/image/779238710/) puts the net study on June 21–29. The researchers also mention July. We’re looking for a Johnson-Sea-Link II dive number or a film label that gives the general area.
+
+The account gives us no basis to identify the boat. [Compare the dates and sources](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-1984-ghost-net-survey).
+
 ## Worked with a Simrad EM 1000?
 
 We’ve asked a survey specialist how to check the gain change. A manual, processing note or field example showing how the outer beams behave would help. Please leave out coordinates and fishing marks.
@@ -2945,6 +2963,8 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 **What would help.** Did the sanctuary receive an index of other sightings, or only information about particular wrecks? A log, sonar strip or index with a survey date and a track reference could answer the coverage question. A custodian could check coverage privately, then compare the depth, shape, scale and arrangement of the remains against later images. A position alone could describe a nearby feature. A blank strip might miss a low or broken hull. The sinking window remains open. Please [send only a collection name or citation](https://titaniumshovel.github.io/project-salvage/#contact), without coordinates.
 
+**Two archival leads.** A [2002 retrospective, scan 37](https://lobstermen.com/PDF/2002/October-2002.pdf#page=37) distinguishes the field search from the study of floating debris. [Richard Limeburner’s bibliography, p. 13](https://www.whoi.edu/science/PO/coastal/RL2007/pdfs/2019%20Limeburner-CV.pdf#page=13) lists S. V. Seligson’s article in the December 1989 *Yankee*, pp. 68–75 and 122–125. We have the citation alone. A [research preprint, reference 11](https://www.researchgate.net/publication/366413364_A_Case_Study_in_Maritime_Heritage_Ecology_Understanding_How_Structural_Changes_to_the_1898_Shipwreck_Portland_Affect_Biological_Diversity_and_Colonization) cites a 2020 interview with Fish and Carr. We have yet to see the interview. A drift plot would describe debris motion. Testing sonar coverage needs the search vessel’s actual path.
+
 ## How to read the survey
 
 The [USGS archive of the November 1994 survey, Open-File Report 98-222](https://pubs.usgs.gov/publication/ofr98222) includes processed soundings and echo samples. On the first disc, see the survey description in README.HTM. The Canadian survey ship *Frederick G. Creed* used a 95 kHz Simrad EM 1000 with 60 beams. A ping is one sound transmission. We examined the sequence of samples recorded for each beam after that transmission.
@@ -3018,6 +3038,32 @@ Station counts differ from picture counts. The log repeats a station number and 
 
 [Download all six coverage checks](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv) · [Follow the newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date)
 
+## Six nearby dive records
+
+**AI analysis awaiting human review.** The [UConn archive description, §3.2.6.2](https://longislandsoundmapping-initiative.media.uconn.edu/wp-content/uploads/sites/4005/2026/04/LISMaRC-UConn-LISS-Phase-IVA-Final-Report.pdf#page=32) explains that center staff began copying video for most supported dives in 1991. The [dive index (KMZ)](https://lismap.uconn.edu/wp-content/uploads/sites/2333/2019/02/NURTEC-UConn-Total-Dives-1985-2018.kmz) includes other regions as well as Long Island Sound. The center [closed in 2018](https://marinesciences.uconn.edu/wp-content/uploads/sites/459/2018/05/NURTEC-Closure-Notice-w-images-final.pdf). Whether specific tapes survive remains unknown.
+
+**Calculated by Project Salvage.** We read 3,935 individual points, including repeated positions. Six records from five projects fell within one nautical mile of the working site reference. Three were from 1997, one from 1998, one from 2002 and one from 2005. The depth entries are 31 to 33 meters. The point geometry, original position text and separate decimal fields select the same six records. Farther afield, 702 records differ by over 500 meters between the decimal fields and the map. We keep wreck positions and the individual distances private.
+
+**An easy mix-up.** Two stations on the same ship in 2005 had similar names. One was recorded at 63 meters, the other at 33. The shallower entry falls outside the published habitat study’s June 11–13 window ([appendix 1](https://repository.library.noaa.gov/view/noaa/10735/noaa_10735_DS1.pdf#page=46)). We cannot apply that study’s sampling radius to it. The [shipboard diary](https://noaateacheratsea.blog/2005/06/17/miriam-sutton-june-17-2005/) describes later sonar work. NOAA reports depths of [70 to 140 meters](https://sanctuaries.noaa.gov/maritime/expeditions/nf_2005.html) for that operation.
+
+## Where on a dive is the point?
+
+**Test on a separate survey.** In September 1997 the same center ran 12 dives in a different area. We paired each index entry from NAGL-97-07 with the USGS file for the same vehicle, date and dive number or order. Recorded durations agree within 40 seconds. Seven *Clelia* files and three Phantom S2 files are in [the BLS folder](https://pubs.usgs.gov/of/1999/of99-439/mbaygis/2_waste/bls/). The final dive for each vehicle is in [IWS](https://pubs.usgs.gov/of/1999/of99-439/mbaygis/2_waste/iws/).
+
+| Question | Result |
+| --- | ---: |
+| Navigation fixes checked | 29,629 |
+| Index points matching a fix on their own dive | 12 of 12 |
+| Matches with a different dive | 0 of 132 comparisons |
+| Points matching the very first fix | 1 of 12 |
+| Points first appearing in the first 6% of elapsed time | 11 of 12 |
+
+The time comparison uses the earliest equal position at the navigation files’ six decimal places. One point recurs three times. For *Clelia* dive 481, the index matches the midnight fix, 49 minutes and 22 seconds after the start. The coordinate precision lets us recognize a value copied from one file to another. [USGS warns of tracking errors](https://pubs.usgs.gov/of/1999/of99-439/mbaygis/chapt2b.htm) at sea. This check tells us why the rest of a track can matter. We cannot assign the same timing to another project.
+
+[Inspect the 12 results](https://titaniumshovel.github.io/project-salvage/analysis/dive-point-controls.csv) · [Repeat the test with Python](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_dive_points.py). The script reads the public comparison files and prints a CSV. It uses no wreck location. The six nearby entries remain leads for retrieving records. They do not establish a date for the wreck.
+
+For a separate, earlier lead, see [the 1984 ghost net survey](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-1984-ghost-net-survey).
+
 ## What did the 2003 survey add?
 
 NOAA sent the *Thomas Jefferson* to check the earlier *Creed* soundings. The reports for [W00040, p. 7](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=7) and [W00041, p. 7](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=7) each describe four check lines during September 29–October 4, 2003. A ship could cross a sheet boundary, so we have no basis for adding those counts. [The instructions, section 6.4](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/OPR-A397-TJ-03.pdf#page=11) left spacing and direction to the commanding officer.
@@ -3070,6 +3116,21 @@ The links open specific pages. Some require library or subscriber access. Search
 **How we found the lead.** A search for early underwater camera work led to a [1987 story about the group](https://www.newspapers.com/image/534686373/). Its wooden wreck in Cape Cod Bay is a different site. The group’s name led to [NOAA’s account of about 25 possible wrecks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey). We have no list linking the two counts.
 
 **Other work by the same people.** The [July 11, 1991 Patriot Ledger, p. 14](https://www.newspapers.com/image/1346790820/) and [August 17 Globe, p. 32](https://www.newspapers.com/image/439627873/) describe a waste survey in the Foul Area. A [2003 Globe story](https://www.newspapers.com/image/442855691/) mentions trawlers in connection with nets on the wrecks of two schooners. None of these reports places the steel trawler there.
+
+## The 1984 ghost net survey
+
+**Reported by the researchers.** On [page 446 of a fisheries report](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=457), Carr and colleagues describe a dive to a fishing boat that sank while setting nets about three years before their 1984 work. The paper singles out one net of known age, then describes attached nets in the plural. A [program summary, p. 86](https://repository.library.noaa.gov/view/noaa/56724/noaa_56724_DS1.pdf#page=97) mentions two. The first team worked both on Jeffreys Ledge and on Stellwagen Bank. We lack a name, dive number, site-specific depth, dimensions and hull material for the sunken boat.
+
+**Why search June logs first?** The [abstract](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=449) says July, while [the methods](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=452) say June. Two newspapers help narrow the search for the original *Johnson-Sea-Link II* log.
+
+| Published in 1984 | What the article adds |
+| --- | --- |
+| [Fort Pierce Tribune, June 15, B9](https://www.newspapers.com/image/779238710/) | The *Johnson* itinerary put the Gulf of Maine net survey first, June 21–29. Different work was planned for July. |
+| [Indian River Press Journal, June 21, p. 13](https://www.newspapers.com/image/887983443/) | The first dives were planned that day at Jeffreys Ledge. Both newspapers may have used one itinerary. |
+| [Indian River Press Journal, August 26, p. 1](https://www.newspapers.com/image/887848463/) and [p. 2](https://www.newspapers.com/image/887848466/) | A follow-up describes crews filming lost nets. It does not identify the boat or say which films remain. |
+| [The Stuart News, October 5, p. 3](https://www.newspapers.com/image/885661594/) | The end-of-voyage account includes the net survey. |
+
+**Inference.** June 21–29 is the best starting window for a records search. Keep July open. A schedule cannot tell us which dive found the boat. Neither the [survey symbols](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=456) nor [later sampling areas](https://archive.org/details/globalventingmid00unit/page/430/mode/2up) provide the missing track. The account does not establish that the unidentified trawler was on Stellwagen Bank in 1984.
 
 ## Five charts of Massachusetts Bay
 
@@ -3323,6 +3384,8 @@ We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/p
 
 **Can you trace an earlier search?** In 1989, John Fish described finding 12 other wrecks while searching for *Portland*. A [later NOAA report](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey) mentions about 25 possible wrecks. We’re looking for a dated survey log or a collection name that could tell us whether the team covered this site.
 
+**Do you know where the dive logs went?** We found [six nearby entries in UConn’s dive index](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives) from 1997 to 2005. On a different survey, 11 of 12 index points appeared near the beginning of the dive. We need the tracks or tape logs to learn what the cameras saw. [Repeat the comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-on-a-dive-is-the-point).
+
 ## Can you help find five charts?
 
 The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay).
@@ -3527,6 +3590,7 @@ A well-supported correction should include the previous reading, the new reading
 - [analysis/sonar-ranks.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-ranks.csv)
 - [analysis/sonar-settings.csv](https://titaniumshovel.github.io/project-salvage/analysis/sonar-settings.csv)
 - [analysis/camera-coverage.csv](https://titaniumshovel.github.io/project-salvage/analysis/camera-coverage.csv)
+- [analysis/dive-point-controls.csv](https://titaniumshovel.github.io/project-salvage/analysis/dive-point-controls.csv)
 - [analysis/record-gaps.csv](https://titaniumshovel.github.io/project-salvage/analysis/record-gaps.csv)
 - [analysis/Pilothouse.json](https://titaniumshovel.github.io/project-salvage/analysis/Pilothouse.json)
 - [analysis/photo-review.json](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)

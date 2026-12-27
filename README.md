@@ -34,6 +34,8 @@ We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/p
 
 **Can you trace an earlier search?** In 1989, John Fish described finding 12 other wrecks while searching for *Portland*. A [later NOAA report](notes/sonar.md#before-the-federal-survey) mentions about 25 possible wrecks. We’re looking for a dated survey log or a collection name that could tell us whether the team covered this site.
 
+**Do you know where the dive logs went?** We found [six nearby entries in UConn’s dive index](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives) from 1997 to 2005. On a different survey, 11 of 12 index points appeared near the beginning of the dive. We need the tracks or tape logs to learn what the cameras saw. [Repeat the comparison](notes/sonar.md#where-on-a-dive-is-the-point).
+
 ## Can you help find five charts?
 
 The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](notes/newspapers.md#five-charts-of-massachusetts-bay).

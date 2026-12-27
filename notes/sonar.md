@@ -14,6 +14,8 @@
 
 **What would help.** Did the sanctuary receive an index of other sightings, or only information about particular wrecks? A log, sonar strip or index with a survey date and a track reference could answer the coverage question. A custodian could check coverage privately, then compare the depth, shape, scale and arrangement of the remains against later images. A position alone could describe a nearby feature. A blank strip might miss a low or broken hull. The sinking window remains open. Please [send only a collection name or citation](https://titaniumshovel.github.io/project-salvage/#contact), without coordinates.
 
+**Two archival leads.** A [2002 retrospective, scan 37](https://lobstermen.com/PDF/2002/October-2002.pdf#page=37) distinguishes the field search from the study of floating debris. [Richard Limeburner’s bibliography, p. 13](https://www.whoi.edu/science/PO/coastal/RL2007/pdfs/2019%20Limeburner-CV.pdf#page=13) lists S. V. Seligson’s article in the December 1989 *Yankee*, pp. 68–75 and 122–125. We have the citation alone. A [research preprint, reference 11](https://www.researchgate.net/publication/366413364_A_Case_Study_in_Maritime_Heritage_Ecology_Understanding_How_Structural_Changes_to_the_1898_Shipwreck_Portland_Affect_Biological_Diversity_and_Colonization) cites a 2020 interview with Fish and Carr. We have yet to see the interview. A drift plot would describe debris motion. Testing sonar coverage needs the search vessel’s actual path.
+
 ## How to read the survey
 
 The [USGS archive of the November 1994 survey, Open-File Report 98-222](https://pubs.usgs.gov/publication/ofr98222) includes processed soundings and echo samples. On the first disc, see the survey description in README.HTM. The Canadian survey ship *Frederick G. Creed* used a 95 kHz Simrad EM 1000 with 60 beams. A ping is one sound transmission. We examined the sequence of samples recorded for each beam after that transmission.
@@ -86,6 +88,32 @@ The report analyzes gravel and boulder habitats. Those stations were farther awa
 Station counts differ from picture counts. The log repeats a station number and some identifiers and dates differ between tables. The closest station agrees across the two records. These are distances to reported stations. The images do not show what lay between the stations. For the habitat study we checked only the published map and methods.
 
 [Download all six coverage checks](../analysis/camera-coverage.csv) · [Follow the newspaper trail](newspapers.md#does-an-early-survey-establish-a-sinking-date)
+
+## Six nearby dive records
+
+**AI analysis awaiting human review.** The [UConn archive description, §3.2.6.2](https://longislandsoundmapping-initiative.media.uconn.edu/wp-content/uploads/sites/4005/2026/04/LISMaRC-UConn-LISS-Phase-IVA-Final-Report.pdf#page=32) explains that center staff began copying video for most supported dives in 1991. The [dive index (KMZ)](https://lismap.uconn.edu/wp-content/uploads/sites/2333/2019/02/NURTEC-UConn-Total-Dives-1985-2018.kmz) includes other regions as well as Long Island Sound. The center [closed in 2018](https://marinesciences.uconn.edu/wp-content/uploads/sites/459/2018/05/NURTEC-Closure-Notice-w-images-final.pdf). Whether specific tapes survive remains unknown.
+
+**Calculated by Project Salvage.** We read 3,935 individual points, including repeated positions. Six records from five projects fell within one nautical mile of the working site reference. Three were from 1997, one from 1998, one from 2002 and one from 2005. The depth entries are 31 to 33 meters. The point geometry, original position text and separate decimal fields select the same six records. Farther afield, 702 records differ by over 500 meters between the decimal fields and the map. We keep wreck positions and the individual distances private.
+
+**An easy mix-up.** Two stations on the same ship in 2005 had similar names. One was recorded at 63 meters, the other at 33. The shallower entry falls outside the published habitat study’s June 11–13 window ([appendix 1](https://repository.library.noaa.gov/view/noaa/10735/noaa_10735_DS1.pdf#page=46)). We cannot apply that study’s sampling radius to it. The [shipboard diary](https://noaateacheratsea.blog/2005/06/17/miriam-sutton-june-17-2005/) describes later sonar work. NOAA reports depths of [70 to 140 meters](https://sanctuaries.noaa.gov/maritime/expeditions/nf_2005.html) for that operation.
+
+## Where on a dive is the point?
+
+**Test on a separate survey.** In September 1997 the same center ran 12 dives in a different area. We paired each index entry from NAGL-97-07 with the USGS file for the same vehicle, date and dive number or order. Recorded durations agree within 40 seconds. Seven *Clelia* files and three Phantom S2 files are in [the BLS folder](https://pubs.usgs.gov/of/1999/of99-439/mbaygis/2_waste/bls/). The final dive for each vehicle is in [IWS](https://pubs.usgs.gov/of/1999/of99-439/mbaygis/2_waste/iws/).
+
+| Question | Result |
+| --- | ---: |
+| Navigation fixes checked | 29,629 |
+| Index points matching a fix on their own dive | 12 of 12 |
+| Matches with a different dive | 0 of 132 comparisons |
+| Points matching the very first fix | 1 of 12 |
+| Points first appearing in the first 6% of elapsed time | 11 of 12 |
+
+The time comparison uses the earliest equal position at the navigation files’ six decimal places. One point recurs three times. For *Clelia* dive 481, the index matches the midnight fix, 49 minutes and 22 seconds after the start. The coordinate precision lets us recognize a value copied from one file to another. [USGS warns of tracking errors](https://pubs.usgs.gov/of/1999/of99-439/mbaygis/chapt2b.htm) at sea. This check tells us why the rest of a track can matter. We cannot assign the same timing to another project.
+
+[Inspect the 12 results](../analysis/dive-point-controls.csv) · [Repeat the test with Python](../analysis/check_dive_points.py). The script reads the public comparison files and prints a CSV. It uses no wreck location. The six nearby entries remain leads for retrieving records. They do not establish a date for the wreck.
+
+For a separate, earlier lead, see [the 1984 ghost net survey](newspapers.md#the-1984-ghost-net-survey).
 
 ## What did the 2003 survey add?
 

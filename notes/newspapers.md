@@ -14,6 +14,21 @@ The links open specific pages. Some require library or subscriber access. Search
 
 **Other work by the same people.** The [July 11, 1991 Patriot Ledger, p. 14](https://www.newspapers.com/image/1346790820/) and [August 17 Globe, p. 32](https://www.newspapers.com/image/439627873/) describe a waste survey in the Foul Area. A [2003 Globe story](https://www.newspapers.com/image/442855691/) mentions trawlers in connection with nets on the wrecks of two schooners. None of these reports places the steel trawler there.
 
+## The 1984 ghost net survey
+
+**Reported by the researchers.** On [page 446 of a fisheries report](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=457), Carr and colleagues describe a dive to a fishing boat that sank while setting nets about three years before their 1984 work. The paper singles out one net of known age, then describes attached nets in the plural. A [program summary, p. 86](https://repository.library.noaa.gov/view/noaa/56724/noaa_56724_DS1.pdf#page=97) mentions two. The first team worked both on Jeffreys Ledge and on Stellwagen Bank. We lack a name, dive number, site-specific depth, dimensions and hull material for the sunken boat.
+
+**Why search June logs first?** The [abstract](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=449) says July, while [the methods](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=452) say June. Two newspapers help narrow the search for the original *Johnson-Sea-Link II* log.
+
+| Published in 1984 | What the article adds |
+| --- | --- |
+| [Fort Pierce Tribune, June 15, B9](https://www.newspapers.com/image/779238710/) | The *Johnson* itinerary put the Gulf of Maine net survey first, June 21–29. Different work was planned for July. |
+| [Indian River Press Journal, June 21, p. 13](https://www.newspapers.com/image/887983443/) | The first dives were planned that day at Jeffreys Ledge. Both newspapers may have used one itinerary. |
+| [Indian River Press Journal, August 26, p. 1](https://www.newspapers.com/image/887848463/) and [p. 2](https://www.newspapers.com/image/887848466/) | A follow-up describes crews filming lost nets. It does not identify the boat or say which films remain. |
+| [The Stuart News, October 5, p. 3](https://www.newspapers.com/image/885661594/) | The end-of-voyage account includes the net survey. |
+
+**Inference.** June 21–29 is the best starting window for a records search. Keep July open. A schedule cannot tell us which dive found the boat. Neither the [survey symbols](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=456) nor [later sampling areas](https://archive.org/details/globalventingmid00unit/page/430/mode/2up) provide the missing track. The account does not establish that the unidentified trawler was on Stellwagen Bank in 1984.
+
 ## Five charts of Massachusetts Bay
 
 **Reported by one source.** The [Boston Globe, October 12, 1990, p. 66](https://www.newspapers.com/image/439409050/) describes five Massachusetts Bay charts with LORAN numbers for wrecks in the October 11–17 issue of *The Fisherman*. We have yet to see that issue. A library holding, regional edition, page number or chart caption would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) without any positions or fishing marks.
