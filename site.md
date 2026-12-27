@@ -1626,6 +1626,8 @@ We don’t know how many sites the two counts share. Neither account describes t
 
 The Historical Maritime Group of New England conducted the search. [NOAA records](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease12_16_02.html) how the team shared two schooner locations. Did the sanctuary receive a fuller list? If you know a collection name, a report title or a logbook date, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please leave out coordinates and fishing marks.
 
+A [1985 filing note](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#a-letter-in-the-1985-field-records) points to a letter from the group. The three surveys we checked covered waters well away from this wreck.
+
 [Compare the reports and see what would count as a match](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey)
 
 ## Where did the cameras go?
@@ -1636,6 +1638,8 @@ A pin tells us little about the path of a camera. On a separate survey, 11 of 12
 
 We also checked [two dives broadcast live](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-the-dive-index-misses). Neither day appears in the index. A tape list from July 2005 could tell us which unidentified wrecks the crew filmed.
 
+In July 2004 a camera crew visited [three June sonar sites](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#a-fishing-boat-in-the-june-2004-search). The field report describes three wooden vessels. We’re looking for the dive numbers to see which sonar contacts those visits explain.
+
 [Check the method](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-on-a-dive-is-the-point) or [download the 12 comparisons (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/dive-point-controls.csv).
 
 ## Which boat did a 1984 crew see?
@@ -1645,6 +1649,10 @@ A submersible crew described fishing nets still attached to a sunken boat. The t
 A [newspaper schedule](https://www.newspapers.com/image/779238710/) puts the net study on June 21–29. The researchers also mention July. We’re looking for a Johnson-Sea-Link II dive number or a film label that gives the general area.
 
 The account gives us no basis to identify the boat. [Compare the dates and sources](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-1984-ghost-net-survey).
+
+## When did the sanctuary first record this trawler?
+
+By 2009 Stellwagen staff had entered [38 archaeological sites](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#the-sanctuary-inventory) in a national inventory. The published count leaves them unnamed. An earlier photograph with a date or a survey reference could connect this trawler to one of those entries.
 
 ## Worked with a Simrad EM 1000?
 
@@ -2991,6 +2999,14 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 **Two archival leads.** A [2002 retrospective, scan 37](https://lobstermen.com/PDF/2002/October-2002.pdf#page=37) distinguishes the field search from the study of floating debris. [Richard Limeburner’s bibliography, p. 13](https://www.whoi.edu/science/PO/coastal/RL2007/pdfs/2019%20Limeburner-CV.pdf#page=13) lists S. V. Seligson’s article in the December 1989 *Yankee*, pp. 68–75 and 122–125. We have the citation alone. A [research preprint, reference 11](https://www.researchgate.net/publication/366413364_A_Case_Study_in_Maritime_Heritage_Ecology_Understanding_How_Structural_Changes_to_the_1898_Shipwreck_Portland_Affect_Biological_Diversity_and_Colonization) cites a 2020 interview with Fish and Carr. We have yet to see the interview. A drift plot would describe debris motion. Testing sonar coverage needs the search vessel’s actual path.
 
+### A letter in the 1985 field records
+
+**Confirmed in NOAA’s survey reports.** The commander of NOAA ship *Mount Mitchell* [wrote about the group’s wreck list on September 20, 1985](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H10001-H12000/H10186/DR/H10186.pdf#page=6). [H10191, scans 6 and 16](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H10001-H12000/H10191/DR/H10191.pdf#page=16) also describes a letter from the group about wrecks near the survey. An annotation directs readers to the original field records. A [second report, scan 14](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H10001-H12000/H10192/DR/H10192.pdf#page=14) carries a similar note.
+
+**Where to look.** A [shipping form for H10191, scan 49](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H10001-H12000/H10191/DR/H10191.pdf#page=49) lists an envelope of material taken out of the report. The reference is MOA23-132-86, package 2. The form leaves the contents unspecified. We haven’t seen the letter or connected its wrecks to the later search for *Portland*.
+
+**Geographic check.** We compared NOAA’s [H10186](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H10001-H12000/H10186/GEODAS/H10186.a93.gz), [H10191](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H10001-H12000/H10191/GEODAS/H10191.a93.gz) and [H10192](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/H10001-H12000/H10192/GEODAS/H10192.a93.gz) [HYD93](https://www.ngdc.noaa.gov/mgg/dat/geodas/docs/hyd93.htm) soundings with the corresponding XYZ files. The depth samples agree in both formats. All 43,415 fall more than 20 nautical miles from this site. The correspondence tells us how NOAA filed wreck reports. These surveys cannot date this trawler.
+
 ## How to read the survey
 
 The [USGS archive of the November 1994 survey, Open-File Report 98-222](https://pubs.usgs.gov/publication/ofr98222) includes processed soundings and echo samples. On the first disc, see the survey description in README.HTM. The Canadian survey ship *Frederick G. Creed* used a 95 kHz Simrad EM 1000 with 60 beams. A ping is one sound transmission. We examined the sequence of samples recorded for each beam after that transmission.
@@ -3165,9 +3181,27 @@ The [archive manifest](https://catalog.archives.gov/medialz/electronic-records/r
 
 Neither broadcast day appears in the date field of any of the 3,935 points in the [UConn map](https://lismap.uconn.edu/wp-content/uploads/sites/2333/2019/02/NURTEC-UConn-Total-Dives-1985-2018.kmz), even keeping every project and vehicle. Five dates are missing, and 36 disagree with the year column. We kept those 36 in the date search. The map can flag a visit worth checking. A missing entry cannot rule one out. [Repeat the date check](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_dive_dates.py).
 
-**Reported in one season summary.** The [Winter 2004 SHA Newsletter, pp. 19–20](https://secure-sha.org/assets/documents/newsletter_archives/2004Winter.pdf#page=19) describes a possible twentieth-century fishing vessel among six new sites found by *Nancy Foster* using sonar. A separate camera trip aboard *Connecticut* examined a wooden eastern-rig fishing vessel. The latter conflicts with the steel hull here. The account does not tell us whether the two crews saw the same boat. A target list tied to dive numbers would help.
+### A fishing boat in the June 2004 search
+
+**Reported by the survey team.** [*Nancy Foster* searched in June and July](https://web.archive.org/web/20080513174846/http://stellwagen.noaa.gov/maritime/nancy_foster_RS_cruise_2004.html). The [Winter 2004 SHA Newsletter, pp. 19–20](https://secure-sha.org/assets/documents/newsletter_archives/2004Winter.pdf#page=19) describes six new sites, one of them a possible twentieth-century fishing boat.
+
+**What the camera saw.** In July, the crew of *Connecticut* sent the camera vehicle *Hela* to *Frank A. Palmer* and [three sites found by sonar in June](https://web.archive.org/web/20080513042048/http://stellwagen.noaa.gov/maritime/aquanaut_cruise_2004.html). The newsletter describes those three as two wooden sailing vessels and a wooden eastern-rig fishing boat. All three conflict with a steel hull.
+
+**Inference.** The wooden fishing boat could account for the earlier sonar contact. The reports give no matching target number. We need the June sonar list paired with July dive numbers to check that link. The two accounts may draw on the same field notes.
 
 **Weather log check.** [Massachusetts board minutes, p. 2](https://www.mass.gov/doc/board-of-underwater-archaeological-resources-meeting-minutes-september-2004/download#page=2) mention mid-June participation. The season summary covers June and July. The [June](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-06.gz) and [July](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-07.gz) weather archives contain 26 and 53 observations with the ship’s call sign WTER. [NOAA’s tally](https://www.vos.noaa.gov/MWL/dec_04/report.shtml) gives 26 and 55. The discrepancy is unresolved. All 79 stored positions have [precision code 0, scan 49](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=49), indicating tenths of a degree. They are too coarse to establish where the crew towed the sonar.
+
+### Other surveys to check
+
+**An unresolved difference.** For *Delaware II* in early 2005, [NOAA reports about 20 square kilometers of sonar coverage](https://web.archive.org/web/20080513174902/http://stellwagen.noaa.gov/maritime/delaware_II_RS_project.html) over 12 days in February and March. The [Massachusetts board, p. 6](https://www.mass.gov/doc/board-of-underwater-archaeological-resources-meeting-minutes-march-2005/download#page=6) gives 35 square kilometers and says its participant worked February 21–27. The accounts may cover different parts of the operation. Neither gives a track across this wreck.
+
+**Reported in the field summaries.** The [summer 2005 account, scan 37](https://secure-sha.org/assets/documents/newsletter_archives/2005Summer.pdf#page=37) describes a March survey of an unnamed site by [Woods Hole’s SeaBED vehicle](https://web.archive.org/web/20080513041217/http://stellwagen.noaa.gov/maritime/seabed_AUV_project.html). A [July 2006 cruise](https://web.archive.org/web/20080513034307/http://stellwagen.noaa.gov/maritime/ROV_cruise_2006.html) recorded several new wreck sites as well as known ships. A dive log or image index could distinguish the new sites from the named ones.
+
+## The sanctuary inventory
+
+**Confirmed in the published table.** [NOAA’s 2009 Progress Report, pp. 9–10](https://sanctuaries.noaa.gov/management/pdfs/2009progressreport.pdf#page=9) lists 38 known archaeological sites at Stellwagen and 38 entered in the national ARCH database. The table gives no names, first sightings or measure of how closely anyone studied each site. NOAA says each sanctuary also kept more detailed records.
+
+**What to look for in the records.** The [National Archives description](https://catalog.archives.gov/id/613861) covers 1995–2016 and lists documentation alongside the partly restricted records. The [records schedule, item 1609-15](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-commerce/rg-0370/n1-370-03-007_sf115.pdf#page=2) covers historical losses as well as known sites. We checked public descriptions only. A dated observation tied to a photograph or survey line could move the timeline back. The date someone entered a record would answer a different question.
 
 ## What would change the conclusion?
 
