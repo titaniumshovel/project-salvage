@@ -1,8 +1,18 @@
 # Did the 1994 survey see the wreck?
 
-**AI analysis awaiting human review · December 23, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
+**AI analysis awaiting human review · December 27, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) · [Compare the other sonar images](https://titaniumshovel.github.io/project-salvage/review/#sonar) · [Newspaper trail](newspapers.md)
+
+## Before the federal survey
+
+**Reported by one participant.** In an [April 15, 1989 interview](https://www.newspapers.com/image/1310562989/), John Fish described 12 other wrecks found before a promising sonar return in the search for the steamer *Portland*. “Last fall” places that possible steamer return in autumn 1988 by inference. It gives no date or identity for any individual wreck among the 12. [Other printings](newspapers.md#other-wrecks-in-the-search-for-portland) repeat the account.
+
+**Confirmed in the documents.** The [January 1991 designation prospectus, p. 25](https://repository.library.noaa.gov/view/noaa/30572/noaa_30572_DS1.pdf#page=33) mentions the group’s proposed location for *Portland*. The [July 1993 NOAA plan, p. 37](https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/archive/library/pdfs/sbnms_fmpfeis_1993.pdf#page=57) adds a separate paragraph on remote sensing. Citing a 1990 communication from Fish, it describes about 25 features that the group thought were wrecks in the sanctuary study area. Some remained uninvestigated. The year refers to the communication. It does not date the soundings. NOAA uses “Historic Maritime Group of New England” (HMGNE). The [newspaper account](https://www.newspapers.com/image/1330074314/) uses “Historical.”
+
+**Why look for these records?** [NOAA documents](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease12_16_02.html) how Fish and Arnold Carr found the schooners *Frank A. Palmer* and *Louise B. Crary* during the search for *Portland*. The team shared the two wrecks’ locations with the sanctuary. The [sanctuary later imaged the pair](https://stellwagen.noaa.gov/maritime/palmer-and-crary.html). We cannot place the schooners in either total from those sources. The newspaper and the plan both draw on Fish, cover potentially different areas and use different standards. We cannot add the counts together or tie either to the [later federal mapping](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease08_29_02.html).
+
+**What would help.** Did the sanctuary receive an index of other sightings, or only information about particular wrecks? A log, sonar strip or index with a survey date and a track reference could answer the coverage question. A custodian could check coverage privately, then compare the depth, shape, scale and arrangement of the remains against later images. A position alone could describe a nearby feature. A blank strip might miss a low or broken hull. The sinking window remains open. Please [send only a collection name or citation](https://titaniumshovel.github.io/project-salvage/#contact), without coordinates.
 
 ## How to read the survey
 

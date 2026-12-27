@@ -32,6 +32,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. Any additional tracks during the October 3–4 gap remain unverified.
 
+**Can you trace an earlier search?** In 1989, John Fish described finding 12 other wrecks while searching for *Portland*. A [later NOAA report](notes/sonar.md#before-the-federal-survey) mentions about 25 possible wrecks. We’re looking for a dated survey log or a collection name that could tell us whether the team covered this site.
+
 ## Can you help find five charts?
 
 The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](notes/newspapers.md#five-charts-of-massachusetts-bay).

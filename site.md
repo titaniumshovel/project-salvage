@@ -104,6 +104,8 @@ One sonar beam recorded three unusually strong echoes in less than a second. The
 
 We checked [four more survey lines from 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The nearest reading fell about 2.25 km away. The sinking date is still open.
 
+While searching for Portland, one team reported finding 12 other wrecks. [Did their 1980s survey logs survive?](https://titaniumshovel.github.io/project-salvage/sonar/#portland-search)
+
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/)
 
 [APeak +7 B No data CPeak +5 DPeak −1](https://titaniumshovel.github.io/project-salvage/sonar/#trace-heading)
@@ -1594,6 +1596,20 @@ If both records came from the ship on the same clock, the gap was about two hour
 
 [Check the counts, assumptions and sources](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-did-the-2003-survey-add)
 
+## What did the search for Portland turn up?
+
+In an [April 1989 interview](https://www.newspapers.com/image/1310562989/), John Fish said the team had already found 12 other wrecks when it picked up a possible trace of the steamer.
+
+[NOAA’s 1993 plan](https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/archive/library/pdfs/sbnms_fmpfeis_1993.pdf#page=57) cites a 1990 account from Fish. His group had recorded about 25 possible wrecks in the study area. Some sites still needed investigation.
+
+## Did the survey logs survive?
+
+We don’t know how many sites the two counts share. Neither account describes this trawler. A dated sonar image and the track of the survey boat could tell us whether the wreck was already here.
+
+The Historical Maritime Group of New England conducted the search. [NOAA records](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease12_16_02.html) how the team shared two schooner locations. Did the sanctuary receive a fuller list? If you know a collection name, a report title or a logbook date, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please leave out coordinates and fishing marks.
+
+[Compare the reports and see what would count as a match](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey)
+
 ## Worked with a Simrad EM 1000?
 
 We’ve asked a survey specialist how to check the gain change. A manual, processing note or field example showing how the outer beams behave would help. Please leave out coordinates and fishing marks.
@@ -1604,7 +1620,7 @@ We’ve asked a survey specialist how to check the gain change. A manual, proces
 
 [Contact](https://titaniumshovel.github.io/project-salvage/#contact) [GitHub](https://github.com/titaniumshovel/project-salvage) [Markdown](https://titaniumshovel.github.io/project-salvage/site.md) [JSON](https://titaniumshovel.github.io/project-salvage/site.json)
 
-Project Salvage is independent. AI analysis awaiting human review. Updated 23 December 2026.
+Project Salvage is independent. AI analysis awaiting human review. Updated 27 December 2026.
 
 ---
 
@@ -2915,9 +2931,19 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 # Did the 1994 survey see the wreck?
 
-**AI analysis awaiting human review · December 23, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
+**AI analysis awaiting human review · December 27, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) · [Compare the other sonar images](https://titaniumshovel.github.io/project-salvage/review/#sonar) · [Newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
+
+## Before the federal survey
+
+**Reported by one participant.** In an [April 15, 1989 interview](https://www.newspapers.com/image/1310562989/), John Fish described 12 other wrecks found before a promising sonar return in the search for the steamer *Portland*. “Last fall” places that possible steamer return in autumn 1988 by inference. It gives no date or identity for any individual wreck among the 12. [Other printings](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#other-wrecks-in-the-search-for-portland) repeat the account.
+
+**Confirmed in the documents.** The [January 1991 designation prospectus, p. 25](https://repository.library.noaa.gov/view/noaa/30572/noaa_30572_DS1.pdf#page=33) mentions the group’s proposed location for *Portland*. The [July 1993 NOAA plan, p. 37](https://nmssanctuaries.blob.core.windows.net/sanctuaries-prod/media/archive/library/pdfs/sbnms_fmpfeis_1993.pdf#page=57) adds a separate paragraph on remote sensing. Citing a 1990 communication from Fish, it describes about 25 features that the group thought were wrecks in the sanctuary study area. Some remained uninvestigated. The year refers to the communication. It does not date the soundings. NOAA uses “Historic Maritime Group of New England” (HMGNE). The [newspaper account](https://www.newspapers.com/image/1330074314/) uses “Historical.”
+
+**Why look for these records?** [NOAA documents](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease12_16_02.html) how Fish and Arnold Carr found the schooners *Frank A. Palmer* and *Louise B. Crary* during the search for *Portland*. The team shared the two wrecks’ locations with the sanctuary. The [sanctuary later imaged the pair](https://stellwagen.noaa.gov/maritime/palmer-and-crary.html). We cannot place the schooners in either total from those sources. The newspaper and the plan both draw on Fish, cover potentially different areas and use different standards. We cannot add the counts together or tie either to the [later federal mapping](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease08_29_02.html).
+
+**What would help.** Did the sanctuary receive an index of other sightings, or only information about particular wrecks? A log, sonar strip or index with a survey date and a track reference could answer the coverage question. A custodian could check coverage privately, then compare the depth, shape, scale and arrangement of the remains against later images. A position alone could describe a nearby feature. A blank strip might miss a low or broken hull. The sinking window remains open. Please [send only a collection name or citation](https://titaniumshovel.github.io/project-salvage/#contact), without coordinates.
 
 ## How to read the survey
 
@@ -3031,11 +3057,19 @@ A dated independent pass with recognizable structure or a survey note linking an
 
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 27, 2026.** The Stellwagen trawler remains unidentified. Two newspaper reports point to older records that might help date the wreck. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) remains paused.
+**AI analysis awaiting human review · December 27, 2026.** The Stellwagen trawler remains unidentified. Three sources could help date the wreck. We’re looking for records of a steamer search, five fishing charts and a Coast Guard chart. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) remains paused.
 
-Jump to the [1982 discovery](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-sweet-sue-sank-after-a-tow), [1990 charts](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay), [Weymouth photograph](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-weymouth-yard-photo), [*Challenge* register entry](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#how-long-was-challenge), [Palatka boatyard](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m), [refit photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-a-refit-can-change) or [survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date).
+Jump to the [1982 discovery](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-sweet-sue-sank-after-a-tow), [1980s sonar search](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#other-wrecks-in-the-search-for-portland), [1990 charts](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay), [Weymouth photograph](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-weymouth-yard-photo), [*Challenge* register entry](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#how-long-was-challenge), [Palatka boatyard](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m), [refit photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-a-refit-can-change) or [survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date).
 
 The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. Each link points to the page used for that claim. A single newspaper account can suggest a record worth finding.
+
+## Other wrecks in the search for Portland
+
+**Reported by one participant.** The [Portland Press Herald, April 15, 1989, p. 14](https://www.newspapers.com/image/1310562989/) quotes John Fish of the Historical Maritime Group of New England. In a wider search for the steamer *Portland*, the team found 12 other wrecks before picking up a promising sonar trace the previous fall. The [p. 7 printing](https://www.newspapers.com/image/1310563585/) and [Morning Sentinel, April 17, p. 4](https://www.newspapers.com/image/856169846/) repeat the same account. We count it once.
+
+**How we found the lead.** A search for early underwater camera work led to a [1987 story about the group](https://www.newspapers.com/image/534686373/). Its wooden wreck in Cape Cod Bay is a different site. The group’s name led to [NOAA’s account of about 25 possible wrecks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey). We have no list linking the two counts.
+
+**Other work by the same people.** The [July 11, 1991 Patriot Ledger, p. 14](https://www.newspapers.com/image/1346790820/) and [August 17 Globe, p. 32](https://www.newspapers.com/image/439627873/) describe a waste survey in the Foul Area. A [2003 Globe story](https://www.newspapers.com/image/442855691/) mentions trawlers in connection with nets on the wrecks of two schooners. None of these reports places the steel trawler there.
 
 ## Five charts of Massachusetts Bay
 
@@ -3207,6 +3241,7 @@ A [May 31, 1980 Portland Press Herald ad, p. 22](https://www.newspapers.com/imag
 
 | Report | What it establishes |
 | --- | --- |
+| [Portland Press Herald, April 15, 1989, p. 14](https://www.newspapers.com/image/1310562989/) | Fish described 12 other wrecks. The [1990 account in NOAA’s plan](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey) has a different scope. Neither identifies this trawler. |
 | [Patriot Ledger, May 2, 1995, p. 4](https://www.newspapers.com/image/1346780819/) | Researchers proposed comparing areas open and closed to fishing. The article leaves the sites undecided. The later [photography study](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-other-camera-projects) needs its own coverage check. |
 | [Boston Globe, August 30, 2002, p. 43](https://www.newspapers.com/image/442674687/) | The Globe reported 50 other anomalies when officials announced the identification of *Portland*. [NOAA’s announcement](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease08_29_02.html) counted more than 50 unusual features, including the *Portland* target. |
 | [Boston Globe, April 15, 2004, Globe South, p. 7](https://www.newspapers.com/image/443554986/) | The program described 16 investigations and 12 historic wrecks. The [sanctuary action plan, p. 1](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/workinggroups/wgpdf/mhraction.pdf#page=1) also reports 12 wrecks located. Researchers drew on tips as well as the map. |
@@ -3285,6 +3320,8 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 [Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) explain why these peaks cannot date the wreck.
 
 We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. Any additional tracks during the October 3–4 gap remain unverified.
+
+**Can you trace an earlier search?** In 1989, John Fish described finding 12 other wrecks while searching for *Portland*. A [later NOAA report](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey) mentions about 25 possible wrecks. We’re looking for a dated survey log or a collection name that could tell us whether the team covered this site.
 
 ## Can you help find five charts?
 

@@ -1,10 +1,18 @@
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 27, 2026.** The Stellwagen trawler remains unidentified. Two newspaper reports point to older records that might help date the wreck. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](comparison.md) remains paused.
+**AI analysis awaiting human review · December 27, 2026.** The Stellwagen trawler remains unidentified. Three sources could help date the wreck. We’re looking for records of a steamer search, five fishing charts and a Coast Guard chart. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](comparison.md) remains paused.
 
-Jump to the [1982 discovery](#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](#where-sweet-sue-sank-after-a-tow), [1990 charts](#five-charts-of-massachusetts-bay), [Weymouth photograph](#the-weymouth-yard-photo), [*Challenge* register entry](#how-long-was-challenge), [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
+Jump to the [1982 discovery](#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](#where-sweet-sue-sank-after-a-tow), [1980s sonar search](#other-wrecks-in-the-search-for-portland), [1990 charts](#five-charts-of-massachusetts-bay), [Weymouth photograph](#the-weymouth-yard-photo), [*Challenge* register entry](#how-long-was-challenge), [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
 
 The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. Each link points to the page used for that claim. A single newspaper account can suggest a record worth finding.
+
+## Other wrecks in the search for Portland
+
+**Reported by one participant.** The [Portland Press Herald, April 15, 1989, p. 14](https://www.newspapers.com/image/1310562989/) quotes John Fish of the Historical Maritime Group of New England. In a wider search for the steamer *Portland*, the team found 12 other wrecks before picking up a promising sonar trace the previous fall. The [p. 7 printing](https://www.newspapers.com/image/1310563585/) and [Morning Sentinel, April 17, p. 4](https://www.newspapers.com/image/856169846/) repeat the same account. We count it once.
+
+**How we found the lead.** A search for early underwater camera work led to a [1987 story about the group](https://www.newspapers.com/image/534686373/). Its wooden wreck in Cape Cod Bay is a different site. The group’s name led to [NOAA’s account of about 25 possible wrecks](sonar.md#before-the-federal-survey). We have no list linking the two counts.
+
+**Other work by the same people.** The [July 11, 1991 Patriot Ledger, p. 14](https://www.newspapers.com/image/1346790820/) and [August 17 Globe, p. 32](https://www.newspapers.com/image/439627873/) describe a waste survey in the Foul Area. A [2003 Globe story](https://www.newspapers.com/image/442855691/) mentions trawlers in connection with nets on the wrecks of two schooners. None of these reports places the steel trawler there.
 
 ## Five charts of Massachusetts Bay
 
@@ -176,6 +184,7 @@ A [May 31, 1980 Portland Press Herald ad, p. 22](https://www.newspapers.com/imag
 
 | Report | What it establishes |
 | --- | --- |
+| [Portland Press Herald, April 15, 1989, p. 14](https://www.newspapers.com/image/1310562989/) | Fish described 12 other wrecks. The [1990 account in NOAA’s plan](sonar.md#before-the-federal-survey) has a different scope. Neither identifies this trawler. |
 | [Patriot Ledger, May 2, 1995, p. 4](https://www.newspapers.com/image/1346780819/) | Researchers proposed comparing areas open and closed to fishing. The article leaves the sites undecided. The later [photography study](sonar.md#two-other-camera-projects) needs its own coverage check. |
 | [Boston Globe, August 30, 2002, p. 43](https://www.newspapers.com/image/442674687/) | The Globe reported 50 other anomalies when officials announced the identification of *Portland*. [NOAA’s announcement](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease08_29_02.html) counted more than 50 unusual features, including the *Portland* target. |
 | [Boston Globe, April 15, 2004, Globe South, p. 7](https://www.newspapers.com/image/443554986/) | The program described 16 investigations and 12 historic wrecks. The [sanctuary action plan, p. 1](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/workinggroups/wgpdf/mhraction.pdf#page=1) also reports 12 wrecks located. Researchers drew on tips as well as the map. |
