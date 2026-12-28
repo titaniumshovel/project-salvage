@@ -90,11 +90,11 @@ Some crews wound two nets on a single reel. Others used plates to keep lines apa
 
 K39 · 25 Aug 2012 © Heather Knowles
 
-### What did this cord connect to?
+### What did these cords connect to?
 
-A pale coil lies beside a case at the wheelhouse sill. Trace it from the case to the sand. Can you see a connector, a broken end or something lying behind it?
+A pale cord curls away from a case at the wheelhouse sill. Farther down, a black coil crosses a smaller object. Can you trace either cord to a connector?
 
-[Magnify both ends](https://titaniumshovel.github.io/project-salvage/dives/#sill) [Look through the doorway](https://titaniumshovel.github.io/project-salvage/dives/#openings)
+[Inspect both coils](https://titaniumshovel.github.io/project-salvage/dives/#sill) [Look through the doorway](https://titaniumshovel.github.io/project-salvage/dives/#openings)
 
 [Share a cord detail](https://titaniumshovel.github.io/project-salvage/#contact)
 
@@ -106,7 +106,9 @@ On [four 2003 survey lines](https://titaniumshovel.github.io/project-salvage/son
 
 While searching for Portland, one team reported finding 12 other wrecks. [Did their 1980s survey logs survive?](https://titaniumshovel.github.io/project-salvage/sonar/#portland-search)
 
-In 2004 a sonar crew reported a possible fishing boat. [Can you connect a sonar contact to a July dive?](https://titaniumshovel.github.io/project-salvage/sonar/#ship-log) We also need [footage from six nearby dives](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives).
+In 2004 a sonar crew reported a possible fishing boat. [Can you connect a sonar contact to a July dive?](https://titaniumshovel.github.io/project-salvage/sonar/#ship-log) In 2006, [two ships worked much closer](https://titaniumshovel.github.io/project-salvage/sonar/#two-ships). We’re looking for a sonar image or camera log from either cruise.
+
+We also need [footage from six nearby dives](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives).
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/)
 
@@ -364,15 +366,15 @@ Photographs © Heather Knowles Selected images used with permission. Ask Heather
 
 Photos © Heather Knowles. AI analysis awaiting human review.
 
-### [Where does the cord end?](https://titaniumshovel.github.io/project-salvage/dives/#sill)
+### [Where do the two cords lead?](https://titaniumshovel.github.io/project-salvage/dives/#sill)
 
 [K39](https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg)
 
-Start at the corner of the case. Switch to the tip on the sand and trace the last turn of the pale coil. What continues past it?
+Follow the pale cord from Case to Tip. Select Coil to look farther down the same photo. What shape do you see under the black cord?
 
-Fine strands appear beside a smooth, tapered end on the sand. They may belong to the cord or lie behind it. At the other end, the coil disappears beside the case. No plug, socket or lettering is clear.
+The short straight section of the black cord appears to meet a flared housing. A radio hand microphone is our best reading. The coil obscures part of the object. We can’t see a clear grille, talk switch or label.
 
-We need a view from the other side to connect the cord to the case. The reported radio equipment could have been elsewhere.
+The pale cord disappears beside the larger case. Fine strands lie near its other end. The dive reports mention radio equipment, but this view leaves the connection between the two objects unresolved.
 
 ### [What lies beyond the sill?](https://titaniumshovel.github.io/project-salvage/dives/#openings)
 
@@ -464,7 +466,7 @@ The matches place features near each other. They do not fix window corners, prov
 
 [K34](https://titaniumshovel.github.io/project-salvage/dives/photos/K34.jpg) · Aug 20, 2010 · A tall entrance has two projections on image right. A pink sea star is high on that side and orange growth borders the left.
 
-[K39](https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg) · Aug 25, 2012 · A dark rectangular object with a sloping orange face rests at a rounded sill. A pale helical cord is beside it. A thinner line descends from above.
+[K39](https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg) · Aug 25, 2012 · A pale coil beside a box and a black coil crossing a smaller object lower in the sand.
 
 [K42](https://titaniumshovel.github.io/project-salvage/dives/photos/K42.jpg) · Aug 25, 2012 · Two short arms emerge above a housing heavily covered in growth.
 
@@ -1610,6 +1612,8 @@ A [second NOAA archive](https://github.com/titaniumshovel/project-salvage/blob/m
 
 The [National Archives register](https://catalog.archives.gov/id/1938201) gives us an office and a date. On February 3, 2005, NOAA’s Atlantic Hydrographic Branch recorded receipt of data for 15 surveys, including sheet K and its neighbor, sheet J (W00040).
 
+The two survey areas overlap. Two lines filed under K put 733 ship positions inside both areas. A record labeled only by area could give us the same lines again.
+
 Both finished maps for sheet J name the same project folder, A397_03_W00040J. NOAA left the four 2003 runs out of those maps. We’re looking for the original line names or a plot showing where the ship went.
 
 [Check the file names and survey register](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-did-the-field-files-go) or [download the project rows (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/survey-receipts.csv).
@@ -1659,6 +1663,18 @@ The crew tentatively described one of six finds as a fishing boat. A contact num
 ## When did the sanctuary first record this trawler?
 
 By 2009 Stellwagen staff had entered [38 archaeological sites](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#the-sanctuary-inventory) in a national inventory. The published count leaves them unnamed. An earlier photograph with a date or a survey reference could connect this trawler to one of those entries.
+
+## Why did the ship stop?
+
+In March 2006, NOAA’s [Delaware II](https://www.ncei.noaa.gov/archive/accession/0002636) made two slow passes on opposite sides of the wreck site. In June, the [Nancy Foster](https://www.ncei.noaa.gov/archive/accession/0014941) made three passes and came back. Both GPS receivers then put the ship nearby for more than an hour.
+
+On the first June pass, the depth sounder briefly read about two meters shallower than the readings on either side. No later GPS fix repeated that exact position. We can’t tell what caused the change.
+
+## What did the crew see?
+
+The [June expedition report](https://web.archive.org/web/20070527221909/http://stellwagen.noaa.gov/maritime/nancy_foster_maritime_2006.html) describes a camera team checking several targets. The team judged those sites to be outside the maritime heritage category. The report doesn’t say whether this stop was one of them.
+
+A sonar image with a line number or a camera log with a target description could explain the visit. [Check the ship records and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006) or [share an archive reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit locations.
 
 ## Worked with a Simrad EM 1000?
 
@@ -2036,7 +2052,11 @@ python3 analysis/compare.py window-check --controls
 
 ## The two most useful checks
 
-**Can anyone trace the cord?** [K39](https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg), taken on August 25, 2012, shows a dark rectangular object with a pale, tightly coiled cord beside it. Inspect the lower corner of the case. A thinner line runs toward the top of the frame. Neither end gives a clear view of a connection. Select *Tip* in the viewer to check whether the fine strands meet a gray taper on the sand. Another dark loop lies farther down the picture. [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) and [Northern Atlantic Dive Expeditions](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) describe surviving radio equipment. Their accounts do not identify this object. It might be unrelated to the boat. A reverse view, legible face or a first-hand description of the cable route would help.
+**What can we trace in K39?** [Heather Knowles’s August 25, 2012 photograph](https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg) shows a pale cord beside a dark case at the wheelhouse sill. Select *Case* and *Tip* in the [detail viewer](https://titaniumshovel.github.io/project-salvage/dives/#sill). Fine strands lie near a gray taper on the sand. At the case, the lead disappears before we can see a connection.
+
+**A second coil.** Select *Coil* to inspect the black lead farther down the same photograph. Follow the straight section toward the narrower end of the small object underneath. A hand microphone is our leading interpretation. A second angle showing a grille, a push-to-talk switch or a maker’s mark would help distinguish a microphone from another corded device.
+
+**What the reports say.** [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) and [Northern Atlantic Dive Expeditions](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) describe radio equipment in the pilothouse. Neither identifies a particular item in K39. We cannot tell whether the two leads belonged to the same unit, whether the larger case was a radio or when either object arrived. The photograph supplies no date for the sinking.
 
 **Is there a separate side entrance?** The [operator’s caption](https://www.facebook.com/photo/?fbid=123764827702105) places the [K34 opening](https://titaniumshovel.github.io/project-salvage/dives/photos/K34.jpg) on the starboard side. Its two projections appear at image right. [K15](https://titaniumshovel.github.io/project-salvage/dives/photos/K15.jpg) has projections at image left and branching growth at upper right, much like [the opening NOAA describes as the stern door](https://titaniumshovel.github.io/project-salvage/images/aft-door.jpg). [K61](https://titaniumshovel.github.io/project-salvage/dives/photos/K61.jpg) looks across a near rim, past the helm and toward a farther tall opening. Compare it with [00:34 in the film](https://www.youtube.com/watch?v=oQ1LG955zWY&t=34s), [a 2015 view](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_0853b.jpg) and the [side profile K60](https://titaniumshovel.github.io/project-salvage/dives/photos/K60.jpg).
 
@@ -2122,7 +2142,7 @@ A second angle appears in the **middle photograph on page 53** of NOAA’s activ
 ## Three questions for a fresh pair of eyes
 
 1. **[Entrances, K34 and K61](https://titaniumshovel.github.io/project-salvage/dives/#openings).** Begin at K34’s near sill. Can you follow the bottom of the dim upright patch beyond the diagonal? Compare K61, K08 and K52. Two tall openings look plausible. The pictures leave their sides and the position of any additional door uncertain.
-2. **[The coil, K39](https://titaniumshovel.github.io/project-salvage/dives/#sill).** Select *Tip*. Do the fine strands continue into the gray taper, or run behind it? The opposite end vanishes beside the case. The records mention radio equipment, but this object has no visible label or certain connection.
+2. **[The two coils, K39](https://titaniumshovel.github.io/project-salvage/dives/#sill).** Select *Tip* to check the pale lead and *Coil* to see the small object under the black cord. Can you make out a switch or grille? [What the radio reports support](https://github.com/titaniumshovel/project-salvage/blob/main/notes/six-dives.md#the-two-most-useful-checks).
 3. **[Backlight, K64 and K15](https://titaniumshovel.github.io/project-salvage/dives/#backlight).** Does the patch on the right have an edge of its own? It meets the nearer rim. Two areas of light are visible and only one has a clear outline. K04 and K05 no longer look like reliable evidence of a round port. See [K60](https://titaniumshovel.github.io/project-salvage/dives/photos/K60.jpg) for a better example.
 
 The original photo stays visible when you brighten the magnified detail. [Send the image ID and the edge or feature you can follow](https://titaniumshovel.github.io/project-salvage/#contact). Please omit locations and private information.
@@ -2420,7 +2440,7 @@ The optional edit check looks for groups of frames with at most two consistent t
 
 ## Equipment beside the helm
 
-**December 22 update.** [K39 from the 2012 dive](https://titaniumshovel.github.io/project-salvage/dives/) shows a box beside a pale coiled cord at a sill. No visible connection to the console has been established. [See the matched footage and the limits of the comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/six-dives.md).
+**December 28 update.** [K39 from Heather Knowles’s 2012 dive](https://titaniumshovel.github.io/project-salvage/dives/#sill) shows two coils. A black cord appears to meet a small object that resembles a hand microphone. A pale cord lies beside a larger case. Neither lead can be traced to the console in the film. [Compare the photograph and dive accounts](https://github.com/titaniumshovel/project-salvage/blob/main/notes/six-dives.md#the-two-most-useful-checks).
 
 Compare [00:32–00:39](https://www.youtube.com/watch?v=oQ1LG955zWY&t=32s), [NOAA’s interior view by Heather Knowles](https://stellwagen.noaa.gov/media/img/20200803-unidentified-trawler-11-600.jpg) and [Northern Atlantic Dive Expeditions’ closer view](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_6311b.jpg). The latter file’s camera timestamp reads August 25, 2012. Two slender shapes with rounded ends appear to the right of the wheel. The [2015 angle](https://northernatlanticdive.com/wp-content/uploads/2016/05/DSC_0853b.jpg) helps place them in the house. These dates come from camera metadata, without time zones.
 
@@ -3154,6 +3174,12 @@ NOAA found discrepancies between the surveys and used the earlier *Creed* data f
 
 **Calculated by Project Salvage.** The nearest stored multibeam entry fell about **2.25 km** from the reference point. We combined profile positions and beam offsets in the CARIS HDCS records on the GRS80 ellipsoid. See the MB-System [field definitions](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.h#L297-L308) and [offsets](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.c#L393-L398). Requiring both status fields to equal zero left 1,733,180 entries and increased the nearest distance to about 2.28 km. That is a sensitivity test. NOAA may have applied different acceptance criteria. Neither calculation locates every side-scan pixel or rules out additional tracks.
 
+### When the survey areas overlap
+
+**Calculated twice from the same files.** The [survey outlines](https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/nos_hydro_dynamic/MapServer/1) overlap. The October 2 and 4 tracks filed under K put 470 and 263 ship positions inside both outlines. Their stored beam entries in the overlap total 127,295, including flags. These are part of the 3,319,076 above. A separate reading of the outlines and beam data reproduced the counts. The closest measurement remains about 2.25 km away.
+
+**Why the original names matter.** One K conversion log uses 0033 for the September 30 file but records 0030 in the instrument header for the same start time. A different 0030 began on October 4. Match the day, start time and instrument fields before counting any new file. The [season report](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/NOAAShipTHOMASJEFFERSONAugNov2003.pdf#page=3) describes HYPACK line tracking and vertical-beam recording. Either could point to additional ship positions. The [project instructions](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/OPR-A397-TJ-03.pdf#page=11) allowed the crew to choose the crossline spacing. Extending the tracks from the neighboring sheet would give a guess about coverage.
+
 ### Eight additional times in the ship records
 
 **Confirmed in the files.** A cast measures the water properties used for [sonar corrections](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/NOAAShipTHOMASJEFFERSONAugNov2003.pdf#page=13). A single cast can be copied into several line folders. The [project directory](https://www.ncei.noaa.gov/data/oceans/ocs/profile/OPR-A397-TJ-03/) lists 115 profiles. None carries the W00040 or W00041 label. The four sheet K folders contain 16 copies of five distinct casts, all absent from that directory.
@@ -3252,6 +3278,22 @@ The July 23–24 dives belong to [a second project, leg 2](https://web.archive.o
 **Repeat the counts offline.** Download the five `NODC_NAV1` files from [Leg 1](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-SB%20Leg%201/) and [legs 2–3](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-LEG%202%20AND%203/), plus [the 2003 ZIP](https://www.nodc.noaa.gov/archive/arc0001/0001339/1.2/data/0-data/THOMASJEFFERSON_2003.zip) and [the USGS photo locations](https://pubs.usgs.gov/ds/469/DataCatalog/sb_photolocs.zip). Keep the ZIP files intact. Run [check_ship_logs.py](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_ship_logs.py) on that folder with Python 3.9 or later. The script checks file fingerprints, cast times, GPS intervals and photo timing. The optional distance check uses a point supplied privately by the reader and a spherical approximation. Our analysis uses the GRS80 ellipsoid.
 
 **Weather log check.** A separate source gives much coarser positions. [Massachusetts board minutes, p. 2](https://www.mass.gov/doc/board-of-underwater-archaeological-resources-meeting-minutes-september-2004/download#page=2) mention mid-June participation. The season summary covers June and July. The [June](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-06.gz) and [July](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-07.gz) weather archives contain 26 and 53 observations with the ship’s call sign WTER. [NOAA’s tally](https://www.vos.noaa.gov/MWL/dec_04/report.shtml) gives 26 and 55. The discrepancy is unresolved. All 79 stored positions have [precision code 0, scan 49](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=49), indicating tenths of a degree. They are too coarse to establish where the crew towed the sonar.
+
+## Two survey ships in 2006
+
+**Why we’re looking for a watch log.** The [March ship files](https://www.ncei.noaa.gov/archive/accession/0002636) and [June ship files](https://www.ncei.noaa.gov/archive/accession/0014941) place two NOAA vessels close to the site. Their crews were looking for wrecks. This gives us two specific archives to search for an early image. It leaves the date of the sinking unchanged.
+
+**March.** The [Delaware II survey account](https://web.archive.org/web/20070526033849/http://stellwagen.noaa.gov/maritime/delaware_II_RS_2006.html) describes side scan sonar work in areas chosen partly from fishing gear snags. In the DE0604 files, both GPS receivers show two slow northbound passes on opposite sides of the site at just over three knots. Their paths tell us where the ship went. A towed sonar can trail a considerable distance behind it.
+
+**June.** In [the Nancy Foster archive](https://www.nodc.noaa.gov/archive/arc0005/0014941/1.1/data/0-data/Foster_20050218_20070424/NF-06-09%20Foster_20060512_20060713/), look for both **NF-06-09** on the folder and **NF-06-08 SBNMS Leg 2** in the [event report](https://www.nodc.noaa.gov/archive/arc0005/0014941/1.1/data/0-data/Foster_20050218_20070424/NF-06-09%20Foster_20060512_20060713/ReportFile_003.TXT). The position and depth logs share 14,480 recording times at half-minute intervals. Both receivers show three close passes and a return. The ship stayed nearby for over an hour. The observation file has depth readings at 14,292 of the recording times.
+
+**One unusual depth.** A single value on the first pass was about two meters shallower than the average of its neighbors. Those readings were roughly 75 meters away. The ship did not record a second fix at the exact spot. We lack the original trace, the sonar settings, and the position of the sensor relative to the GPS antennas. A rock, gear or an instrument error could produce a short change. The reading cannot supply a wreck height.
+
+**Comparison.** Across three legs, we selected triples of consecutive depth readings at least one kilometer away, with both GPS fixes valid and all three clocks stepping by 25 to 35 seconds. At all depths and speeds, 119 of 41,643 triples had a middle reading at least 1.9 meters shallower than each neighbor. When the neighbors averaged 24 to 34 meters and the ship traveled at two to eight knots, none of 1,594 triples met that threshold. Only 66 of those comparisons came from the same leg. The windows overlap and we chose the filters after inspecting the reading. This comparison cannot tell us the probability of a wreck.
+
+**Evidence against assuming a sighting.** [The June report](https://web.archive.org/web/20070527221909/http://stellwagen.noaa.gov/maritime/nancy_foster_maritime_2006.html) says the team used a remotely operated camera to investigate several targets and judged those sites outside the maritime heritage category. It supplies no stop-by-stop list. A photo of a vehicle on deck has no time zone in its metadata. It cannot place a dive. [UConn’s dive map](https://lismap.uconn.edu/wp-content/uploads/sites/2333/2019/02/NURTEC-UConn-Total-Dives-1985-2018.kmz) lists 11 entries for this ship in 2006, all from an earlier leg. We still need the sonar line, camera record or a field note describing this target.
+
+**Check the ship files offline.** In the [DE0604 folder](https://www.nodc.noaa.gov/archive/arc0006/0002636/1.1/data/0-data/MAR_APR2006/DE0604/1%20thru%2010%20Mar%2006/) take both navigation files ending in 001. From the June folder above take both navigation files and the NODC-OBS file ending in 003. Save those five ELG files together with their original names. Run `python3 check_cruise_logs.py FOLDER` with [this reader](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_cruise_logs.py). It verifies file fingerprints, counts, June GPS messages and clock alignment. The optional `--distance` prompt lets you check a point locally. The public project omits the reference, exact track times and target identifiers. The reader does not reproduce the separate three-leg comparison or establish what any instrument saw.
 
 ### Other surveys to check
 
@@ -3568,6 +3610,8 @@ We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/p
 
 **Can you connect a sonar contact to a July dive?** We found [32,410 ship positions in a 2004 weather archive](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#the-2004-ship-track). The *Nancy Foster* crew reported six finds, including a possible fishing boat. The [July camera record](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#a-fishing-boat-in-the-june-2004-search) describes a wooden boat at 475 feet. We need the original list to learn which contact led to that dive. [Repeat the counts offline](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_ship_logs.py).
 
+**Why did a survey ship stop here in 2006?** Two NOAA ships made close passes months apart. One returned and stayed nearby for more than an hour. We’re looking for a sonar line or camera log describing the target. [See what the two cruises recorded](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006).
+
 ## Can you help find five charts?
 
 The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay).
@@ -3593,7 +3637,7 @@ The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that th
 
 *K39, August 25, 2012. Photograph © Heather Knowles, used with permission.*
 
-[Inspect eight details from six dives](https://titaniumshovel.github.io/project-salvage/dives/). Can you see where the cord ends? Does the wheelhouse have a separate side entrance? You can brighten the magnified detail before revealing the AI notes. [Compare the two photographs that meet in the film and a NOAA guide](https://github.com/titaniumshovel/project-salvage/blob/main/notes/second-look.md). [Read the evidence and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/six-dives.md) or [review all 85 observations](https://titaniumshovel.github.io/project-salvage/analysis/six-dives.csv).
+[Inspect eight details from six dives](https://titaniumshovel.github.io/project-salvage/dives/). At the sill, select *Coil* to look under the black cord. Can you see a microphone grille or a switch? Does the wheelhouse have a separate side entrance? You can brighten the magnified detail before revealing the AI notes. [Compare the two photographs that meet in the film and a NOAA guide](https://github.com/titaniumshovel/project-salvage/blob/main/notes/second-look.md). [Read the evidence and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/six-dives.md) or [review all 85 observations](https://titaniumshovel.github.io/project-salvage/analysis/six-dives.csv).
 
 ## What might the trawler have looked like?
 

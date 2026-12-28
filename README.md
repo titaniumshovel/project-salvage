@@ -38,6 +38,8 @@ We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/p
 
 **Can you connect a sonar contact to a July dive?** We found [32,410 ship positions in a 2004 weather archive](notes/sonar.md#the-2004-ship-track). The *Nancy Foster* crew reported six finds, including a possible fishing boat. The [July camera record](notes/sonar.md#a-fishing-boat-in-the-june-2004-search) describes a wooden boat at 475 feet. We need the original list to learn which contact led to that dive. [Repeat the counts offline](analysis/check_ship_logs.py).
 
+**Why did a survey ship stop here in 2006?** Two NOAA ships made close passes months apart. One returned and stayed nearby for more than an hour. We’re looking for a sonar line or camera log describing the target. [See what the two cruises recorded](notes/sonar.md#two-survey-ships-in-2006).
+
 ## Can you help find five charts?
 
 The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](notes/newspapers.md#five-charts-of-massachusetts-bay).
@@ -63,7 +65,7 @@ The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that th
 
 *K39, August 25, 2012. Photograph © Heather Knowles, used with permission.*
 
-[Inspect eight details from six dives](https://titaniumshovel.github.io/project-salvage/dives/). Can you see where the cord ends? Does the wheelhouse have a separate side entrance? You can brighten the magnified detail before revealing the AI notes. [Compare the two photographs that meet in the film and a NOAA guide](notes/second-look.md). [Read the evidence and limits](notes/six-dives.md) or [review all 85 observations](analysis/six-dives.csv).
+[Inspect eight details from six dives](https://titaniumshovel.github.io/project-salvage/dives/). At the sill, select *Coil* to look under the black cord. Can you see a microphone grille or a switch? Does the wheelhouse have a separate side entrance? You can brighten the magnified detail before revealing the AI notes. [Compare the two photographs that meet in the film and a NOAA guide](notes/second-look.md). [Read the evidence and limits](notes/six-dives.md) or [review all 85 observations](analysis/six-dives.csv).
 
 ## What might the trawler have looked like?
 
