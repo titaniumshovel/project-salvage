@@ -106,7 +106,7 @@ On [four 2003 survey lines](https://titaniumshovel.github.io/project-salvage/son
 
 While searching for Portland, one team reported finding 12 other wrecks. [Did their 1980s survey logs survive?](https://titaniumshovel.github.io/project-salvage/sonar/#portland-search)
 
-We traced a 2004 camera crew to a wooden boat in much deeper water. [What did cameras see on six nearby dives?](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives)
+In 2004 a sonar crew reported a possible fishing boat. [Can you connect a sonar contact to a July dive?](https://titaniumshovel.github.io/project-salvage/sonar/#ship-log) We also need [footage from six nearby dives](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives).
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/)
 
@@ -1604,7 +1604,7 @@ NOAA sent the Thomas Jefferson to check the earlier survey. We traced four lines
 
 Of the 3,319,076 stored multibeam readings, the nearest fell about 2.25 km away by our calculation. Those four lines leave open whether the wreck was here in 2003.
 
-A sound-speed measurement on October 3 and the next known position on October 4 leave a [possible gap of two hours and 25 minutes](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-did-the-2003-survey-add). The ship had time to pass over the site or go around it.
+A [second NOAA archive](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#eight-additional-times-in-the-ship-records) adds eight water-sampling times. Two positions fall inside the adjoining survey area. A gap of two hours and 25 minutes remains on October 3–4. The ship had time to cross the site or miss it.
 
 ## Who received the field data?
 
@@ -1649,6 +1649,12 @@ A submersible crew described fishing nets still attached to a sunken boat. The t
 A [newspaper schedule](https://www.newspapers.com/image/779238710/) puts the net study on June 21–29. The researchers also mention July. We’re looking for a Johnson-Sea-Link II dive number or a film label that gives the general area.
 
 The account gives us no basis to identify the boat. [Compare the dates and sources](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-1984-ghost-net-survey).
+
+## What did the 2004 sonar crew mark?
+
+We found [32,410 ship positions](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#the-2004-ship-track) in a weather archive. The closest pass was about 1.86 km away at 10.4 knots. It looks like the ship was traveling through. The log doesn’t say how far the towed sonar could see.
+
+The crew tentatively described one of six finds as a fishing boat. A contact number or line name from the Nancy Foster survey could tell us whether that was the wooden wreck filmed in July.
 
 ## When did the sanctuary first record this trawler?
 
@@ -3148,9 +3154,22 @@ NOAA found discrepancies between the surveys and used the earlier *Creed* data f
 
 **Calculated by Project Salvage.** The nearest stored multibeam entry fell about **2.25 km** from the reference point. We combined profile positions and beam offsets in the CARIS HDCS records on the GRS80 ellipsoid. See the MB-System [field definitions](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.h#L297-L308) and [offsets](https://github.com/dwcaress/MB-System/blob/master/src/mbio/mbsys_hdcs.c#L393-L398). Requiring both status fields to equal zero left 1,733,180 entries and increased the nearest distance to about 2.28 km. That is a sensitivity test. NOAA may have applied different acceptance criteria. Neither calculation locates every side-scan pixel or rules out additional tracks.
 
-**Confirmed in the two inventories.** The [public project directory](https://www.ncei.noaa.gov/data/oceans/ocs/profile/OPR-A397-TJ-03/) lists 115 sound-speed profiles. None carried the W00040 or W00041 label. The survey folders contain 16 sound-speed records. Grouping them by time, position and water readings leaves five distinct casts. None matched a public cast by time or location. A cast measures the speed of sound through the water for [sonar corrections](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/NOAAShipTHOMASJEFFERSONAugNov2003.pdf#page=13). A copy can occur in several line folders.
+### Eight additional times in the ship records
 
-**Still open.** If an October 3 cast was made aboard the survey ship on the same clock, about two hours and 25 minutes elapsed before the first recovered October 4 fix. Routes passing over the site and routes missing it both fit. The [W00040 catalog](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html) marks source data unavailable. A separate track, soundings or the cast table in Separate III could help check what happened during the gap. The four recovered lines give no basis for moving the sinking date.
+**Confirmed in the files.** A cast measures the water properties used for [sonar corrections](https://data.ngdc.noaa.gov/platforms/ocean/nos/DAPRs/NOAAShipTHOMASJEFFERSONAugNov2003.pdf#page=13). A single cast can be copied into several line folders. The [project directory](https://www.ncei.noaa.gov/data/oceans/ocs/profile/OPR-A397-TJ-03/) lists 115 profiles. None carries the W00040 or W00041 label. The four sheet K folders contain 16 copies of five distinct casts, all absent from that directory.
+
+**Correction.** Our first comparison found no public match for those five casts. That conclusion applies only to the first directory. All five are in [NOAA accession 0001339](https://www.ncei.noaa.gov/metadata/granule/geoportal/rest/metadata/item/OCS-Profile.0001339/html). The [archive journal](https://www.nodc.noaa.gov/archive/arc0001/0001339/1.1/about/journal.txt) explains that staff unpacked the [submitted ZIP](https://www.nodc.noaa.gov/archive/arc0001/0001339/1.2/data/0-data/THOMASJEFFERSON_2003.zip) into [individual files](https://www.nodc.noaa.gov/archive/arc0001/0001339/1.2/data/1-data/). Those copies count once.
+
+| September 29 to October 4, 2003 | Distinct cast times |
+|---|---:|
+| In the project directory that week | 14 |
+| In the neighboring line folders, absent from that directory | 5 |
+| Additional times in 0001339 after both comparisons | 8 |
+| Across all three sets | **27** |
+
+**Calculated by Project Salvage.** Of 22 *Thomas Jefferson* casts in the second archive that week, nine match the first directory and five match the ship files. Each pair agrees to the UTC minute and within eight meters, treating the line-folder clock as UTC. The remaining eight include two positions inside the boundary of sheet J. One also falls inside a neighboring sheet. The files identify a ship and a sampling time. They leave the survey line unspecified.
+
+**Still open.** The gap from the October 3 cast to the next known October 4 position is about two hours and 25 minutes. With a common ship and clock, the direct route would require a minimum average speed of 5.5 knots. A route through the site could fit at 5.6 knots. Both are plausible. The [W00040 catalog](https://www.ngdc.noaa.gov/nos/W00001-W02000/W00040.html) marks source data unavailable. An original line list or timed plot could show the actual path. Dating the wreck would also require an interpretable return.
 
 ## Where did the field files go?
 
@@ -3212,7 +3231,27 @@ The July 23–24 dives belong to [a second project, leg 2](https://web.archive.o
 
 **What to look for in a collection.** The [camera team](https://web.archive.org/web/20060211064016/http://ap.nurc.uconn.edu/Marine_Heratige_Resources/Aquanaut_Research_Cruise.htm) recorded commentary on DVCAM cassettes and used two lasers spaced 20 cm apart. The archaeological observation forms, tape labels or a June sonar log could link the visits. The [six still captions](https://web.archive.org/web/20060907175120/http://ap.nurc.uconn.edu/Marine_Heratige_Resources/assets_archeologyPhotos_site3/site3_artifact_photos.htm) survive, but the archived image links failed when we checked. We counted 37 distinct URLs in the [archived project folder](https://web.archive.org/cdx/search/cdx?url=ap.nurc.uconn.edu%2FMarine_Heratige_Resources%2F&matchType=prefix&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest&collapse=urlkey&limit=500). The two survey images we recovered both show the granite site. A separate [UConn highlights film](https://web.archive.org/web/20100628002306oe_/http://www.nurc.uconn.edu/outreach/Docs/2006_Highlights/MHR_300Kbps.mp4) describes a 2006 survey and refers to a 2005 broadcast. We found no segment we could date to July 2004.
 
-**Weather log check.** [Massachusetts board minutes, p. 2](https://www.mass.gov/doc/board-of-underwater-archaeological-resources-meeting-minutes-september-2004/download#page=2) mention mid-June participation. The season summary covers June and July. The [June](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-06.gz) and [July](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-07.gz) weather archives contain 26 and 53 observations with the ship’s call sign WTER. [NOAA’s tally](https://www.vos.noaa.gov/MWL/dec_04/report.shtml) gives 26 and 55. The discrepancy is unresolved. All 79 stored positions have [precision code 0, scan 49](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=49), indicating tenths of a degree. They are too coarse to establish where the crew towed the sonar.
+### The 2004 ship track
+
+**Confirmed in the files.** NOAA filed the ship’s GPS logs with [underway weather observations](https://www.ncei.noaa.gov/metadata/granule/geoportal/rest/metadata/item/OMAO-SCS.0001613/html). We checked all 41 files in the [original data folders](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/). They contain five navigation logs, an unused header with blank start and stop fields and one [annotation event with no text](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-SB%20Leg%201/Annotations_001.ELG). We found no contact list in that submission.
+
+| Log dates in 2004 | Recorded ship positions | What the header and field records establish |
+|---|---:|---|
+| June 14–19 | 13,170 | [Leg 1](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-SB%20Leg%201/NODC_001.HDR) lists Matt Lawrence as chief scientist. |
+| June 21–26 | 14,218 | The [USGS field summary](https://cmgds.marine.usgs.gov/services/activity.php?fan=2004-010-FA) describes habitat work, including 37 video and photo transects. |
+| June 30 to July 2 | 5,022 | [Leg 3](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-LEG%202%20AND%203/NODC_005.HDR) leaves the chief scientist field blank. The mission for each run is uncertain. |
+
+**Calculated by Project Salvage.** Among these 32,410 fixes, the closest recorded ship position was about **1.86 km** from the wreck reference at **10.4 knots**. All 61 readings inside five kilometers belong to one half hour. They trace 9.06 km along a nearly straight path, compared with 9.05 km between the endpoints. A further 15,076 fixes on legs 4 and 5 in a [second accession](https://www.ncei.noaa.gov/metadata/granule/geoportal/rest/metadata/item/OMAO-SCS.0001892/html) were farther away.
+
+**Interpretation.** The ship appears to have been in transit. A towfish trails behind the ship and scans to either side. The ship log leaves gaps between recordings and gives neither the towfish position nor the sonar range. It cannot show that the crew saw the trawler or that the wreck was absent.
+
+**Clock and position check.** The [archive journal](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/about/journal.txt) distinguishes the original files from NOAA’s index. The first four navigation logs give western longitude as positive and the fifth as negative. We checked the westward reading against [NOAA’s position index](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/about/0001613_lonlat.txt) and the [USGS photograph catalog](https://pubs.usgs.gov/ds/469/html/DataCatalog.html). For each of 1,038 photographs at 36 stations on leg 2, we used the two ship fixes bracketing the photograph time in the same file. The median separation was 19 m. Moving the time four hours earlier or later increased that to 7.6 or 16.9 km. The [USGS methods](https://pubs.usgs.gov/ds/469/DataCatalog/sb_photolocs/sb_photolocs.txt) say the logbook used ship navigation. This checks how we read those records, with no independent calibration of the sonar.
+
+**What would settle the question?** A contact sheet from the *Nancy Foster* survey, a line name from the Isis sonar recording or an entry linking a contact to a July dive could pair an early interpretation with a camera observation. The [sanctuary plan, p. 6](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/workinggroups/wgpdf/mhraction.pdf#page=6) describes how discoveries were to be recorded. It does not establish that every sonar contact made it into the inventory. Please leave out site positions and fishing marks.
+
+**Repeat the counts offline.** Download the five `NODC_NAV1` files from [Leg 1](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-SB%20Leg%201/) and [legs 2–3](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-LEG%202%20AND%203/), plus [the 2003 ZIP](https://www.nodc.noaa.gov/archive/arc0001/0001339/1.2/data/0-data/THOMASJEFFERSON_2003.zip) and [the USGS photo locations](https://pubs.usgs.gov/ds/469/DataCatalog/sb_photolocs.zip). Keep the ZIP files intact. Run [check_ship_logs.py](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_ship_logs.py) on that folder with Python 3.9 or later. The script checks file fingerprints, cast times, GPS intervals and photo timing. The optional distance check uses a point supplied privately by the reader and a spherical approximation. Our analysis uses the GRS80 ellipsoid.
+
+**Weather log check.** A separate source gives much coarser positions. [Massachusetts board minutes, p. 2](https://www.mass.gov/doc/board-of-underwater-archaeological-resources-meeting-minutes-september-2004/download#page=2) mention mid-June participation. The season summary covers June and July. The [June](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-06.gz) and [July](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-07.gz) weather archives contain 26 and 53 observations with the ship’s call sign WTER. [NOAA’s tally](https://www.vos.noaa.gov/MWL/dec_04/report.shtml) gives 26 and 55. The discrepancy is unresolved. All 79 stored positions have [precision code 0, scan 49](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=49), indicating tenths of a degree. They are too coarse to establish where the crew towed the sonar.
 
 ### Other surveys to check
 
@@ -3521,13 +3560,13 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 
 [Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) explain why these peaks cannot date the wreck.
 
-We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. A [February 2005 entry in the survey register](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-did-the-field-files-go) shows when NOAA received the field data for the adjacent sheet, W00040. Both finished grids name the folder `A397_03_W00040J`. A list of its original sonar lines could tell us where to look for the tracks.
+We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/project-salvage/sonar/#survey-2003). The closest stored multibeam reading fell about **2.25 km** from the site. [Eight more sampling times](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#eight-additional-times-in-the-ship-records) still leave a gap on October 3–4. A [February 2005 entry in the survey register](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-did-the-field-files-go) shows when NOAA received the field data for the adjacent sheet, W00040. Both finished grids name the folder `A397_03_W00040J`. A list of its original sonar lines could tell us where to look for the tracks.
 
 **Can you trace an earlier search?** In 1989, John Fish described finding 12 other wrecks while searching for *Portland*. A [later NOAA report](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#before-the-federal-survey) mentions about 25 possible wrecks. We’re looking for a dated survey log or a collection name that could tell us whether the team covered this site.
 
 **Do you know where the dive logs went?** We found [six nearby entries in UConn’s dive index](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives) from 1997 to 2005. On a different survey, 11 of 12 index points appeared near the beginning of the dive. We need the tracks or tape logs to learn what the cameras saw. [Repeat the comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#where-on-a-dive-is-the-point) or see [two documented broadcasts missing from the index](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#what-the-dive-index-misses).
 
-**Which fishing boat did the crew film in 2004?** The [July 21–22 dive table and field notes](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#a-fishing-boat-in-the-june-2004-search) describe a wooden boat at 475 feet. We can set that sighting aside. A list linking the original sonar contacts to the camera dives would tell us which contacts still need checking.
+**Can you connect a sonar contact to a July dive?** We found [32,410 ship positions in a 2004 weather archive](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#the-2004-ship-track). The *Nancy Foster* crew reported six finds, including a possible fishing boat. The [July camera record](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#a-fishing-boat-in-the-june-2004-search) describes a wooden boat at 475 feet. We need the original list to learn which contact led to that dive. [Repeat the counts offline](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_ship_logs.py).
 
 ## Can you help find five charts?
 
