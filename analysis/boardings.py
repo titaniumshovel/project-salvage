@@ -70,6 +70,65 @@ def check_expectation(row):
     assert later[-1] == (date.fromisoformat(row["last_closed_boarding"]), row["activity_id"])
 
 
+def check_ledger(samples, info, final_group):
+    """Reconcile every later activity with the dated row, including the disputed one."""
+    events = read("later-boardings.csv")
+    assert len(events) == len({e["activity_id"] for e in events}) == 4716
+    grouped = defaultdict(set)
+    for e in events:
+        i = int(e["sample_index"])
+        assert 0 <= i < len(samples) and e["activity_id"].isdecimal()
+        r = samples[i]
+        for field in ("official_number", "psix_vessel_id"):
+            assert r[field] == e[field]
+        day = e["boarding_date"]
+        assert FIRST <= date.fromisoformat(day) <= LAST
+        assert r["result"] in {"later", "conflict"}
+        assert e["retained"] == ("yes" if r["result"] == "later" else "conflict")
+        grouped[i].add((day, e["activity_id"]))
+    assert sum(e["retained"] == "yes" for e in events) == 4715
+    audit = read("boarding-review.csv")
+    assert len(audit) == len(samples)
+    before, changed, stern = Counter(), Counter(), Counter()
+    added = broad = multi = exact = 0
+    for i, (r, a) in enumerate(zip(samples, audit)):
+        assert int(a["sample_index"]) == i
+        current, prior = a["current_result"], a["previous_result"]
+        assert r["result"] == current
+        before[prior] += 1
+        entries = grouped[i]
+        assert len(entries) == int(r["closed_boardings_since_2009_09_01"] or 0)
+        if entries:
+            assert max(day for day, _ in entries) == r["last_closed_boarding"]
+            assert (r["last_closed_boarding"], r["activity_id"]) in entries
+        if r["batch"] == "last 109":
+            assert entries == final_group[i]
+        if current != prior:
+            assert prior == "no usable response" and r["batch"] == "prior"
+            changed[current] += 1
+            added += len(entries)
+            if current == "later":
+                assert info["sample"][i][0] != "stern"
+                broad += 1
+        assert a["matched_key"] == ("1" if r["psix_vessel_id"] else "0")
+        assert int(a["US_profiles"]) >= int(a["matched_key"])
+        exact += int(a["matched_key"])
+        multi += int(a["US_profiles"]) > 1
+        assert a["stern_subtype"] in {"yes", "no", "unknown"}
+        assert (a["stern_subtype"] == "unknown") == (not r["psix_vessel_id"])
+        if a["stern_subtype"] == "yes":
+            assert info["sample"][i][0] == "stern"
+            stern[current] += 1
+    assert (exact, multi) == (470, 99)
+    assert before == {"later": 315, "conflict": 1, "only earlier": 27, "no closed boarding": 63, "no usable response": 69}
+    assert changed == {"later": 54, "only earlier": 5, "no closed boarding": 5}
+    assert added == 627 and broad == 54
+    assert sum(stern.values()) == 73 and stern["later"] == 68
+    assert sum(r["result"] == "later" for r in samples) - stern["later"] == 301
+    print("Newly assessed", sum(changed.values()), "with", added, "later activities")
+    print("Full timeline", len(events), "distinct IDs including one conflict")
+
+
 def recount():
     samples = read("boardings.csv")
     check_expectation(samples[275])
@@ -92,6 +151,7 @@ def recount():
         assert 0 <= index < len(samples) and samples[index]["batch"] == "last 109"
         assert FIRST <= date.fromisoformat(event["boarding_date"]) <= LAST
         by_index[index].add((event["boarding_date"], event["activity_id"]))
+    check_ledger(samples, info, by_index)
     total, final = Counter(), Counter()
     for index, row in enumerate(samples):
         assert int(row["sample_index"]) == index
@@ -107,10 +167,10 @@ def recount():
             final[outcome] += 1
         else:
             assert row["batch"] == "prior"
-    assert total == {"later": 315, "conflict": 1, "only earlier": 27, "no closed boarding": 63, "no usable response": 69}
-    assert total["later"] - final["later"] == 220
-    assert len(samples) - total["later"] == 160
-    assert sum(bool(r["last_closed_boarding"]) and int(r["closed_boardings_since_2009_09_01"]) > 0 for r in samples) == 316
+    assert total == {"later": 369, "conflict": 1, "only earlier": 32, "no closed boarding": 68, "no usable response": 5}
+    assert total["later"] - final["later"] == 274
+    assert len(samples) - total["later"] == 106
+    assert sum(bool(r["last_closed_boarding"]) and int(r["closed_boardings_since_2009_09_01"]) > 0 for r in samples) == 370
     stern = [r for r, values in zip(samples, info["sample"]) if values[0] == "stern"]
     assert len(stern) == 93 and sum(r["result"] == "later" for r in stern) == 72
     assert final == {"later": 95, "only earlier": 7, "no closed boarding": 7}
@@ -129,7 +189,7 @@ def recount():
         scores += any(hulls.support(old, c)[0] != hulls.support(revised, c)[0] for c in (55, 65))
         assert all(hulls.support(revised, c)[0] < 100 for c in (55, 65))
     assert (changed, scores) == (2, 7)
-    assert sum(r["activity_rows"] == "0" for r in samples if r["result"] == "no closed boarding") == 32
+    assert sum(r["activity_rows"] == "0" for r in samples if r["result"] == "no closed boarding") == 37
     print("Lengths with a numerical change", changed, "and rows with a score change", scores)
     print("All 475", dict(total))
     print("Final 109", dict(final))

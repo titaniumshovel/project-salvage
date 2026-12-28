@@ -1,0 +1,476 @@
+sample_index,previous_result,current_result,US_profiles,matched_key,stern_subtype
+0,later,later,1,1,no
+1,no closed boarding,no closed boarding,1,1,no
+2,later,later,1,1,no
+3,later,later,1,1,no
+4,later,later,2,1,no
+5,later,later,1,1,no
+6,no usable response,no usable response,0,0,unknown
+7,later,later,1,1,no
+8,no usable response,only earlier,1,1,no
+9,only earlier,only earlier,1,1,no
+10,later,later,1,1,no
+11,later,later,1,1,no
+12,later,later,3,1,no
+13,later,later,1,1,no
+14,later,later,4,1,no
+15,later,later,1,1,no
+16,no usable response,no closed boarding,1,1,no
+17,later,later,1,1,no
+18,later,later,1,1,no
+19,later,later,1,1,no
+20,no closed boarding,no closed boarding,1,1,no
+21,later,later,1,1,no
+22,later,later,1,1,no
+23,later,later,1,1,no
+24,later,later,1,1,no
+25,later,later,1,1,no
+26,no closed boarding,no closed boarding,1,1,no
+27,later,later,1,1,no
+28,later,later,1,1,no
+29,no closed boarding,no closed boarding,1,1,no
+30,no usable response,no usable response,0,0,unknown
+31,no closed boarding,no closed boarding,1,1,no
+32,later,later,2,1,no
+33,no closed boarding,no closed boarding,1,1,no
+34,no closed boarding,no closed boarding,1,1,no
+35,later,later,1,1,no
+36,later,later,3,1,no
+37,later,later,2,1,no
+38,later,later,3,1,no
+39,no closed boarding,no closed boarding,1,1,no
+40,later,later,1,1,no
+41,no closed boarding,no closed boarding,1,1,no
+42,later,later,1,1,no
+43,later,later,1,1,no
+44,later,later,4,1,no
+45,later,later,1,1,no
+46,later,later,2,1,no
+47,later,later,1,1,no
+48,only earlier,only earlier,1,1,no
+49,later,later,1,1,no
+50,later,later,1,1,no
+51,later,later,1,1,no
+52,no closed boarding,no closed boarding,1,1,no
+53,later,later,2,1,no
+54,later,later,1,1,no
+55,no usable response,only earlier,1,1,no
+56,later,later,1,1,no
+57,later,later,2,1,no
+58,later,later,2,1,no
+59,later,later,1,1,no
+60,later,later,1,1,no
+61,later,later,1,1,no
+62,later,later,2,1,no
+63,later,later,1,1,no
+64,later,later,1,1,no
+65,later,later,1,1,no
+66,later,later,1,1,no
+67,later,later,1,1,no
+68,later,later,1,1,no
+69,only earlier,only earlier,1,1,no
+70,later,later,2,1,no
+71,later,later,1,1,no
+72,no closed boarding,no closed boarding,1,1,no
+73,later,later,4,1,no
+74,later,later,1,1,no
+75,later,later,2,1,no
+76,later,later,2,1,no
+77,only earlier,only earlier,2,1,no
+78,later,later,2,1,no
+79,later,later,1,1,no
+80,later,later,1,1,no
+81,only earlier,only earlier,1,1,no
+82,no closed boarding,no closed boarding,1,1,no
+83,no closed boarding,no closed boarding,1,1,no
+84,later,later,2,1,no
+85,no closed boarding,no closed boarding,1,1,no
+86,later,later,1,1,no
+87,later,later,2,1,no
+88,no closed boarding,no closed boarding,1,1,no
+89,later,later,1,1,no
+90,later,later,1,1,no
+91,later,later,1,1,no
+92,no closed boarding,no closed boarding,2,1,no
+93,later,later,1,1,no
+94,later,later,1,1,no
+95,later,later,4,1,no
+96,later,later,1,1,no
+97,later,later,1,1,no
+98,later,later,1,1,no
+99,later,later,1,1,no
+100,later,later,1,1,no
+101,later,later,1,1,no
+102,only earlier,only earlier,2,1,no
+103,later,later,2,1,no
+104,later,later,1,1,no
+105,later,later,1,1,no
+106,later,later,4,1,no
+107,later,later,1,1,no
+108,later,later,1,1,no
+109,later,later,1,1,no
+110,later,later,1,1,no
+111,later,later,1,1,no
+112,later,later,1,1,no
+113,no usable response,later,1,1,no
+114,later,later,1,1,no
+115,later,later,1,1,no
+116,later,later,1,1,no
+117,no closed boarding,no closed boarding,1,1,no
+118,later,later,1,1,no
+119,later,later,1,1,no
+120,later,later,1,1,no
+121,later,later,1,1,no
+122,later,later,2,1,no
+123,later,later,1,1,no
+124,only earlier,only earlier,1,1,no
+125,later,later,1,1,no
+126,later,later,1,1,no
+127,later,later,1,1,no
+128,later,later,1,1,no
+129,later,later,1,1,no
+130,later,later,1,1,no
+131,later,later,3,1,no
+132,later,later,2,1,no
+133,later,later,1,1,no
+134,later,later,3,1,no
+135,later,later,2,1,no
+136,later,later,2,1,no
+137,later,later,2,1,no
+138,only earlier,only earlier,1,1,no
+139,later,later,1,1,no
+140,later,later,1,1,no
+141,no usable response,no closed boarding,1,1,no
+142,no closed boarding,no closed boarding,1,1,no
+143,later,later,1,1,no
+144,only earlier,only earlier,1,1,no
+145,later,later,1,1,no
+146,later,later,1,1,no
+147,no closed boarding,no closed boarding,1,1,no
+148,no usable response,no closed boarding,1,1,no
+149,later,later,1,1,no
+150,later,later,1,1,no
+151,later,later,1,1,no
+152,later,later,1,1,no
+153,later,later,2,1,no
+154,only earlier,only earlier,1,1,no
+155,later,later,2,1,no
+156,only earlier,only earlier,1,1,no
+157,later,later,1,1,no
+158,later,later,3,1,no
+159,later,later,1,1,no
+160,later,later,1,1,no
+161,later,later,1,1,no
+162,later,later,1,1,no
+163,later,later,1,1,no
+164,later,later,1,1,no
+165,later,later,1,1,no
+166,only earlier,only earlier,1,1,no
+167,later,later,1,1,no
+168,later,later,1,1,no
+169,later,later,1,1,no
+170,later,later,2,1,no
+171,no closed boarding,no closed boarding,1,1,no
+172,no closed boarding,no closed boarding,1,1,no
+173,later,later,2,1,no
+174,no closed boarding,no closed boarding,1,1,no
+175,later,later,1,1,no
+176,later,later,1,1,no
+177,later,later,1,1,no
+178,later,later,1,1,no
+179,later,later,2,1,no
+180,later,later,1,1,no
+181,later,later,1,1,no
+182,later,later,1,1,no
+183,later,later,1,1,no
+184,later,later,1,1,no
+185,later,later,3,1,no
+186,later,later,1,1,no
+187,later,later,1,1,no
+188,later,later,3,1,no
+189,later,later,1,1,no
+190,no closed boarding,no closed boarding,1,1,no
+191,later,later,2,1,no
+192,later,later,1,1,no
+193,later,later,3,1,no
+194,no usable response,no usable response,0,0,unknown
+195,later,later,4,1,no
+196,later,later,2,1,no
+197,later,later,2,1,no
+198,later,later,1,1,no
+199,later,later,1,1,no
+200,later,later,2,1,no
+201,later,later,2,1,no
+202,only earlier,only earlier,1,1,no
+203,later,later,1,1,no
+204,later,later,2,1,no
+205,later,later,1,1,no
+206,later,later,1,1,no
+207,later,later,2,1,no
+208,later,later,1,1,no
+209,no usable response,later,1,1,no
+210,later,later,1,1,no
+211,later,later,1,1,no
+212,no closed boarding,no closed boarding,1,1,no
+213,only earlier,only earlier,1,1,no
+214,later,later,4,1,no
+215,only earlier,only earlier,1,1,no
+216,later,later,1,1,no
+217,later,later,1,1,no
+218,later,later,3,1,no
+219,no closed boarding,no closed boarding,1,1,no
+220,later,later,1,1,no
+221,later,later,1,1,no
+222,later,later,2,1,no
+223,no closed boarding,no closed boarding,1,1,no
+224,later,later,1,1,no
+225,later,later,1,1,no
+226,later,later,2,1,no
+227,later,later,2,1,no
+228,later,later,1,1,no
+229,later,later,1,1,no
+230,later,later,1,1,no
+231,later,later,1,1,no
+232,no usable response,later,1,1,no
+233,later,later,1,1,no
+234,no usable response,later,2,1,no
+235,later,later,1,1,no
+236,later,later,1,1,no
+237,no usable response,later,1,1,no
+238,later,later,1,1,no
+239,no closed boarding,no closed boarding,1,1,no
+240,no usable response,later,1,1,no
+241,no usable response,later,1,1,no
+242,later,later,1,1,no
+243,no usable response,later,2,1,no
+244,no usable response,no usable response,0,0,unknown
+245,no closed boarding,no closed boarding,1,1,no
+246,later,later,1,1,no
+247,no usable response,later,1,1,no
+248,later,later,1,1,no
+249,later,later,3,1,no
+250,later,later,1,1,no
+251,later,later,1,1,no
+252,no usable response,later,1,1,no
+253,later,later,1,1,no
+254,no usable response,later,2,1,no
+255,no usable response,later,1,1,no
+256,no usable response,only earlier,1,1,no
+257,no usable response,later,2,1,no
+258,no usable response,no closed boarding,1,1,no
+259,later,later,2,1,no
+260,later,later,1,1,no
+261,only earlier,only earlier,2,1,no
+262,later,later,1,1,no
+263,later,later,1,1,no
+264,later,later,1,1,no
+265,no usable response,later,1,1,no
+266,no usable response,later,1,1,no
+267,no closed boarding,no closed boarding,1,1,no
+268,no usable response,later,1,1,no
+269,no usable response,later,1,1,no
+270,later,later,2,1,no
+271,no usable response,later,1,1,no
+272,no usable response,later,2,1,no
+273,no usable response,later,1,1,no
+274,no usable response,later,1,1,no
+275,later,later,1,1,no
+276,no usable response,later,1,1,no
+277,later,later,1,1,no
+278,no usable response,later,1,1,no
+279,no usable response,later,2,1,no
+280,later,later,1,1,no
+281,no usable response,later,1,1,no
+282,no usable response,later,2,1,no
+283,no usable response,only earlier,1,1,no
+284,no usable response,later,1,1,no
+285,no usable response,later,1,1,no
+286,later,later,1,1,no
+287,only earlier,only earlier,1,1,no
+288,no usable response,later,1,1,no
+289,no usable response,later,1,1,no
+290,later,later,1,1,no
+291,no closed boarding,no closed boarding,1,1,no
+292,later,later,1,1,no
+293,no usable response,later,1,1,no
+294,later,later,1,1,no
+295,no usable response,later,1,1,no
+296,no usable response,later,2,1,no
+297,no usable response,later,1,1,no
+298,no usable response,later,1,1,no
+299,no usable response,only earlier,1,1,no
+300,later,later,2,1,no
+301,no usable response,later,1,1,no
+302,no usable response,later,1,1,no
+303,later,later,1,1,no
+304,no closed boarding,no closed boarding,1,1,no
+305,no closed boarding,no closed boarding,1,1,no
+306,no closed boarding,no closed boarding,1,1,no
+307,no usable response,no closed boarding,1,1,no
+308,no usable response,later,1,1,no
+309,no usable response,later,2,1,no
+310,later,later,2,1,no
+311,later,later,3,1,no
+312,no usable response,later,1,1,no
+313,later,later,1,1,no
+314,no usable response,later,2,1,no
+315,no usable response,later,1,1,no
+316,no usable response,later,1,1,no
+317,no usable response,later,2,1,no
+318,no usable response,later,2,1,no
+319,no usable response,later,1,1,no
+320,no usable response,later,2,1,no
+321,no usable response,later,1,1,no
+322,no usable response,later,2,1,no
+323,no usable response,later,1,1,no
+324,no usable response,later,1,1,no
+325,later,later,1,1,no
+326,no usable response,later,2,1,no
+327,no usable response,later,1,1,no
+328,later,later,1,1,no
+329,later,later,1,1,no
+330,later,later,1,1,no
+331,later,later,1,1,no
+332,later,later,1,1,no
+333,later,later,2,1,no
+334,later,later,5,1,no
+335,later,later,1,1,no
+336,later,later,1,1,no
+337,later,later,5,1,no
+338,no usable response,later,1,1,no
+339,later,later,1,1,no
+340,later,later,1,1,no
+341,later,later,1,1,no
+342,only earlier,only earlier,1,1,no
+343,no closed boarding,no closed boarding,1,1,no
+344,later,later,1,1,no
+345,no closed boarding,no closed boarding,2,1,no
+346,no closed boarding,no closed boarding,1,1,no
+347,no closed boarding,no closed boarding,1,1,no
+348,later,later,1,1,no
+349,later,later,1,1,no
+350,no closed boarding,no closed boarding,1,1,no
+351,only earlier,only earlier,1,1,no
+352,no closed boarding,no closed boarding,1,1,no
+353,no closed boarding,no closed boarding,1,1,no
+354,later,later,1,1,no
+355,no closed boarding,no closed boarding,1,1,no
+356,later,later,1,1,no
+357,later,later,1,1,no
+358,only earlier,only earlier,1,1,no
+359,no closed boarding,no closed boarding,1,1,no
+360,later,later,1,1,yes
+361,later,later,1,1,yes
+362,later,later,1,1,no
+363,later,later,1,1,yes
+364,only earlier,only earlier,1,1,no
+365,later,later,1,1,yes
+366,no closed boarding,no closed boarding,1,1,no
+367,no closed boarding,no closed boarding,1,1,no
+368,later,later,1,1,yes
+369,later,later,1,1,yes
+370,later,later,1,1,yes
+371,later,later,2,1,yes
+372,later,later,1,1,yes
+373,no closed boarding,no closed boarding,1,1,yes
+374,later,later,1,1,yes
+375,later,later,1,1,yes
+376,later,later,1,1,yes
+377,later,later,1,1,yes
+378,later,later,1,1,yes
+379,later,later,1,1,yes
+380,no closed boarding,no closed boarding,1,1,no
+381,no closed boarding,no closed boarding,1,1,no
+382,later,later,1,1,yes
+383,later,later,1,1,yes
+384,later,later,1,1,yes
+385,later,later,1,1,yes
+386,later,later,1,1,yes
+387,later,later,1,1,yes
+388,later,later,2,1,yes
+389,later,later,1,1,yes
+390,no closed boarding,no closed boarding,1,1,no
+391,later,later,1,1,yes
+392,later,later,4,1,no
+393,no closed boarding,no closed boarding,1,1,no
+394,later,later,1,1,yes
+395,no closed boarding,no closed boarding,1,1,yes
+396,later,later,2,1,yes
+397,later,later,1,1,yes
+398,later,later,1,1,yes
+399,later,later,1,1,yes
+400,later,later,2,1,yes
+401,no closed boarding,no closed boarding,1,1,no
+402,later,later,1,1,yes
+403,no closed boarding,no closed boarding,1,1,no
+404,later,later,1,1,yes
+405,later,later,1,1,yes
+406,later,later,2,1,yes
+407,later,later,1,1,no
+408,later,later,1,1,yes
+409,only earlier,only earlier,1,1,yes
+410,later,later,1,1,yes
+411,later,later,1,1,yes
+412,later,later,1,1,yes
+413,later,later,1,1,yes
+414,later,later,1,1,yes
+415,later,later,2,1,yes
+416,no closed boarding,no closed boarding,1,1,no
+417,later,later,1,1,yes
+418,later,later,2,1,no
+419,later,later,2,1,yes
+420,later,later,1,1,yes
+421,later,later,1,1,yes
+422,later,later,3,1,yes
+423,later,later,2,1,yes
+424,conflict,conflict,1,1,no
+425,later,later,1,1,yes
+426,later,later,1,1,yes
+427,later,later,2,1,yes
+428,later,later,1,1,yes
+429,later,later,1,1,yes
+430,only earlier,only earlier,1,1,yes
+431,later,later,1,1,yes
+432,no closed boarding,no closed boarding,1,1,no
+433,later,later,1,1,yes
+434,later,later,1,1,yes
+435,only earlier,only earlier,1,1,no
+436,later,later,1,1,yes
+437,later,later,1,1,yes
+438,no usable response,no usable response,0,0,unknown
+439,later,later,2,1,yes
+440,later,later,2,1,yes
+441,no closed boarding,no closed boarding,1,1,no
+442,later,later,1,1,yes
+443,later,later,1,1,yes
+444,later,later,1,1,yes
+445,later,later,1,1,yes
+446,later,later,1,1,yes
+447,only earlier,only earlier,1,1,yes
+448,later,later,1,1,yes
+449,later,later,1,1,yes
+450,later,later,1,1,yes
+451,no closed boarding,no closed boarding,1,1,no
+452,later,later,1,1,yes
+453,no closed boarding,no closed boarding,1,1,no
+454,only earlier,only earlier,2,1,no
+455,no closed boarding,no closed boarding,1,1,no
+456,later,later,3,1,no
+457,later,later,1,1,no
+458,later,later,1,1,no
+459,later,later,1,1,no
+460,no closed boarding,no closed boarding,1,1,no
+461,later,later,1,1,no
+462,only earlier,only earlier,2,1,no
+463,no closed boarding,no closed boarding,1,1,no
+464,no closed boarding,no closed boarding,1,1,no
+465,later,later,1,1,no
+466,no closed boarding,no closed boarding,1,1,no
+467,later,later,1,1,no
+468,later,later,1,1,no
+469,later,later,1,1,no
+470,later,later,2,1,no
+471,later,later,1,1,no
+472,no closed boarding,no closed boarding,1,1,no
+473,later,later,1,1,no
+474,later,later,1,1,no

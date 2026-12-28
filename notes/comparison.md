@@ -4,7 +4,7 @@
 
 **First comparison, 21 December 2026.** We used a list of steel fishing boats to test which ones could resemble the broken trawler photographed on Stellwagen Bank. Sixteen records earned all 100 points under one of two length estimates. We know of no positive identification among them.
 
-**Later chronology check.** 315 of the 475 records have a later Coast Guard boarding that we accept. We do not count one more, 585098, because it conflicts with an account of the boat sinking in 1980. [Review the 160 outside the accepted count and the next 14 overall lengths](boardings.md). These observations do not affect the points. **AI analysis awaiting human review.**
+**Later chronology check.** 369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. [Review the 106 outside the count and the 14 overall lengths](boardings.md). These observations do not affect the points. **AI analysis awaiting human review.**
 
 ## Two ways a perfect fit can fail
 
@@ -78,7 +78,7 @@ Sixteen boats fit under one set of assumptions. Other reasonable choices keep be
 | Also withhold full rig credit for a generic dragger description alone | 7 | 0 |
 | Allow 5 ft either side of each length estimate | 16 | 6 |
 
-The 5 ft test adds seven instead of six if the [eleven later length checks](../analysis/lengths.csv) are used. A generic dragger description does not establish how gear went overboard. The subtype is also unevenly documented. Of 73 with a stern-trawler subtype, 68 have an accepted later boarding, compared with 246 of 402 others. Documented non-matches can score 100. Only dated evidence can place equipment on a boat at a particular time.
+The 5 ft test adds seven instead of six if the [eleven later length checks](../analysis/lengths.csv) are used. A generic dragger description does not establish how gear went overboard. The subtype is also unevenly documented. Of 73 with a stern-trawler subtype, 68 have an accepted later boarding, compared with 301 of the other 402. The earlier comparison tally has been corrected from the [row-by-row recount](../analysis/boarding-review.csv). Documented non-matches can score 100. Only dated evidence can place equipment on a boat at a particular time.
 
 Changing only the positive weights leaves the full fits unchanged. All components must earn full credit under any of these positive weights. The two groups of full fits do not overlap. The [named wrecks *Acme II*](https://stellwagen.noaa.gov/maritime/acme-II.html) and [*Josephine Marie*](https://stellwagen.noaa.gov/maritime/josephine-marie.html) remain separate, whatever their scores.
 
