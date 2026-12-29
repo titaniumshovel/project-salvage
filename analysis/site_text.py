@@ -1,9 +1,11 @@
 """Create the public reading editions of Project Salvage. Standard library, offline.
 
+After changing the census or findings CSVs, run python3 -B analysis/vessel_index.py.
 Run from the repository with python3 -B analysis/site_text.py [--check].
 Only the named public sources below are read. No script or form is executed.
 """
 import argparse
+from vessel_index import build_index, reading_edition
 import csv
 from hashlib import sha256
 from html.parser import HTMLParser
@@ -32,7 +34,7 @@ CREDIT = ('Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank Nati
           'Credit the original photographer for each image. This edition links to the images.')
 PAGES = ['index.html', 'dives/index.html', 'review/index.html', 'model/index.html',
          'hulls/index.html', 'map/index.html', 'voyage/index.html', 'sonar/index.html',
-         'frames/index.html', 'frames/files.html']
+         'frames/index.html', 'frames/files.html', 'census/index.html']
 NOTES = ['photographs', 'photo-review', 'six-dives', 'second-look', 'film', 'reconstruction',
          'scale-check', 'trade-evidence', 'comparison', 'boardings', 'sarah-marie', 'hull-268', 'records',
          'sonar', 'newspapers', 'field-review']
@@ -46,6 +48,9 @@ DATA = ['analysis/' + n + '.csv' for n in TABLES.split()] + [
     'analysis/Pilothouse.json', 'analysis/photo-review.json', 'analysis/review-outlines.json',
     'analysis/sheet-review.json', 'images/sources.json', 'notes/trade-sources.csv',
     'notes/hull-268.json', 'model/Stellwagen-trawler.pdf']
+for folder in ('analysis/census', 'analysis/press'):
+    DOCUMENTS += sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / folder).glob('*.md'))
+    DATA += sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / folder).glob('*.csv'))
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 
 
@@ -277,6 +282,9 @@ def extra_content(pages):
 
 
 def build():
+    bundle, census = build_index()
+    if read('census/list.js') != bundle or read('analysis/press/README.md') != reading_edition():
+        raise ValueError('Rebuild the index and reading notes with analysis/vessel_index.py')
     pages = [source_page(p) for p in PAGES]
     notes = [note(p) for p in DOCUMENTS]
     for page in (pages[0], next(p for p in pages if p['url'] == SITE + 'map/')):
@@ -297,6 +305,7 @@ def build():
                  conflicts_included_in_without=len(conflict), source=SITE + 'analysis/boardings.csv')
     public = dict(title='Project Salvage · Stellwagen Bank', as_of=date, home=SITE, wreck_position=WRECK_POSITION,
                   status=STATUS, interpretation=NOTICE, image_credit=CREDIT, boarding_counts=stats,
+                  census_counts=census, vessel_index=json.loads(bundle.partition(' = ')[2].rstrip(';\n')),
                   pages=pages, documents=notes, **exhibits, public_files=assets)
     index = ['# Project Salvage · Stellwagen Bank', '> ' + STATUS, NOTICE,
              'The most useful clue would be a dated photograph or a refit record showing the wheelhouse and working deck.',

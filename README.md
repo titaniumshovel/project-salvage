@@ -30,6 +30,17 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **Are you an agent?** The [full Markdown guide](https://titaniumshovel.github.io/project-salvage/site.md), [JSON edition](https://titaniumshovel.github.io/project-salvage/site.json) and [short index](https://titaniumshovel.github.io/project-salvage/llms.txt) include links to the original evidence. AI analysis awaits human review. The wreck is still unidentified.
 
+## Who bought these two draggers?
+
+**[Search 1,856 vessel records](https://titaniumshovel.github.io/project-salvage/census/)** by name or number. The original 475 comparisons still have 369 accepted later boardings. The index also covers 1,370 supplementary numbers and 11 Gulf comparisons, including controls. None of the reviewed histories passes all six identification tests.
+
+- **[Susie S. · 291259](https://titaniumshovel.github.io/project-salvage/census/#susie)** — A [1995 court notice](https://www.newspapers.com/image/440853245/) describes a 62-foot steel western-rigged stern trawler. The [1967 photograph of *Tern*](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr29121.pdf#page=13) probably shows this boat under an earlier name. Can you place *Kristy & Sandra* or *Albert Ross* in a dated photo?
+- **[Rose & Pat · 555196](https://titaniumshovel.github.io/project-salvage/census/#rose)** — A [1989 notice](https://www.newspapers.com/image/439330053/) describes a 61.8-foot steel stern dragger. The records disagree on the build year. We need a measurement certificate or a sale document for [the hull later listed as *Ksarar*](analysis/census/Ksarar.md).
+
+Both auctions were advertised for Fairhaven. We haven't established the results. [Read the 92 research findings](analysis/press/README.md) · [Check the six tests](analysis/census/Methods.md) · [Browse all 161 census tables](analysis/census/Guide.md).
+
+**Did you record *New England Rod and Reel*?** A 1991 column names Roger Jarvis and Tim Coleman as guests. A recording or a program log could help us find their work with fishermen’s snag records. [Read the episode clues](notes/newspapers.md#the-missing-television-episode).
+
 ## Was the wreck there in 1994?
 
 [Inspect four pings from the original survey](https://titaniumshovel.github.io/project-salvage/sonar/). One outer beam recorded its three strongest peaks in 0.90 seconds. The stored power and gain fields changed at the first peak. The previous day’s pass gave no clear repeat. We have asked a specialist how to test for an instrument effect. The [method and limits](notes/sonar.md) explain why these peaks cannot date the wreck.

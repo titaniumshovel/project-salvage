@@ -64,6 +64,8 @@ Athearn Marine Agency on Cape Cod advertised a 65 ft steel stern dragger in at l
 | [October 1975, 26-C](https://archive.org/download/nf-1975-10-ocr/page/n89/mode/1up) | ½ inch plate, **353** Cat, 3 to 1 gear, hydraulic net reel | $99,999 |
 | [March 1976, 34-C](https://archive.org/download/nf-1976-03.v-56n-11-mar-76-ocr/page/n97/mode/1up) | Former Army T-boat converted in 1974, ½ inch plated hull, rebuilt **353** Cat, 3 to 1 gear, Hathaway winch, net reel | $95,000 |
 
+The [conflicting T-boat records for *Ksarar* and *Abacus*](../analysis/census/Ksarar.md) show why a military serial matters. We have no number linking this advertisement to either vessel.
+
 The April and final rows share a conversion year, engine, ratio, length, material and fishing arrangement. Repeat advertising is plausible. **Only the final row identifies an Army T-boat.** It gives no construction year. The earlier 1955 date cannot be assigned to it. The March 1975 engine number conflicts with the others. [Caterpillar advertised both D343 and D353 engines](https://archive.org/download/nf-1975-04.v-55n-13-apr-75/page/n34/mode/1up) in the same period, so both readings deserve to stand.
 
 A useful check on that inference is right in the [September 1975 listings, 28-C](https://archive.org/download/nf-1975-09-ocr/page/n91/mode/1up). A **60 ft wooden** stern dragger had a 353 Cat, the same ratio and a hydraulic net reel. The 55 ft steel boat farther up the column had a GM engine. A [separate 65 ft offshore longliner, February 1976, 34-C](https://archive.org/download/nf-1976-02.v-56n-10-feb-76-ocr/page/n98/mode/1up) also had a GM. Its stern-dragger layout alone cannot tie it to the Army listing. The gear combination cannot establish a hull’s identity.

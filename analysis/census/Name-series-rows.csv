@@ -1,0 +1,721 @@
+series_year,record,number,permit,name,home_state,principal_state,listed_ft,GT,hp,source,comparison,normalized
+1994,1390,MS5644FT,130541,MIDNIGHT SUN,MA,MA,21.0,2.0,150,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,Gloucester,MIDNIGHTSUN
+1994,2129,621044,210635,ODYSSEY,RI,RI,26.0,8.0,235,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,agency ID caution,ODYSSEY
+1994,2448,937230,212456,ATLANTIC STAR,NY,NY,38.0,26.0,750,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,ATLANTICSTAR
+1994,2875,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,TWOSONS
+1994,3367,653820,222520,TWO SONS,NY,NY,35.0,13.0,210,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,TWOSONS
+1994,4801,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,agency ID caution,NORTHERNEXPLORER
+1994,4818,504330,310300,FRIEDA MARIE,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,grounding and recovery,FRIEDAMARIE
+1994,4884,253426,310451,KIMBANDA,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,KIMBANDA
+1994,5052,526023,320276,CATERINA G,MA,MA,72.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,two CATERINA spellings,CATERINAG
+1994,5060,285162,320305,TWO FRIENDS,ME,ME,65.0,73.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,TWOFRIENDS
+1994,5077,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,ATLANTICSTAR
+1994,5135,632550,320580,BARBARA JOAN,RI,RI,60.0,79.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,photo labels,BARBARAJOAN
+1994,5154,598747,320639,JESSICA D,NY,NY,56.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,photo labels,JESSICAD
+1994,5210,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,agency ID caution,ODYSSEY
+1994,5285,290358,330075,NARRAGANSETT,MA,MA,74.0,113.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,priority names,NARRAGANSETT
+1994,5316,533063,330145,TWO SONS,MA,MA,77.0,135.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,TWOSONS
+1994,5336,569328,330170,ATLANTIC STAR,MA,MA,72.0,129.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,ATLANTICSTAR
+1994,5339,511681,330175,S PEDRO,MA,MA,73.0,135.0,353,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,SPEDRO
+1994,5340,569879,330176,TWO FRIENDS,MA,MA,71.0,147.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,TWOFRIENDS
+1994,5346,511303,330189,PRAIA DA TORREIRA,MA,MA,75.0,130.0,624,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,PRAIADATORREIRA
+1994,5365,584292,330217,SANTO ANTONIO,MA,MA,76.0,148.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,SANTOANTONIO
+1994,5383,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,Virginia / New Jersey,GALICIA
+1994,5460,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,priority names,GLOUCESTERMAN
+1994,5466,544623,330391,ANNE ROWE,MA,MA,77.0,136.0,475,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,ANNEROWE
+1994,5479,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,Gloucester,MIDNIGHTSUN
+1994,5495,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,same filing years,SOUTHERNCRUSADER
+1994,5502,625859,330468,EDNA MAY,MA,RI,69.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,priority names,EDNAMAY
+1994,5523,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,same filing years,BRIDGOTDENISE
+1994,5534,622512,330526,BONANSA,MA,MA,75.0,135.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,photo labels,BONANSA
+1994,5658,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,photo labels,ILHADOCORVO
+1994,5714,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,priority names,EDWARDLMOORE
+1994,5767,621918,410266,ODYSSEY,MA,MA,87.0,199.0,1000,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,agency ID caution,ODYSSEY
+1994,5851,691690,410388,TERESA MARIE IV,ME,ME,87.0,192.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv,project and disposal controls,TERESAMARIEIV
+1995,2420,937230,212456,ATLANTIC STAR,NY,NY,38.0,26.0,750,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,ATLANTICSTAR
+1995,2883,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,TWOSONS
+1995,4054,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,TWOSONS
+1995,4813,965092,251319,ATLANTIC STAR,NY,NY,47.0,40.0,735,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,ATLANTICSTAR
+1995,4879,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,agency ID caution,NORTHERNEXPLORER
+1995,4896,504330,310300,FRIEDA MARIE,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,grounding and recovery,FRIEDAMARIE
+1995,4957,253426,310451,KIMBANDA,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,KIMBANDA
+1995,5115,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,two CATERINA spellings,CATERINAG
+1995,5124,285162,320305,TWO FRIENDS,MA,ME,65.0,73.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,TWOFRIENDS
+1995,5142,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,ATLANTICSTAR
+1995,5200,632550,320580,BARBARA JOAN,RI,RI,60.0,79.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,photo labels,BARBARAJOAN
+1995,5271,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,agency ID caution,ODYSSEY
+1995,5343,290358,330075,NARRAGANSETT,MA,MA,74.0,113.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,priority names,NARRAGANSETT
+1995,5374,533063,330145,TWO SONS,MA,MA,77.0,135.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,TWOSONS
+1995,5392,569328,330170,ATLANTIC STAR,MA,MA,72.0,129.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,ATLANTICSTAR
+1995,5395,511681,330175,S PEDRO,MA,MA,73.0,135.0,353,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,SPEDRO
+1995,5396,569879,330176,TWO FRIENDS,MA,MA,71.0,147.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,TWOFRIENDS
+1995,5402,511303,330189,PRAIA DA TORREIRA,MA,MA,75.0,130.0,624,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,PRAIADATORREIRA
+1995,5420,584292,330217,SANTO ANTONIO,MA,MA,76.0,148.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,SANTOANTONIO
+1995,5437,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,Virginia / New Jersey,GALICIA
+1995,5513,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,priority names,GLOUCESTERMAN
+1995,5519,544623,330391,ANNE ROWE,MA,MA,77.0,136.0,475,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,ANNEROWE
+1995,5532,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,Gloucester,MIDNIGHTSUN
+1995,5548,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,same filing years,SOUTHERNCRUSADER
+1995,5555,625859,330468,EDNA MAY,MA,RI,69.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,priority names,EDNAMAY
+1995,5576,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,same filing years,BRIDGOTDENISE
+1995,5587,622512,330526,BONANSA,MA,MA,75.0,135.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,photo labels,BONANSA
+1995,5707,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,photo labels,ILHADOCORVO
+1995,5763,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,priority names,EDWARDLMOORE
+1995,5817,621918,410266,ODYSSEY,MA,MA,87.0,199.0,1000,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,agency ID caution,ODYSSEY
+1995,5901,691690,410388,TERESA MARIE IV,ME,ME,87.0,192.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv,project and disposal controls,TERESAMARIEIV
+1996,2490,914806,212319,ODYSSEY,NY,NY,32.0,14.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,agency ID caution,ODYSSEY
+1996,2999,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,TWOSONS
+1996,3587,1039602,223147,ODYSSEY,ME,ME,32.0,14.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,agency ID caution,ODYSSEY
+1996,4194,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,TWOSONS
+1996,4940,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,ANNEROWE
+1996,5027,965092,251319,ATLANTIC STAR,NY,NY,47.0,40.0,1470,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,ATLANTICSTAR
+1996,5096,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,agency ID caution,NORTHERNEXPLORER
+1996,5176,253426,310451,KIMBANDA,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,KIMBANDA
+1996,5332,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,two CATERINA spellings,CATERINAG
+1996,5341,285162,320305,TWO FRIENDS,MA,ME,65.0,73.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,TWOFRIENDS
+1996,5359,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,ATLANTICSTAR
+1996,5416,632550,320580,BARBARA JOAN,RI,RI,60.0,79.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,photo labels,BARBARAJOAN
+1996,5488,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,agency ID caution,ODYSSEY
+1996,5563,290358,330075,NARRAGANSETT,MA,MA,74.0,113.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,priority names,NARRAGANSETT
+1996,5590,533063,330145,TWO SONS,MA,MA,77.0,135.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,TWOSONS
+1996,5608,569328,330170,ATLANTIC STAR,MA,MA,72.0,129.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,ATLANTICSTAR
+1996,5611,511681,330175,S PEDRO,MA,MA,73.0,135.0,353,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,SPEDRO
+1996,5612,569879,330176,TWO FRIENDS,MA,MA,71.0,147.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,TWOFRIENDS
+1996,5618,511303,330189,PRAIA DA TORREIRA,MA,MA,75.0,130.0,624,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,PRAIADATORREIRA
+1996,5627,515194,330201,TAMARA ALANE,NC,NC,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,trawler name reuse,TAMARAALANE
+1996,5634,584292,330217,SANTO ANTONIO,MA,MA,76.0,148.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,SANTOANTONIO
+1996,5650,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,Virginia / New Jersey,GALICIA
+1996,5726,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,priority names,GLOUCESTERMAN
+1996,5732,544623,330391,ANNE ROWE,MA,MA,77.0,136.0,475,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,ANNEROWE
+1996,5745,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,Gloucester,MIDNIGHTSUN
+1996,5761,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,same filing years,SOUTHERNCRUSADER
+1996,5768,625859,330468,EDNA MAY,MA,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,priority names,EDNAMAY
+1996,5788,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,same filing years,BRIDGOTDENISE
+1996,5799,622512,330526,BONANSA,MA,MA,75.0,135.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,photo labels,BONANSA
+1996,5911,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,photo labels,ILHADOCORVO
+1996,5965,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,priority names,EDWARDLMOORE
+1996,6019,621918,410266,ODYSSEY,MA,MA,87.0,199.0,1000,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,agency ID caution,ODYSSEY
+1996,6099,691690,410388,TERESA MARIE IV,ME,ME,87.0,192.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv,project and disposal controls,TERESAMARIEIV
+1997,2257,914806,212319,ODYSSEY,NY,NY,32.0,14.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,agency ID caution,ODYSSEY
+1997,2727,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,TWOSONS
+1997,3875,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,TWOSONS
+1997,4660,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,ANNEROWE
+1997,4730,965092,251319,ATLANTIC STAR,NY,NY,47.0,40.0,1470,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,ATLANTICSTAR
+1997,4792,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,agency ID caution,NORTHERNEXPLORER
+1997,4870,253426,310451,KIMBANDA,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,KIMBANDA
+1997,5013,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,two CATERINA spellings,CATERINAG
+1997,5020,285162,320305,TWO FRIENDS,MA,ME,65.0,73.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,TWOFRIENDS
+1997,5038,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,ATLANTICSTAR
+1997,5093,632550,320580,BARBARA JOAN,RI,RI,60.0,79.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,photo labels,BARBARAJOAN
+1997,5113,598747,320639,JESSICA D,MA,MA,56.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,photo labels,JESSICAD
+1997,5165,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,agency ID caution,ODYSSEY
+1997,5234,290358,330075,NARRAGANSETT,MA,MA,74.0,113.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,priority names,NARRAGANSETT
+1997,5260,533063,330145,TWO SONS,MA,MA,77.0,135.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,TWOSONS
+1997,5277,569328,330170,ATLANTIC STAR,MA,MA,72.0,129.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,ATLANTICSTAR
+1997,5280,569879,330176,TWO FRIENDS,MA,MA,71.0,147.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,TWOFRIENDS
+1997,5294,515194,330201,TAMARA ALANE,NJ,NJ,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,trawler name reuse,TAMARAALANE
+1997,5302,584292,330217,SANTO ANTONIO,MA,MA,76.0,148.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,SANTOANTONIO
+1997,5318,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,Virginia / New Jersey,GALICIA
+1997,5392,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,priority names,GLOUCESTERMAN
+1997,5409,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,Gloucester,MIDNIGHTSUN
+1997,5424,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,same filing years,SOUTHERNCRUSADER
+1997,5431,625859,330468,EDNA MAY,MA,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,priority names,EDNAMAY
+1997,5451,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,same filing years,BRIDGOTDENISE
+1997,5462,622512,330526,BONANSA,MA,MA,75.0,135.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,photo labels,BONANSA
+1997,5573,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,photo labels,ILHADOCORVO
+1997,5629,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,priority names,EDWARDLMOORE
+1997,5682,621918,410266,ODYSSEY,MA,MA,87.0,199.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,agency ID caution,ODYSSEY
+1997,5761,691690,410388,TERESA MARIE IV,ME,ME,87.0,192.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,TERESAMARIEIV
+1997,5823,666937,610018,ATLANTIC STAR,MA,ME,369.0,5912.0,6700,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv,project and disposal controls,ATLANTICSTAR
+1998,2458,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,project and disposal controls,TWOSONS
+1998,3503,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,project and disposal controls,TWOSONS
+1998,4275,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,project and disposal controls,ANNEROWE
+1998,4335,965092,251319,ATLANTIC STAR,NY,NY,47.0,40.0,1470,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,project and disposal controls,ATLANTICSTAR
+1998,4393,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,agency ID caution,NORTHERNEXPLORER
+1998,4464,253426,310451,RIO SADO,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,project and disposal controls,RIOSADO
+1998,4539,1070208,310906,JERSEY PRINCESS,MA,MA,59.0,59.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,New Jersey and Massachusetts,JERSEYPRINCESS
+1998,4540,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+1998,4585,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,two CATERINA spellings,CATERINAG
+1998,4592,285162,320305,TWO FRIENDS,MA,ME,65.0,73.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,project and disposal controls,TWOFRIENDS
+1998,4608,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,project and disposal controls,ATLANTICSTAR
+1998,4656,632550,320580,BARBARA JOAN,RI,RI,60.0,79.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,photo labels,BARBARAJOAN
+1998,4674,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,photo labels,JESSICAD
+1998,4722,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,agency ID caution,ODYSSEY
+1998,4815,569328,330170,ATLANTIC STAR,MA,MA,72.0,129.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,project and disposal controls,ATLANTICSTAR
+1998,4830,515194,330201,TAMARA ALANE,NJ,NJ,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,trawler name reuse,TAMARAALANE
+1998,4851,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,Virginia / New Jersey,GALICIA
+1998,4918,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,priority names,GLOUCESTERMAN
+1998,4933,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,Gloucester,MIDNIGHTSUN
+1998,4946,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,same filing years,SOUTHERNCRUSADER
+1998,4951,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,priority names,EDNAMAY
+1998,4969,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,same filing years,BRIDGOTDENISE
+1998,4979,622512,330526,BONANSA,MA,MA,75.0,135.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,photo labels,BONANSA
+1998,5081,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,photo labels,ILHADOCORVO
+1998,5132,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,priority names,EDWARDLMOORE
+1998,5181,621918,410266,ODYSSEY,MA,MA,87.0,199.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv,agency ID caution,ODYSSEY
+1999,2548,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,project and disposal controls,TWOSONS
+1999,3644,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,project and disposal controls,TWOSONS
+1999,4492,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,project and disposal controls,ANNEROWE
+1999,4677,253426,310451,RIO SADO,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,project and disposal controls,RIOSADO
+1999,4751,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+1999,4799,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,two CATERINA spellings,CATERINAG
+1999,4806,285162,320305,TWO FRIENDS,MA,ME,65.0,73.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,project and disposal controls,TWOFRIENDS
+1999,4867,632550,320580,BARBARA JOAN,NY,NY,60.0,79.0,54,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,photo labels,BARBARAJOAN
+1999,4885,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,photo labels,JESSICAD
+1999,4932,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,agency ID caution,ODYSSEY
+1999,5034,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,project and disposal controls,ATLANTICSTAR
+1999,5049,515194,330201,TAMARA ALANE,NJ,NJ,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,trawler name reuse,TAMARAALANE
+1999,5069,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,Virginia / New Jersey,GALICIA
+1999,5070,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,project and disposal controls,COMPETITION
+1999,5137,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,priority names,EDNAMAE
+1999,5152,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,Gloucester,MIDNIGHTSUN
+1999,5165,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,same filing years,SOUTHERNCRUSADER
+1999,5170,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,priority names,EDNAMAY
+1999,5187,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,same filing years,BRIDGOTDENISE
+1999,5197,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,photo labels,BONANSA
+1999,5301,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,photo labels,ILHADOCORVO
+1999,5350,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,priority names,EDWARDLMOORE
+1999,5397,621918,410266,ODYSSEY,MA,MA,87.0,199.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,agency ID caution,ODYSSEY
+1999,5422,648792,410313,TERESA MARIE IV,ME,ME,95.0,193.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv,project and disposal controls,TERESAMARIEIV
+2000,2817,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,project and disposal controls,TWOSONS
+2000,3917,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,project and disposal controls,TWOSONS
+2000,4840,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,project and disposal controls,ANNEROWE
+2000,5039,253426,310451,RIO SADO,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,project and disposal controls,RIOSADO
+2000,5114,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2000,5162,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,two CATERINA spellings,CATERINAG
+2000,5186,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,project and disposal controls,ATLANTICSTAR
+2000,5231,632550,320580,BARBARA JOAN,NY,NY,60.0,79.0,54,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,photo labels,BARBARAJOAN
+2000,5249,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,photo labels,JESSICAD
+2000,5294,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,agency ID caution,ODYSSEY
+2000,5400,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,project and disposal controls,ATLANTICSTAR
+2000,5415,515194,330201,TAMARA ALANE,NJ,NJ,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,trawler name reuse,TAMARAALANE
+2000,5437,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,Virginia / New Jersey,GALICIAI
+2000,5438,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,project and disposal controls,COMPETITION
+2000,5505,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,priority names,EDNAMAE
+2000,5520,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,Gloucester,MIDNIGHTSUN
+2000,5533,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,same filing years,SOUTHERNCRUSADER
+2000,5538,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,priority names,EDNAMAY
+2000,5554,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,same filing years,BRIDGOTDENISE
+2000,5564,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,photo labels,BONANSA
+2000,5672,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,photo labels,ILHADOCORVO
+2000,5723,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,priority names,EDWARDLMOORE
+2000,5769,621918,410266,ODYSSEY,MA,MA,87.0,199.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,agency ID caution,ODYSSEY
+2000,5795,648792,410313,TERESA MARIE IV,ME,ME,95.0,193.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv,project and disposal controls,TERESAMARIEIV
+2001,1838,NH2151BH,148611,ATLANTIC STAR,NH,NH,39.0,15.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,ATLANTICSTAR
+2001,2868,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,TWOSONS
+2001,3958,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,TWOSONS
+2001,4893,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,ANNEROWE
+2001,5077,296351,310408,TAMARA ALANE,NC,NC,66.0,69.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,trawler name reuse,TAMARAALANE
+2001,5094,253426,310451,RIO SADO,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,RIOSADO
+2001,5170,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2001,5217,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,two CATERINA spellings,CATERINAG
+2001,5239,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,ATLANTICSTAR
+2001,5284,632550,320580,BARBARA JOAN,NY,NY,60.0,79.0,54,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,photo labels,BARBARAJOAN
+2001,5303,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,photo labels,JESSICAD
+2001,5346,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,agency ID caution,ODYSSEY
+2001,5451,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,ATLANTICSTAR
+2001,5487,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,Virginia / New Jersey,GALICIAI
+2001,5488,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,COMPETITION
+2001,5554,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,priority names,EDNAMAE
+2001,5568,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,Gloucester,MIDNIGHTSUN
+2001,5581,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,same filing years,SOUTHERNCRUSADER
+2001,5586,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,priority names,EDNAMAY
+2001,5602,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,same filing years,BRIDGOTDENISE
+2001,5612,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,photo labels,BONANSA
+2001,5733,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,photo labels,ILHADOCORVO
+2001,5784,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,priority names,EDWARDLMOORE
+2001,5829,621918,410266,ODYSSEY,MA,MA,87.0,199.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,agency ID caution,ODYSSEY
+2001,5855,648792,410313,TERESA MARIE IV,ME,ME,95.0,193.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv,project and disposal controls,TERESAMARIEIV
+2002,1613,NH2151BH,148611,ATLANTIC STAR,NH,NH,39.0,15.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,ATLANTICSTAR
+2002,2944,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,TWOSONS
+2002,4012,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,TWOSONS
+2002,5003,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,ANNEROWE
+2002,5187,296351,310408,TAMARA ALANE,NC,NC,66.0,69.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,trawler name reuse,TAMARAALANE
+2002,5203,253426,310451,RIO SADO,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,RIOSADO
+2002,5274,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2002,5326,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,two CATERINA spellings,CATERINAG
+2002,5347,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,ATLANTICSTAR
+2002,5392,632550,320580,BARBARA JOAN,NY,NY,60.0,79.0,54,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,photo labels,BARBARAJOAN
+2002,5411,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,photo labels,JESSICAD
+2002,5454,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,agency ID caution,ODYSSEY
+2002,5564,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,ATLANTICSTAR
+2002,5599,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,Virginia / New Jersey,GALICIAI
+2002,5600,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,COMPETITION
+2002,5666,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,priority names,EDNAMAE
+2002,5680,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,Gloucester,MIDNIGHTSUN
+2002,5692,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,same filing years,SOUTHERNCRUSADER
+2002,5696,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,priority names,EDNAMAY
+2002,5712,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,same filing years,BRIDGOTDENISE
+2002,5722,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,photo labels,BONANSA
+2002,5847,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,photo labels,ILHADOCORVO
+2002,5898,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,priority names,EDWARDLMOORE
+2002,5943,621918,410266,ODYSSEY,MA,MA,87.0,199.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,agency ID caution,ODYSSEY
+2002,5970,648792,410313,TERESA MARIE IV,ME,ME,95.0,193.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv,project and disposal controls,TERESAMARIEIV
+2003,1451,NH2151BH,148611,ATLANTIC STAR,NH,NH,39.0,15.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,ATLANTICSTAR
+2003,2564,1031984,214142,ATLANTIC STAR,NY,NY,28.0,11.0,130,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,ATLANTICSTAR
+2003,2787,596178,220440,TWO SON'S,ME,ME,35.0,11.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,TWOSONS
+2003,3802,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,TWOSONS
+2003,4834,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,ANNEROWE
+2003,5015,296351,310408,TAMARA ALANE,NC,NC,66.0,69.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,trawler name reuse,TAMARAALANE
+2003,5031,253426,310451,RIO SADO,MA,MA,65.0,60.0,330,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,RIOSADO
+2003,5100,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2003,5166,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,two CATERINA spellings,CATERINAG
+2003,5187,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,ATLANTICSTAR
+2003,5230,632550,320580,BARBARA JOAN,NY,NY,60.0,79.0,54,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,photo labels,BARBARAJOAN
+2003,5249,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,photo labels,JESSICAD
+2003,5293,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,agency ID caution,ODYSSEY
+2003,5338,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,ATLANTICSTAR
+2003,5405,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,ATLANTICSTAR
+2003,5440,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,Virginia / New Jersey,GALICIAI
+2003,5441,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,COMPETITION
+2003,5506,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,priority names,EDNAMAE
+2003,5519,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,Gloucester,MIDNIGHTSUN
+2003,5531,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,same filing years,SOUTHERNCRUSADER
+2003,5535,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,priority names,EDNAMAY
+2003,5551,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,same filing years,BRIDGOTDENISE
+2003,5561,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,photo labels,BONANSA
+2003,5699,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,photo labels,ILHADOCORVO
+2003,5748,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,priority names,EDWARDLMOORE
+2003,5794,621918,410266,ODYSSEY,MA,MA,87.0,199.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,agency ID caution,ODYSSEY
+2003,5819,648792,410313,TERESA MARIE IV,ME,ME,95.0,193.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv,project and disposal controls,TERESAMARIEIV
+2004,2563,1031984,214142,ATLANTIC STAR,NY,NY,28.0,11.0,130,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,ATLANTICSTAR
+2004,3774,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,TWOSONS
+2004,4860,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,ANNEROWE
+2004,4956,648010,251700,ATLANTIC STAR,NJ,NJ,46.0,35.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,ATLANTICSTAR
+2004,5069,253426,310451,RIO SADO,RI,RI,62.0,60.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,RIOSADO
+2004,5138,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2004,5213,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,two CATERINA spellings,CATERINAG
+2004,5234,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,ATLANTICSTAR
+2004,5277,632550,320580,BARBARA JOAN,NY,NY,60.0,79.0,54,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,photo labels,BARBARAJOAN
+2004,5295,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,photo labels,JESSICAD
+2004,5339,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,agency ID caution,ODYSSEY
+2004,5385,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,ATLANTICSTAR
+2004,5421,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,trawler name reuse,TAMARAALANE
+2004,5460,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,ATLANTICSTAR
+2004,5495,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,Virginia / New Jersey,GALICIAI
+2004,5496,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,COMPETITION
+2004,5558,612943,330384,EDNA MAE,MA,MA,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,priority names,EDNAMAE
+2004,5571,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,Gloucester,MIDNIGHTSUN
+2004,5583,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,same filing years,SOUTHERNCRUSADER
+2004,5587,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,priority names,EDNAMAY
+2004,5603,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,same filing years,BRIDGOTDENISE
+2004,5613,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,photo labels,BONANSA
+2004,5765,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,photo labels,ILHADOCORVO
+2004,5814,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,priority names,EDWARDLMOORE
+2004,5860,621918,410266,ODYSSEY,MA,MA,87.0,199.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,agency ID caution,ODYSSEY
+2004,5992,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv,project and disposal controls,TERESAMARIEIV
+2005,1942,RI6794T,149991,ODYSSEY,RI,RI,38.0,10.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,agency ID caution,ODYSSEY
+2005,2534,1031984,214142,ATLANTIC STAR,NY,NY,28.0,11.0,130,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,ATLANTICSTAR
+2005,3762,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,TWOSONS
+2005,4402,236105,241446,NARRAGANSETT,MA,MA,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,priority names,NARRAGANSETT
+2005,4734,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,agency ID caution,ODYSSEY
+2005,4922,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,ANNEROWE
+2005,5201,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2005,5300,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,two CATERINA spellings,CATERINAG
+2005,5320,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,ATLANTICSTAR
+2005,5362,632550,320580,BARBARA JOAN,NY,NY,60.0,79.0,54,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,photo labels,BARBARAJOAN
+2005,5379,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,photo labels,JESSICAD
+2005,5423,909128,320769,ODYSSEY,ME,ME,64.0,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,agency ID caution,ODYSSEY
+2005,5471,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,ATLANTICSTAR
+2005,5502,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,trawler name reuse,TAMARAALANE
+2005,5550,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,ATLANTICSTAR
+2005,5583,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,Virginia / New Jersey,GALICIAI
+2005,5584,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,COMPETITION
+2005,5646,612943,330384,EDNA MAE,MA,MA,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,priority names,EDNAMAE
+2005,5658,545874,330411,CATERINA D,MA,MA,79.0,136.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,two CATERINA spellings,CATERINAD
+2005,5659,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,Gloucester,MIDNIGHTSUN
+2005,5670,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,same filing years,SOUTHERNCRUSADER
+2005,5674,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,priority names,EDNAMAY
+2005,5690,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,same filing years,BRIDGOTDENISE
+2005,5701,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,photo labels,BONANSA
+2005,5873,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,same filing years,BRIDGOTDENISE
+2005,5899,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,photo labels,ILHADOCORVO
+2005,5946,606849,410191,REFLECTION,MA,MA,75.0,172.0,855,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,REFLECTION
+2005,5949,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,priority names,EDWARDLMOORE
+2005,5959,607687,410208,FRIEDA MARIE,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,grounding and recovery,FRIEDAMARIE
+2005,6062,686108,410380,ODYSSEY,NJ,NJ,78.7,181.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,agency ID caution,ODYSSEY
+2005,6126,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv,project and disposal controls,TERESAMARIEIV
+2006,1633,RI6794T,149991,ODYSSEY,RI,RI,38.0,10.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,agency ID caution,ODYSSEY
+2006,2425,1031984,214142,ATLANTIC STAR,NY,NY,28.0,11.0,130,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,ATLANTICSTAR
+2006,3584,990511,232530,TWO SONS,MA,ME,36.0,20.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,TWOSONS
+2006,4208,236105,241446,NARRAGANSETT,NJ,NJ,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,priority names,NARRAGANSETT
+2006,4515,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,agency ID caution,ODYSSEY
+2006,4728,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,ANNEROWE
+2006,4989,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2006,5082,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,two CATERINA spellings,CATERINAG
+2006,5141,632550,320580,BARBARA JOAN,NY,NY,60.0,79.0,54,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,photo labels,BARBARAJOAN
+2006,5159,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,photo labels,JESSICAD
+2006,5246,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,ATLANTICSTAR
+2006,5274,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,trawler name reuse,TAMARAALANE
+2006,5319,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,ATLANTICSTAR
+2006,5334,572816,330213,C GRANDMA,NJ,NJ,68.0,130.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,CGRANDMA
+2006,5348,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,Virginia / New Jersey,GALICIAI
+2006,5349,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,COMPETITION
+2006,5411,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,priority names,EDNAMAE
+2006,5423,545874,330411,CATERINA D,MA,MA,72.7,136.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,two CATERINA spellings,CATERINAD
+2006,5424,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,Gloucester,MIDNIGHTSUN
+2006,5436,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,same filing years,SOUTHERNCRUSADER
+2006,5440,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,priority names,EDNAMAY
+2006,5465,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,photo labels,BONANSA
+2006,5619,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,same filing years,BRIDGOTDENISE
+2006,5657,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,photo labels,ILHADOCORVO
+2006,5704,606849,410191,REFLECTION,MA,MA,75.0,172.0,855,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,REFLECTION
+2006,5707,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,priority names,EDWARDLMOORE
+2006,5717,607687,410208,FRIEDA MARIE,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,grounding and recovery,FRIEDAMARIE
+2006,5818,686108,410380,ODYSSEY,NJ,NJ,78.7,181.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,agency ID caution,ODYSSEY
+2006,5883,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv,project and disposal controls,TERESAMARIEIV
+2007,1434,RI6794T,149991,ODYSSEY,RI,RI,38.0,10.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,agency ID caution,ODYSSEY
+2007,2325,1031984,214142,ATLANTIC STAR,NY,NY,28.0,11.0,130,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,project and disposal controls,ATLANTICSTAR
+2007,4055,236105,241446,NARRAGANSETT,NJ,NJ,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,priority names,NARRAGANSETT
+2007,4353,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,agency ID caution,ODYSSEY
+2007,4564,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,project and disposal controls,ANNEROWE
+2007,4824,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2007,4905,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,two CATERINA spellings,CATERINAG
+2007,4976,598747,320639,JESSICA D,MA,MA,57.0,77.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,photo labels,JESSICAD
+2007,5061,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,project and disposal controls,ATLANTICSTAR
+2007,5087,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,trawler name reuse,TAMARAALANE
+2007,5127,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,project and disposal controls,ATLANTICSTAR
+2007,5142,572816,330213,C GRANDMA,NJ,NJ,68.0,130.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,project and disposal controls,CGRANDMA
+2007,5157,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,Virginia / New Jersey,GALICIAI
+2007,5158,517339,330256,COMPETITION,MA,MA,77.8,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,project and disposal controls,COMPETITION
+2007,5219,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,priority names,EDNAMAE
+2007,5230,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,Gloucester,MIDNIGHTSUN
+2007,5242,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,same filing years,SOUTHERNCRUSADER
+2007,5246,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,priority names,EDNAMAY
+2007,5271,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,photo labels,BONANSA
+2007,5295,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,photo labels,ILHABRAVAII
+2007,5418,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,same filing years,BRIDGOTDENISE
+2007,5454,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,photo labels,ILHADOCORVO
+2007,5499,606849,410191,REFLECTION,MA,MA,75.0,172.0,855,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,project and disposal controls,REFLECTION
+2007,5502,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,priority names,EDWARDLMOORE
+2007,5512,607687,410208,FRIEDA MARIE,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,grounding and recovery,FRIEDAMARIE
+2007,5611,686108,410380,ODYSSEY,NJ,NJ,78.7,181.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,agency ID caution,ODYSSEY
+2007,5676,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv,project and disposal controls,TERESAMARIEIV
+2008,1303,RI6794T,149991,ODYSSEY,RI,RI,38.0,10.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,agency ID caution,ODYSSEY
+2008,1750,MS5051LL,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,agency ID caution,ODYSSEY
+2008,2211,1031984,214142,ATLANTIC STAR,NY,NY,28.0,11.0,130,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,project and disposal controls,ATLANTICSTAR
+2008,3698,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,20.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,Gloucester,MIDNIGHTSUN
+2008,3869,236105,241446,NARRAGANSETT,NJ,NJ,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,priority names,NARRAGANSETT
+2008,4159,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,agency ID caution,ODYSSEY
+2008,4377,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,project and disposal controls,ANNEROWE
+2008,4628,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2008,4674,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,Gloucester,MIDNIGHTSUN
+2008,4705,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,two CATERINA spellings,CATERINAG
+2008,4859,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,project and disposal controls,ATLANTICSTAR
+2008,4884,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,trawler name reuse,TAMARAALANE
+2008,4925,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,project and disposal controls,ATLANTICSTAR
+2008,4939,572816,330213,C GRANDMA,NJ,NJ,68.0,130.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,project and disposal controls,CGRANDMA
+2008,4954,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,Virginia / New Jersey,GALICIAI
+2008,4955,517339,330256,COMPETITION,MA,MA,77.8,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,project and disposal controls,COMPETITION
+2008,5022,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,Gloucester,MIDNIGHTSUN
+2008,5032,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,same filing years,SOUTHERNCRUSADER
+2008,5036,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,priority names,EDNAMAY
+2008,5061,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,photo labels,BONANSA
+2008,5085,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,photo labels,ILHABRAVAII
+2008,5200,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,same filing years,BRIDGOTDENISE
+2008,5239,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,photo labels,ILHADOCORVO
+2008,5283,606849,410191,REFLECTION,MA,MA,75.0,172.0,855,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,project and disposal controls,REFLECTION
+2008,5286,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,priority names,EDWARDLMOORE
+2008,5296,607687,410208,FRIEDA MARIE,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,grounding and recovery,FRIEDAMARIE
+2008,5395,686108,410380,ODYSSEY,NJ,NJ,78.7,181.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,agency ID caution,ODYSSEY
+2008,5458,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,project and disposal controls,TERESAMARIEIV
+2009,1174,RI6794T,149991,ODYSSEY,RI,RI,38.0,10.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,agency ID caution,ODYSSEY
+2009,1552,MS5051LL,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,agency ID caution,ODYSSEY
+2009,1721,MS6971AV,150900,JERSEY PRINCESS,MA,MA,41.4,34.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,New Jersey and Massachusetts,JERSEYPRINCESS
+2009,3666,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,20.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,Gloucester,MIDNIGHTSUN
+2009,3854,236105,241446,NARRAGANSETT,NJ,NJ,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,priority names,NARRAGANSETT
+2009,4135,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,agency ID caution,ODYSSEY
+2009,4344,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,project and disposal controls,ANNEROWE
+2009,4418,648010,251700,ATLANTIC STAR,NJ,NJ,46.4,35.0,1100,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,project and disposal controls,ATLANTICSTAR
+2009,4583,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,New Jersey and Massachusetts,JERSEYPRINCESSII
+2009,4628,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,Gloucester,MIDNIGHTSUN
+2009,4659,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,two CATERINA spellings,CATERINAG
+2009,4673,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,project and disposal controls,ATLANTICSTAR
+2009,4707,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,two CATERINA spellings,CATERINAG
+2009,4803,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,project and disposal controls,ATLANTICSTAR
+2009,4825,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,trawler name reuse,TAMARAALANE
+2009,4862,569328,330170,ATLANTIC STAR,MA,MA,72.0,128.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,project and disposal controls,ATLANTICSTAR
+2009,4875,572816,330213,C GRANDMA,NJ,NJ,68.0,130.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,project and disposal controls,CGRANDMA
+2009,4884,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,Virginia / New Jersey,GALICIAI
+2009,4954,514457,330456,SOUTHERN CRUSADER,MA,MA,72.8,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,same filing years,SOUTHERNCRUSADER
+2009,4958,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,priority names,EDNAMAY
+2009,4981,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,photo labels,BONANSA
+2009,5004,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,photo labels,ILHABRAVAII
+2009,5112,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,same filing years,BRIDGOTDENISE
+2009,5137,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,same filing years,SOUTHERNCRUSADERII
+2009,5153,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,photo labels,ILHADOCORVO
+2009,5197,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,priority names,EDWARDLMOORE
+2009,5206,607687,410208,FRIEDA MARIE,NJ,NJ,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,grounding and recovery,FRIEDAMARIE
+2009,5304,686108,410380,ODYSSEY,NJ,NJ,78.7,181.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,agency ID caution,ODYSSEY
+2009,5367,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,project and disposal controls,TERESAMARIEIV
+2010,1098,RI6794T,149991,ODYSSEY,RI,RI,38.0,10.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,agency ID caution,ODYSSEY
+2010,1447,MS5051LL,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,agency ID caution,ODYSSEY
+2010,1568,MS6971AV,150900,JERSEY PRINCESS,MA,MA,41.4,34.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,New Jersey and Massachusetts,JERSEYPRINCESS
+2010,3609,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,20.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,Gloucester,MIDNIGHTSUN
+2010,4073,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,agency ID caution,ODYSSEY
+2010,4277,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,project and disposal controls,ANNEROWE
+2010,4350,648010,251700,ATLANTIC STAR,NJ,NJ,46.4,35.0,1100,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,project and disposal controls,ATLANTICSTAR
+2010,4553,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,Gloucester,MIDNIGHTSUN
+2010,4594,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,project and disposal controls,ATLANTICSTAR
+2010,4627,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,two CATERINA spellings,CATERINAG
+2010,4719,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,project and disposal controls,ATLANTICSTAR
+2010,4740,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,trawler name reuse,TAMARAALANE
+2010,4863,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,priority names,EDNAMAY
+2010,4886,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,photo labels,BONANSA
+2010,4907,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,photo labels,ILHABRAVAII
+2010,5011,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,same filing years,BRIDGOTDENISE
+2010,5035,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,same filing years,SOUTHERNCRUSADERII
+2010,5052,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,photo labels,ILHADOCORVO
+2010,5096,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,priority names,EDWARDLMOORE
+2010,5200,686108,410380,ODYSSEY,NJ,NJ,78.7,181.0,620,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,agency ID caution,ODYSSEY
+2010,5261,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,project and disposal controls,TERESAMARIEIV
+2011,994,RI6794T,149991,ODYSSEY,RI,RI,38.0,10.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,agency ID caution,ODYSSEY
+2011,1298,MS5051LL,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,agency ID caution,ODYSSEY
+2011,1393,MS6971AV,150900,JERSEY PRINCESS,MA,MA,41.4,34.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,New Jersey and Massachusetts,JERSEYPRINCESS
+2011,3389,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,20.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,Gloucester,MIDNIGHTSUN
+2011,3856,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,agency ID caution,ODYSSEY
+2011,4061,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,project and disposal controls,ANNEROWE
+2011,4326,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,Gloucester,MIDNIGHTSUN
+2011,4365,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,project and disposal controls,ATLANTICSTAR
+2011,4397,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,two CATERINA spellings,CATERINAG
+2011,4485,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,project and disposal controls,ATLANTICSTAR
+2011,4505,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,trawler name reuse,TAMARAALANE
+2011,4615,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,priority names,EDNAMAY
+2011,4636,622512,330526,BONANSA,MA,MA,75.0,134.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,photo labels,BONANSA
+2011,4657,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,photo labels,ILHABRAVAII
+2011,4761,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,same filing years,BRIDGOTDENISE
+2011,4783,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,same filing years,SOUTHERNCRUSADERII
+2011,4802,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,photo labels,ILHADOCORVO
+2011,4845,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,priority names,EDWARDLMOORE
+2011,5006,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,project and disposal controls,TERESAMARIEIV
+2012,855,RI6794T,149991,ODYSSEY,RI,RI,38.0,10.0,375,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,agency ID caution,ODYSSEY
+2012,1111,MS5051LL,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,agency ID caution,ODYSSEY
+2012,1173,MS6971AV,150900,JERSEY PRINCESS,MA,MA,41.4,34.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,New Jersey and Massachusetts,JERSEYPRINCESS
+2012,2982,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,20.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,Gloucester,MIDNIGHTSUN
+2012,3433,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,agency ID caution,ODYSSEY
+2012,3643,668060,250842,ANNE ROWE,MA,MA,45.0,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,project and disposal controls,ANNEROWE
+2012,3901,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,Gloucester,MIDNIGHTSUN
+2012,3941,588269,320359,ATLANTIC STAR,NJ,NJ,60.0,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,project and disposal controls,ATLANTICSTAR
+2012,3965,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,two CATERINA spellings,CATERINAG
+2012,4045,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,project and disposal controls,ATLANTICSTAR
+2012,4066,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,trawler name reuse,TAMARAALANE
+2012,4169,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,priority names,EDNAMAY
+2012,4303,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,same filing years,BRIDGOTDENISE
+2012,4324,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,same filing years,SOUTHERNCRUSADERII
+2012,4343,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,photo labels,ILHADOCORVO
+2012,4386,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,priority names,EDWARDLMOORE
+2012,4424,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,project and disposal controls,REFLECTION
+2012,4541,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,project and disposal controls,TERESAMARIEIV
+2013,1111,MS7690BA,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,agency ID caution,ODYSSEY
+2013,1175,MS6971AV,150900,JERSEY PRINCESS,MA,MA,40.5,30.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,New Jersey and Massachusetts,JERSEYPRINCESS
+2013,2472,1093995,223768,MIDNIGHT SUN,ME,ME,30.0,14.0,210,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,Gloucester,MIDNIGHTSUN
+2013,3123,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,Gloucester,MIDNIGHTSUN
+2013,3600,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,agency ID caution,ODYSSEY
+2013,3822,668060,250842,ANNE ROWE,MA,MA,44.5,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,project and disposal controls,ANNEROWE
+2013,4085,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,Gloucester,MIDNIGHTSUN
+2013,4126,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,project and disposal controls,ATLANTICSTAR
+2013,4150,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,two CATERINA spellings,CATERINAG
+2013,4203,909128,320769,ODYSSEY,ME,ME,34.9,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,agency ID caution,ODYSSEY
+2013,4235,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,project and disposal controls,ATLANTICSTAR
+2013,4257,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,trawler name reuse,TAMARAALANE
+2013,4364,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,priority names,EDNAMAY
+2013,4401,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,photo labels,ILHABRAVAII
+2013,4499,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,same filing years,BRIDGOTDENISE
+2013,4520,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,same filing years,SOUTHERNCRUSADERII
+2013,4542,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,photo labels,ILHADOCORVO
+2013,4585,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,priority names,EDWARDLMOORE
+2013,4623,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,project and disposal controls,REFLECTION
+2013,4740,1089264,410537,TERESA MARIE IV,ME,ME,81.0,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,project and disposal controls,TERESAMARIEIV
+2014,1045,MS7690BA,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,agency ID caution,ODYSSEY
+2014,1108,MS6971AV,150900,JERSEY PRINCESS I,MA,MA,40.5,30.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,New Jersey and Massachusetts,JERSEYPRINCESSI
+2014,1596,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,project and disposal controls,TWOSONS
+2014,2409,1093995,223768,MIDNIGHT SUN,ME,ME,30.0,14.0,210,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,Gloucester,MIDNIGHTSUN
+2014,3038,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,Gloucester,MIDNIGHTSUN
+2014,3521,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,agency ID caution,ODYSSEY
+2014,3737,668060,250842,ANNE ROWE,MA,MA,44.5,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,project and disposal controls,ANNEROWE
+2014,4002,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,Gloucester,MIDNIGHTSUN
+2014,4042,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,project and disposal controls,ATLANTICSTAR
+2014,4117,909128,320769,ODYSSEY,ME,ME,64.9,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,agency ID caution,ODYSSEY
+2014,4148,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,project and disposal controls,ATLANTICSTAR
+2014,4170,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,trawler name reuse,TAMARAALANE
+2014,4274,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,priority names,EDNAMAY
+2014,4309,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,photo labels,ILHABRAVAII
+2014,4405,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,same filing years,BRIDGOTDENISE
+2014,4427,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,same filing years,SOUTHERNCRUSADERII
+2014,4453,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,photo labels,ILHADOCORVO
+2014,4495,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,priority names,EDWARDLMOORE
+2014,4532,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,project and disposal controls,REFLECTION
+2014,4646,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,project and disposal controls,TERESAMARIEIV
+2015,946,MS7690BA,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,agency ID caution,ODYSSEY
+2015,995,MS6971AV,150900,JERSEY PRINCESS I,MA,MA,40.5,30.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,New Jersey and Massachusetts,JERSEYPRINCESSI
+2015,1363,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,project and disposal controls,TWOSONS
+2015,1408,MS5736HT,151928,ODYSSEY,MA,MA,25.0,6.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,agency ID caution,ODYSSEY
+2015,1443,ME19RVG,151965,ATLANTIC STAR,ME,ME,41.0,20.0,204,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,project and disposal controls,ATLANTICSTAR
+2015,2941,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,Gloucester,MIDNIGHTSUN
+2015,3430,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,agency ID caution,ODYSSEY
+2015,3658,668060,250842,ANNE ROWE,MA,MA,44.5,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,project and disposal controls,ANNEROWE
+2015,3930,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,Gloucester,MIDNIGHTSUN
+2015,3969,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,project and disposal controls,ATLANTICSTAR
+2015,4041,909128,320769,ODYSSEY,ME,ME,64.9,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,agency ID caution,ODYSSEY
+2015,4070,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,project and disposal controls,ATLANTICSTAR
+2015,4091,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,trawler name reuse,TAMARAALANE
+2015,4192,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,priority names,EDNAMAY
+2015,4320,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,same filing years,BRIDGOTDENISE
+2015,4342,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,same filing years,SOUTHERNCRUSADERII
+2015,4369,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,photo labels,ILHADOCORVO
+2015,4409,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,priority names,EDWARDLMOORE
+2015,4445,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,project and disposal controls,REFLECTION
+2015,4560,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,project and disposal controls,TERESAMARIEIV
+2016,880,MS7690BA,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,agency ID caution,ODYSSEY
+2016,1240,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,project and disposal controls,TWOSONS
+2016,1266,MS5736HT,151928,ODYSSEY,MA,MA,25.0,6.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,agency ID caution,ODYSSEY
+2016,1285,ME19RVG,151965,ATLANTIC STAR,ME,ME,41.0,20.0,204,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,project and disposal controls,ATLANTICSTAR
+2016,1889,1269274,215199,ODYSSEY,ME,ME,33.0,9.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,agency ID caution,ODYSSEY
+2016,2885,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,Gloucester,MIDNIGHTSUN
+2016,3386,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,agency ID caution,ODYSSEY
+2016,3631,668060,250842,ANNE ROWE,MA,MA,44.5,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,project and disposal controls,ANNEROWE
+2016,3921,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,Gloucester,MIDNIGHTSUN
+2016,3960,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,project and disposal controls,ATLANTICSTAR
+2016,4034,909128,320769,ODYSSEY,ME,ME,64.9,97.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,agency ID caution,ODYSSEY
+2016,4064,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,project and disposal controls,ATLANTICSTAR
+2016,4085,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,trawler name reuse,TAMARAALANE
+2016,4184,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,priority names,EDNAMAY
+2016,4310,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,same filing years,BRIDGOTDENISE
+2016,4332,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,same filing years,SOUTHERNCRUSADERII
+2016,4362,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,photo labels,ILHADOCORVO
+2016,4402,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,priority names,EDWARDLMOORE
+2016,4438,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,project and disposal controls,REFLECTION
+2016,4552,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,project and disposal controls,TERESAMARIEIV
+2017,749,MS8222BG,150560,CATERINA G,MA,MA,9.4,4.0,4,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,two CATERINA spellings,CATERINAG
+2017,790,MS7690BA,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,agency ID caution,ODYSSEY
+2017,1069,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,project and disposal controls,TWOSONS
+2017,1089,MS5736HT,151928,ODYSSEY,MA,MA,25.0,6.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,agency ID caution,ODYSSEY
+2017,1105,ME19RVG,151965,ATLANTIC STAR,ME,ME,41.0,20.0,204,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,project and disposal controls,ATLANTICSTAR
+2017,2631,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,Gloucester,MIDNIGHTSUN
+2017,2967,1053559,242532,ODYSSEY,ME,ME,38.5,24.0,405,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,agency ID caution,ODYSSEY
+2017,3103,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,agency ID caution,ODYSSEY
+2017,3355,668060,250842,ANNE ROWE,MA,MA,44.5,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,project and disposal controls,ANNEROWE
+2017,3648,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,Gloucester,MIDNIGHTSUN
+2017,3685,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,project and disposal controls,ATLANTICSTAR
+2017,3782,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,project and disposal controls,ATLANTICSTAR
+2017,3803,1029425,321107,TAMARA ALANE,NC,NC,78.10000000000001,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,trawler name reuse,TAMARAALANE
+2017,3896,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,priority names,EDNAMAY
+2017,4017,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,same filing years,BRIDGOTDENISE
+2017,4039,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,same filing years,SOUTHERNCRUSADERII
+2017,4070,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,photo labels,ILHADOCORVO
+2017,4108,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,priority names,EDWARDLMOORE
+2017,4141,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,project and disposal controls,REFLECTION
+2017,4249,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,project and disposal controls,TERESAMARIEIV
+2018,741,MS7690BA,150707,ODYSSEY,MA,MA,27.0,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,agency ID caution,ODYSSEY
+2018,1006,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,project and disposal controls,TWOSONS
+2018,1024,MS5736HT,151928,ODYSSEY,MA,MA,25.0,6.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,agency ID caution,ODYSSEY
+2018,1039,ME19RVG,151965,ATLANTIC STAR,ME,ME,41.0,20.0,204,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,project and disposal controls,ATLANTICSTAR
+2018,2606,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,Gloucester,MIDNIGHTSUN
+2018,2954,1053559,242532,ODYSSEY,ME,ME,38.5,24.0,405,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,agency ID caution,ODYSSEY
+2018,3087,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,agency ID caution,ODYSSEY
+2018,3357,668060,250842,ANNE ROWE,MA,MA,44.5,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,project and disposal controls,ANNEROWE
+2018,3422,648010,251700,ATLANTIC STAR,NJ,NJ,46.4,35.0,1100,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,project and disposal controls,ATLANTICSTAR
+2018,3670,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,Gloucester,MIDNIGHTSUN
+2018,3709,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,project and disposal controls,ATLANTICSTAR
+2018,3806,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,project and disposal controls,ATLANTICSTAR
+2018,3827,1029425,321107,TAMARA ALANE,NC,NC,78.10000000000001,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,trawler name reuse,TAMARAALANE
+2018,3925,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,priority names,EDNAMAY
+2018,4044,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,same filing years,BRIDGOTDENISE
+2018,4065,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,same filing years,SOUTHERNCRUSADERII
+2018,4097,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,photo labels,ILHADOCORVO
+2018,4138,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,priority names,EDWARDLMOORE
+2018,4171,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,project and disposal controls,REFLECTION
+2018,4275,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,project and disposal controls,TERESAMARIEIV
+2019,679,MS3300BH,150560,CATERINA G,MA,MA,9.4,1.0,4,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,two CATERINA spellings,CATERINAG
+2019,954,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,project and disposal controls,TWOSONS
+2019,985,ME19RVG,151965,ATLANTIC STAR,ME,ME,41.0,20.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,project and disposal controls,ATLANTICSTAR
+2019,2556,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,Gloucester,MIDNIGHTSUN
+2019,2924,1053559,242532,ODYSSEY,ME,ME,38.5,24.0,405,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,agency ID caution,ODYSSEY
+2019,3054,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,agency ID caution,ODYSSEY
+2019,3326,668060,250842,ANNE ROWE,MA,MA,44.5,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,project and disposal controls,ANNEROWE
+2019,3646,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,Gloucester,MIDNIGHTSUN
+2019,3683,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,project and disposal controls,ATLANTICSTAR
+2019,3780,697962,321021,ATLANTIC STAR,NJ,NJ,77.0,96.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,project and disposal controls,ATLANTICSTAR
+2019,3800,1029425,321107,TAMARA ALANE,NC,NC,78.10000000000001,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,trawler name reuse,TAMARAALANE
+2019,3895,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,priority names,EDNAMAY
+2019,4014,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,same filing years,BRIDGOTDENISE
+2019,4035,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,same filing years,SOUTHERNCRUSADERII
+2019,4066,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,photo labels,ILHADOCORVO
+2019,4105,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,priority names,EDWARDLMOORE
+2019,4139,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,project and disposal controls,REFLECTION
+2019,4246,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,project and disposal controls,TERESAMARIEIV
+2020,876,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,project and disposal controls,TWOSONS
+2020,2516,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,Gloucester,MIDNIGHTSUN
+2020,2878,1053559,242532,ODYSSEY,ME,ME,38.5,24.0,405,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,agency ID caution,ODYSSEY
+2020,3007,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,agency ID caution,ODYSSEY
+2020,3280,668060,250842,ANNE ROWE,MA,MA,44.5,35.0,280,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,project and disposal controls,ANNEROWE
+2020,3603,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,Gloucester,MIDNIGHTSUN
+2020,3638,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,project and disposal controls,ATLANTICSTAR
+2020,3742,668477,321055,ATLANTIC STAR,NJ,NJ,86.5,98.0,1800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,project and disposal controls,ATLANTICSTAR
+2020,3753,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,trawler name reuse,TAMARAALANE
+2020,3846,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,priority names,EDNAMAY
+2020,3962,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,same filing years,BRIDGOTDENISE
+2020,4014,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,photo labels,ILHADOCORVO
+2020,4086,621918,410266,REFLECTION,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,project and disposal controls,REFLECTION
+2020,4196,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,project and disposal controls,TERESAMARIEIV
+2021,830,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,project and disposal controls,TWOSONS
+2021,2503,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,Gloucester,MIDNIGHTSUN
+2021,2863,1053559,242532,ODYSSEY,ME,ME,38.5,24.0,405,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,agency ID caution,ODYSSEY
+2021,2987,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,agency ID caution,ODYSSEY
+2021,3203,1317197,243117,ANNE ROWE,MA,MA,49.0,31.0,750,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,project and disposal controls,ANNEROWE
+2021,3609,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,Gloucester,MIDNIGHTSUN
+2021,3644,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,project and disposal controls,ATLANTICSTAR
+2021,3743,668477,321055,ATLANTIC STAR,NJ,NJ,86.5,98.0,1800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,project and disposal controls,ATLANTICSTAR
+2021,3755,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,trawler name reuse,TAMARAALANE
+2021,3845,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,priority names,EDNAMAY
+2021,3957,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,same filing years,BRIDGOTDENISE
+2021,4008,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,photo labels,ILHADOCORVO
+2021,4187,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,project and disposal controls,TERESAMARIEIV
+2022,767,FL6541AJ,151882,TWO SONS,FL,FL,25.11,1.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,project and disposal controls,TWOSONS
+2022,2435,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,Gloucester,MIDNIGHTSUN
+2022,2792,1053559,242532,ODYSSEY,ME,ME,38.5,24.0,405,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,agency ID caution,ODYSSEY
+2022,2919,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,agency ID caution,ODYSSEY
+2022,3122,1317197,243117,ANNE ROWE,MA,MA,49.0,31.0,750,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,project and disposal controls,ANNEROWE
+2022,3527,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,Gloucester,MIDNIGHTSUN
+2022,3560,588269,320359,ATLANTIC STAR,NJ,NJ,60.7,59.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,project and disposal controls,ATLANTICSTAR
+2022,3660,668477,321055,ATLANTIC STAR,NJ,NJ,86.5,98.0,1800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,project and disposal controls,ATLANTICSTAR
+2022,3672,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,trawler name reuse,TAMARAALANE
+2022,3765,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,priority names,EDNAMAY
+2022,3879,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,same filing years,BRIDGOTDENISE
+2022,4000,621918,410266,ODYSSEY,NY,NY,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,agency ID caution,ODYSSEY
+2022,4108,1089264,410537,TERESA MARIE IV,ME,ME,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,project and disposal controls,TERESAMARIEIV
+2023,2373,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,Gloucester,MIDNIGHTSUN
+2023,2861,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,agency ID caution,ODYSSEY
+2023,3060,1317197,243117,ANNE ROWE,MA,MA,49.0,31.0,750,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,project and disposal controls,ANNEROWE
+2023,3477,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,Gloucester,MIDNIGHTSUN
+2023,3490,696693,311016,ATLANTIC STAR,NJ,NJ,86.0,98.0,1800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,project and disposal controls,ATLANTICSTAR
+2023,3616,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,trawler name reuse,TAMARAALANE
+2023,3707,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,priority names,EDNAMAY
+2023,3822,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,same filing years,BRIDGOTDENISE
+2023,3944,621918,410266,ODYSSEY,NY,NY,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,agency ID caution,ODYSSEY
+2023,4051,1089264,410537,TERESA MARIE IV,MA,MA,81.2,188.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,project and disposal controls,TERESAMARIEIV
+2024,1319,MS8725BX,154891,ATLANTIC STAR,MA,MA,42.0,29.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,project and disposal controls,ATLANTICSTAR
+2024,2424,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,Gloucester,MIDNIGHTSUN
+2024,2900,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,agency ID caution,ODYSSEY
+2024,3098,1317197,243117,ANNE ROWE,MA,MA,49.0,31.0,750,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,project and disposal controls,ANNEROWE
+2024,3524,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,Gloucester,MIDNIGHTSUN
+2024,3538,696693,311016,ATLANTIC STAR,NJ,NJ,86.0,98.0,1800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,project and disposal controls,ATLANTICSTAR
+2024,3746,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,priority names,EDNAMAY
+2024,3859,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,same filing years,BRIDGOTDENISE
+2024,3980,621918,410266,ODYSSEY,NY,NY,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,agency ID caution,ODYSSEY
+2025,1199,MS8725BX,154891,ATLANTIC STAR,MA,MA,42.0,29.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,project and disposal controls,ATLANTICSTAR
+2025,2418,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,Gloucester,MIDNIGHTSUN
+2025,2900,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,agency ID caution,ODYSSEY
+2025,3092,1317197,243117,ANNE ROWE,MA,MA,49.0,31.0,750,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,project and disposal controls,ANNEROWE
+2025,3522,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,Gloucester,MIDNIGHTSUN
+2025,3535,696693,311016,ATLANTIC STAR,NJ,NJ,86.0,98.0,1800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,project and disposal controls,ATLANTICSTAR
+2025,3858,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,same filing years,BRIDGOTDENISE
+2025,3976,621918,410266,ODYSSEY,NY,NY,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,agency ID caution,ODYSSEY
+2026,1078,MS8725BX,154891,ATLANTIC STAR,MA,MA,42.0,29.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv,project and disposal controls,ATLANTICSTAR
+2026,2256,1141821,233716,MIDNIGHT SUN,VA,VA,50.0,42.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv,Gloucester,MIDNIGHTSUN
+2026,2721,1170864,242805,ODYSSEY,ME,ME,42.0,29.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv,agency ID caution,ODYSSEY
+2026,2904,1317197,243117,ANNE ROWE,MA,MA,49.0,31.0,750,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv,project and disposal controls,ANNEROWE
+2026,3308,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv,Gloucester,MIDNIGHTSUN
+2026,3321,696693,311016,ATLANTIC STAR,NJ,NJ,86.0,98.0,1800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv,project and disposal controls,ATLANTICSTAR
+2026,3633,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv,same filing years,BRIDGOTDENISE
+2026,3748,621918,410266,ODYSSEY,MA,MA,88.0,182.0,850,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv,agency ID caution,ODYSSEY

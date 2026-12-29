@@ -1,0 +1,5 @@
+number,year,report,description_row,vessel_row,indicated_by,normal_form,date,state,vessel_type,hull,length,contains_number,review_I,source
+511975,2000,533217,15444,,description string,SEAPEARL,2000-06-23,CA,,,,False,"SEAPEARL in California, 2000, description only. Neither the number nor a later name ties this report to 511975.",https://nrc.uscg.mil/FOIAFiles/CY00.xlsx
+931446,2000,536497,18384,2136,vessel name,ARCTICROSE,2000-07-25,AK,FISHING,STEEL HULL,96,False,"Named Alaska fishing vessel ARCTIC ROSE on July 25, 2000. The date also matches activity 70278. Useful earlier control, no number in the description.",https://nrc.uscg.mil/FOIAFiles/CY00.xlsx
+547096,2007,838424,13782,2008,vessel name,JESSICALYNN,2007-06-13,GU,PLEASURE CRAFT,FIBERGLASS HULL,31,False,"JESSICA LYNN is a 31 ft pleasure boat, incompatible in size and service with the 74 ft candidate.",https://nrc.uscg.mil/FOIAFiles/CY07.xlsx
+545874,2008,879963,18210,2949,vessel name,LUCKY,2008-08-08,NC,UNKNOWN,,35,False,"LUCKY, about 35 ft in North Carolina. No independent link to 545874. Exclude as a namesake.",https://nrc.uscg.mil/FOIAFiles/CY08.xlsx

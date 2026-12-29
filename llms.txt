@@ -31,6 +31,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Did the sonar pick up the trawler in 1994?](https://titaniumshovel.github.io/project-salvage/sonar/)
 - [Inspect the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/)
 - [Review your own frames](https://titaniumshovel.github.io/project-salvage/frames/files.html)
+- [Where did these two draggers go?](https://titaniumshovel.github.io/project-salvage/census/)
 
 ## Research notes and project guides
 
@@ -52,3 +53,9 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Which observations are independent?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md)
 - [Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 - [Share a clue](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)
+- [The histories that matter most](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/Findings.md)
+- [Index to the public tables](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/Guide.md)
+- [Two Higgins hulls, one duplicated number](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/Ksarar.md)
+- [Scope, tests and exceptions](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/Methods.md)
+- [Shipyard census · 29 December 2026](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/README.md)
+- [Fishing boats, newspaper notices and the search for earlier records](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/press/README.md)

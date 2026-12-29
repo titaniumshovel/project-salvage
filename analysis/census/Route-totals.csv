@@ -1,0 +1,31 @@
+route,description,source_rows,keys,primary,primary_later,primary_without,also_in_other_route,state_entries,delegated
+C475,original yard census,475,475,475,369,106,0,0,0
+O196 / shorter 37,prior boundary checks,37,37,37,22,15,0,0,0
+O196 / lower edge 5,prior boundary checks,5,5,5,3,2,0,0,0
+O196 / other role 108,prior boundary checks,108,108,108,18,90,0,0,0
+O196 / prior questions outside,prior boundary checks,7,7,7,0,7,0,0,0
+O196 / remaining short boundary 28,prior boundary checks,28,28,28,11,17,0,0,0
+O196 / material unresolved 11,prior boundary checks,11,11,11,1,10,0,0,0
+G139,historical permit leads,139,139,139,37,102,0,0,0
+U55,earlier material gaps,55,55,55,7,48,0,0,0
+F18,earlier Gulf comparisons,18,18,18,12,6,0,0,0
+B,permit-name study,25,25,25,3,22,0,0,0
+R,Northeast roster readings,15,15,14,4,10,0,0,1
+S,sector authorization controls,6,6,6,6,0,0,0,0
+T,additional plan control,1,1,1,1,0,0,0,0
+X,competing Gulf key,1,1,1,0,1,0,0,0
+A,award-name and permit comparison,110,110,21,7,14,77,12,0
+J,Atlantic Marine entries,57,57,42,5,37,15,0,0
+Y,yard-number comparisons,36,35,21,4,17,14,0,0
+G,Gulf roster numbers,89,89,64,33,31,25,0,0
+P,regional length screen,7,7,7,5,2,0,0,0
+L,shorter regional records,95,95,95,16,79,0,0,0
+V,"legacy fleet lead, require another cited source",196,140,140,19,121,0,0,0
+W,earlier possible number correction,2,2,2,0,2,0,0,0
+H,regional or national comparison,295,270,270,166,104,0,0,0
+D,"earlier comparison, uncertain material",33,32,32,8,24,0,0,0
+E,earlier yard questions,13,13,13,0,13,0,0,0
+N,historical regional records,93,93,93,7,86,0,0,0
+M,Massachusetts numeric entries,101,101,101,44,57,0,0,0
+K,outer permit band or dimension gap,14,14,14,8,6,0,0,0
+Z,separate Gulf control,11,11,11,3,8,0,0,0

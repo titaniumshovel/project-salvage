@@ -1,0 +1,15 @@
+index,rows_all,vessel_rows_retained,year_header,matched_rows,matching_keys,source
+apalachicola-fl,309,308,Year,1,1,https://www.archives.gov/atlanta/finding-aids/rg26_vesseldoc_apalachicola.html
+biloxi-ms,1025,1023,Year,16,16,https://www.archives.gov/atlanta/finding-aids/rg26_vesseldoc_biloxi.html
+brunswick-ga,1000,464,Year Built,4,4,https://www.archives.gov/atlanta/finding-aids/rg26_vesseldoc_brunswick.html
+fernandina-fl,1000,618,Year,6,6,https://www.archives.gov/atlanta/finding-aids/rg26-vesseldoc-fernandina
+gulfport-ms,1000,575,Year,0,0,https://www.archives.gov/atlanta/finding-aids/rg26_vesseldoc_gulfport.html
+jacksonville-fl,1000,407,Year,6,6,https://www.archives.gov/atlanta/finding-aids/rg26-vesseldoc-jacksonville
+key-west-fl,158,157,Year,1,1,https://www.archives.gov/atlanta/finding-aids/rg26-vesseldoc-keywest
+miami-fl,13675,12467,Year,22,19,https://www.archives.gov/atlanta/finding-aids/rg26_vesseldoc_miami.html
+mobile-al,6537,6304,Year,74,73,https://www.archives.gov/atlanta/finding-aids/rg26_vesseldoc_mobile.html
+pascagoula-ms,1000,100,Year,1,1,https://www.archives.gov/atlanta/finding-aids/rg26-vesseldoc-pascagoula
+pensacola-fl,1585,1584,Year,5,4,https://www.archives.gov/atlanta/finding-aids/rg26_vesseldoc_pensacola.html
+st.-augustine-fl,1000,784,Year,3,3,https://www.archives.gov/atlanta/finding-aids/rg26-vesseldoc-staugustine
+savannah-ga,1585,1130,Year,4,4,https://www.archives.gov/atlanta/finding-aids/rg26-vesseldoc-savannah
+tampa-fl,9129,9121,Year,27,24,https://www.archives.gov/atlanta/finding-aids/rg26_vesseldoc_tampa.html

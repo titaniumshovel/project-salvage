@@ -1,0 +1,226 @@
+case_row,name,prior_status,reference_key,extraction,other_keys_reference_only,comparison,frame,retained
+1,Karen-Sue,Excluded,530275,heading digits,,outside three frames,,yes
+2,Baby Rose,Excluded,241095,heading digits,,outside three frames,,yes
+3,Anne Elizabeth,Control,677260,heading digits,,no later credit,Supplement,yes
+4,True American,Control,1039182,heading digits,,outside three frames,,yes
+5,My Way,Control,603431,heading digits,,accepted later,C475,yes
+6,Kathryn Marie,Control,1030210,heading digits,,accepted later,C475,yes
+7,Evening Prayer,Control,538893,heading digits,,accepted later,C475,yes
+8,Icy Bay,Control,516099,heading digits,,no later credit,C475,yes
+9,Tempo II,Excluded,504693,heading digits,,no later credit,Supplement,yes
+10,Aaron & Sarah,Excluded,606921,heading digits,,no later credit,Supplement,yes
+11,Montreal,Excluded,613036,heading digits,,no later credit,C475,yes
+12,Miss Caroline A,Excluded,611749,heading digits,,no later credit,Supplement,yes
+13,Samia,Unlikely,560093,heading digits,,outside three frames,,yes
+14,Lily Jean,Control,509307,heading digits,,accepted later,Supplement,yes
+15,Potpourri,Excluded,542005,heading digits,,outside three frames,,yes
+16,Creole Belle,Excluded,521353,heading digits,,no later credit,Supplement,yes
+17,Hizzoner,Excluded,525681,heading digits,,outside three frames,,yes
+18,Hail Mary II,Excluded,996967,heading digits,,no later credit,C475,yes
+19,Nicole Renee,Excluded,279243,heading digits,,outside three frames,,yes
+20,Canadian Mist,Excluded,ME2078A,state mark,,outside three frames,,yes
+21,Lady Helen,Excluded,594016,heading digits,,no later credit,Supplement,yes
+22,Lady Lorraine,Excluded,MS3183XX,state mark,,outside three frames,,yes
+23,Orient E,Control,277232,heading digits,,outside three frames,,yes
+24,Jordyn & Danielle,Unlikely,588723,heading digits,,no later credit,Supplement,yes
+25,Andrea Gail,Control,592898,heading digits,,no later credit,C475,yes
+26,Joseph B.,Excluded,258498,heading digits,,outside three frames,,yes
+27,Sea Mist,Excluded,256323,heading digits,,outside three frames,,yes
+28,Two Sisters,Excluded,245258,heading digits,,no later credit,Supplement,yes
+29,Janice M,Control,235673,heading digits,,outside three frames,,yes
+30,Sea Serpent,Excluded,501991,heading digits,,outside three frames,,yes
+31,Diver,Control,282210,heading digits,,outside three frames,,yes
+32,Patriot,Excluded,294521,heading digits,,outside three frames,,yes
+33,Saint Jude,Control,617393,heading digits,,accepted later,C475,yes
+34,St. Jude,Excluded,602397,heading digits,,no later credit,Supplement,yes
+35,Patricia J.,Unlikely,601511,heading digits,,no later credit,Supplement,yes
+36,Aloha,Excluded,248625,heading digits,,no later credit,Supplement,yes
+37,Sea Trek,Excluded,510882,heading digits,,no later credit,Supplement,yes
+38,Mary J. Landry,Excluded,228042,heading digits,,outside three frames,,yes
+39,Trinity,Excluded,622595,heading digits,,no later credit,C475,yes
+40,Sailor’s Choice,Excluded,294030,heading digits,,outside three frames,,yes
+41,Miss Penelope,Excluded,615480,heading digits,,no later credit,Supplement,yes
+42,Pauline Pearl,Excluded,534961,heading digits,,no later credit,Supplement,yes
+43,Starbound,Excluded,618236,heading digits,,no later credit,Supplement,yes
+44,Den-Marc,Excluded,541766,heading digits,,outside three frames,,yes
+45,Racketeer,Excluded,633688,heading digits,,no later credit,C475,yes
+46,Two Friends,Excluded,285162,heading digits,,no later credit,C475,yes
+47,Sharon Marie,Excluded,609987,heading digits,,no later credit,C475,yes
+48,Shannon III,Excluded,582658,heading digits,,no later credit,Supplement,yes
+49,Prowler,Unlikely,668684,heading digits,,no later credit,C475,yes
+50,Tori T.,Control,643885,heading digits,,accepted later,C475,yes
+51,Brenda Louise,Control,610005,heading digits,,accepted later,C475,yes
+52,Big Dreamer,Excluded,586801,heading digits,,no later credit,C475,yes
+53,Virginia Surf,Excluded,599050,heading digits,,no later credit,Supplement,yes
+54,Aaron & Melissa,Excluded,619795,heading digits,,no later credit,Supplement,yes
+55,Rose Anna,Excluded,261115,heading digits,,outside three frames,,yes
+56,Tina Marie,Excluded,264570,heading digits,,outside three frames,,yes
+57,Bonaventure,Excluded,242401,heading digits,,outside three frames,,yes
+58,Judith Lee Rose,Excluded,267462,heading digits,,outside three frames,,yes
+59,Olympia,Excluded,161160,heading digits,,outside three frames,,yes
+60,Leah-F,Excluded,254102,heading digits,,outside three frames,,yes
+61,Ohio,Excluded,247037,heading digits,,no later credit,Supplement,yes
+62,Gulf Stream,Unlikely,505969,heading digits,,outside three frames,,yes
+63,Gulf Hustler,Excluded,515036,heading digits,,no later credit,C475,yes
+64,Sea Princess,Excluded,513208,heading digits,,outside three frames,,yes
+65,Nancy Christine II,Excluded,656088,heading digits,,no later credit,C475,yes
+66,Hannah & Sarah,Control,543090,heading digits,,outside three frames,,yes
+67,Amy Elizabeth,Control,MS4675AF,state mark,,outside three frames,,yes
+68,Cape Cod,Excluded,610114,heading digits,,no later credit,C475,yes
+69,Jim Dandy III,Unlikely,594129,heading digits,,no later credit,Supplement,yes
+70,Stephanie,Unlikely,606511,heading digits,,outside three frames,,yes
+71,Retsina,Unlikely,650409,heading digits,,accepted later,Supplement,yes
+72,Carolinian,Excluded,229378,heading digits,,outside three frames,,yes
+73,Shelagh K,Unlikely,936033,heading digits,,no later credit,Supplement,yes
+74,Patriot,Excluded,1055291,heading digits,,no later credit,C475,yes
+75,Sea Princess,Unlikely,MS2948KR,state mark,,outside three frames,,yes
+76,Nicole II,Excluded,604464,heading digits,,outside three frames,,yes
+77,Kathy Elizabeth,Excluded,552559,heading digits,,outside three frames,,yes
+78,Miss Sonya,Excluded,541968,heading digits,,no later credit,Supplement,yes
+79,Carol & Allison,Control,594670,heading digits,,outside three frames,,yes
+80,Kelly Rose,Excluded,,unassigned,,no single key,,yes
+81,Second Effort,Excluded,,unassigned,507347,no single key,,yes
+82,North Star,Control,614376,heading digits,,no later credit,Supplement,yes
+83,North Star,Excluded,508746,heading digits,,outside three frames,,yes
+84,Sea Fox,Control,,unassigned,246681 | 265286 | 290035,no single key,,yes
+85,Northern Voyager,Excluded,637398,manual review,,outside three frames,,yes
+86,Sea Farer,Excluded,,unassigned,,no single key,,yes
+87,Rebecca Ann II,Unlikely,583695,heading digits,,no later credit,Supplement,yes
+88,L. C. Theo,Unlikely,566313,heading digits,,outside three frames,,yes
+89,Caitlin,Unlikely,243254,heading digits,,outside three frames,,yes
+90,Lady Jo-Ann,Control,516010,heading digits,,no later credit,Supplement,yes
+91,Iron Lady / Neptune II,Excluded,524593,heading digits,,no later credit,Supplement,yes
+92,Jennie & Jackie,Excluded,540981,heading digits,,no later credit,Supplement,yes
+93,Lark,Excluded,288251,heading digits,,no later credit,Supplement,yes
+94,Our Lady of Fatima,Control,263935,heading digits,,outside three frames,,yes
+95,Miss Lori Dawn,Excluded,557221,heading digits,,no later credit,Supplement,yes
+96,Sea Bring,Excluded,508573,heading digits,,no later credit,C475,yes
+97,Gulf Air,Excluded,509580,heading digits,,no later credit,Supplement,yes
+98,Valerie E,Control,516934,heading digits,,no later credit,Supplement,yes
+99,Miss Vicky,Control,584692,heading digits,,accepted later,C475,yes
+100,Casey & Brown,Unlikely,267339,heading digits,,no later credit,Supplement,yes
+101,Moriches,Unlikely,265528,heading digits,,outside three frames,,yes
+102,Pari Passu,Excluded,268664,heading digits,,outside three frames,,yes
+103,Caracara,Excluded,254482,heading digits,,outside three frames,,yes
+104,Beira Mar,Excluded,278504,heading digits,,no later credit,C475,yes
+105,Shanty Girl,Unlikely,529716,heading digits,,no later credit,C475,yes
+106,Canyon Prince,Excluded,295695,heading digits,,no later credit,C475,yes
+107,Miss Ginny,Control,511573,heading digits,,accepted later,C475,yes
+108,Josephine G,Control,269257,heading digits,,no later credit,Supplement,yes
+109,Act I,Control,554626,heading digits,,accepted later,C475,yes
+110,Sue C. II,Unlikely,610467,heading digits,,no later credit,Supplement,yes
+111,Gods Mercy,Unlikely,250390,heading digits,,no later credit,Supplement,yes
+112,St. George,Excluded,239275,heading digits,,outside three frames,,yes
+113,Sparhawk I,Unlikely,517542,heading digits,,no later credit,Supplement,yes
+114,Fram,Unlikely,566420,heading digits,,no later credit,C475,yes
+115,Shearwater,Excluded,545574,heading digits,,no later credit,C475,yes
+116,Atlantic Sword,Excluded,513167,heading digits,,no later credit,Supplement,yes
+117,Ferro Queen,Excluded,534196,heading digits,,outside three frames,,yes
+118,Unidentified fishing vessel,Open,249101,heading digits,249109,no later credit,Supplement,yes
+119,Paul and Maria,Excluded,249109,heading digits,249101,outside three frames,,yes
+120,Amy W,Control,632107,heading digits,,accepted later,C475,yes
+121,Padre Pio II,Unlikely,503625,heading digits,,no later credit,Supplement,yes
+122,Four Brothers,Excluded,284732,heading digits,,outside three frames,,yes
+123,St. Anthony,Excluded,248179,heading digits,,outside three frames,,yes
+124,Dianne Lynn,Excluded,648627,manual review,,accepted later,C475,yes
+125,Miss Kristy,Unlikely,540420,heading digits,,no later credit,Supplement,yes
+126,Aristocrat,Excluded,514963,heading digits,,no later credit,Supplement,yes
+127,Gulf Rambler,Excluded,298916,heading digits,,no later credit,C475,yes
+128,Barbara Ann III,Excluded,563998,heading digits,,outside three frames,,yes
+129,Alwa,Excluded,248540,heading digits,,outside three frames,,yes
+130,Jessica Ann,Excluded,607686,heading digits,,no later credit,Supplement,yes
+131,Paul & Domenic,Excluded,591608,manual review,,accepted later,C475,yes
+132,Corey Pride,Excluded,611547,heading digits,,no later credit,Supplement,yes
+133,Elizabeth R.,Unlikely,248424,manual review,248124,no later credit,Supplement,yes
+134,Decidedly,Unlikely,617349,heading digits,,outside three frames,,yes
+135,Sarah Lynn,Excluded,250104,manual review,,outside three frames,,yes
+136,Hopey G.,Excluded,239682,manual review,,outside three frames,,yes
+137,Meredith T,Control,684744,heading digits,,no later credit,Supplement,yes
+138,Libby,Control,246563,manual review,,no later credit,Supplement,yes
+139,Harry Glen,Excluded,278371,heading digits,,no later credit,Supplement,yes
+140,Two Friends,Excluded,,unassigned,569879 | 285162,no single key,,yes
+141,Vincie and Josephine,Excluded,648792,heading digits,,no later credit,Supplement,yes
+142,Carol G.,Unlikely,511095,heading digits,,no later credit,C475,yes
+143,Antares,Control,507419,manual review,,accepted later,Supplement,yes
+144,Michelle Lane,Control,550987,heading digits,,no later credit,Supplement,yes
+145,Mother & Grace,Excluded,273553,heading digits,,outside three frames,,yes
+146,St. Peter,Unlikely,226420,heading digits,,outside three frames,,yes
+147,St. Jude,Excluded,229458,heading digits,,outside three frames,,yes
+148,Mystic Sea,Excluded,506644,heading digits,,outside three frames,,yes
+149,Ida and Joseph,Unlikely,241084,heading digits,,no later credit,Supplement,yes
+150,Mother Ann,Excluded,245237,manual review,,outside three frames,,yes
+151,Diana & Mark,Excluded,523812,heading digits,,outside three frames,,yes
+152,Racketeer,Excluded,271183,heading digits,,outside three frames,,yes
+153,Maria Sicilia,Excluded,272596,heading digits,,outside three frames,,yes
+154,Nyanza,Excluded,255697,heading digits,,outside three frames,,yes
+155,Maria Rosa,Excluded,251125,heading digits,,no later credit,Supplement,yes
+156,Frances D.,Excluded,280613,heading digits,,outside three frames,,yes
+157,Lady of the Rosary,Excluded,264829,heading digits,,outside three frames,,yes
+158,Lilo,Excluded,256360,heading digits,,outside three frames,,yes
+159,Captain Scrod,Excluded,245804,heading digits,,outside three frames,,yes
+160,Lobsta-I,Control,538238,manual review,,no later credit,Supplement,yes
+161,Ironside,Unlikely,512865,manual review,,no later credit,Supplement,yes
+162,Vita K.,Excluded,246622,manual review,,outside three frames,,yes
+163,Zubenelgenubi,Unlikely,570023,manual review,,no later credit,Supplement,yes
+164,Vincie & Josephine,Unlikely,577351,manual review,648792,no later credit,C475,yes
+165,Rumors,Unlikely,615762,manual review,,outside three frames,,yes
+166,Patricia Marie,Excluded,246963,manual review,,outside three frames,,yes
+167,Heidi,Excluded,274231,manual review,,outside three frames,,yes
+168,Mary A.,Excluded,549109,heading digits,,outside three frames,,yes
+169,Taormina B.,Excluded,586982,heading digits,,no later credit,C475,yes
+170,Southern Belle,Unlikely,541098,manual review,,no later credit,Supplement,yes
+171,Cynthia & Michael,Excluded,552580,manual review,,outside three frames,,yes
+172,Dan An,Unlikely,261237,manual review,,no later credit,Supplement,yes
+173,Leland J.,Unlikely,547752,heading digits,,no later credit,C475,yes
+174,Dona Catalina,Unlikely,266961,heading digits,,no later credit,C475,yes
+175,Miss Trish,Unlikely,586865,manual review,,no later credit,Supplement,yes
+176,Charlotte G.,Unlikely,563672,manual review,263672 | 606024,no later credit,Supplement,yes
+177,Miss Trish II,Control,615489,manual review,,accepted later,Supplement,yes
+178,Italian Gold,Excluded,617244,manual review,,no later credit,C475,yes
+179,Ann Marie,Excluded,530806,manual review,,outside three frames,,yes
+180,Mischief,Excluded,614835,manual review,,accepted later,C475,yes
+181,Command Performance,Unlikely,611418,manual review,,no later credit,C475,yes
+182,Homeward Bound,Unlikely,916350,manual review,,outside three frames,,yes
+183,North Sea,Unlikely,274949,manual review,,outside three frames,,yes
+184,Spray II,Unlikely,603749,manual review,,no later credit,Supplement,yes
+185,Giacomo F,Unlikely,614929,manual review,,no later credit,Supplement,yes
+186,Vito C II,Unlikely,614860,manual review,585811 | 535811,no later credit,Supplement,yes
+187,Sea Farmer,Unlikely,624404,manual review,,no later credit,Supplement,yes
+188,Little Flower II,Unlikely,563162,manual review,,no later credit,C475,yes
+189,Hattie Rose,Unlikely,585098,manual review,266961,no later credit,C475,yes
+190,Madonna Della Catena,Excluded,260984,manual review,,outside three frames,,yes
+191,Mary Grace,Excluded,291257,manual review,291254,outside three frames,,yes
+192,Mary and Josephine,Excluded,246190,manual review,,outside three frames,,yes
+193,Angela C.,Excluded,226193,manual review,,outside three frames,,yes
+194,Victory II,Excluded,246711,manual review,,no later credit,Supplement,yes
+195,Diane Holly,Excluded,583340,manual review,,outside three frames,,yes
+196,Clinton,Excluded,224463,manual review,,outside three frames,,yes
+197,Unnamed fishing vessel,Excluded,611108,manual review,603431,no later credit,Supplement,yes
+198,Kathryn Marie,Excluded,223986,manual review,1030210,outside three frames,,yes
+199,Unnamed 65 ft fishing vessel,Unlikely,,unassigned,,no single key,,yes
+200,Unnamed 55 ft fishing vessel,Unlikely,,unassigned,,no single key,,yes
+201,Heroic,Control,,unassigned,,no single key,,yes
+202,Captain Bill,Excluded,242428,manual review,,outside three frames,,yes
+203,Three Girls,Excluded,,unassigned,,no single key,,yes
+204,Lilly & Josie,Excluded,251019,manual review,,outside three frames,,yes
+205,Nancy & Vee,Unlikely,521072,manual review,521071,no later credit,Supplement,yes
+206,Alligator,Unlikely,529506,manual review,,no later credit,Supplement,yes
+207,Kristen Lee,Excluded,,unassigned,,no single key,,yes
+208,Captain Cosmo,Excluded,251575,manual review,,outside three frames,,yes
+209,Sea Breeze,Excluded,234681,manual review,,outside three frames,,yes
+210,Eugene H.,Excluded,,unassigned,,no single key,,yes
+211,Can Do,Excluded,281812,manual review,282812,outside three frames,,yes
+212,Acme II,Control,504204,manual review,504207,no later credit,Supplement,yes
+213,Josephine Marie,Control,523220,manual review,,no later credit,C475,yes
+214,Alligator,Excluded,,unassigned,,no single key,,yes
+215,Edna G.,Control,271445,manual review,,outside three frames,,yes
+216,King Fisher,Unlikely,526741,manual review,,outside three frames,,yes
+217,Christian D.,Excluded,550548,manual review,615319,no later credit,Supplement,yes
+218,Andromeda,Excluded,619947,manual review,,no later credit,Supplement,yes
+219,Peter & Linda,Excluded,245662,manual review,,outside three frames,,yes
+220,Rebecca,Unlikely,578217,manual review,278217,outside three frames,,yes
+221,Lancer,Unlikely,538698,manual review,,no later credit,Supplement,yes
+222,Dolphin,Excluded,251632,manual review,,outside three frames,,yes
+223,Adele / Ever Free,Control,255153,manual review,,outside three frames,,yes
+224,Hustler II,Excluded,539455,manual review,,outside three frames,,yes
+225,Constellation,Excluded,,unassigned,,no single key,,yes

@@ -1,0 +1,457 @@
+query,terms,region,start,end,observation,page_IDs_in_saved_result_list,search_date_utc
+Q001,"""Crispete"" AND (boat OR trawler OR captain OR fishing)",all,1967,1990,matches shown,6,2026-12-29
+Q003,"""Praia da Torreira"" OR ""Linda Ilda"" OR ""Miguel Angelo""",MA,1995,2000,matches shown,3,2026-12-29
+Q005,buyback AND (fishing OR dragger) AND (scrapped OR destroyed),MA,1995,1999,matches shown,10,2026-12-29
+Q006,"""boat buyback"" AND (destroyed OR dismantled OR shipyard)",MA,1995,1999,matches shown,10,2026-12-29
+Q007,"""Jade Kendra""",all,1970,2026,matches shown,10,2026-12-29
+Q009,"""Jade Kendra""",MA,1970,2026,matches shown,2,2026-12-29
+Q010,"Sisu AND (dragger OR trawler OR ""fishing boat"")",ME,1992,2004,matches shown,10,2026-12-29
+Q011,"""trawler Sisu"" OR ""dragger Sisu"" OR ""fishing vessel Sisu""",ME,1977,2012,publisher returned no good matches,0,2026-12-29
+Q012,"""Faial Island"" AND (trawler OR ""fishing vessel"" OR dragger)",MA,1976,2014,matches shown,1,2026-12-29
+Q013,"""Faial Island""",MA,1991,1991,matches shown,1,2026-12-29
+Q014,"""Faial Island"" AND (""coast guard"" OR sank OR fishing)",all,1989,1998,matches shown,10,2026-12-29
+Q015,"(""faial"" OR ""fayal"") AND (""Coast Guard"" OR ""fishing boat"")",all,1991,1991,matches shown,10,2026-12-29
+Q017,"""Faial"" AND (trawler OR boat OR fishing)",all,1991-10-27,1991-11-06,matches shown,1,2026-12-29
+Q018,"(""37 miles"" OR ""five fishermen"") AND (trawler OR ""New Bedford"")",all,1991-10-28,1991-11-05,matches shown,10,2026-12-29
+Q019,"(""37 miles"" OR ""stern was awash"") AND (""Cape Cod"" OR trawler)",all,1991-10-28,1991-10-30,matches shown,10,2026-12-29
+Q020,"(""trawler"" OR ""fishing vessel"") AND ""south of"" AND ""Cape""",MA,1991-10-28,1991-10-31,matches shown,10,2026-12-29
+Q021,"(""37 miles south"" OR ""37 miles off"") AND (""New Bedford"" OR ""Cape Cod"")",all,1991-10-28,1991-11-01,matches shown,1,2026-12-29
+Q022,"(""New Bedford trawler"" OR ""New Bedford dragger"") AND (five OR sank OR ""Coast Guard"")",all,1991-10-27,1991-11-03,matches shown,5,2026-12-29
+Q024,"(""Faial"" OR ""Fayal"") AND (trawler OR dragger)",MA,1991-10-30,2004-12-31,publisher returned no good matches,0,2026-12-29
+Q025,"(""Faial Island"" OR ""Fayal Island"") AND (""New Bedford"" OR sunk)",MA,1991-10-30,2001-12-31,matches shown,7,2026-12-29
+Q026,Njord AND (derelict OR abandoned OR towed),all,2009-07-01,2009-12-31,publisher returned no good matches,0,2026-12-29
+Q027,"(""Patriot Marine"" OR ""Allied Recycling"") AND (vessel OR boat)",all,2009-03-01,2010-07-31,matches shown,10,2026-12-29
+Q028,Njord,RI,2009-03-01,2011-02-01,publisher returned no good matches,0,2026-12-29
+Q029,"(Njord OR Njörd) AND (""Point Judith"" OR ""Galilee"")",all,1995,2013,matches shown,10,2026-12-29
+Q030,"(""Patriot Marine"" OR ""Allied Recycling"") AND (Providence OR Galilee)",RI,2008,2011,publisher returned no good matches,0,2026-12-29
+Q031,"""Njord"" AND (""Point Judith"" OR Galilee)",all,1985,2013,matches shown,2,2026-12-29
+Q032,"""Njord"" AND (trawler OR dragger OR ""fishing vessel"")",all,2007,2011,publisher returned no good matches,0,2026-12-29
+Q033,"""Njord"" AND (harbor OR boat OR ""Coast Guard"")",MA,2009,2009,publisher returned no good matches,0,2026-12-29
+Q034,"(""abandoned boat"" OR ""derelict fishing"") AND (Galilee OR ""Point Judith"")",all,2009,2010,publisher returned no good matches,0,2026-12-29
+Q035,"""Sisu"" AND (""Portland Fish"" OR ""Portland Fish Exchange"" OR ""City Viewer"")",ME,1981,2005,matches shown,10,2026-12-29
+Q036,"(""Sisu"" AND ""City Viewer"") OR ""F/V Sisu""",all,1978,2010,matches shown,10,2026-12-29
+Q037,"(""585708"" OR ""D585708"" OR ""F/V Sisu"")",AK,1994-01-01,2011-12-31,matches shown,10,2026-12-29
+Q038,"""Sisu"" AND (Kodiak OR ""derelict"")",AK,1995-12-01,1997-12-31,publisher returned no good matches,0,2026-12-29
+Q039,"""D585708"" OR ""WYC4210""",all,1976,2016,matches shown,10,2026-12-29
+Q040,"""Karma"" AND ""585708""",all,1976,1991,matches shown,9,2026-12-29
+Q041,"""F/V Sisu"" OR ""Vessel Sisu""",AK,1980,2026,matches shown,10,2026-12-29
+Q042,"(""D585708"" OR ""585708"") AND (sisu OR Kodiak OR vessel)",all,1992,2011,matches shown,10,2026-12-29
+Q043,"(""Sisu"" OR ""Sissu"") AND (""Port of Kodiak"" OR ""City of Kodiak"")",all,1993,2011,matches shown,3,2026-12-29
+Q044,"""296483"" AND (Kendra OR Fairhaven OR vessel)",all,1972,2012,matches shown,10,2026-12-29
+Q045,"""F/V Jade"" OR ""trawler Jade"" OR ""dragger Jade""",MA,1980,2011,publisher returned no good matches,0,2026-12-29
+Q046,"(""Jade-Kendra"" OR ""Jade and Kendra"" OR ""Jade Kendra"") AND (vessel OR harbor)",all,1990,2009,matches shown,10,2026-12-29
+Q047,"""Jade Kendra"" AND (""fishing vessel"" OR dragger OR trawler)",all,1980,2026,publisher returned no good matches,0,2026-12-29
+Q048,"(""D296483"" OR ""WCU4054"" OR ""MY FRIENDS INC"") AND (""fishing vessel"" OR Fairhaven)",all,1970,2012,publisher returned no good matches,0,2026-12-29
+Q049,"""PRAIA DA TORREIRA""",all,1970,2010,matches shown,3,2026-12-29
+Q050,"""Portsmouth Trust"" AND (boat OR ""Gunn"" OR fish)",all,1994,2001,matches shown,10,2026-12-29
+Q051,"""Anne Rowe"" AND (destroyed OR scrapped OR demolition)",all,1996-03-14,1998-05-30,matches shown,10,2026-12-29
+Q052,"""Anne Rowe"" AND (Lowe OR groundfish OR fisherman)",all,1996-03-21,2010-12-31,matches shown,10,2026-12-29
+Q053,"""Anne Rowe"" AND (""boat"" OR ""Donald Lowe"")",MA,1996-03-21,1998-12-31,publisher returned no good matches,0,2026-12-29
+Q054,"(""Anne Rowe"" OR ""Praia da Torreira"") AND (""fishing boat"" OR buyback)",all,1996-03-21,2006-12-31,matches shown,10,2026-12-29
+Q055,"(""Linda Ilda"" OR ""Linda and Ilda"" OR ""Linda & Ilda"") AND (boat OR vessel)",all,1972,2011,matches shown,10,2026-12-29
+Q056,"""Linda Ilda"" OR ""Linda & Ilda""",MA,1970,2012,matches shown,2,2026-12-29
+Q057,"""Independent Fishing"" AND (Narragansett OR ""buyback"" OR ""buyout"")",all,1985,2010,matches shown,10,2026-12-29
+Q058,"(""trawler Narragansett"" OR ""F/V Narragansett"" OR ""dragger Narragansett"")",all,1975,2010,matches shown,10,2026-12-29
+Q060,"""Narragansett"" AND ""Andrea Doria"" AND (trawler OR capsule)",all,1974,1986,matches shown,7,2026-12-29
+Q061,"""Andrea Doria"" AND (Narragansett OR trawler)",MA,1968-06-01,1968-10-31,matches shown,10,2026-12-29
+Q062,"""Narragansett"" AND ""Andrea Doria""",MA,1968-07-20,1968-08-15,matches shown,1,2026-12-29
+Q063,"""Andrea Doria"" AND (divers OR salvage)",MA,1968-07-26,1968-07-30,matches shown,4,2026-12-29
+Q064,"""Danragon"" OR ""D514632"" OR ""Dan Ragon""",NY,1977-01-01,2010-12-31,publisher returned no good matches,0,2026-12-29
+Q065,"""Danragon"" OR ""D514632"" OR ""514632 Pegasus""",all,1967,2023,matches shown,2,2026-12-29
+Q066,"(""F/V Pegasus"" OR ""trawler Pegasus"" OR ""dragger Pegasus"")",NY,1970,2008,publisher returned no good matches,0,2026-12-29
+Q067,"""Pegasus"" AND ""Montauk"" AND (draggers OR trawler OR ""fishing vessel"")",NY,1988,2010,matches shown,1,2026-12-29
+Q068,"(""Pegasus"" OR ""Pegases"") AND (""Montauk"" OR ""Shinnecock"") AND ""Coast Guard""",NY,1994,2003,matches shown,2,2026-12-29
+Q069,Sagres AND (fishing OR boat OR rescue),all,1993-01-30,1993-02-07,matches shown,4,2026-12-29
+Q070,"(""Sorrel"" OR ""Sorrell"") AND (""coast guard"" OR sinking)",all,1993-01-30,1993-02-04,matches shown,10,2026-12-29
+Q071,"(""four fishermen"" OR ""four crewmen"" OR ""four men"") AND ""Coast Guard""",MA,1993-01-31,1993-02-03,matches shown,1,2026-12-29
+Q072,"(""sank"" OR ""taking on water"") AND (""dragger"" OR ""trawler"")",MA,1993-02-01,1993-02-04,matches shown,1,2026-12-29
+Q073,"""Sagres"" AND (""fishing boat"" OR ""Coast Guard"" OR ""vessel"")",MA,1993-01-20,1993-03-01,matches shown,1,2026-12-29
+Q074,"(""fishing vessel"" OR ""draggers"") AND (""Coast Guard"" OR ""Sank"")",NY,1993-02-01,1993-02-05,matches shown,7,2026-12-29
+Q075,"""Sagres""",MA,1993-01-31,1993-02-12,matches shown,8,2026-12-29
+Q076,"(""buoy tender"" OR ""Coast Guard cutter"") AND (""fishing"" OR ""four men"")",MA,1993-01-31,1993-02-03,publisher returned no good matches,0,2026-12-29
+Q077,"(""four fishermen"" OR ""four-man crew"") AND (""trawler"" OR ""sank"")",all,1993-01-31,1993-02-04,matches shown,1,2026-12-29
+Q078,"""SAGRES"" AND (""sank"" OR ""Coast Guard"" OR ""fishing vessel"")",RI,1991,1995,publisher returned no good matches,0,2026-12-29
+Q079,"""New Bedford"" AND (""taking on water"" OR ""sank"" OR ""rescued"")",MA,1993-02-01,1993-02-03,matches shown,6,2026-12-29
+Q080,"(""fishing vessel"" OR ""crew members"") AND ""Coast Guard""",MA,1993-02-01,1993-02-04,matches shown,2,2026-12-29
+Q081,"(""groundfish"" OR ""fishing boats"") AND (""buyout"" OR ""buyback"")",MA,1997-04-01,1997-05-31,matches shown,21,2026-12-29
+Q082,"""Lady Laura"" AND (""New Bedford"" OR ""fishing gear"" OR ""trawler"")",all,1994,2008,matches shown,10,2026-12-29
+Q083,"(""Lady Laura"" OR ""Miss Helena"") AND (""dragger"" OR ""trawler"")",all,1967,1996,matches shown,10,2026-12-29
+Q084,"""Miss Helena"" AND (""James Miller"" OR dragger OR ""fishing vessel"")",RI,1966,1989,matches shown,1,2026-12-29
+Q085,"""Miss Helena"" AND (Wanchese OR ""507185"" OR ""New Bedford"")",all,1965,1986,matches shown,10,2026-12-29
+Q086,"""507185"" AND (""Rute"" OR ""Helena"" OR ""Laura"")",all,1974,1998,matches shown,10,2026-12-29
+Q087,"""507185"" AND (""Beulah"" OR ""Belle"")",AL,1966,1974,matches shown,10,2026-12-29
+Q088,"""Betty Jewel"" AND (""507185"" OR ""shrimp boat"" OR trawler)",all,1961,1979,matches shown,10,2026-12-29
+Q090,"""Mantoudi"" AND (sold OR ""scrap"" OR fishing)",all,1997-04-21,2006-12-31,matches shown,2,2026-12-29
+Q091,"""Lady Laura"" AND (""fishing vessel"" OR ""trawler"" OR ""draggers"")",all,1997-05-01,2000-10-31,matches shown,10,2026-12-29
+Q092,"""fishing"" AND (""Northeast Fisheries Assistance"" OR ""groundfish buyback"") AND (""sunk"" OR reef)",all,1995,2002,matches shown,4,2026-12-29
+Q093,"(""federal buyback"" OR ""boat buyback"" OR ""federal buyout"") AND (""sunk"" OR scuttled) AND ""fishing""",all,1995,2003,matches shown,10,2026-12-29
+Q094,"(""bought back"" OR ""buyback program"") AND (""fishing boats"" OR ""fishing vessels"") AND ""reef""",NJ,1995,2001,publisher returned no good matches,0,2026-12-29
+Q095,"(""fishing vessels"" OR ""fishing boats"") AND (""sunk as"" OR ""scuttled"") AND ""buyback""",all,1995,2006,matches shown,10,2026-12-29
+Q096,"(""scrap yard"" OR ""cut up"") AND (""buyback program"" OR ""groundfish"") AND ""boats""",MA,1996,1999,publisher returned no good matches,0,2026-12-29
+Q097,"(""groundfish fleet"" OR ""groundfishing fleet"") AND (""sunk"" OR ""scuttled"")",MA,1997,2001,matches shown,1,2026-12-29
+Q098,"(""Lady Laura"" OR ""Mantoudi"") AND (wrecked OR ""junked"" OR ""scrap"")",MA,1997-05-01,2001-01-01,publisher returned no good matches,0,2026-12-29
+Q099,"""captain sam"" AND (""artificial reef"" OR ""fishing boat"" OR ""Michael Barry"")",all,1998-02-01,2004-12-31,matches shown,10,2026-12-29
+Q100,"""Captain Sam"" AND ""Moriches""",NY,1998-10-28,1998-12-28,matches shown,9,2026-12-29
+Q101,"(""Mandy Ray"" OR ""Mandy Rae"") AND (""reef"" OR ""scuttle"" OR ""trawler"")",NY,1996,2003,publisher returned no good matches,0,2026-12-29
+Q102,"""Lucisaura"" OR ""Luci Saura"" OR ""Lucisaura""",all,1980,2008,matches shown,8,2026-12-29
+Q103,"(""Mandy Ray"" OR ""Mandy Rae"") AND (""New Bedford"" OR ""trawler"")",MA,1973,2011,matches shown,10,2026-12-29
+Q104,"(""Captain Sam"" OR ""Niagara Falls"" OR ""George II"") AND (""offshore reef"" OR ""Moriches Inlet"")",NY,1998,2003,matches shown,8,2026-12-29
+Q105,"""Two Friends"" AND (""trawler"" OR ""dragger"") AND (""Moriches"" OR ""reef"")",NY,1998,2005,publisher returned no good matches,0,2026-12-29
+Q106,"""Mandy Ray"" AND (""steel"" OR ""reef"" OR ""buyout"")",all,1995,2002,matches shown,10,2026-12-29
+Q107,"""Shinnecock"" AND (""reef"") AND (trawler OR dragger OR scuttled)",NY,1997,2000,matches shown,9,2026-12-29
+Q108,"(""trawlers"" OR ""fishing boats"") AND (""artificial reefs"" OR scuttled) AND ""Moriches""",NY,1997,2003,matches shown,10,2026-12-29
+Q109,"(""reef"" OR scuttled) AND ""Shinnecock"" AND (""trawler"" OR ""vessel"")",NY,1998-09-01,1998-11-30,publisher returned no good matches,0,2026-12-29
+Q110,"(""Lucisaura"" OR ""Lucisaura"" OR ""Luci Saura"") AND (""reef"" OR ""sunk"")",NY,1997,2001,publisher returned no good matches,0,2026-12-29
+Q111,"""Pegasus"" AND (""Coast Guard"" OR ""trawler"" OR ""fishing vessel"")",all,1996-04-25,1996-05-12,matches shown,10,2026-12-29
+Q112,"(""fishing boat"" OR ""fishing vessel"") AND (""sank"" OR ""taking on"")",NC,1996-04-28,1996-05-04,matches shown,10,2026-12-29
+Q113,"(""D514632"" OR ""514632"") AND (pegasus OR ""Miss Dukes"" OR vessel)",all,1966,1999,matches shown,10,2026-12-29
+Q114,"""Miss Dukes"" AND (""trawler"" OR ""Oil Screw"" OR ""shrimp boat"")",all,1967,1989,matches shown,10,2026-12-29
+Q115,"""Miss Dukes"" AND (""514632"" OR ""PEGASUS"" OR ""port city marine"")",AL,1967,1989,publisher returned no good matches,0,2026-12-29
+Q116,"""Danragon"" OR ""Danragon Corp"" OR ""Dan Ragon"" OR ""DANRAGON INC""",all,1970,2020,matches shown,10,2026-12-29
+Q117,"""fishing vessel Pegasus"" OR ""trawler Pegasus"" OR ""dragger Pegasus"" OR ""fishing boat Pegasus""",all,1988,2003,matches shown,10,2026-12-29
+Q118,"""Pegasus"" AND (""fishing vessel"" OR ""Coast Guard"") AND (""Bermuda"" OR ""Montauk"")",all,1995,2007,matches shown,10,2026-12-29
+Q119,"""Pegasus"" AND (""Montauk Harbor"" OR ""Montauk fishing fleet"" OR ""Star Island Yacht Club"")",NY,1984,2003,matches shown,1,2026-12-29
+Q120,"(""Grandma"" OR ""C Grandma"") AND (""dredge"" OR ""scalloper"" OR ""fishing trawler"") AND ""Cape May""",NJ,1995,2018,matches shown,10,2026-12-29
+Q121,"""Sae Rich"" OR ""Sae-Rich"" OR ""Sad Rich"" OR ""Sab Rich""",NJ,1967,1995,matches shown,10,2026-12-29
+Q122,"""sea rich"" AND (""draggers"" OR trawler OR ""fishing boat"")",NY,1969,1990,matches shown,10,2026-12-29
+Q123,"(""Sae Rich"" OR ""Sea Rich"" OR ""Sea-Rich"") AND (""dragger"" OR ""trawler"")",RI,1968,1989,publisher returned no good matches,0,2026-12-29
+Q124,"(""C GRANDMA"" OR ""C-GRANDMA"") AND (""Cape May"" OR ""vessel"" OR ""commercial fishing"")",NJ,1990,2015,matches shown,7,2026-12-29
+Q125,"""572816"" AND (""Stephanie"" OR ""C Grandma"" OR ""Sea Princess"")",all,1980,2021,matches shown,10,2026-12-29
+Q126,"(""Sea Princess"" OR ""Stephanie Dee"") AND (""scalloper"" OR ""dragger"" OR ""Cape May"")",NJ,1980,2007,matches shown,10,2026-12-29
+Q127,"""Stephanie Dee"" AND (""boat fire"" OR ""damaged"" OR ""vessel"")",NJ,1995,2021,matches shown,7,2026-12-29
+Q129,"""Vito and Anthony"" OR ""Vito Anthony"" OR ""Vito & Anthony""",ME,1942,1955,matches shown,10,2026-12-29
+Q130,"(""Sacred Heart"" OR ""Vito Anthony"") AND (""South Bristol"" OR Gamage) AND (launched OR launching)",ME,1943-12-01,1945-08-31,matches shown,6,2026-12-29
+Q131,"""South Bristol"" AND (""Harvey Gamage"" OR ""Harvey F Gamage"") AND (""dragger"" OR ""seiner"")",all,1944,1944,publisher returned no good matches,0,2026-12-29
+Q132,"""South Bristol"" AND ""Gamage"" AND (dragger OR trawler OR ""fishing boat"")",ME,1943-12-01,1945-02-28,publisher returned no good matches,0,2026-12-29
+Q133,"""South Bristol"" AND (launched OR launchings OR launching)",ME,1944-01-01,1944-12-31,matches shown,10,2026-12-29
+Q134,"""Pioneer Vessel"" OR ""Pioneer Vessel Corp""",MA,1941-01-01,1952-12-31,matches shown,4,2026-12-29
+Q135,"""Sacred Heart"" AND (""dragger"" OR ""fishing vessel"") AND ""Gloucester""",MA,1944-01-01,1948-12-31,matches shown,10,2026-12-29
+Q136,"""Dragger Sacred Heart"" OR ""trawler Sacred Heart"" OR ""vessel Sacred Heart"" OR ""Sacred Heart dragger""",all,1938,1978,matches shown,10,2026-12-29
+Q137,"""Heidi Marie"" AND (""lobster boat"" OR trawler OR ""sank"" OR ""fishing boat"")",all,1988,1991,matches shown,10,2026-12-29
+Q138,"""Heidi Marie"" AND (Garbo OR ""BFD Fisheries"" OR ""Sophie G"")",CT,1988,2009,matches shown,10,2026-12-29
+Q140,"""Heidi Marie"" AND (""BFD Fisheries"" OR ""607803"")",all,1988,2010,matches shown,10,2026-12-29
+Q142,"""Heidi Marie"" AND (""federal report"" OR ""hearing"" OR ""Coast Guard report"" OR ""lobster pots"")",CT,1989,1994,matches shown,10,2026-12-29
+Q143,"""Heidi Marie"" AND (""sinking"" OR ""Coast Guard"") AND (""official number"" OR ""607803"")",CT,1989,2005,publisher returned no good matches,0,2026-12-29
+Q144,"""Heidi Marie"" AND (""report"" OR ""concluded"") AND (""waters"" OR ""stability"")",CT,1990,1995,matches shown,10,2026-12-29
+Q145,"""Heidi Marie"" AND (""Garbo"" OR ""boat"" OR ""lobster"") AND (""built"")",CT,1989-11-10,1991-01-30,matches shown,10,2026-12-29
+Q146,"""Heidi Marie"" AND (""steel"" OR ""built in"" OR ""shipyard"")",CT,1989-11-20,1989-12-19,matches shown,10,2026-12-29
+Q147,"(""steel-hulled"" OR ""steel hull"" OR ""steel-hull"") AND ""Heidi Marie""",all,1989-11-20,1990-01-15,matches shown,10,2026-12-29
+Q148,"""sophie"" AND ""Garbo"" AND (""sank"" OR ""sinking"" OR ""rescued"")",CT,1988-12-30,1989-01-12,matches shown,6,2026-12-29
+Q149,"""Caterina G"" AND (""dragger"" OR ""boat"" OR ""vessel"")",MA,1970,2026,matches shown,1,2026-12-29
+Q150,"""Caterina G"" AND (""dragger"" OR ""boat"" OR ""vessel"")",all,1968,2026,matches shown,10,2026-12-29
+Q152,"""Sonya Gwen"" OR ""Sonya-Gwen"" OR ""Sonja Gwen""",all,1999-12-09,2000-02-28,matches shown,10,2026-12-29
+Q153,"""Jacquline Diane"" OR ""Jacqueline Diane"" OR ""Jacquelyn Diane""",all,1999-11-27,1999-12-31,matches shown,10,2026-12-29
+Q154,"""Caterina G"" AND Gloucester",all,1968,2026,matches shown,10,2026-12-29
+Q155,"""Second Generation"" AND (Shinnecock OR Montauk) AND (dragger OR trawler OR fishing)",NY,1983,2026,matches shown,10,2026-12-29
+Q156,"""Second Generation"" AND (""stern trawler"" OR ""draggers"" OR ""trawler"")",NY,1978,2026,matches shown,10,2026-12-29
+Q157,"""trawler Second Generation"" OR ""dragGer Second Generation"" OR ""vessel Second Generation""",all,1978,2026,publisher returned no good matches,0,2026-12-29
+Q158,"""Second Generation"" AND (""Shinnecock"" OR ""Hampton Bays"") AND ""fishing boat""",NY,1992,2026,matches shown,4,2026-12-29
+Q159,"""Melissa and Vanessa"" AND (mussel OR Hyannis OR trawler OR New Bedford)",MA,1979,2014,matches shown,10,2026-12-29
+Q160,"""Max and Andrew"" AND (""Vanessa"" OR ""Melissa"")",all,1994-01-22,1994-02-18,matches shown,5,2026-12-29
+Q161,"""Lady Patricia"" AND (sank OR boat OR ""Coast Guard"")",all,2004-02-09,2004-03-05,matches shown,3,2026-12-29
+Q163,"(""fishing boat"" OR trawler) AND (abandoned OR rescued OR sank) AND ""Nantucket Sound""",all,2004-02-11,2004-02-21,publisher returned no good matches,0,2026-12-29
+Q164,"""Lady Patricia"" AND (""fishing boat"" OR ""trawler"" OR ""draggers"")",MA,1995,2026,matches shown,2,2026-12-29
+Q165,"""Harry D"" AND (fishing OR shrimp OR boat)",FL,1984-06-11,1984-06-26,matches shown,10,2026-12-29
+Q166,"""Harry D"" AND (trawler OR ""Coast Guard"") AND (sinking OR crew)",all,1985-03-03,1985-03-15,matches shown,10,2026-12-29
+Q167,"""Miss Sandy"" AND (trawler OR dragger OR shrimp OR ""Coast Guard"")",all,1982-03-29,1982-04-19,matches shown,3,2026-12-29
+Q168,"""Miss Sandy"" AND (""stern trawler"" OR ""steel trawler"" OR dragger OR scalloper)",all,1978,1998,matches shown,10,2026-12-29
+Q169,"""Miss Sandy"" AND ""Rivers"" AND (Provincetown OR squid OR dragger)",all,1969,2026,matches shown,10,2026-12-29
+Q170,"""Miss Sandy"" AND (""Provincetown"" OR ""Scalloper"") AND (boat OR trawler)",MA,1976,2009,matches shown,10,2026-12-29
+Q171,"(""setting his nets"" OR ""setting their nets"" OR ""setting nets"") AND (sank OR capsized)",MA,1978,1985,matches shown,5,2026-12-29
+Q172,"(""gillnetter"" OR ""gill netter"" OR ""gill-netter"") AND (sank OR capsized)",MA,1979,1984,matches shown,3,2026-12-29
+Q173,"(""gillnetter"" OR ""gill netter"" OR ""gill-netter"") AND (sank OR capsized)",ME,1979,1984,matches shown,10,2026-12-29
+Q174,"(""lost her net"" OR ""setting gill nets"" OR ""laying his nets"") AND (sinking OR sank)",all,1978,1985,matches shown,10,2026-12-29
+Q175,"(""ghost nets"" OR ""lost nets"") AND (wreck OR ""Stellwagen"" OR ""Jeffreys"")",MA,1980,1995,matches shown,4,2026-12-29
+Q176,"(""Wally Hynes"" OR ""Walter Hynes"") AND (submarine OR gillnets OR ""nets"")",all,1984,1990,matches shown,10,2026-12-29
+Q177,"(""gill nets"" OR gillnets) AND (""Jeffries"" OR ""Jeffreys"") AND submarine",all,1983,1988,matches shown,3,2026-12-29
+Q178,"(""Johnson Sea Link"" OR ""Johnson Sealink"") AND (gill OR ""nets"" OR ""fishing gear"")",all,1984-06-01,1984-12-30,matches shown,10,2026-12-29
+Q179,"(""ghost fishing"" OR ""ghost nets"") AND (trawler OR ""divers"" OR submarine)",all,1983,1987,matches shown,10,2026-12-29
+Q180,"(""lost gill nets"" OR ""gill net survey"" OR ""ghost fishing"") AND (""Gulf of Maine"" OR Stellwagen)",all,1982,1992,matches shown,6,2026-12-29
+Q181,"""Urban Forestry"" AND (""gill nets"" OR gillnets OR ""Sea Grant"")",all,1989-02-10,1989-04-30,matches shown,1,2026-12-29
+Q182,"(""Laura J"" OR ""Laura Jay"") AND (aground OR grounded OR diesel)",all,2010-01-19,2010-02-12,matches shown,10,2026-12-29
+Q183,"(""Ruthie B"" OR ""Ruthie Bee"") AND (trawler OR grounded OR Nantucket)",all,2011-08-25,2011-09-30,publisher returned no good matches,0,2026-12-29
+Q184,"(""vessel Ruthie"" OR ""Ruthie B"" OR ""trawler Ruthie"") AND (fishing OR ""Coast Guard"")",MA,1998,2026,matches shown,5,2026-12-29
+Q185,"""Jersey Princess II"" OR ""Jersey Princess 2""",all,1985,2026,matches shown,10,2026-12-29
+Q186,"""Jersey Princess"" AND (Provincetown OR fishing OR ""Cape Cod"")",MA,1987,2026,matches shown,10,2026-12-29
+Q187,"""Jersey Princess"" AND (""Coast Guard"" OR ""trawler"" OR Provincetown)",all,1986,2011,matches shown,10,2026-12-29
+Q188,"""Barbara Joan"" AND (Montauk OR ""Point Judith"" OR swordfish OR ""Block Island"")",all,1980,2014,matches shown,10,2026-12-29
+Q189,"""Barbara Joan"" AND (""fishing vessel"" OR trawler OR dragger)",NY,1980,2013,matches shown,2,2026-12-29
+Q190,"""Barbara Joan"" AND (""Coast Guard"" OR Montauk OR ""fishing boat"")",all,2005-12-11,2006-01-30,matches shown,8,2026-12-29
+Q191,"""Jersey Princess"" OR ""Jersey Princess II""",all,2006-09-06,2006-09-18,matches shown,5,2026-12-29
+Q192,"(""fishing vessel"" OR trawler OR ""fishing boat"") AND (""point Judith"" OR Galilee)",all,2005-12-11,2005-12-20,matches shown,5,2026-12-29
+Q193,"""Barbara Joan"" AND (""fishing boat"" OR ""Salvage"" OR ""Galilee"")",RI,2005,2009,publisher returned no good matches,0,2026-12-29
+Q194,"""Point Judith"" AND (stranded OR aground OR breakwater)",all,2005-12-10,2005-12-22,publisher returned no good matches,0,2026-12-29
+Q196,"(""Sir Francis"" OR ""Barbara Joan"") AND (LaForce OR ""632550"" OR Pascagoula)",all,1979,1989,matches shown,10,2026-12-29
+Q197,"""632550"" AND (fishing OR ""Francis"" OR ""Barbara Joan"")",all,1980,2008,matches shown,10,2026-12-29
+Q198,"""JERSEY PRINCESS FISHING"" OR ""WCY8737"" OR ""Ilha Brava II""",all,1987,2026,publisher returned no good matches,0,2026-12-29
+Q199,"""Bonansa"" AND (""New Bedford"" OR ""Fairhaven"") AND (boat OR fishing)",MA,1982,2026,matches shown,1,2026-12-29
+Q200,Bonansa,MA,1999-09-17,1999-09-17,matches shown,1,2026-12-29
+Q201,"""Bonansa"" AND (""New Bedford"" OR trawler OR dredger OR fishing)",all,1978,2026,matches shown,10,2026-12-29
+Q202,"(""Bonança"" OR ""Bonanca"") AND (""New Bedford"" OR vessel) AND (fishing OR trawler)",MA,1980,2024,matches shown,10,2026-12-29
+Q203,"""Karli Ann"" AND (""research vessel"" OR ""fishing boat"" OR ""trawler"")",all,1978,2026,matches shown,5,2026-12-29
+Q204,"(""Ruthie B"" OR ""Ruth Frances"") AND Blount AND (shipyard OR built OR launch)",all,1974,1990,matches shown,10,2026-12-29
+Q205,"(""Hyannis"" OR Nantucket) AND (""fishing boats"" OR ""scallop boat"") AND collision",MA,2006-09-06,2006-09-22,publisher returned no good matches,0,2026-12-29
+Q206,"(""Da Lomba"" OR Dalomba) AND (Provincetown OR ""Jersey Princess"") AND (Isaac OR fisherman)",MA,1987,2026,publisher returned no good matches,0,2026-12-29
+Q207,"""Jersey Princess"" AND (Dalomba OR ""Da Lomba"" OR Provincetown OR ""Nantucket Sound"")",all,1986,2026,matches shown,7,2026-12-29
+Q208,"(""Barbera Jone"" OR ""Barbara Joane"" OR ""Barbera Joan"") AND (boat OR Montauk)",all,1981,2014,matches shown,10,2026-12-29
+Q209,"(""ISAAC DALOMBA"" OR ""ISAAC DA LOMBA"" OR ""ISAAC LOMBA"")",all,1980,2026,matches shown,3,2026-12-29
+Q211,"(""fishing vessel"" OR dragger OR trawler) AND ""Point Judith"" AND (salvage OR grounded)",all,2005-12-12,2006-01-31,publisher returned no good matches,0,2026-12-29
+Q212,"(""Point Judith"" OR ""Port of Galilee"") AND (aground OR breakwater OR refloated)",all,2005-12-11,2006-02-28,publisher returned no good matches,0,2026-12-29
+Q213,"""Barbara Joan"" AND (fishing OR skipper OR trawler OR boat)",NY,1981,2007,matches shown,10,2026-12-29
+Q214,"""Fish Island"" AND (salvage OR scrapped OR shipyard OR dismantled)",MA,2005-12-12,2007-12-31,matches shown,2,2026-12-29
+Q215,"(""Barbara Joan"" OR ""Barbara Jean"") AND ""New Bedford"" AND (""Fish Island"" OR Montauk OR shipyard)",all,2005,2008,matches shown,2,2026-12-29
+Q216,"(""John Riemer"" OR ""John Reimer"" OR ""Jack Riemer"") AND (Montauk OR ""Barbara Joan"")",all,1975,2007,matches shown,10,2026-12-29
+Q217,"(""fishing boats"" OR trawlers OR ""fishing vessels"") AND (Eastham OR collision) AND fog",all,2006-09-07,2006-09-19,matches shown,5,2026-12-29
+Q218,"""PAIGE LANE"" AND (trawler OR dragger OR commercial OR ""fishing vessel"")",all,1965,2026,matches shown,10,2026-12-29
+Q219,"""Paige Lane"" AND (Sayville OR ""Great South Bay"" OR Westbury OR clam)",NY,1970,2026,matches shown,10,2026-12-29
+Q220,"(""boat Paige Lane"" OR ""barge Paige Lane"" OR ""vessel Paige Lane"" OR ""the Paige Lane"")",NY,1969,2026,matches shown,10,2026-12-29
+Q221,"""528992"" AND (boat OR fishing OR dredge OR Paige)",NY,1969,2008,matches shown,10,2026-12-29
+Q222,"(""Praia da Figueira"" OR ""Praia de Figueira"" OR ""Praia da Figuera"" OR ""Praia de Figuera"")",all,1975,2026,matches shown,2,2026-12-29
+Q223,"(""Jody and Joe"" OR ""Jody Joe"" OR ""Jodi and Joe"" OR Figueira)",MA,1979-01-20,1979-01-31,matches shown,1,2026-12-29
+Q225,"(""New Bedford"" OR Nantucket) AND (rescued OR ""trawler"" OR raft)",MA,1979-01-22,1979-01-26,matches shown,4,2026-12-29
+Q226,"(""Figueira da Foz"" OR ""Fiqueira da Foz"" OR ""Praia"" OR ""Round Shoals"")",all,1979-01-21,1979-01-31,matches shown,10,2026-12-29
+Q227,"(""Judy and Joe"" OR ""fishing boat"" OR trawler) AND (Nantucket OR Figueira)",all,1979-01-22,1979-01-25,matches shown,2,2026-12-29
+Q228,"(""Figueira"" OR ""Fiqueira"" OR ""Judy and Joe"") AND (trawler OR fishing)",all,1979-01-21,1979-02-24,matches shown,9,2026-12-29
+Q229,"(""vessel"" OR ""Coast Guard"") AND ""Great Round Shoals""",all,1979-01-22,1979-03-31,matches shown,1,2026-12-29
+Q230,"(""six fishermen"" OR ""six crewmen"" OR ""six crew"") AND (trawler OR Nantucket)",all,1979-01-22,1979-01-25,matches shown,1,2026-12-29
+Q231,"(""Pereira"" OR ""Caseiro"" OR ""Marguimhos"" OR Figueira) AND Nantucket",all,1979-01-22,1979-02-09,matches shown,4,2026-12-29
+Q232,"""Coastal Farms"" AND (oyster OR Wainscott OR clam OR Sayville)",NY,1965,2005,matches shown,10,2026-12-29
+Q233,"""Coastal Farms Inc"" AND (shellfish OR Peconic OR clams OR Suffolk)",all,1975,1995,matches shown,10,2026-12-29
+Q234,"(""Paige Lane"" OR ""Page Lane"") AND (shellfish OR dredging OR Wainscott)",all,1970,1996,matches shown,10,2026-12-29
+Q235,"(""Coastal Farms"" OR ""Thames River"") AND (clams OR shellfish OR oysters)",CT,1982-06-28,1982-07-03,matches shown,3,2026-12-29
+Q236,"(""Coastal Farms"" OR Steidle) AND (""Water Mill"" OR ""Peconic"" OR ""Wainscott"")",all,1976,1999,matches shown,10,2026-12-29
+Q237,Steidle AND (clams OR shellfish OR scallops OR trawler),NY,1968,2010,matches shown,10,2026-12-29
+Q238,"(""Coastal Farms"" OR ""Wallace Steidle"") AND (""clam boat"" OR ""clam boats"" OR ""dredge"")",all,1976,2016,matches shown,10,2026-12-29
+Q239,"""Paige Lane"" AND (boat OR oyster OR oysterboat OR ferry)",CT,1968,1999,matches shown,1,2026-12-29
+Q240,"(""Kimbanda"" OR ""Condestavel"" OR ""Rio Sado"") AND (trawler OR fisherman)",all,1978,2026,matches shown,2,2026-12-29
+Q241,"(""Kimbanda"" OR ""Condestavel"" OR ""Rio Sado"" OR ""Rio-Sado"")",MA,1960,2026,matches shown,6,2026-12-29
+Q242,"(""auction"" OR ""auctioneer"") AND (""New Bedford"" OR ""Lucimer"")",MA,1985-11-30,1985-11-30,matches shown,7,2026-12-29
+Q243,"(""Marilyn B"" OR ""Marilyn Bee"" OR ""Marilyn-B"") AND (boat OR fishing)",all,1977-04-15,1977-06-19,matches shown,10,2026-12-29
+Q244,"(""Marilyn B"" OR Marilyn) AND (trawler OR ""fishing vessel"" OR dragger)",MA,1977-05-01,1977-06-17,matches shown,10,2026-12-29
+Q245,"(""New Bedford"" OR Fairhaven) AND (trawler OR scalloper OR dragger)",MA,1977-05-01,1977-06-12,matches shown,10,2026-12-29
+Q246,"(""Fairhaven"" OR ""New Bedford"") AND (moored OR anchored OR ""pleasure boat"")",MA,1977-05-01,1977-06-14,matches shown,10,2026-12-29
+Q247,"(""New Bedford"" OR Fairhaven) AND (""fishing boat"" OR trawler) AND (collision OR collided)",all,1977-05-01,1977-06-05,matches shown,2,2026-12-29
+Q248,"(""Marilyn B"" OR ""Marilyn-B"") AND (""New Bedford"" OR scalloper OR trawler)",MA,1969,1990,matches shown,10,2026-12-29
+Q249,"(""trawler Marilyn"" OR ""boat Marilyn B"" OR ""dragger Marilyn"" OR ""scalloper Marilyn"")",all,1970,1988,matches shown,10,2026-12-29
+Q250,"(""Foz do Mondego"" OR ""Foz de Mondego"" OR ""foz do mondago"" OR ""WYZ2784"")",all,1970,2026,publisher returned no good matches,0,2026-12-29
+Q251,"(""The Handlers"" OR ""The Manglers"" OR ""The Mandlers"") AND (""Montauk"" OR ""Fairfield Fish"")",NY,1970,1996,matches shown,10,2026-12-29
+Q252,"""Fairfield Fish"" AND (Montauk OR lobster OR trawler)",all,1972,1999,matches shown,10,2026-12-29
+Q253,"(""Lobster Corp"" OR ""Fairfield Fish"") AND (""East Hampton"" OR ""Fairfield Fish"") AND trawler",NY,1969,1988,matches shown,1,2026-12-29
+Q254,"(""trawler The Handlers"" OR ""boat The Handlers"" OR ""draggers The Handlers"" OR ""Fairfield Fish and Lobster"")",all,1950,1999,matches shown,10,2026-12-29
+Q255,"""WA8412"" OR ""W A 8412"" OR ""D253426"" OR ""WCY8915""",all,1960,2007,matches shown,10,2026-12-29
+Q256,"(""The Handlers"" OR ""Mex Tide"") AND (""lobster boat"" OR ""lobster boats"" OR ""offshore lobstermen"")",NY,1955,1995,matches shown,10,2026-12-29
+Q257,"""Kimbanda"" AND (fishing OR boat OR ""New Bedford"")",all,1975,2008,matches shown,6,2026-12-29
+Q258,"(""Provincetown"" OR ""MacMillan"") AND (Pereira OR fisherman OR drowned)",MA,1998-05-10,1998-06-30,matches shown,10,2026-12-29
+Q259,"(""Kimbada"" OR ""Kimbanda"" OR ""Kimbando"" OR ""Quimbanda"")",all,1998-06-14,1998-07-15,matches shown,4,2026-12-29
+Q260,"(""Frieda Marie"" OR ""Freda Marie"" OR ""Freida Marie"") AND (grounded OR Assateague)",all,2009-08-01,2009-10-14,matches shown,1,2026-12-29
+Q261,"(""Frieda Marie"" OR ""Freda Marie"" OR ""Freida Marie"") AND (reef OR Chincoteague)",all,2009-10-08,2015-12-31,matches shown,2,2026-12-29
+Q262,"(""Tania and Giovanni"" OR ""Tania & Giovanni"" OR ""Leeanne n Zachary"" OR ""Leeanne and Zachary"")",all,1990,2026,matches shown,10,2026-12-29
+Q263,"(""Tania Giovanni"" OR ""Tania & Giovanni"" OR ""Leeanne N Zachary"") AND (boat OR dragger)",all,1990,2026,publisher returned no good matches,0,2026-12-29
+Q264,"""Condestavel"" AND (""New Bedford"" OR vessel OR ""fishing boat"")",all,1967,2026,matches shown,1,2026-12-29
+Q265,"""Medrick"" AND (""fishing boat"" OR trawler OR dragger OR scalloper)",all,1969,2026,matches shown,10,2026-12-29
+Q267,"(""the Medrick"" OR ""F V Medrick"") AND (shrimp OR boat OR fishing)",all,1968,2026,matches shown,10,2026-12-29
+Q268,"""Medrick"" AND (""Newport News"" OR Seaford OR Gloucester)",VA,1969,2012,matches shown,10,2026-12-29
+Q269,"""Medrick"" AND (""shrimp boat"" OR scalloper OR ""shrimp trawler"")",all,1969,2026,matches shown,10,2026-12-29
+Q270,"(""Shekinah Glory"" OR ""Haley Clark"") AND (trawler OR shrimp OR scallops)",NC,1976,2026,matches shown,10,2026-12-29
+Q271,"(""Shekinah Glory"" OR ""Haley Clark"") AND (""shrimp boat"" OR trawler)",all,1976,2026,matches shown,10,2026-12-29
+Q272,"""Shekinah Glory"" AND (""Vandemere"" OR Bayboro)",NC,1993,2013,matches shown,10,2026-12-29
+Q273,"""Shekinah Glory"" AND (Williams OR trawler OR shrimp)",NC,2009,2026,matches shown,10,2026-12-29
+Q274,"""Shekinah Glory"" AND (""Julie Renee"" OR ""Lady Helen"" OR ""Forest Williams"")",all,2009,2026,publisher returned no good matches,0,2026-12-29
+Q275,"""Shekinah Glory"" AND (""Julie Renee"" OR ""Lady Helen"" OR ""Forest Williams"")",NC,1975,2008,matches shown,10,2026-12-29
+Q276,"""My Girl Shirl"" AND (trawler OR fishing OR ""shrimper"")",all,1976,1999,matches shown,10,2026-12-29
+Q277,"""My Girl Shirl"" AND (trawler OR fishing OR shrimp)",FL,1976,1995,matches shown,1,2026-12-29
+Q278,"(""Shekinah Glory"" OR ""Shekinah-Glory"") AND (""Cape May"" OR scalloper OR dredger)",NJ,2006,2026,matches shown,8,2026-12-29
+Q279,"(""Shekinah Glory"" OR ""shekina glory"" OR ""shekinah"") AND (Coast OR fishing)",NC,2000-03-10,2000-03-28,matches shown,1,2026-12-29
+Q280,"(""Linarte"" OR ""Fishing"" OR ""Furlong"")",NJ,2006-03-06,2006-03-06,matches shown,10,2026-12-29
+Q281,"(""Linarte"" OR ""Azuara"" OR ""Guy Stowe"")",NJ,2006-03-04,2006-03-08,matches shown,1,2026-12-29
+Q282,"""fishermen"" AND (boat OR medical OR insurance)",NJ,2006-03-06,2006-03-06,matches shown,5,2026-12-29
+Q283,"""Shekinah Glory"" AND (""fishing vessel"" OR ""scallop"" OR ""fishing boat"")",all,1994,2026,matches shown,10,2026-12-29
+Q284,"""Shekinah Glory"" AND (""Point Pleasant"" OR Manasquan OR boarding)",all,2006-03-28,2006-05-30,matches shown,1,2026-12-29
+Q285,"(""trawler Medrick"" OR ""boat Medrick"" OR ""shrimp boat Medrick"" OR ""Medrick of"")",all,1969,2026,matches shown,10,2026-12-29
+Q286,"(""trawler Medrick"" OR ""boat Medrick"" OR ""shrimpboat Medrick"")",all,1969,2026,matches shown,2,2026-12-29
+Q287,"""Edward L Moore"" AND (""trawler"" OR ""fishing boat"" OR ""dragger"" OR ""stern trawler"")",all,1977,2026,matches shown,10,2026-12-29
+Q288,"(""Tamara Alane"" OR ""Jamara Alane"" OR ""Tamara Alaine"" OR ""Tamara Elaine"")",all,2003,2006,matches shown,10,2026-12-29
+Q289,"(""Tamara Alane"" OR ""Jamara Alane"" OR ""Tamara Alaine"")",all,1971,2026,matches shown,10,2026-12-29
+Q290,"""Tamara Alane"" AND (""Coast Guard"" OR sank OR shrimp OR grounded)",all,1967,2026,matches shown,10,2026-12-29
+Q291,"(""Tamara Alane"" OR ""Tamara Alan"" OR ""Tamara Elaine"") AND (""fishing vessel"" OR ""trawler"")",all,1970,2026,matches shown,10,2026-12-29
+Q292,"""Tamara Alane"" AND (salvage OR towed OR ashore OR salvage)",NC,2020,2026,matches shown,2,2026-12-29
+Q293,"(""Blue Chip"" OR ""Tamara Alane"" OR ""Tamara Alain"") AND (trawler OR sank)",all,2003-12-18,2004-01-18,matches shown,10,2026-12-29
+Q294,"(""Tamara Alane"" OR ""Jamara"" OR ""Tamara Elaine"") AND (boats OR fishing)",all,2003-12-14,2004-02-01,matches shown,4,2026-12-29
+Q295,"""Tamara Alane"" AND (trawler OR vessel OR fishing OR ""Potter"")",all,1990,2001,matches shown,3,2026-12-29
+Q296,"(""Anthony"" OR Antigua) AND (""Tamara Alane"" OR ""Jamara Alane"")",all,1990,2026,matches shown,4,2026-12-29
+Q297,"(""Eugenie"" OR ""Eugénie"") AND (""steel boat"" OR ""steel trawler"" OR ""draggers"")",RI,1973,2009,matches shown,1,2026-12-29
+Q298,"(""Eugenie"" OR ""Eugenia"") AND (""boat"" OR ""vessel"" OR ""steel"")",LA,2006-03-01,2006-04-08,matches shown,10,2026-12-29
+Q299,"(""Medrick"" OR ""Medric"") AND (""Lakeman"" OR ""Oceanic Seafood"")",all,1969,2026,matches shown,10,2026-12-29
+Q300,"(""Edward A Moore"" OR ""Ed Moore"") AND (""fish pier"" OR ""trawler"" OR ""Stevenson"")",ME,1977,2016,matches shown,5,2026-12-29
+Q301,"(""E L Moore"" OR ""Edward Moore"") AND (""draggers"" OR ""stern trawler"" OR ""Otonka"")",all,1977,2026,matches shown,10,2026-12-29
+Q302,"(""Edward L Moore"" OR ""Edward Moore"") AND (""Rafaella"" OR ""Carlos Rafael"" OR ""Blue Harvest"")",all,2006,2026,matches shown,4,2026-12-29
+Q303,"(""Rafaella"" OR ""Raffaella"" OR ""Stevenson"") AND (""Portland Fish Pier"" OR ""dragger"")",ME,2006,2015,matches shown,10,2026-12-29
+Q304,"""Barbara Stevenson"" AND (Rafael OR ""New Bedford"" OR ""sold"" OR ""last boat"")",ME,2006,2010,matches shown,8,2026-12-29
+Q305,"(""Carlos Rafael"" OR ""Codfather"") AND (""groundfish"" OR ""trawlers"") AND (""scrapped"" OR ""auction"")",all,2006,2026,matches shown,10,2026-12-29
+Q306,"(""permitless"" OR ""without permits"" OR ""hulls"") AND (""Carlos Rafael"" OR ""Blue Harvest"")",MA,2009,2026,matches shown,10,2026-12-29
+Q307,"(""Blue Harvest"" OR ""Carlos Rafael"") AND (""Moore"" OR ""Drake"" OR ""Rafaella"")",MA,2010,2026,matches shown,10,2026-12-29
+Q308,"""IMT Assetco"" OR (""Blue Harvest"" AND ""purchase agreement"")",MA,2016,2026,publisher returned no good matches,0,2026-12-29
+Q309,"(""Two Sons"" OR ""Two Friends"") AND (""bought out"" OR ""buyback"" OR scrap)",MA,1995,2003,matches shown,10,2026-12-29
+Q310,"(""trawler Two Sons"" OR ""dragger Two Sons"" OR ""the Two Sons"" OR ""vessel Two Sons"") AND ""fishing""",MA,1970,2010,matches shown,10,2026-12-29
+Q311,"(""Rosario Maletti"" OR ""Maletti"") AND (""Gloucester"" OR ""trawler"" OR ""Two Sons"")",MA,1968,2026,matches shown,10,2026-12-29
+Q312,"""Rosario Maletti"" OR ""Rosario Malette"" OR ""Rose Maletti""",all,1960,2026,matches shown,3,2026-12-29
+Q313,"(""Maletti"" OR ""Malleti"" OR ""Maletti"") AND (""Gloucester"" OR ""dragger"")",all,1995,2007,matches shown,10,2026-12-29
+Q315,"(""boat Two Sons"" OR ""trawler Two Sons"" OR ""vessel Two Sons"")",all,1972,2026,matches shown,10,2026-12-29
+Q316,"(""Rosario Maleti"" OR ""Rosario Maletti"" OR ""Maleti"" OR ""Maletii"") AND Gloucester",all,1993,2002,matches shown,10,2026-12-29
+Q317,"(""Rosario Maleti"" OR ""Rosario Militello"" OR ""Rosario Mallette"") AND (""Gloucester"" OR ""trawler"")",all,1995,2026,publisher returned no good matches,0,2026-12-29
+Q318,"(""Lady Jennifer"" OR ""Lady Jenifer"") AND (""Gloucester"" OR ""Rosario"")",MA,1971,1999,matches shown,2,2026-12-29
+Q319,"""Lady Jennifer"" AND (trawler OR ""fishing boat"" OR ""fishing vessel"" OR dragger)",all,1971,1997,matches shown,10,2026-12-29
+Q320,"""533063"" AND (""Jennifer"" OR ""S Sue"" OR ""fishing"" OR ""Two Sons"")",all,1970,2026,matches shown,10,2026-12-29
+Q321,"""533063"" AND ""Lady Jennifer""",AL,1973-04-06,1973-05-02,matches shown,8,2026-12-29
+Q322,"""504715"" AND (""official"" OR ""number"" OR ""home port"")",TX,1965,1993,publisher returned no good matches,0,2026-12-29
+Q323,"""504715"" AND (""Golden"" OR ""oil screw"" OR ""Sarah"" OR ""Miss Perri"")",all,1964,1996,matches shown,10,2026-12-29
+Q324,"""504715"" AND (""Miss Perri"" OR ""Miss Perry"" OR ""Miss Peri"")",all,1965,1981,matches shown,2,2026-12-29
+Q325,"""504715"" AND (""Sarah"" OR ""Oil Screw"" OR ""authorized"" OR ""ordered"")",all,1974-12-04,1988-06-30,matches shown,10,2026-12-29
+Q326,"(""504715"" OR ""504 715"" OR ""5047l5"" OR ""5047I5"")",RI,1974-11-01,1993-12-30,publisher returned no good matches,0,2026-12-29
+Q327,"""504715""",MA,1974-11-01,1982-12-31,matches shown,4,2026-12-29
+Q329,"(""Sarah Marie"" OR ""Sara Marie"") AND (""Point Judith"" OR Galilee OR ""Hospital Trust"")",all,1974,1987,matches shown,10,2026-12-29
+Q330,"(""Sarah Marie"" OR ""Sara Marie"") AND (""New Bedford"" OR ""trawler"" OR lobster)",MA,1975,1989,matches shown,10,2026-12-29
+Q331,"(""new bedford star"" OR ""bedford star fisheries"") AND (sea OR fishing OR trawler)",all,1986,2010,matches shown,10,2026-12-29
+Q332,"(""new bedford star"" OR ""new bedford-star"") AND (""sunk"" OR ""salvage"" OR ""seized"")",all,1984,2007,matches shown,4,2026-12-29
+Q333,"(""Hospital trust"" OR ""Point Judith"") AND (""Sarah Marie"" OR ""Sarah-Marie"")",RI,1970,1991,publisher returned no good matches,0,2026-12-29
+Q334,"(""Golden Greek I"" OR ""Golden Greek 1"" OR ""Golden Greek"") AND (""First Pennsylvania"" OR ""Flamos"")",all,1974,1980,matches shown,23,2026-12-29
+Q335,"(""oil screw"" OR ""Coast Guard registrations"") AND (""Sarah Marie"" OR ""SARAH MARIE"" OR ""Golden Greek I"")",all,1974,1984,matches shown,10,2026-12-29
+Q336,"""Sarah Marie"" OR ""Golden Greek I""",PA,1977-01-04,1977-01-04,matches shown,1,2026-12-29
+Q337,"(""Hurricane Luis"" OR ""Hurricane Marilyn"") AND (""Falcon II"" OR ""Falcon 2"" OR Fajardo)",all,1995-09-04,1996-01-01,matches shown,10,2026-12-29
+Q338,"(""Falcon II"" OR ""Falcon 2"" OR ""Falcon ll"") AND (""Fajardo"" OR ""Hurricane Luis"")",all,1995-09-01,1996-01-18,matches shown,10,2026-12-29
+Q339,"(""Falcon II"" OR ""Falcón II"") AND (""Fajardo"" OR ""encalló"" OR ""San Juan"")",all,1995-09-02,1995-12-25,matches shown,4,2026-12-29
+Q340,"(""Doxsie"" OR ""Doxie"" OR ""Doxsee"" OR ""Doxey"") AND (""Girls"")",VA,1975-03-01,1975-04-20,matches shown,10,2026-12-29
+Q341,"(""Doxsee Girl"" OR ""Doxsee Girls"" OR ""Doxie Girl"" OR ""Doxey Girl"")",all,1975,1977,matches shown,10,2026-12-29
+Q342,"""530135"" OR ""Doxsee Girls""",NY,1965,1975,matches shown,8,2026-12-29
+Q344,"(""Deco V"" OR ""Deco 5"" OR ""Deco Five"") AND (sank OR sinking)",all,1980-03-01,1980-05-01,matches shown,1,2026-12-29
+Q345,"(""Hereford Inlet"" OR ""Wildwood"" OR ""Cape May"") AND (""fishing boat"" OR ""trawler"") AND ""sank""",all,1980-03-01,1980-04-05,matches shown,9,2026-12-29
+Q346,"(""sinking"" OR ""sank"" OR ""capsized"") AND ""Coast Guard"" AND (""boat"" OR ""trawler"")",NJ,1980-03-18,1980-03-21,matches shown,6,2026-12-29
+Q347,"(""Decco"" OR ""Deco"" OR ""Deco V"" OR ""DeKo"") AND ""Coast Guard""",all,1980-03-14,1980-03-28,matches shown,10,2026-12-29
+Q348,"(""Decco"" OR ""Duzich"" OR ""Deco"" OR ""Scallop King"") AND ""sank""",VA,1980-01-07,1980-01-21,matches shown,10,2026-12-29
+Q349,"(""Deco XXV"" OR ""Decco XXV"" OR ""Deco 25"" OR ""Decco 25"")",all,1979,1982,matches shown,10,2026-12-29
+Q350,"(""Nordstrom"" OR ""Nordstorm"" OR ""Scotty"") AND (""sank"" OR ""trawler"")",all,1981-12-12,1981-12-20,matches shown,10,2026-12-29
+Q351,"""Nordstrom"" AND (""Block Island"" OR ""fishing boat"" OR ""Coast Guard"" OR ""trawler"")",all,1981-12-13,1981-12-28,matches shown,10,2026-12-29
+Q353,"(""Capt Lawrence"" OR ""Captain Lawrence"") AND (grounded OR ""aground"")",all,1980-08-01,1980-09-02,matches shown,2,2026-12-29
+Q354,"(""Capt Lawrence"" OR ""Captain Lawrence"" OR ""Capt Laurence"" OR ""Captain Laurence"") AND ""Jamestown""",all,1980-08-09,1980-11-30,matches shown,6,2026-12-29
+Q355,"(""Deco XXV"" OR ""Decco XXV"" OR ""scalloper"" OR ""Duzich"") AND ""raised""",VA,1980-01-09,1980-04-01,matches shown,4,2026-12-29
+Q356,"(""Duzich"" OR ""Scallop King"") AND (salvage OR collision OR damage)",VA,1980-01-10,1980-09-01,matches shown,5,2026-12-29
+Q357,"(""Nancy Anne"" OR ""Nancy Ann"" OR ""Deco XXV"") AND (""Sewells"" OR ""salvage"")",VA,1980-01-10,1980-12-30,matches shown,1,2026-12-29
+Q358,"(""sunken"" OR ""salvaged"" OR ""salvage"" OR ""refloated"") AND ""trawler""",VA,1980-01-09,1980-03-05,matches shown,10,2026-12-29
+Q361,"(""Jackson Seafood"" OR ""Sue C"") AND (salvaged OR raised OR salvaging)",VA,1980-03-01,1982-07-15,matches shown,10,2026-12-29
+Q362,"(""Sue C"" OR ""Sue II"") AND (""salvage"" OR ""trawler"" OR ""scallop"")",all,1980-02-29,1982-07-15,matches shown,10,2026-12-29
+Q363,"(""Deco XXV"" OR ""Decco XXV"")",all,1980-01-10,1980-12-31,matches shown,4,2026-12-29
+Q364,"(""Sue C"" OR ""Sue II"") AND (salvage OR ""scallop"")",VA,1980-02-29,1981-11-30,matches shown,1,2026-12-29
+Q365,"(""Marlu"" OR ""Mar Lu"" OR ""Master Jim"") AND (scuttled OR ""reef"")",all,1985,2009,matches shown,10,2026-12-29
+Q366,"""Marlu"" AND (boat OR vessel OR trawler OR fishing)",all,1999-11-20,2000-02-29,matches shown,5,2026-12-29
+Q367,"(""grounded"" OR ""stranded"" OR ""aground"") AND (""fishing vessel"" OR ""fishing boat"")",MA,1999-11-24,1999-12-05,matches shown,7,2026-12-29
+Q368,"(""Marlu"" OR ""Mar Lu"") AND (trawler OR dragger OR ""scalloper"")",MA,1983,2005,matches shown,9,2026-12-29
+Q369,"""Marlu"" AND (""boat"" OR ""vessel"" OR ""scallop"" OR ""fishing"")",MA,1985,2003,matches shown,10,2026-12-29
+Q370,"""Marlu""",MA,1994-12-13,1994-12-13,matches shown,8,2026-12-29
+Q371,"(""Barroquiero"" OR ""Barroquero"" OR ""Barroqueiro"") AND (New Bedford OR trawler)",MA,1979,2008,matches shown,10,2026-12-29
+Q372,"(""WBL5999"" OR ""617966"") AND (boat OR vessel OR Destiny)",all,1980,2026,matches shown,10,2026-12-29
+Q373,"(""Tina and Vina"" OR ""Tina Vina"" OR ""Destiny"") AND (""Fidalgo"" OR ""Bonansa"")",MA,1980,2004,matches shown,10,2026-12-29
+Q374,"(""MarLu"" OR ""Mar Lu"" OR ""Captain Lawrence"") AND (rescued OR aground)",all,1999-11-25,1999-11-30,matches shown,1,2026-12-29
+Q375,"(""deco"" OR ""nancy"" OR ""nanci"") AND (""scallop boat"" OR ""fishing vessel"")",VA,1980-08-01,1980-09-03,publisher returned no good matches,0,2026-12-29
+Q376,"""Nancy"" AND (""trawler"" OR ""fishing boat"" OR ""scalloper"" OR ""scallop"")",VA,1980-08-01,1980-09-05,matches shown,10,2026-12-29
+Q377,"(""Donald Stuart Ross"" OR ""Donald Stewart Ross"" OR ""Trojan"") AND (dragger OR trawler)",all,1979-11-27,1980-02-05,matches shown,10,2026-12-29
+Q378,"""Donald Stuart Ross"" OR ""Donald Stewart Ross""",MA,1960,2008,publisher returned no good matches,0,2026-12-29
+Q379,"(""Donald Stuart Ross"" OR ""Donald Stewart Ross"") AND (""boat"" OR ""fishing"")",all,1960,2000,matches shown,5,2026-12-29
+Q380,"(""Nancy"" OR ""Nanci"") AND (""scallop"" OR ""scalloper"")",NC,1980-08-01,1980-09-10,matches shown,10,2026-12-29
+Q381,"(""Carrell Daniels"" OR ""Carroll Daniels"" OR ""Carrel Daniels"") AND (trawler OR ""Nancy"")",all,1970,1992,matches shown,10,2026-12-29
+Q382,"(""Nancy"" AND ""Cape Henry"") AND (""sank"" OR ""rescued"" OR ""sinking"")",all,1980-08-01,1980-09-03,publisher returned no good matches,0,2026-12-29
+Q383,"(""scalloper"" OR ""scallop boat"" OR ""fishing boat"") AND (rescued OR sank) AND ""Coast Guard""",VA,1980-08-01,1980-08-31,matches shown,6,2026-12-29
+Q384,"(""Doxsee Girls"" OR ""Doxsee Girl"" OR ""Doxsie Girls"" OR ""Doxie Girls"")",all,1967,1974,matches shown,7,2026-12-29
+Q385,"(""Doxsee"" OR ""Doxsie"") AND (""sea clam"" OR ""clam boat"" OR ""dredge"")",NY,1965,1975,matches shown,10,2026-12-29
+Q386,"(""Ericeira Fish"" OR ""Ericeira Fishing"" OR ""Ericeira fisheries"" OR ""Tina and Vina"")",all,1979,2012,matches shown,10,2026-12-29
+Q387,"""92-10434"" OR ""Tina and Vina"" OR ""Ericeira Fishing""",MA,1992-06-30,1994-06-30,matches shown,3,2026-12-29
+Q388,"(""Tina Vina"" OR ""Tina & Vina"" OR ""Ericeira Fishing"" OR ""Tina and Vina"") AND ""vessel""",MA,1979,1999,matches shown,4,2026-12-29
+Q389,"(""western-rigged"" OR ""western rig"" OR ""western rigged"" OR ""western rigging"") AND ""steel"" AND ""vessel""",MA,1967,2009,matches shown,10,2026-12-29
+Q390,"(""western rigged"" OR ""western-rig"" OR ""western rig"") AND (""united states marshal"" OR ""marshal"") AND ""vessel""",MA,1966,2009,matches shown,23,2026-12-29
+Q391,"""KsarAR"" OR ""ANDMAC"" OR ""WCF8384"" OR ""WCY9986""",MA,1987,2026,matches shown,10,2026-12-29
+Q392,"""KsarAR""",MA,1985,2026,publisher returned no good matches,0,2026-12-29
+Q394,"(""Tucker Roy Marine"" OR ""Tucker-Roy"") AND (scrap OR wreck OR ""boat"")",MA,1998,2026,matches shown,9,2026-12-29
+Q395,"(""Rose and Pat"" OR ""Rose & Pat"") AND (""fishing"" OR ""trawler"" OR ""dragger"")",MA,1972,1994,matches shown,10,2026-12-29
+Q396,"""555196"" AND (""vessel"" OR ""New Bedford"" OR ""fishing"" OR ""ship"")",MA,1953,2026,matches shown,5,2026-12-29
+Q397,"(""trawler Triumph"" OR ""fishing vessel Triumph"" OR ""dragger Triumph"" OR ""fishing boat Triumph"")",all,1973,1987,matches shown,10,2026-12-29
+Q398,"""Triumph"" AND ""Patricia Marie""",all,1976-10-20,1976-12-01,matches shown,9,2026-12-29
+Q399,"(""Army T-boat"" OR ""former Army"" OR ""ex army"") AND (""trawler"" OR dragger) AND ""steel""",MA,1969,1986,matches shown,3,2026-12-29
+Q400,"(""Army T"" OR ""army t-boat"" OR ""army transport"") AND (""dragger"" OR ""converted"") AND ""vessel""",RI,1965,1987,publisher returned no good matches,0,2026-12-29
+Q402,"(""Triumph"" OR ""triumph’s"") AND (""disabled"" OR ""towed"" OR ""Coast Guard"")",MA,1983-12-28,1984-01-07,matches shown,10,2026-12-29
+Q403,"""Nancy Lee"" AND (""Shannon"" OR ""Triumph"") AND (fishing OR trawler OR dragger)",MA,1973,1987,matches shown,5,2026-12-29
+Q404,"(""And Mac"" OR ""Andmac"") AND (""dragger"" OR ""Trawler"" OR ""Fairhaven"")",MA,1997,2012,matches shown,10,2026-12-29
+Q405,"""Andmac"" AND (fisheries OR ""New Bedford"" OR Ingham)",all,1995,2026,matches shown,4,2026-12-29
+Q406,"(""Kristy & Sandra"" OR ""Kristy and Sandra"") AND (boat OR vessel OR fishing)",all,1990,2026,matches shown,10,2026-12-29
+Q407,"(""Kristy & Sandra"" OR ""Kristy and Sandra"")",MA,1988,2026,matches shown,10,2026-12-29
+Q408,"(""Albert Ross"" OR ""WN2247"") AND (trawler OR ""fishing vessel"" OR dragger)",MA,1994,2026,publisher returned no good matches,0,2026-12-29
+Q409,"""Susie S"" AND (dragger OR Fairhaven OR ""fishing vessel"" OR trawler)",MA,1975,2006,matches shown,20,2026-12-29
+Q410,"(""291259"" OR ""291 259"") AND (""Susie"" OR ""vessel"" OR ""Blount"")",all,1960,2026,matches shown,10,2026-12-29
+Q411,"""291259"" AND (""Susie"" OR ""vessel"" OR ""Blount"")",MA,1960,2026,matches shown,15,2026-12-29
+Q412,"(""Corvo II"" OR ""Corvo 2"") AND (""New Bedford"" OR sinking OR trawler)",all,1989,2026,matches shown,10,2026-12-29
+Q413,"""Corvo II"" AND (""New Bedford"" OR fishing OR Fairhaven)",MA,1991,2026,publisher returned no good matches,0,2026-12-29
+Q415,"(""Fedelsono"" OR ""Fedel Sono"") AND (""trawler"" OR ""fishing"" OR ""dragger"")",all,1963,1995,publisher returned no good matches,0,2026-12-29
+Q416,"(""Fedelsono"" OR ""Fedelson"")",MA,1972,1996,publisher returned no good matches,0,2026-12-29
+Q417,"(""fishing vessel Tern"" OR ""trawler Tern"" OR ""dragger Tern"" OR ""F/V Tern"")",all,1961,1977,matches shown,10,2026-12-29
+Q418,"""Tern"" AND (dragger OR trawler OR ""shrimp boat"") AND ""Portland""",ME,1963,1975,matches shown,10,2026-12-29
+Q419,"""Tern"" AND (""Thomas Jordan"" OR ""John Stock"" OR ""John R Stock"")",ME,1962,1987,matches shown,9,2026-12-29
+Q420,"(""dragger Tern"" OR ""trawler Tern"" OR ""Tern of Portland"" OR ""shrimper Tern"")",ME,1960,1984,matches shown,20,2026-12-29
+Q421,"(""trawler Tern"" OR ""dragger Tern"" OR ""shrimper Tern"" OR ""fishing boat Tern"")",ME,1961,1976,matches shown,2,2026-12-29
+Q422,"(""Ellen J"" OR ""Ellen-J"") AND (trawler OR dragger OR shrimper)",ME,1962,1980,matches shown,6,2026-12-29
+Q423,"""Tern"" AND ""steel"" AND (""Blount"" OR ""trawler"" OR dragger)",RI,1962,1966,matches shown,6,2026-12-29
+Q424,"(""Thomas Jordan"" OR ""Tom Jordan"") AND (""shrimp"" OR dragger OR trawler)",ME,1963,1974,matches shown,10,2026-12-29
+Q425,"(""John Steck"" OR ""John R Steck"" OR ""Jack Steck"") AND (""Montauk"" OR fishing)",NY,1956,1975,matches shown,14,2026-12-29
+Q426,"""Tern"" AND ""Steck"" AND (""Montauk"" OR trawler OR dragger)",NY,1961,1974,matches shown,4,2026-12-29
+Q427,"(""F/V Albert Ross"" OR ""vessel Albert Ross"" OR ""dragger Albert Ross"" OR ""trawler Albert Ross"")",all,1962,2026,publisher returned no good matches,0,2026-12-29
+Q428,"""Tiger Rose"" AND (""trawler"" OR ""Yucatan"" OR ""seized"")",MA,1981,1999,matches shown,10,2026-12-29
+Q429,"""544699"" AND (vessel OR ""Tiger Rose"" OR Yucatan)",all,1970,2026,matches shown,10,2026-12-29
+Q430,"""Tiger Rose"" AND (""auction"" OR ""marshal"" OR ""forfeiture"")",MA,1981,1987,matches shown,10,2026-12-29
+Q432,"""Tiger Rose"" AND (""sold"" OR ""East Boston"" OR ""auction"")",MA,1983-01-10,1997-12-31,matches shown,10,2026-12-29
+Q433,"(""Tiger Rose"" OR ""Yucatan"") AND (""544699"" OR WYZ8625)",all,1971,1990,matches shown,1,2026-12-29
+Q434,"""Tiger Rose"" AND (""trawler"" OR ""fishing vessel"" OR ""dragger"")",all,1983,2009,matches shown,8,2026-12-29
+Q435,"(""Yucatan"" AND ""Tiger Rose"")",all,1972,1986,matches shown,9,2026-12-29
+Q436,"""Tiger Rose"" AND (""Coast Guard"" OR ""trawler"")",MA,1981-10-27,1981-10-30,matches shown,10,2026-12-29
+Q437,"""Tiger Rose"" AND (""Wilbar"" OR ""New Jersey"" OR ""544699"")",NJ,1980,1984,matches shown,10,2026-12-29
+Q438,"(""western rig"" OR ""western rigged"") AND (""sale"" OR ""vessel"") AND ""steel""",ME,1952,2006,matches shown,20,2026-12-29
+Q439,"(""western rig"" OR ""western rigged"") AND ""steel""",ME,1952,2006,matches shown,10,2026-12-29
+Q440,"(""Rachel and Heidi"" OR ""Rachel & Heidi"") AND (""auction"" OR trawler OR dragger)",ME,1980,2005,matches shown,10,2026-12-29
+Q441,"(""western rigged"" OR ""western rig"") AND (""dragger"" OR ""trawler"")",RI,1958,2007,matches shown,2,2026-12-29
+Q442,"(""Fedelsono"" OR ""towed"" OR ""disabled"") AND (""Gloucester"" OR ""Cape Ann"")",MA,1984-04-21,1984-04-25,matches shown,5,2026-12-29
+Q443,"(""western rigged"" OR ""western rig"") AND (""steel"" OR trawler OR ""dragger"")",CT,1956,2009,matches shown,10,2026-12-29
+Q444,"(""Eurojoy"" OR ""F/V New England"") AND (""wreck"" OR ""salvaged"" OR ""photograph"")",MA,1990,2005,matches shown,4,2026-12-29
+Q445,"(""western rig"" OR ""western rigged"") AND (""sale of vessel"" OR ""stern trawler"" OR ""stern dragger"")",NY,1958,2015,publisher returned no good matches,0,2026-12-29
+Q446,"(""hang"" OR ""hangs"" OR ""hangup"" OR ""snagged"") AND ""Stellwagen""",MA,1968,2007,matches shown,10,2026-12-29
+Q447,"(""fishermen’s hangs"" OR ""dragger hangs"" OR ""hang numbers"" OR ""hang book"")",MA,1960,2011,matches shown,10,2026-12-29
+Q448,"""Stellwagen"" AND (""unknown wreck"" OR ""uncharted wreck"" OR ""unidentified wreck"")",all,1965,2009,publisher returned no good matches,0,2026-12-29
+Q449,"""Stellwagen"" AND (""snagged their nets"" OR ""net caught"" OR ""lost their nets"" OR ""snagged a wreck"")",all,1965,2009,matches shown,10,2026-12-29
+Q450,"""Stellwagen"" AND (""wreck chart"" OR ""hangs"" OR ""wrecks"") AND (""Loran"" OR ""fasteners"")",MA,1960,2009,matches shown,10,2026-12-29
+Q452,"(""wreck numbers"" OR ""wreck charts"" OR ""wreck positions"") AND (""Boston"" OR ""Stellwagen"")",MA,1960,2009,matches shown,10,2026-12-29
+Q453,"(""our wreck book"" OR ""wreck book"" OR ""wreck numbers"") AND ""Soares""",MA,1980,2010,matches shown,4,2026-12-29
+Q454,"""Charley Soares"" AND (""Stellwagen"" OR ""Massachusetts Bay"" OR ""wrecks"")",MA,1998-03-24,1998-12-31,matches shown,10,2026-12-29
+Q455,"""Charley Soares"" AND (""Stellwagen"" OR ""Massachusetts Bay"" OR ""Boston wrecks"")",MA,1970,2022,matches shown,10,2026-12-29
+Q456,"""Charley Soares"" AND ""Stellwagen"" AND (""wreck"" OR ""wrecks"" OR ""Loran"")",MA,1975,2015,matches shown,10,2026-12-29
+Q457,"(""Codger Jarfish"" OR ""Roger Jarvis"") AND (""wreck"" OR ""wrecks"" OR ""hang"")",MA,1967,2015,matches shown,10,2026-12-29
+Q458,"(""Codger Jarfish"" OR ""Roger Jarvis"") AND (""wreck book"" OR ""log book"" OR ""logbook"")",MA,1970,2026,matches shown,3,2026-12-29
+Q459,"(""Codger Jarfish"" OR ""Roger Jarvis"") AND (""wreck"" OR ""wrecks"") AND ""Stellwagen""",MA,1970,2016,matches shown,10,2026-12-29
+Q460,"(""Charley Soares"" OR ""Roger Jarvis"") AND (""dragger"" OR ""wreck"" OR ""wrecks"")",MA,1992-04-27,1992-06-30,matches shown,6,2026-12-29
+Q461,"(""wreck hunting"" OR ""wreck numbers"") AND (""Jarvis"" OR ""Soares"" OR ""Stellwagen"")",MA,1970,2009,matches shown,10,2026-12-29
+Q462,"(""New England Rod and Reel"" OR ""New England Rod & Reel"") AND (""wreck"" OR ""Jarvis"" OR ""Coleman"")",all,1988,1996,matches shown,10,2026-12-29
+Q463,"""New England Rod"" AND (""wreck fishing"" OR ""wrecks"" OR ""tim coleman"")",MA,1989,1995,matches shown,10,2026-12-29
+Q464,"""New England Rod"" AND (""Tim Coleman"" OR ""Roger Jarvis"" OR ""wreck fishing"")",all,1989,1996,matches shown,2,2026-12-29
+Q465,"""Rod and Reel"" AND (""wreck fishing"" OR ""Cod fishing"")",MA,1990-08-01,1991-12-15,matches shown,10,2026-12-29
+Q466,"""New England Rod & Reel"" AND (""producer"" OR ""host"" OR ""wrote"")",MA,1989-01-01,1992-12-31,matches shown,10,2026-12-29
+Q467,"(""host of New England Rod"" OR ""producer of New England Rod"" OR ""New England Rod and Reel Show"" OR ""New England Rod and Reel television"")",all,1984,2000,matches shown,10,2026-12-29
+Q468,"""New England Rod and Reel"" AND ""codfish""",all,1989,1993,matches shown,3,2026-12-29
+Q469,"(""Dan Samey"" OR ""Dan Sarney"" OR ""Dan Sarvey"") AND (""fishing"" OR ""rod"")",MA,1982,2008,matches shown,2,2026-12-29
+Q470,"""Dan Sarney"" OR ""Daniel Sarney"" OR ""Dan Sarney"" OR ""Don Sarney""",MA,1977,2026,matches shown,10,2026-12-29
+Q471,"(""rod & reel"" OR ""rod and reel"") AND (""Sarney"" OR ""Sarno"" OR ""Carney"")",MA,1988,1996,matches shown,10,2026-12-29
+Q472,"""New England Rod"" AND (""Sarney"" OR ""Samey"" OR ""Carney"")",all,1988,1996,matches shown,10,2026-12-29
+Q473,"""Sarney"" AND ""Pembroke"" AND (""sports"" OR ""host"" OR ""Daniel"")",MA,1980,2009,matches shown,10,2026-12-29
+Q474,"(""Don Sarney"" OR ""Donald Sarney"" OR ""Don Samey"") AND (""reel"" OR ""television"")",all,1983,2026,matches shown,10,2026-12-29
+Q475,"""New England Rod & Reel""",ME,1991-11-01,1991-11-24,publisher returned no good matches,0,2026-12-29
+Q476,"""New England Rod""",MA,1991-10-22,1991-11-24,matches shown,10,2026-12-29
+Q477,"""New England Rod & Reel""",ME,1990-10-04,1990-10-19,matches shown,1,2026-12-29
+Q478,"(""New England Rod"" OR ""rod and reel"") AND (""fishing wrecks"" OR ""wreck fishing"" OR ""cod fishing"")",NH,1990-07-01,1991-12-25,publisher returned no good matches,0,2026-12-29
+Q479,"""New England Rod"" AND (""wreck fishing"" OR ""Massachusetts Bay"" OR ""cod fishing"")",all,1990-08-01,1991-12-31,matches shown,2,2026-12-29
+Q480,"""Don Sarney"" AND (fishing OR ""host"" OR ""fisherman"")",MA,1986,2002,matches shown,10,2026-12-29
+Q481,"""Don Sarney"" OR ""Dan Sarney""",MA,1991-08-01,1991-08-15,matches shown,1,2026-12-29
+Q482,"""Don Sarney"" AND (""series"" OR ""show"" OR ""television"")",MA,1985,2001,matches shown,10,2026-12-29
+Q483,"""Don Sarney""",MA,1989-04-17,1989-04-17,matches shown,2,2026-12-29

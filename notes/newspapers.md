@@ -1,10 +1,24 @@
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 27, 2026.** The Stellwagen trawler remains unidentified. Three sources could help date the wreck. We’re looking for records of a steamer search, five fishing charts and a Coast Guard chart. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [475-boat comparison](comparison.md) remains paused.
+**AI analysis awaiting human review · December 29, 2026.** The Stellwagen trawler remains unidentified. We’re looking for earlier traces in a steamer search, five fishing charts, a Coast Guard chart and a television program. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [original 475](comparison.md) retain their scores. Search the [expanded index](https://titaniumshovel.github.io/project-salvage/census/) for a name or number.
 
 Jump to the [1982 discovery](#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](#where-sweet-sue-sank-after-a-tow), [1980s sonar search](#other-wrecks-in-the-search-for-portland), [1990 charts](#five-charts-of-massachusetts-bay), [Weymouth photograph](#the-weymouth-yard-photo), [*Challenge* register entry](#how-long-was-challenge), [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
 
 The links open specific pages. Some require library or subscriber access. Search results can mix several stories, editions and wire copies. Each link points to the page used for that claim. A single newspaper account can suggest a record worth finding.
+
+## Fairhaven sale records
+
+Two numbered auction notices give the fishing layout directly. The [1995 notice for *Susie S.*](../analysis/press/README.md#f075) describes a 62 ft welded steel western-rigged stern trawler, 291259. The [1989 notice for *Rose & Pat*](../analysis/press/README.md#f066) describes a 61.8 ft steel western-rigged stern dragger, 555196. Neither establishes final disposition. A dated picture, sale return or shipyard record could resolve one of the name changes.
+
+[Read the 92 findings and citations](../analysis/press/README.md) · [Inspect the 135 newspaper pages by reference](../analysis/press/newspaper-evidence.csv) · [See the search terms and date ranges](../analysis/press/newspaper-queries.csv). Some pages were available only as previews or text. The record describes what was visible.
+
+## The missing television episode
+
+**Reported by one columnist.** On [November 24, 1991](https://www.newspapers.com/image/1308578747/), Charley Soares recalled Roger Jarvis and Tim Coleman on *New England Rod and Reel* the previous fall. These fishermen worked with records of places where draggers snagged gear. We infer fall 1990 from his wording. Soares also wrote about a trip to *Pinthis*. We can’t connect that trip to the program.
+
+**Confirmed schedule entries.** The [October 12, 1990 listing](https://www.newspapers.com/image/1310636204/) carries the program under SCNE. A [November 7, 1991 listing](https://www.newspapers.com/image/1356789177/) under SC marks a rerun. Neither identifies guests. We have no recording or evidence that either broadcast showed this wreck.
+
+**What would help.** A tape label, station log or guest list naming Jarvis or Coleman could identify the right episode. Fishermen’s original logs, the book notes and the magazine charts are separate sources. [Read the reporting and broadcast checks](../analysis/press/README.md#f087).
 
 ## Other wrecks in the search for Portland
 
@@ -77,13 +91,13 @@ The [New Bedford Port Society](https://nbportsociety.org/irene-and-hilda/) descr
 
 ### Three boats in one family
 
-**Reported by the owners.** In [*National Fisherman*, April 1975, p. 10-C](https://archive.org/download/nf-1975-04.v-55n-12-apr-75-ocr/page/n73/mode/1up), Henry S. Galus interviewed the Rebello brothers about three boats bearing their wives’ names. The photograph on that page shows the third boat. The [1975 US fleet list, table 19, p. 29, rows 216–217](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=29) lists the two steel boats separately.
+**Reported by the owners.** In [*National Fisherman*, April 1975, p. 10-C](https://archive.org/download/nf-1975-04.v-55n-12-apr-75-ocr/page/n73/mode/1up), Henry S. Galus interviewed the Rebello brothers about three boats bearing their wives’ names. The photograph on that page shows the third boat.
 
 | Which boat? | What the sources show |
 | --- | --- |
 | *Irene and Hilda*, 1964 | The [May 13 launch report](https://www.newspapers.com/image/1260439317/) credits Leonard Nix and gives 72 ft. The [July 16 arrival photograph and story](https://www.newspapers.com/image/1260466870/) give 73 ft, a 20 ft beam, an 8 ft draft and a forward pilothouse. The [1965 fleet recap](https://www.newspapers.com/image/1261232979/) repeats the yard and 73 ft. The brothers described this earlier boat as a wooden side trawler. |
-| *Irene and Hilda*, 1971, **530797** | This is the 1980 loss. The fleet list and [federal register, record 157425](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip) give 70 ft. The owners’ account and the 1980 and 1982 press reports give 77 ft. The owners described towing astern and bringing the net up the side. |
-| *Irene and Hilda II*, **505291** | The owners described converting an 80 ft Gulf shrimper to haul over the stern. The [Neptune drum and wire winch](trade-evidence.md#other-period-fittings) belong to this boat. The fleet list gives 119 gross tons, compared with 102 for 530797. |
+| *Irene and Hilda*, 1971, **530797** | This is the 1980 loss. The [federal register, record 157425](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip) gives 70 ft. The owners’ account and the 1980 and 1982 press reports give 77 ft. The owners described towing astern and bringing the net up the side. |
+| *Irene and Hilda II*, **505291** | The owners described converting an 80 ft Gulf shrimper to haul over the stern. The [Neptune drum and wire winch](trade-evidence.md#other-period-fittings) belong to this boat. |
 
 **Inferred link to the earlier boat.** [Merchant Vessels of the United States, 1965, p. 308](https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=314) records *Irene & Hilda*, **295691**, built in St. Augustine in 1964. She measured 63.8 ft in the register with a breadth of 19.9 ft and a hull depth of 8 ft. Y8091 lines 504 and 17663 carry that number on a wooden vessel under later name variants. The July article does not print the number. Hull depth and draft are different measurements.
 

@@ -1,0 +1,464 @@
+series_year,record,number,permit,name,home_state,principal_state,listed_ft,GT,hp,source
+1994,4801,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,4818,504330,310300,FRIEDA MARIE,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,4864,296351,310408,WENDY LYNN,NC,NC,66.0,59.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5052,526023,320276,CATERINA G,MA,MA,72.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5067,518436,320316,MARIE KIM,PA,MA,70.0,100.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5131,615635,320567,XIPHIAS,MA,MA,57.0,73.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5285,290358,330075,NARRAGANSETT,MA,MA,74.0,113.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5356,515194,330201,BLUE CHIP,VA,VA,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5363,572816,330213,STEPHANIE DEE,MA,RI,75.0,130.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5368,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5383,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5384,517339,330256,RIA DE AVEIRO,MA,MA,73.0,130.0,353,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5460,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5464,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5479,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5495,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5502,625859,330468,EDNA MAY,MA,RI,69.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5523,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5569,693587,330583,KATIE & MEG,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5658,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5714,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1994,5726,607687,410208,MISS QUALITY,NC,NC,78.0,159.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+1995,4879,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,4896,504330,310300,FRIEDA MARIE,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,4939,296351,310408,WENDY LYNN,NC,NC,66.0,59.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5115,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5131,518436,320316,MARIE KIM,PA,MA,70.0,100.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5196,615635,320567,XIPHIAS,MA,MA,57.0,73.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5343,290358,330075,NARRAGANSETT,MA,MA,74.0,113.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5411,515194,330201,BLUE CHIP,VA,VA,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5418,572816,330213,STEPHANIE DEE,MA,RI,75.0,130.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5423,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5437,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5438,517339,330256,RIA DE AVEIRO,MA,MA,73.0,130.0,353,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5513,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5517,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5532,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5548,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5555,625859,330468,EDNA MAY,MA,RI,69.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5576,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5619,693587,330583,KATIE & MEG,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5707,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5763,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1995,5775,607687,410208,MISS QUALITY,NC,NC,78.0,159.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+1996,5096,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5114,504330,310300,TRAWLER MISS POLLY,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5159,296351,310408,WENDY LYNN,NC,NC,66.0,59.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5332,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5348,518436,320316,MARIE KIM,NJ,NJ,70.0,100.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5412,615635,320567,XIPHIAS,MA,MA,57.0,73.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5563,290358,330075,NARRAGANSETT,MA,MA,74.0,113.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5627,515194,330201,TAMARA ALANE,NC,NC,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5632,572816,330213,STEPHANIE DEE,NY,MA,75.0,130.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5637,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5650,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5651,517339,330256,RIA DE AVEIRO,MA,MA,73.0,130.0,353,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5726,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5730,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5745,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5761,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5768,625859,330468,EDNA MAY,MA,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5788,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5830,693587,330583,KATIE & MEG,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5911,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5965,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1996,5977,607687,410208,TRAWLER FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+1997,4792,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,4809,504330,310300,TRAWLER MISS POLLY,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,4852,296351,310408,WENDY LYNN,NC,NC,66.0,59.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5013,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5027,518436,320316,MARIE KIM,NJ,NJ,70.0,100.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5089,615635,320567,XIPHIAS,MA,MA,57.0,73.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5234,290358,330075,NARRAGANSETT,MA,MA,74.0,113.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5294,515194,330201,TAMARA ALANE,NJ,NJ,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5300,572816,330213,STEPHANIE DEE,NJ,NJ,75.0,130.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5305,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5318,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5319,517339,330256,RIA DE AVEIRO,MA,MA,73.0,130.0,353,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5392,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5395,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5409,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5424,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5431,625859,330468,EDNA MAY,MA,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5451,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5493,693587,330583,NORTHERN LINN,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5573,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5629,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1997,5641,607687,410208,TRAWLER FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+1998,4393,581477,310241,NORTHERN EXPLORER,AK,AK,75.0,84.0,326,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4407,504330,310300,TRAWLER MISS POLLY,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4448,296351,310408,WENDY LYNN,NC,NC,66.0,59.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4539,1070208,310906,JERSEY PRINCESS,MA,MA,59.0,59.0,225,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4540,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4585,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4598,518436,320316,VICTORIA ELIZABETH,NJ,NJ,70.0,100.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4652,615635,320567,XIPHIAS,MA,MA,57.0,73.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4830,515194,330201,TAMARA ALANE,NJ,NJ,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4836,572816,330213,STEPHANIE DEE,NJ,NJ,75.0,130.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4839,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4851,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4852,517339,330256,RIA DE AVEIRO,MA,MA,73.0,130.0,353,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4918,612943,330384,GLOUCESTERMAN,MA,MA,79.0,131.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4921,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4933,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4946,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4951,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,4969,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,5004,693587,330583,NORTHERN LINN,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,5081,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,5132,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1998,5144,607687,410208,TRAWLER FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+1999,4621,504330,310300,TRAWLER MISS POLLY,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,4661,296351,310408,WENDY LYNN,NC,NC,66.0,69.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,4751,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,4799,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,4811,518436,320316,VICTORIA ELIZABETH,NJ,NJ,70.0,100.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,4863,615635,320567,XIPHIAS,MA,MA,57.0,73.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5049,515194,330201,TAMARA ALANE,NJ,NJ,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5055,572816,330213,STEPHANIE DEE,NJ,NJ,75.0,130.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5058,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5069,589806,330253,GALICIA,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5070,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5137,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5140,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5152,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5165,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5170,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5187,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5223,693587,330583,NORTHERN LINN,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5301,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5350,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+1999,5362,607687,410208,TRAWLER FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+2000,4982,504330,310300,TRAWLER MISS POLLY,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5022,296351,310408,WENDY LYNN,NC,NC,66.0,69.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5114,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5162,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5176,518436,320316,VICTORIA ELIZABETH,NJ,NJ,70.0,100.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5227,615635,320567,XIPHIAS,RI,RI,57.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5415,515194,330201,TAMARA ALANE,NJ,NJ,73.0,129.0,380,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5421,572816,330213,STEPHANIE DEE,NJ,NJ,75.0,130.0,525,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5425,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5437,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5438,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5505,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5508,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5520,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5533,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5538,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5554,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5590,693587,330583,NORTHERN LINN,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5672,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5723,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2000,5734,607687,410208,TRAWLER FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+2001,5036,504330,310300,TRAWLER MISS POLLY,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5077,296351,310408,TAMARA ALANE,NC,NC,66.0,69.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5170,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5217,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5230,518436,320316,VICTORIA ELIZABETH,NJ,NJ,70.0,100.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5280,615635,320567,XIPHIAS,RI,RI,57.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5470,572816,330213,STEPHANIE DEE,NJ,NJ,68.0,130.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5474,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5487,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5488,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5554,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5557,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5568,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5581,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5586,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5602,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5637,693587,330583,NORTHERN LINN,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5733,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5784,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2001,5795,607687,410208,TRAWLER FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+2002,5147,504330,310300,TRAWLER MISS POLLY,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5187,296351,310408,TAMARA ALANE,NC,NC,66.0,69.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5274,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5326,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5338,518436,320316,VICTORIA ELIZABETH,NJ,NJ,70.0,100.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5388,615635,320567,XIPHIAS,RI,RI,57.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5582,572816,330213,STEPHANIE DEE,NJ,NJ,68.0,130.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5586,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5599,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5600,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5666,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5669,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5680,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5692,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5696,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5712,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5746,693587,330583,NORTHERN LINN,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5847,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5898,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2002,5909,607687,410208,TRAWLER FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+2003,4976,504330,310300,TRAWLER MISS POLLY,NC,NC,72.0,66.0,42,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5015,296351,310408,TAMARA ALANE,NC,NC,66.0,69.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5100,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5166,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5178,518436,320316,MICHELLE K,NJ,NJ,92.0,149.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5226,615635,320567,MISS SONYA II,MA,MA,67.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5423,572816,330213,STEPHANIE DEE,NJ,NJ,68.0,130.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5427,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5440,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5441,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5506,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5509,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5519,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5531,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5535,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5551,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5585,693587,330583,NORTHERN LINN,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5699,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5748,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2003,5759,607687,410208,FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+2004,5019,504330,310300,EVA JOY,NJ,NJ,61.0,66.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5138,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5213,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5225,518436,320316,MICHELLE K,NJ,NJ,92.0,149.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5273,615635,320567,MISS SONYA II,MA,MA,67.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5421,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5478,572816,330213,SEA PRINCESS,NJ,NJ,68.0,130.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5482,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5495,589806,330253,GALICIA I,MA,MA,69.0,133.0,670,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5496,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5558,612943,330384,EDNA MAE,MA,MA,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5561,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5571,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5583,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5587,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5603,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5637,693587,330583,NORTHERN LINN,NY,NY,77.0,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5765,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5814,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2004,5825,607687,410208,FRIEDA MARIE INC,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+2005,4402,236105,241446,NARRAGANSETT,MA,MA,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5091,504330,310300,EVA JOY,NJ,NJ,61.0,66.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5201,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5300,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5312,518436,320316,MICHELLE K,NJ,NJ,92.0,149.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5358,615635,320567,MISS SONYA II,MA,MA,67.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5502,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5567,572816,330213,SEA PRINCESS,NJ,NJ,68.0,130.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5570,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5583,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5584,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5646,612943,330384,EDNA MAE,MA,MA,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5649,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5659,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5670,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5674,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5690,610842,330502,BRIDGOT DENISE,NC,NC,75.0,134.0,600,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5725,693587,330583,NORTHERN LINN,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5873,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5899,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5949,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2005,5959,607687,410208,FRIEDA MARIE,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+2006,4208,236105,241446,NARRAGANSETT,NJ,NJ,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,4989,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5082,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5094,518436,320316,MICHELLE K,NJ,NJ,92.0,149.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5137,615635,320567,MISS SONYA II,MA,MA,67.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5274,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5334,572816,330213,C GRANDMA,NJ,NJ,68.0,130.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5337,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5348,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5349,517339,330256,COMPETITION,MA,MA,73.0,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5411,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5414,615482,330389,SECOND GENERATION,NY,NY,76.0,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5424,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5436,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5440,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5489,693587,330583,NORTHERN LINN,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5619,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5657,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5707,597172,410194,EDWARD L MOORE,DE,ME,80.0,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2006,5717,607687,410208,FRIEDA MARIE,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+2007,4055,236105,241446,NARRAGANSETT,NJ,NJ,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,4824,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,4905,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,4917,518436,320316,MICHELLE K,NJ,NJ,92.0,149.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,4956,615635,320567,MISS SONYA II,MA,MA,67.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5087,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5142,572816,330213,C GRANDMA,NJ,NJ,68.0,130.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5145,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5157,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5158,517339,330256,COMPETITION,MA,MA,77.8,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5219,612943,330384,EDNA MAE,NY,NY,77.0,126.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5222,615482,330389,SECOND GENERATION,MA,MA,64.8,119.0,530,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5230,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5242,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5246,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5295,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5418,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5454,578725,410104,ILHA DO CORVO,MA,MA,75.0,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5502,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2007,5512,607687,410208,FRIEDA MARIE,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+2008,3869,236105,241446,NARRAGANSETT,NJ,NJ,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4628,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4674,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4705,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4755,615635,320567,MISS SONYA II,MA,MA,67.0,73.0,364,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4884,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4939,572816,330213,C GRANDMA,NJ,NJ,68.0,130.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4942,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4954,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,4955,517339,330256,COMPETITION,MA,MA,77.8,130.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,5022,546527,330415,MIDNIGHT SUN,MA,MA,68.0,91.0,650,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,5032,514457,330456,SOUTHERN CRUSADER,MA,MA,73.0,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,5036,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,5085,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,5200,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,5239,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,5286,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2008,5296,607687,410208,FRIEDA MARIE,NC,NC,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+2009,1721,MS6971AV,150900,JERSEY PRINCESS,MA,MA,41.4,34.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,3854,236105,241446,NARRAGANSETT,NJ,NJ,43.0,19.0,200,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4583,931872,310907,JERSEY PRINCESS II,MA,MA,58.0,58.0,360,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4628,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4659,526023,320276,CATERINA G,MA,MA,69.0,95.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4707,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4825,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4875,572816,330213,C GRANDMA,NJ,NJ,68.0,130.0,450,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4878,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4884,589806,330253,GALICIA I,NJ,NJ,68.3,109.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4954,514457,330456,SOUTHERN CRUSADER,MA,MA,72.8,130.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,4958,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,5004,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,5112,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,5137,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,5153,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,5197,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2009,5206,607687,410208,FRIEDA MARIE,NJ,NJ,78.0,159.0,550,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+2010,1568,MS6971AV,150900,JERSEY PRINCESS,MA,MA,41.4,34.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,4553,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,4627,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,4740,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,4788,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,4863,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,4907,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,5011,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,5035,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,5052,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2010,5096,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+2011,1393,MS6971AV,150900,JERSEY PRINCESS,MA,MA,41.4,34.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4326,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4397,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4505,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4548,585222,330221,IMMIGRANTE,MA,MA,75.0,145.0,520,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4615,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4657,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,675,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4761,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4783,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4802,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2011,4845,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+2012,1173,MS6971AV,150900,JERSEY PRINCESS,MA,MA,41.4,34.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2012,3901,1051185,310995,MIDNIGHT SUN,MA,MA,79.0,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2012,3965,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2012,4066,1029425,321107,TAMARA ALANE,NC,NC,78.0,69.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2012,4169,625859,330468,EDNA MAY,RI,RI,83.0,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2012,4303,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2012,4324,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2012,4343,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2012,4386,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+2013,1175,MS6971AV,150900,JERSEY PRINCESS,MA,MA,40.5,30.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4085,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4150,615635,320567,CATERINA G,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4257,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4364,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4401,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4499,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4520,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4542,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2013,4585,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+2014,1108,MS6971AV,150900,JERSEY PRINCESS I,MA,MA,40.5,30.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4002,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4065,615635,320567,BELLA SKY,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4170,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4274,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4309,693587,330583,ILHA BRAVA II,MA,MA,76.5,134.0,800,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4405,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4427,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4453,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2014,4495,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+2015,995,MS6971AV,150900,JERSEY PRINCESS I,MA,MA,40.5,30.0,250,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2015,3930,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2015,3992,615635,320567,BELLA SKY,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2015,4091,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2015,4192,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2015,4320,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2015,4342,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2015,4369,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2015,4409,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+2016,3921,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+2016,3984,615635,320567,BELLA SKY,MA,MA,67.0,87.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+2016,4085,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+2016,4184,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+2016,4310,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+2016,4332,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+2016,4362,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+2016,4402,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+2017,3648,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+2017,3705,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+2017,3803,1029425,321107,TAMARA ALANE,NC,NC,78.10000000000001,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+2017,3896,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+2017,4017,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+2017,4039,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+2017,4070,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+2017,4108,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+2018,3670,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+2018,3730,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+2018,3827,1029425,321107,TAMARA ALANE,NC,NC,78.10000000000001,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+2018,3925,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+2018,4044,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+2018,4065,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+2018,4097,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+2018,4138,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+2019,3646,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+2019,3704,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+2019,3800,1029425,321107,TAMARA ALANE,NC,NC,78.10000000000001,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+2019,3895,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+2019,4014,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+2019,4035,1038917,330904,SOUTHERN CRUSADER II,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+2019,4066,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+2019,4105,597172,410194,EDWARD L MOORE,MA,MA,79.9,159.0,625,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+2020,3603,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+2020,3657,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+2020,3753,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+2020,3846,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+2020,3962,1040383,330873,BRIDGOT DENISE,NC,NC,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+2020,3983,1038917,330904,ALLAGASH,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+2020,4014,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+2021,3609,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+2021,3659,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+2021,3755,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+2021,3845,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+2021,3957,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+2021,3978,1038917,330904,ALLAGASH,MA,MA,81.0,123.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+2021,4008,578725,410104,ILHA DO CORVO,MA,MA,74.8,151.0,760,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+2022,3527,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+2022,3575,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+2022,3672,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+2022,3765,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+2022,3879,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+2022,3900,1038917,330904,JO-ANN V,NY,NY,81.0,123.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+2023,3477,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+2023,3523,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+2023,3616,1029425,321107,TAMARA ALANE,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+2023,3707,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+2023,3822,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+2023,3843,1038917,330904,JO-ANN V,NY,NY,81.0,123.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+2024,3524,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv
+2024,3569,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv
+2024,3658,1029425,321107,BODEN MICHAEL,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv
+2024,3746,625859,330468,EDNA MAY,RI,RI,69.2,108.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv
+2024,3859,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv
+2024,3880,1038917,330904,JO-ANN V,NY,NY,81.0,123.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv
+2025,3522,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv
+2025,3569,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv
+2025,3656,1029425,321107,BODEN MICHAEL,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv
+2025,3858,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv
+2026,3308,1051185,310995,MIDNIGHT SUN,MA,MA,79.2,101.0,503,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv
+2026,3358,615635,320567,RESILIENT,RI,RI,60.0,78.0,240,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv
+2026,3440,1029425,321107,BODEN MICHAEL,NC,NC,78.1,90.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv
+2026,3633,1040383,330873,BRIDGOT DENISE,VA,VA,81.7,142.0,720,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv

@@ -1,0 +1,4 @@
+number,vessel_id,row,IssueDtTm,ExpiredDtTm,StatusLookupName,TypeLookupName,OrganizationAbbr,source,inference,printed_certificate_number
+597172,162604,1,"May 22,2007","May 21,2009",EXPIRED,Fishing Vessel Decal,N/A,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDocuments,"Examination lead. Public row does not identify exact exam date, port, serial or activity ID.",N/A
+597172,162604,2,"December 18,2003","December 18,2005",EXPIRED,Fishing Vessel Decal,N/A,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDocuments,"Examination lead. Public row does not identify exact exam date, port, serial or activity ID.",N/A
+597172,162604,3,"May 23,2002","May 23,2002",EXPIRED,Fishing Vessel Decal,N/A,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDocuments,"Examination lead. Public row does not identify exact exam date, port, serial or activity ID.",N/A

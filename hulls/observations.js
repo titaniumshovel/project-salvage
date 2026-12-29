@@ -3983,8 +3983,8 @@ const HULL_DATA = {
    "vesselId": "126477",
    "basis": "Yard list",
    "group": "later",
-   "fit": "A yard worker recalled a western-rigged dragger. The 1975 fleet code instead records side trawling. The service listing also records diving.",
-   "history": "The boarding is later than the wreck photographs. This history illustrates why a single gear code cannot describe a boat’s whole life.",
+   "fit": "A yard worker recalled a western-rigged dragger. The service listing also records diving.",
+   "history": "A later boarding places the vessel in service after the wreck was photographed. Its fishing layout could have changed over time.",
    "sources": [
     [
      "Yard table",
@@ -3993,10 +3993,6 @@ const HULL_DATA = {
     [
      "Yard account",
      "https://www.mainescoast.com/2021/10/bill-larry-kelsey-of-south-bristol/"
-    ],
-    [
-     "1975 entry",
-     "https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=26"
     ],
     [
      "Federal list (ZIP)",
@@ -4511,13 +4507,9 @@ const HULL_DATA = {
    "vesselId": "137378",
    "basis": "Federal registry",
    "group": "uncertain",
-   "fit": "The 1977 fishing list specifies pots. A 1990 Coast Guard row also records traps. Neither establishes a stern reel.",
+   "fit": "A 1990 Coast Guard record mentions traps. We have no confirmation of a stern reel.",
    "history": "A published account left this vessel afloat after a 2000 rescue. A later Coast Guard letter records eventual sinking. The final resting place is unresolved.",
    "sources": [
-    [
-     "1977 gear entry",
-     "https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=27"
-    ],
     [
      "Rescue clipping",
      "https://www.gloucester-ma.gov/ArchiveCenter/ViewFile/Item/19997#page=184"
@@ -4529,6 +4521,10 @@ const HULL_DATA = {
     [
      "Federal list (ZIP)",
      "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip"
+    ],
+    [
+     "Coast Guard casualty records",
+     "https://catalog.archives.gov/id/1900012"
     ]
    ]
   },
@@ -4539,8 +4535,8 @@ const HULL_DATA = {
    "vesselId": "82153",
    "basis": "Yard list",
    "group": "open",
-   "fit": "Tern and Ellen J. share a number and radio call. The 1975 record specifies side gear. The 1977 row gives generic trawling, which leaves the working side open.",
-   "history": "The register gives 62.4 feet. The yard history lists 62 and a different name. A later towing entry documents a use. A physical conversion still needs its own evidence.",
+   "fit": "The register gives 62.4 feet. A 1995 court notice for Susie S. describes a 62-foot steel western-rigged stern trawler under this number. A 1967 photograph probably shows Tern.",
+   "history": "A 1984 report codes Fedelsono as a towing vessel. We lack evidence of a refit. Later records give Kristy & Sandra and Albert Ross. The sale result and final disposition remain open.",
    "sources": [
     [
      "Yard table",
@@ -4551,12 +4547,16 @@ const HULL_DATA = {
      "https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1964.pdf#page=669"
     ],
     [
-     "1975 gear",
-     "https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=28"
+     "1967 photograph",
+     "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr29121.pdf#page=13"
     ],
     [
-     "1977 gear",
-     "https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=26"
+     "1995 court notice",
+     "https://www.newspapers.com/image/440853245/"
+    ],
+    [
+     "Number history",
+     "https://github.com/titaniumshovel/project-salvage/blob/main/analysis/press/README.md#f075"
     ]
    ]
   },
@@ -4567,17 +4567,9 @@ const HULL_DATA = {
    "vesselId": "116091",
    "basis": "Federal registry",
    "group": "elsewhere",
-   "fit": "The 1975 fleet records a side bottom trawl. That is the only directional gear code used here. The 67.4-foot dimension is a federal registry length.",
-   "history": "The Coast Guard reported a distant loss on line 51138, case MC89000231. A gear record for one season would not rule out a later refit.",
+   "fit": "The register gives a length of 67.4 feet. A dated image or refit record could tell us which trawling arrangement she used.",
+   "history": "The Coast Guard reported a distant loss on line 51138, case MC89000231.",
    "sources": [
-    [
-     "Fleet entry 27",
-     "https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=26"
-    ],
-    [
-     "1975 gear key",
-     "https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=5"
-    ],
     [
      "Coast Guard file",
      "https://catalog.archives.gov/id/1900012"

@@ -1,0 +1,113 @@
+key,number,topic,date_or_period,locator,source
+610395-01,610395,Historic identity,1986–87,Y8091 lines 37575 and 42282,https://catalog.archives.gov/id/1900012
+610395-02,610395,State length,April 2006 source table,"Scan 97 line 50, see also scan 82 heading",https://www.mass.gov/doc/massachusetts-2002-diesel-particulate-matter-inventory-appendices-september-2007-0/download#page=97
+610395-03,610395,Later physical event,2011-09-06,"Northeast 2011 sheet 1 row 605, A B C G H AC AD. Case 567978, activity 4138228.",https://cgmix.uscg.mil/XML/IIRExportSearch.aspx
+610395-04,610395,Activity bridge,2011-09-06,"VesselID 174495, 1977-01-01 to 2026-12-21",https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases
+610395-05,610395,Call bridge,2016 header,"SH.dat 184799, HD.dat 184805",https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+610395-06,610395,Permit continuity,FY1994–2023,FY1994 record 5434 through FY2023 record 3688,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+610395-07,610395,Permit cross-check,FY2013,"Scan 26, row for 610395",https://www.greateratlantic.fisheries.noaa.gov/public/nema/SFD/FinalFY2013NEFS7SectorOpsPlanandAddenda1.pdf#page=26
+610395-08,610395,Permit conflict,2020 addendum,"Scan 4, RUTHIE B",https://media.fisheries.noaa.gov/dam-migration/200501_addendum_1_for_nefs_8_ops_plan_redfish_final.pdf#page=4
+610395-09,610395,Permit conflict,FY2024 in FY2025–26 PDF,"Scan 41 heading, 42 line 35, 44 line 45",https://www.fisheries.noaa.gov/s3/2025-06/NEFS8-Op-Plan-FY25-26.pdf#page=42
+610395-10,610395,Permit collision,FY1994–97,"FY1994 records 5434 and 5549, compare FY1997 record 5474",https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+610395-11,610395,Yard,1979,Hull 224,https://navalmarinearchive.com/sbh/shipyards/small/blount.html
+610395-12,610395,Fishing and arrangement,2015-03-09,Profile and recorded captain description,https://www.wbur.org/news/2015/03/09/nantucket-fisherman-innovates-internet
+610395-13,610395,Yard and later movement,2026-05-20,"Second boat section, build photographs, closing paragraphs",https://ruthblount7.substack.com/p/a-tale-of-two-boats
+610395-14,610395,Latest PSIX event,2026-02-22,ActivityID 8314294,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getOperationControls
+610395-15,610395,PSIX status,2026-02-23,VesselID 174495,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselParticulars
+610395-16,610395,Later distress,2026-02-20 to 23,"Investigation DCA26FM008, summary and photograph",https://www.ntsb.gov/investigations/Pages/DCA26FM008.aspx
+610395-17,610395,Pollution log,2026-02-21,"Report 1455603, INCIDENT_COMMONS 2828, DETAILS 2830, VESSELS_DETAIL 534",https://nrc.uscg.mil/FOIAFiles/CY26.xlsx
+612943-01,612943,Hull identification,Historical image,"Catalogue 262061. Also 266400, 266401 and 272263.",https://penobscotmarinemuseum.historyit.com/items/view/digital-collection/262061/search
+612943-02,612943,Derecktor Shipyards,Prior review,"Built vessels, Gloucesterman",https://derecktor.com/derecktor-built-vessels/
+612943-03,612943,Shipbuilding History,Prior review,Combined Derecktor row 117,https://navalmarinearchive.com/sbh/shipyards/yachtlarge/derecktor.html
+612943-04,612943,Early working history,1981–91,"Y8091 lines 9906, 19820, 30213, 30969, 39145, 50952, 61187, 64744 and 64907",https://catalog.archives.gov/id/1900012
+612943-05,612943,Earlier fishing activity,1988,"Printed page 3, scan 9",https://repository.library.noaa.gov/view/noaa/5894/noaa_5894_DS1.pdf#page=9
+612943-06,612943,Last earlier name,FY1994–98,FY1998 record 4918,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+612943-07,612943,First later name,FY1999,FY1999 record 5137,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+612943-08,612943,Physical event,2002-03-13,"Northeast 2002 row 571, case 986833 and activity 1708440",https://cgmix.uscg.mil/XML/IIRExportSearch.aspx
+612943-09,612943,Massachusetts gear caution,April 2006 source table,"Scan 98 lines 19–20, see also scan 82",https://www.mass.gov/doc/massachusetts-2002-diesel-particulate-matter-inventory-appendices-september-2007-0/download#page=98
+612943-10,612943,Permit definitions,2004,"DMF News, scan 11",https://www.mass.gov/files/documents/2016/08/wi/dmfnq104.pdf#page=11
+612943-11,612943,Last direct activity,2006-11-05,VesselID 176803,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases
+612943-12,612943,Last permit,FY2007,"FY2004 record 5558, FY2006 record 5411, FY2007 record 5219",https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+612943-13,612943,Reject namesake,2009–13,Logical row 97074 for 609111,https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip
+597172-01,597172,Initial discrepancy,1987-08-09,Y8091 line 42243,https://catalog.archives.gov/id/1900012
+597172-02,597172,Physical event,2002-07-18,"Northeast 2002 row 467, case 90088 and activity 1661982",https://cgmix.uscg.mil/XML/IIRExportSearch.aspx
+597172-03,597172,State length,April 2006 source table,Scan 94 line 64,https://www.mass.gov/doc/massachusetts-2002-diesel-particulate-matter-inventory-appendices-september-2007-0/download#page=94
+597172-04,597172,Last direct boarding,2006-06-13,VesselID 162604,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases
+597172-05,597172,Annual identity,FY1994–2019,"FY1994 record 5714, FY2007 record 5502 and FY2019 record 4105",https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+597172-06,597172,NOAA Fisheries sector plan,Prior review,"Fishing year 2012 NEFS IX, PDF p. 23",https://www.greateratlantic.fisheries.noaa.gov/public/nema/SFD/Final%20FY2012%20NEFS%209%20Ops%20Plan%20combined.pdf#page=23
+597172-07,597172,NOAA Fisheries sector addendum,Prior review,Table on PDF p. 5,https://media.fisheries.noaa.gov/dam-migration/200501_addendum_3_for_shs_3_ops_plan_redfish_final.pdf#page=5
+597172-08,597172,Register,December 2026,Logical row 97136,https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip
+597172-09,597172,Status definition,Revised 2026-12-02,"COD Status Values, definition file lines 298–308",https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/ReadMeVesdocDec2026.pdf
+600117-01,600117,Alternative key,December 2026,Logical record 172711. Compare Y8091 line 17863.,https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip
+600117-02,600117,Deseret News,Prior review,"14 November 2010, gallery caption and vessel description",https://www.deseret.com/2010/11/14/20152937/bringing-up-the-past-utah-divers-bring-up-a-revolutionary-war-ship/
+600117-03,600117,Deep Blue Marine via PR Newswire,Prior review,"7 November 2011, opening paragraph",https://www.prnewswire.com/news-releases/deep-blue-marine-inc-moves-boats-to-safety-after-successful-recovery-of-rare-3-reale-silver-coins-133355988.html
+585098-01,585098,Held control,1980 and 2012,File unit 85980234 and activity 4312204,https://catalog.archives.gov/id/85980234
+585098-02,585098,Held control,1980,"Appendix C, printed 72, scan 78",https://www.ntsb.gov/safety/safety-studies/Documents/SS8702.pdf#page=78
+585098-03,585098,Held control,1980-02-07,"Proceedings January–March 2001, scan 44",https://www.dco.uscg.mil/Portals/9/DCO%20Documents/Proceedings%20Magazine/Archive/2001/Vol58_No1_Jan-Mar2001.pdf?ver=d455f66t1FCOWFQtvNuC_A%3D%3D#page=44
+585098-04,585098,Held control,"Night of February 7–8, 1980",Rescue account linked by baseline,https://wrussellwebster.com/articles/coast-guard-tape-of-harrowing-1980-rescue-off-massachusetts-resurfaces
+265576-01,265576,Historical register,1956,"PDF scan 376, official number 265576",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1956.pdf#page=376
+265576-02,265576,Historical register,1959,"PDF scan 401, official number 265576",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1959.pdf#page=401
+265576-03,265576,Historical register,1965,"PDF scan 492, official number 265576",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=492
+258363-01,258363,Historical register,1950,"PDF scan 468, official number 258363",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1950.pdf#page=468
+258363-02,258363,Historical register,1965,"PDF scan 587, official number 258363",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=587
+268096-01,268096,Historical register,1956,"PDF scan 751, official number 268096",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1956.pdf#page=751
+291259-01,291259,Earlier identity,1964,Printed 663 and scan 669,https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1964.pdf#page=669
+291259-02,291259,Later name,FY1994,FY1994 record 4762,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+291259-03,291259,Later name,FY1995–98 and 2001,FY1995 record 4840 and FY2001 record 4994,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+610395-18,610395,Earlier internal conflict,FY2023,"Exhibit C scans 42–44, Exhibit D scans 45, 47 and 50",https://www.fisheries.noaa.gov/s3/2023-06/FY23-24-NEFS8-OpPlan-Rdct.pdf#page=43
+610395-19,610395,Internal conflict,FY2024,"Scans 41–45, 48 line 24 and 53 line 18",https://www.fisheries.noaa.gov/s3/2025-06/NEFS8-Op-Plan-FY25-26.pdf#page=48
+610395-20,610395,Radio expiry,2026-03-21,SH 184799 and HS LIEXP under WQZ3798,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+612943-14,612943,Radio application,2012-02-03 to 04,"SH 74771, HD 43780, AD 187325, HS 445405–445407",https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+612943-15,612943,Radio history,2000–2012,"SH 266940, 274404 and 277891, HS 1034724, 232120 and 737685",https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+612943-16,612943,Transaction key,FCC public definitions,"FCC release D992205, Attachment C, pages 8 and 10",https://wireless.fcc.gov/uls/releases/d992205c.pdf#page=8
+597172-10,597172,Authorization language,FY2015 plan,Sector members and active members tables around scan 39,https://downloads.regulations.gov/NOAA-NMFS-2014-0111-0046/content.pdf#page=39
+597172-11,597172,Three radio expiries,2015–2017,"SH 38985, 300980, 302698. Filter HS by corresponding HD keys.",https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+597172-12,597172,Permit history key,FY2025 guidance,"Scan 70, MRI and Permit number, also scan 98",https://www.fisheries.noaa.gov/s3/2025-06/SIMM_User_Guide_Rev.13.0.0_Final.pdf#page=70
+597172-13,597172,Sector change,FY2018,"Scan 2, layout line 21. See first paragraph on scan 1.",https://d23h0vhsm26o6d.cloudfront.net/5_180326_NEFS-9-letter-re-Roster-submission.pdf#page=2
+597172-14,597172,Sector membership,FY2020,"Scan 4 heading, scan 5 layout line 33",https://media.fisheries.noaa.gov/dam-migration/200501_addendum_3_for_shs_3_ops_plan_redfish_final.pdf#page=5
+597172-15,597172,Permit history without named vessel,FY2024,Dates on scan 45. Federal schedule scan 49. State schedule scan 54.,https://www.fisheries.noaa.gov/s3/2025-06/NEFS8-Op-Plan-FY25-26.pdf#page=49
+507708-01,507708,Sector change,FY2018,"Scan 2, layout line 24. See first paragraph on scan 1.",https://d23h0vhsm26o6d.cloudfront.net/5_180326_NEFS-9-letter-re-Roster-submission.pdf#page=2
+507708-02,507708,Sector membership,FY2020,"Scan 4 heading, scan 4 layout line 32",https://media.fisheries.noaa.gov/dam-migration/200501_addendum_3_for_shs_3_ops_plan_redfish_final.pdf#page=4
+507708-03,507708,Permit history without named vessel,FY2024,Dates on scan 45. Federal schedule scan 46. State schedule scan 51.,https://www.fisheries.noaa.gov/s3/2025-06/NEFS8-Op-Plan-FY25-26.pdf#page=46
+578725-01,578725,Sector change,FY2018,"Scan 1, layout line 24. See first paragraph on scan 1.",https://d23h0vhsm26o6d.cloudfront.net/5_180326_NEFS-9-letter-re-Roster-submission.pdf#page=1
+578725-02,578725,Sector membership,FY2020,"Scan 4 heading, scan 5 layout line 30",https://media.fisheries.noaa.gov/dam-migration/200501_addendum_3_for_shs_3_ops_plan_redfish_final.pdf#page=5
+578725-03,578725,Permit history without named vessel,FY2024,Dates on scan 45. Federal schedule scan 48. State schedule scan 53.,https://www.fisheries.noaa.gov/s3/2025-06/NEFS8-Op-Plan-FY25-26.pdf#page=48
+693587-01,693587,Sector change,FY2018,"Scan 2, layout line 9. See first paragraph on scan 1.",https://d23h0vhsm26o6d.cloudfront.net/5_180326_NEFS-9-letter-re-Roster-submission.pdf#page=2
+693587-02,693587,Sector membership,FY2020,"Scan 4 heading, scan 5 layout line 28",https://media.fisheries.noaa.gov/dam-migration/200501_addendum_3_for_shs_3_ops_plan_redfish_final.pdf#page=5
+290358-01,290358,Reported disposal,1996–97,"1996–97, buyback",https://fishingheritagecenter.org/exhibits/industry-timeline/
+290358-02,290358,Yard roster,1997,Blount hull 84,https://www.shipbuildinghistory.com/shipyards/small/blount.htm
+511845-01,511845,Yard roster,1967,Entry 511845,https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=.PDF&FileName=IIC+-+Master+Marine+Shipbuilding+History+Summary-Master.PDF&ID=40473304#page=2
+589806-01,589806,Yard roster,1978,Entry 589806,https://shipbuildinghistory.com/shipyards/small/oceanmarine.htm
+517339-01,517339,Yard roster,Published roster,Entry 517339,https://shipbuildinghistory.com/shipyards/small/mastermarine.htm
+546527-01,546527,Yard roster,Published roster,Entry 546527,https://shipbuildinghistory.com/shipyards/small/mastermarine.htm
+514457-01,514457,Yard roster,Published roster,Entry 514457,https://shipbuildinghistory.com/shipyards/small/mastermarine.htm
+610395-21,610395,Numbered Coast Guard image,2026-02-22,Coast Guard photograph linked from NTSB investigation DCA26FM008. Look below wheelhouse.,https://www.ntsb.gov/investigations/PublishingImages/RuthieB.jpg
+607803-01,607803,Paired dimensional records,FY1994–97,FY1995 records 4582 and 4913.,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+581852-01,581852,Shared issue date,December 2026 file,Logical records 140870 and 333626.,https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip
+581852-02,581852,Earlier vessel key,1982 and 1988,Y8091 lines 11530 and 50980,https://catalog.archives.gov/id/1900012
+597172-16,597172,Unnumbered builder record,1978,Table row 30 counting header.,https://navalmarinearchive.com/sbh/shipyards/other/gulfmspostwar.html
+507962-01,507962,Unnumbered builder record,1967,Row 14,https://navalmarinearchive.com/sbh/shipyards/other/gulfmspostwar.html
+572816-01,572816,Disputed loss,2003,Row 11,https://navalmarinearchive.com/sbh/shipyards/other/gulfmspostwar.html
+572816-02,572816,Later physical event,2006-04-19,"FISH 2006 sheet 1 row 1436. Activity 2629121, case 284969.",https://cgmix.uscg.mil/XML/IIRExportSearch.aspx
+572816-03,572816,Later physical event,2007-04-27,"FISH 2007 sheet 1 row 1472. Activity 2932970, case 346613.",https://cgmix.uscg.mil/XML/IIRExportSearch.aspx
+618236-01,618236,Service date discrepancy,2001-08-05,"Northeast 2001 sheet 1 row 232. Activity 1598103, case 981848.",https://cgmix.uscg.mil/XML/IIRExportSearch.aspx
+276229-01,276229,Historic register,1965,"Scan 240, key on scan 4.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=240
+589806-02,589806,Steel in a dated investigation,2007-10-29,"FISH 2007 sheet 1 row 1759, activity 3090696.",https://cgmix.uscg.mil/XML/IIRExportSearch.aspx
+514457-02,514457,Conflicting vessel identity,2013-05-10,"Northeast 2013 row 897, activity 4592465. FY2009 records 4954 and 5137. FY2013 record 4520.",https://cgmix.uscg.mil/XML/IIRExportSearch.aspx
+931872-01,931872,Two radio names,FCC licensing histories,"SH rows 174237 and 258551. MA scan 110, lines 37 and 38.",https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+289622-01,289622,Reported later trap work,August 2012,Article and printed-issue note.,https://soundingsonline.com/voices/proudly-pulling-twine-on-her-familys-workboat/
+289622-02,289622,Reported later trap work,2023-08-07,"Published date, vessel and family fishing history.",https://www.newportlifemagazine.com/featured/the-last-of-the-trap-fishers/
+502054-01,502054,Historic trap work by name,2008-06-23,Archival object 170593,https://findingaids.loc.gov/repositories/3/archival_objects/170593
+502054-02,502054,Reported later trap work by name,2015 season,"A Day Fishing on the Amelia Bucolo, description of season.",https://vimeo.com/205426941
+530797-01,530797,Located elsewhere by name,1982,IRENE & HILDA vessel narrative,https://www.lostfishermen.com/vessel/48/Irene%20%26%20Hilda
+556572-01,556572,NOAA Fisheries,Prior review,"R/V Gloria Michelle, history and specifications",https://www.fisheries.noaa.gov/new-england-mid-atlantic/about-us/r-v-gloria-michelle
+556572-02,556572,NOAA Fisheries,Prior review,"FY2025 survey table, spring and fall Massachusetts inshore bottom trawl surveys",https://www.fisheries.noaa.gov/feature-story/fiscal-year-2025-northeast-ship-based-survey-review
+556572-03,556572,Massachusetts Division of Marine Fisheries,Prior review,"2025 annual report, PDF p. 82",https://www.mass.gov/doc/2025-annual-report-3/download#page=82
+556572-04,556572,National Archives,Prior review,Title NAID 12075838,https://catalog.archives.gov/id/12075838
+526023-01,526023,Massachusetts vessel appendix,Prior review,"PDF p. 88, row 34 in working extract",https://www.mass.gov/doc/massachusetts-2002-diesel-particulate-matter-inventory-appendices-september-2007-0/download#page=88
+526023-02,526023,Gloucester Fisheries Commission,Prior review,"Final report dated 20 February 2014, pp. 2 and 19, Attachment C, Rocky Neck",https://harborplan.gloucester-ma.gov/wp-content/uploads/2021/07/2014_Study-of-Dockage-in-Gloucesters-DPA.pdf#page=19
+526023-03,526023,Cape Ann Museum,Prior review,"Portraits of a Working Waterfront, F/V Caterina G., printed p. 79, PDF p. 85",https://www.capeannmuseum.org/media/working_waterfront_catalog.pdf#page=85
+607803-02,607803,Manchester Herald / Associated Press,Prior review,"December 1989 issue, scan p. 3, lost lobster vessel report",https://cdn.manchesterhistory.org/News/Manchester%20Evening%20Hearld_1989-12-07.pdf#page=3
+607803-04,607803,USCG register,Prior review,December 2026. Logical rows 140870 and 105608.,https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip
+600117-04,600117,USCG register,Prior review,December 2026 logical row 172711,https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip
+600117-05,600117,USCG PSIX,Prior review,"Summary by VIN 7939327, Particulars, Dimensions and Cases by vessel ID 165225",https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselSummary

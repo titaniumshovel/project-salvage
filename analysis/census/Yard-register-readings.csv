@@ -1,0 +1,20 @@
+check,route,volume,scan,number_as_read,vessel,build,length_ft,gross,qualification,source
+1,Ymarr:14,1944,130,240073,COLOMBO,1940,87.3,97,"Fishing at Damariscotta. Distinguish the 65 ft, 88 GT 1929 roster claim from this Navy-charter comparison.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1944.pdf#page=130
+2,Yblount:7,1955,38,264108,ANN B,,43.2,21,Build unknown. Several competing ANN B entries on this page.,https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1955.pdf#page=38
+3,Yblount:7,1960,41,264108,ANN B,,43.2,21,"No yard, oyster role or year in this row.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1960.pdf#page=41
+4,Yblount:3,1965,587,258363,RHODOYSTER,1949,59.5,35,"Barge at Warren, Rhode Island, in the freight column. Blount job 2 is separate from job 1.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=587
+5,Ygoudy:119,1943,487,214547,name indistinct,1916,41.6,20,"Friendship, Maine, older than the 1950 DOROTHY B job.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1943.pdf#page=487
+6,Ygamage:114 / 117,1955,55,265664,BARBARA K,1940,37.4,11,"Gas screw, passenger. South Bristol, 12 ft breadth.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1955.pdf#page=55
+7,Ygamage:114 / 117,1965,69,265664,BARBARA K,1940,37.4,11,"Oil screw, same key and dimensions. The preceding 261859 BARBARA K is a 1951 Massachusetts boat.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=69
+8,Ygamage:114 / 117,1965,99,281713,BOVICK,1940,43.5,13,"WF2880, 12 ft breadth, gas screw. The town and date match, with no independent job attribution.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=99
+9,Ygamage:134,1949,68,245258,BOBBY & HARVEY,1944,65.0,63,Neighboring Gamage hull 130. Preserve the printed roster error 245528 as a separate number.,https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1949.pdf#page=68
+10,Ygamage:134,1965,662,247109,SOLVEIG J,1944,72.6,89,Neighboring hull 134 is already named. Do not assign it to hull 132.,https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=662
+11,Ygamage:134,1946,432,246614,SACRED HEART,1944,69.8,77,The number on this scan is soft. The next volume and the Rockland title confirm 246614.,https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1946.pdf#page=432
+12,Ygamage:134,1947,446,246614,SACRED HEART,1944,69.8,77,"AUMC, South Bristol, beam 18.4 ft, hull depth 9.8 ft. A fishing vessel with 180 hp and Gloucester home port. The register does not print the job number.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1947.pdf#page=446
+13,Ygamage:134,1947,116,246614,CRUSADER,1944,55.8,47,This St. Augustine entry appears to repeat the Maine number. Do not merge.,https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1947.pdf#page=116
+14,Ygamage:134,1947,540,246014,WHITE BIRD CANYON,1944,504.0,10172,"Different, much larger vessel. Guard against reading 6 as 0 on the SACRED HEART entry.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1947.pdf#page=540
+15,Ygamage:134,1948,874,246614,SACRED HEART,,,77,"Page 868 left column, Greek in the foreign transfer table. The header allows proposed or effected registry changes. No individual completion date.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1948.pdf#page=874
+16,Ygamage:134,1948,117,246614,CRUSADER,1944,55.8,47,"WXGS, Florida. The owner index in this volume disagrees.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1948.pdf#page=117
+17,Ygamage:134,1948,852,246644,CRUSADER,,,,Owner index. Number differs from the preceding alphabetical entry by one digit.,https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1948.pdf#page=852
+18,Ygamage:134,1949,124,246644,CRUSADER,1944,55.8,47,WXGS and the same Florida physical fields. Two catalog descriptions use this number.,https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1949.pdf#page=124
+19,Ygamage:134,1965,168,246644,CRUSADER,1944,55.8,47,"WA3967 on the Florida entry, also on current register row 203743 LUCKY STAR.",https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=168

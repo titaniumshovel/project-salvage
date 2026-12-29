@@ -1,0 +1,3 @@
+number,permit,file_year,row,field,corporate_label,source,source_hash,original_bytes,limit
+597172,410194,2018,4138,OWNER NAME,RAFAELLA LLC,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,4eb40ee4f1d42e78ce5fc956f785b7ed678b304f4df5451aae2ac31bd9b86cea,1160494,Corporate name in annual permit export. No date of transfer or steel ownership inferred.
+597172,410194,2019,4105,OWNER NAME,IMT ASSETCO LLC,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,f1be1e7a03f8fd1bf93ec9f0ac4a7e031b27ed82041ede55001383c7326c8681,1154435,Corporate name in annual permit export. No date of transfer or steel ownership inferred.

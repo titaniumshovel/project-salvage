@@ -1,0 +1,26 @@
+number,MISLE,activity,case,row,start,result_row,system,subsystem,resolved,date,source
+1026595,413932,6521561,,7,2018-08-24,1,10 - Safety of Navigation,N/A - No Subsystem,true,2023-04-13,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,6710077,,4,2019-06-10,1,13 - Propulsion and Auxiliary Machinery,N/A - No Subsystem,true,2019-07-02,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,6710077,,4,2019-06-10,2,02 - Structural Conditions,N/A - No Subsystem,true,2022-12-05,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,6230042,,8,2017-07-13,1,Lifesaving,Buoyant Apparatus,true,2017-07-14,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,6230042,,8,2017-07-13,2,Lifesaving,Lifejacket/PFD (Type I),true,2017-07-14,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,6230042,,8,2017-07-13,3,Fire Fighting,Fire Pumps,true,2017-07-14,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,5948039,,9,2016-07-26,1,Lifesaving,Lifefloat,true,2016-08-23,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,5948039,,9,2016-07-26,2,Communications,Radio Communications,true,2016-08-23,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,4365661,,15,2012-07-16,1,Accommodation/Occupational Safety,Occupational Safety,true,2012-08-14,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,4365661,,15,2012-07-16,2,Engineering,Fuel Oil Service System,true,2012-08-14,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,3711027,,19,2010-05-04,1,Navigation,Piloting/Steering,true,2010-05-13,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,3711027,,19,2010-05-04,2,Navigation,Piloting/Steering,true,2010-05-13,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+280159,43786,3711027,,19,2010-05-04,3,Stability,Watertight Integrity,true,2010-05-13,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+581831,149070,6533103,,1,2018-09-05,1,10 - Safety of Navigation,N/A - No Subsystem,false,,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+603783,168470,6548325,,2,2018-09-25,1,10 - Safety of Navigation,N/A - No Subsystem,true,2019-01-07,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,1,Personnel,Manning/Qualifications,true,2014-08-03,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,2,Personnel,Certificates/Documents/Licenses,true,2014-07-17,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,3,Lifesaving,Inflatable Liferafts,true,2014-07-15,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,4,Fire Fighting,Portable CO2 Fire Extinguisher,true,2014-07-15,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,5,Electrical,Electric Generation Source (emergency),true,2014-07-18,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,6,Electrical,Electric Generation Source (emergency),true,2014-07-28,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,7,Engineering,Steering Gear System,true,2014-07-15,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,8,Fire Fighting,Means of Escape,false,,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,9,Construction/Loadline,Hull,true,2014-07-15,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies
+618356,181762,4906041,692145,4,2014-06-30,10,Construction/Loadline,Hull,false,,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDeficiencies

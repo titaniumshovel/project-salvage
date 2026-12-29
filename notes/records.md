@@ -6,6 +6,8 @@ The sanctuary publishes the [wreck position](https://stellwagen.noaa.gov/maritim
 
 The map covers two specific samples within **15 nautical miles** of [NOAA’s reference for the unidentified trawler](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). We use that circle to describe the records we checked. A tow, an imprecise report or a missing position could put the right vessel outside it.
 
+**A separate check by vessel number · December 29, 2026.** We matched the wider comparison to [2,192 entries from the 1980–91 file](../analysis/census/Legacy-records.csv). Among [169 flagged rows](../analysis/census/Legacy-outcomes.csv), 15 had no usable position. Only one of the other 154 fell within 15 nautical miles, the wooden *Maria Rosa* (251125), line 59905 of [Y8091](https://catalog.archives.gov/id/1900012). This test starts from a selected set of numbers. The 144 nearby entries on the map start from location. The two searches overlap and cannot be added together. Neither rules out a steel vessel outside the sample or a report with an inaccurate position.
+
 The [newspaper follow-up](newspapers.md) compares early reports with later discoveries. The [December 27 archive check](#what-the-older-coast-guard-tables-add) covers a separate export. We kept the original recorded values and the plotted samples unchanged. The [1994 echo samples](sonar.md) do not establish that the trawler was present during either reporting period.
 
 The map displays a reported position. A rescue, a distress call and a sinking can happen in different places. The offsets on this map are for historical comparison only. Do not use them for navigation.

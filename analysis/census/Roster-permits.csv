@@ -1,0 +1,164 @@
+route,number,file_year,csv_record,permit,name,length,gross,horsepower,source
+G36,512432,1994,5324,330156,TIKI XIV,72.0,123.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G36,512432,1996,5598,330156,TIKI XIV,72.0,123.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+G36,512432,1997,5268,330156,TIKI XIV,72.0,123.0,300,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+G36,512432,2003,5396,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+G36,512432,2004,5451,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+G36,512432,2005,5542,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+G36,512432,2006,5311,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+G36,512432,2007,5119,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+G36,512432,2008,4917,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+G36,512432,2009,4855,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+G36,512432,2010,4768,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+G36,512432,2011,4531,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+G36,512432,2012,4092,330156,TIKI XIV,72.0,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+G36,512432,2013,4286,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+G36,512432,2014,4199,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+G36,512432,2015,4120,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+G36,512432,2016,4113,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+G36,512432,2017,3830,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+G36,512432,2018,3861,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+G36,512432,2019,3833,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+G36,512432,2020,3787,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+G36,512432,2022,3713,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+G36,512432,2025,3697,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv
+G36,512432,2026,3476,330156,TIKI XIV,71.7,123.0,370,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv
+G172,514632,1994,5074,320340,PEGASUS,70.0,100.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G172,514632,1995,5139,320340,PEGASUS,70.0,100.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+G172,514632,1996,5356,320340,PEGASUS,70.0,100.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+G172,514632,1997,5035,320340,PEGASUS,70.0,100.0,400,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+G8,529673,1994,5491,330451,OCEAN GIRL,72.0,132.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G8,529673,1995,5544,330451,OCEAN GIRL,72.0,132.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+G8,529673,1996,5757,330451,OCEAN GIRL,72.0,132.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+G8,529673,1997,5420,330451,OCEAN GIRL,72.0,132.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+G8,529673,1998,4942,330451,OCEAN GIRL,72.0,132.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+G8,529673,1999,5161,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+G8,529673,2000,5529,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+G8,529673,2001,5577,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+G8,529673,2002,5688,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+G8,529673,2003,5527,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+G8,529673,2004,5579,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+G8,529673,2005,5666,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+G8,529673,2006,5432,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+G8,529673,2007,5238,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+G8,529673,2008,5029,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+G8,529673,2009,4951,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+G8,529673,2010,4857,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+G8,529673,2011,4609,330451,OCEAN GIRL,72.0,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+G8,529673,2012,4163,330451,OCEAN GIRL,71.6,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+G8,529673,2013,4358,330451,OCEAN GIRL,71.6,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+G8,529673,2014,4268,330451,OCEAN GIRL,71.6,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+G8,529673,2015,4186,330451,OCEAN GIRL,71.6,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+G8,529673,2016,4178,330451,OCEAN GIRL,71.6,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+G8,529673,2017,3890,330451,OCEAN GIRL,71.60000000000001,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+G8,529673,2018,3919,330451,OCEAN GIRL,71.60000000000001,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+G8,529673,2019,3889,330451,OCEAN GIRL,71.60000000000001,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+G8,529673,2020,3840,330451,OCEAN GIRL,71.6,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+G8,529673,2021,3839,330451,OCEAN GIRL,71.6,131.0,350,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+G11,536729,1994,5330,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G11,536729,1995,5387,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+G11,536729,1996,5603,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+G11,536729,1997,5273,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+G11,536729,1998,4811,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+G11,536729,1999,5030,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+G11,536729,2000,5396,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+G11,536729,2001,5447,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+G11,536729,2002,5560,330164,STORM,75.0,110.0,365,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+G11,536729,2003,5401,330164,HA LONG BAY,71.6,132.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+G11,536729,2004,5456,330164,HA LONG BAY,71.6,132.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+G11,536729,2005,5546,330164,HA LONG BAY,71.6,132.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+G11,536729,2006,5315,330164,HA LONG BAY,71.6,132.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+G11,536729,2007,5123,330164,HA LONG BAY,71.6,132.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+G11,536729,2008,4921,330164,HA LONG BAY,71.6,132.0,420,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+G13,567434,1994,4729,251233,EAGLE,65.0,44.0,1300,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G111,604181,1994,5709,410189,JACQUELINE KIM,90.0,166.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G111,604181,1995,5758,410189,JACQUELINE KIM,90.0,166.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+G111,604181,1997,5624,410189,EMERALD,77.0,166.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+G111,604181,1998,5127,410189,EMERALD,77.0,166.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+G111,604181,1999,5345,410189,EMERALD,77.0,166.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+G111,604181,2000,5718,410189,EMERALD,77.0,166.0,700,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+G111,604181,2001,5779,410189,EMERALD,77.0,166.0,730,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+G111,604181,2002,5893,410189,EMERALD,77.0,166.0,730,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+G111,604181,2005,5944,410189,EMERALD,77.0,166.0,900,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+G111,604181,2006,5702,410189,EMERALD,77.0,166.0,900,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+G111,604181,2007,5497,410189,EMERALD,77.0,166.0,900,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+G151,607452,1994,5610,330702,STEAK LADY,80.0,122.0,475,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G151,607452,1995,5658,330702,STEAK LADY,80.0,122.0,475,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+G151,607452,1996,5870,330702,CHAZ'S TOY,72.0,122.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+G151,607452,1997,5530,330702,CHAZ'S TOY,72.0,122.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+G151,607452,1998,5039,330702,CHAZ'S TOY,72.0,122.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+G151,607452,1999,5256,330702,CHAZ'S TOY,72.0,122.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+G151,607452,2000,5623,330702,CHAZ'S TOY,72.0,122.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+G151,607452,2001,5673,330702,CHAZ'S TOY,72.0,122.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+G151,607452,2002,5783,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+G151,607452,2003,5622,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+G151,607452,2004,5674,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+G151,607452,2005,5761,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+G151,607452,2006,5527,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+G151,607452,2007,5333,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+G151,607452,2008,5122,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+G151,607452,2009,5040,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+G151,607452,2010,4942,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+G151,607452,2011,4691,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+G151,607452,2012,4237,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+G151,607452,2013,4433,330702,CAPT DJ,72.0,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+G151,607452,2014,4339,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+G151,607452,2015,4255,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+G151,607452,2016,4246,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+G151,607452,2017,3954,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+G151,607452,2018,3983,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+G151,607452,2019,3951,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+G151,607452,2020,3901,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+G151,607452,2021,3897,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+G151,607452,2022,3817,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+G151,607452,2023,3759,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+G151,607452,2024,3797,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv
+G151,607452,2025,3797,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv
+G151,607452,2026,3572,330702,CAPT DJ,71.9,105.0,425,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv
+G60,618071,2002,5969,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+G60,618071,2003,5818,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+G60,618071,2004,5884,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+G60,618071,2005,6018,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+G60,618071,2006,5775,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+G60,618071,2007,5569,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+G60,618071,2008,5353,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+G60,618071,2009,5263,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+G60,618071,2010,5159,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+G60,618071,2011,4907,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+G60,618071,2012,4445,410312,CINDISEA,76.0,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+G60,618071,2013,4644,410312,CINDISEA,75.8,113.0,615,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+G168,933995,1994,5886,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G168,933995,1995,5936,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv
+G168,933995,1996,6134,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/1996/permits_1996.csv
+G168,933995,1997,5791,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/1997/permits_1997.csv
+G168,933995,1998,5284,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv
+G168,933995,1999,5499,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv
+G168,933995,2000,5873,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2000/permits_2000.csv
+G168,933995,2001,5934,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2001/permits_2001.csv
+G168,933995,2002,6051,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2002/permits_2002.csv
+G168,933995,2003,5900,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv
+G168,933995,2004,5964,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2004/permits_2004.csv
+G168,933995,2005,6098,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2005/permits_2005.csv
+G168,933995,2006,5854,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv
+G168,933995,2007,5647,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv
+G168,933995,2008,5430,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv
+G168,933995,2009,5339,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv
+G168,933995,2010,5234,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv
+G168,933995,2011,4980,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv
+G168,933995,2012,4515,410459,SANTA MARIA,88.0,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv
+G168,933995,2013,4715,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv
+G168,933995,2014,4622,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv
+G168,933995,2015,4536,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv
+G168,933995,2016,4528,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv
+G168,933995,2017,4225,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv
+G168,933995,2018,4251,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv
+G168,933995,2019,4223,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv
+G168,933995,2020,4172,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv
+G168,933995,2021,4163,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv
+G168,933995,2022,4084,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv
+G168,933995,2023,4026,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv
+G168,933995,2024,4062,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv
+G168,933995,2025,4057,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv
+G168,933995,2026,3828,410459,SANTA MARIA,87.5,198.0,1055,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2026.csv
+G153,937065,1994,5897,410481,LUCKY LADY I,92.0,197.0,671,https://apps-garfo.fisheries.noaa.gov/permits/data/1994/permits_1994.csv
+G153,937065,1995,5944,410481,LUCKY LADY I,92.0,197.0,671,https://apps-garfo.fisheries.noaa.gov/permits/data/1995/permits_1995.csv

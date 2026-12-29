@@ -1,0 +1,10 @@
+home,distinct_keys,keys_with_later,later_rows,rows_already_in_primary_census,separate_alternate_rows,role
+Cohorts,1856,819,9056,65,139,frozen count by frame
+State-priority,26,12,61,0,0,additional comparison only
+State-near,49,29,162,0,0,additional comparison only
+State-blank-comparisons,4,2,5,0,0,additional comparison only
+Official-comparators,11,7,46,0,0,additional comparison only
+Roster-key-checks,51,5,42,0,5,additional comparison only
+Yard-extra-keys,24,2,9,0,1,additional comparison only
+Historic-yard-controls,3,0,0,0,0,additional comparison only
+State-mark-register,546,0,0,0,0,"register only, no later search in these comparisons"

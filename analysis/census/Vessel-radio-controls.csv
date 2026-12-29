@@ -1,0 +1,8 @@
+number,vessel,kind,source_id,call,SH,class1,class2,gross,metres,EN,entity,HD,status,from_date,to_date,third_date,source
+555196,CALIFORNIA,ship,1363835,WCF8384,57083,FV,PH,,,373762,L & A FISHING CORPORATION,57083,E,1994-05-13,2004-05-13,2004-07-18,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+515403,MARLU,ship,1527188,WUR4012,220428,FV,PH,,,367968,MARLU FISHING CORP,220436,E,1996-07-23,2006-10-10,2006-12-16,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+511975,LURDES & LUCY,ship,1540424,WBH7345,233663,FV,PH,,,280998,CALOURA FISHING CORP,233672,E,1997-06-13,2007-06-18,2007-08-19,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+563382,LEVIATHAN,ship,1550884,WCX9731,244121,FV,PH,,,326682,DEALS ON WHEELS INC,244132,E,1998-02-17,2008-02-17,2008-04-19,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+555196,ANDMAC,ship,1566952,WCY9986,260188,FV,PH,,,229926,ANDMAC FISHERIES INC,260199,E,1999-04-13,2009-04-13,2009-06-13,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+563382,Abacus,ship,4443722,WDM3396,369314,FV,PH,67,20,38636,,369333,A,2021-05-04,2031-05-04,,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+563382,Abacus,app,12705165,,167644,FV,PH,67,20,190498,,22630,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip

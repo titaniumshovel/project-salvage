@@ -1,0 +1,43 @@
+number,name,call,source_kind,source_id,class1,class2,gt_as_filed,length_as_filed,SH,HD,from_date,to_date,other_date,status,source
+271910,CHARITY,WAW4826,ship,1344741,FV,CHR,,,37989,37989,1996-05-28,2006-06-28,2006-09-02,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+513397,KRISTAR ALASKA,WCX2856,ship,1551960,FV,CHR,,,245197,245208,1997-02-24,2007-02-24,2007-04-28,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+529675,MAGNUM,WCL8951,ship,1411105,FV,PH,,,104351,104353,1994-08-22,2004-08-22,2004-10-23,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+531691,TRAWLER WARLOCK,WCW4712,ship,1488393,FV,CHR,,,181636,181641,1996-04-25,2006-04-25,2006-07-01,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+533196,IRON HORSE,,app,847573,FV,PH,,,18127,168724,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+533196,Olivia Catherine,,app,7292370,FV,CHR,,,91948,62783,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+533196,F/V IRON HORSE INC,WCX3207,ship,1535876,,,,,229116,229124,1997-03-19,2007-03-19,2007-05-20,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+533196,IRON HORSE,WDA5298,ship,2332163,FV,PH,,,274308,274320,2001-07-11,2011-07-11,2011-09-10,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+533196,Olivia Catherine,WDG6410,ship,3431814,FV,CHR,,,323983,323997,2012-12-19,2022-12-19,2023-02-18,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+541376,Lady Teresa,,app,4242238,FV,PH,,,68588,167652,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+541376,LADY TERESA,WCR7935,ship,1454752,FV,,,,147997,148000,1995-05-24,2005-05-24,2005-07-30,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+541376,Lady Teresa,WDE2500,ship,2968494,FV,PH,,,303866,303880,2007-12-08,2017-12-08,2018-02-10,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+551900,FV PATRICIA LYNN,WCX7041,ship,1543808,FV,PH,,,237047,237056,1997-08-26,2007-08-26,2007-10-27,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+562042,NJORD,,app,1603477,FV,PH,,,38454,143532,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+562042,PATRICA ANN,WCG4485,ship,1367819,FV,CHR,,,61067,61067,1994-05-18,2004-05-18,2004-07-18,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+562042,MELISSA LU,WCO8169,ship,1433255,FV,PH,,,126500,126503,1994-11-16,2004-11-16,2005-01-22,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+562042,NJORD,WDB2529,ship,2469402,FV,PH,,,279671,279683,2002-12-18,2012-12-18,2013-02-23,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+599388,FESTINA LENTE,WCP3699,ship,1436496,PL,YAT,,,129741,129744,1994-12-13,2004-12-13,2005-02-12,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+615617,RISING PHOENIX,,app,8083263,FV,PH,,,101104,62458,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+615617,RISING PHOENIX,,app,14468017,FV,PH,,,193166,141895,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+615617,RISING PHOENIX,,app,14470570,FV,PH,109,74,194055,172101,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+615617,MISS ANN,WQZ6608,ship,1491818,FV,CHR,,,185060,185066,1994-10-25,2004-10-03,2004-12-04,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+615617,RISING PHOENIX,WDH2941,ship,3554104,FV,PH,,,328560,328574,2014-01-22,2024-01-22,2024-01-09,C,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+615617,RISING PHOENIX,WDP3824,ship,4868895,FV,PH,109,74,385801,385820,2024-01-17,2034-01-17,,A,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+617701,M/V LUCKY SEVEN,WCY8235,ship,1564637,FV,CHR,,,257873,257884,1999-01-04,2009-01-04,2009-03-07,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+619342,Master Antoine,,app,3434860,FV,CHR,142,24,47109,87576,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+619342,CAPTAIN JOSEPH,WAV4082,ship,1344363,FV,CHR,142,24,37611,37611,1996-06-18,2006-06-18,2006-08-19,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+619342,Master Antoine,WDC9816,ship,2802810,FV,CHR,142,24,295122,295136,2006-04-15,2016-04-15,2016-06-18,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+620974,SIMPLE MAN,,app,1605685,FV,PH,,,38459,233825,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+620974,SIMPLE MAN,,app,7144884,FV,PH,,,91318,161204,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+620974,SIMPLE MAN,,app,13737518,FV,PH,,,193140,93377,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+620974,QUANG MINH I,WCP2336,ship,1435246,FV,CHR,,,128491,128494,1994-12-02,2004-12-02,2005-02-05,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+620974,SIMPLE MAN,WDB2544,ship,2469757,FV,PH,,,279686,279698,2022-12-02,2032-12-19,,A,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+621074,MISS MILLIE,WCX3194,ship,1535861,FV,PH,,,229101,229109,1997-03-19,2007-03-19,2001-04-05,C,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+627276,JESSICA,WCU2879,ship,1472062,FV,CHR,73,23,165307,165310,1995-08-23,2005-08-23,2006-01-07,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+680865,CAPT GRUMPY,WAJ2348,ship,1326235,,PH,,,19483,19483,1994-12-30,2005-03-07,2005-05-07,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+904550,MISS JULIET,WCR7897,ship,1454716,FV,CHR,,,147961,147964,1995-05-24,2005-05-24,2005-07-30,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+908902,Sherri Lynn,,app,1798700,FV,CHR,139,26,19167,231888,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+908902,Sherri Lynn,,app,3165694,FV,CHR,139,26,82239,3938,,,,,https://data.fcc.gov/download/pub/uls/complete/a_ship.zip
+908902,Sherri Lynn,WDB3589,ship,2503494,FV,CHR,139,26,280747,280759,2003-04-12,2013-04-12,2013-06-15,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+913880,MAY FLOWER,WCX4404,ship,1538478,FV,CHR,,,231717,231726,1997-05-01,2007-05-01,2007-07-01,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip
+FL2356AS,RV CALANUS,WTR7339,ship,1571401,MM,EXP,89,21,264637,264648,1997-03-27,2007-03-27,2007-05-27,E,https://data.fcc.gov/download/pub/uls/complete/l_ship.zip

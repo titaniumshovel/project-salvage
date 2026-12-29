@@ -2,7 +2,13 @@
 
 **369 of the 475 records have a later Coast Guard boarding that we accept.** We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. The other 106 include that conflict, gaps and losses elsewhere. Even an accepted boarding depends on a correct identity link.
 
-**AI analysis awaiting human review. Updated December 28, 2026.** [Source table](../analysis/boardings.csv) · [Final batch of activities](../analysis/last-109-events.csv) · [Offline recount](../analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
+**AI analysis awaiting human review. Updated December 29, 2026.** [Source table](../analysis/boardings.csv) · [Final batch of activities](../analysis/last-109-events.csv) · [Offline recount](../analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
+
+## How the broader search fits
+
+The [vessel index](https://titaniumshovel.github.io/project-salvage/census/#method) keeps these 475 records separate. The 1,370 supplementary numbers include controls and other services. Of these, 447 have an accepted later boarding. Three of 11 separate Gulf comparisons have one. Across all groups, 9,056 accepted activity rows cover 819 distinct numbers. The [1,037 without one](../analysis/census/Gap-register.csv) include the original 106.
+
+Each gap has an assessment or a record to seek. There are [242 detailed case decisions](../analysis/census/Case-decisions.csv). Later physical evidence and reports with changing profile numbers cover [82 comparison numbers](../analysis/census/README.md). We track these separately because they do not meet the same direct boarding test. The 819 figure uses only that test.
 
 ## The time test
 
@@ -115,7 +121,7 @@ The last batch also supplied 14 formal [overall measurements](../analysis/last-1
 
 The footage is labeled August 16, 1987. A cutaway elsewhere in the program carries a 1986 caption. We checked 174 timed samples, including this pass, and have no independent date for this shot. Our reading is **517000**. If you were there or have another dated photograph, [tell us what you see](https://titaniumshovel.github.io/project-salvage/#contact).
 
-**Why the number matters.** The [1981 register, page 1713](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=1725), lists a wooden *Starlight* 294992 alongside a steel *Starlight* 517000. The steel boat was built in 1968, carried WY5337 and measured 72.8 by 22.2 ft on the register. Its [1975 listing, row 464](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=31), uses [OTB1 for side trawling](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=5). The [1977 entry, row 640](https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=31), uses the less specific [OTB](https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=7). We don’t have a record of a conversion.
+**Why the number matters.** The [1981 register, page 1713](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=1725), lists a wooden *Starlight* 294992 alongside a steel *Starlight* 517000. The steel boat was built in 1968, carried WY5337 and measured 72.8 by 22.2 ft on the register. We have no dated evidence of a conversion. A fishing gear code for one year cannot establish a later refit.
 
 **A change of name.** [Coast Guard records](https://catalog.archives.gov/id/1900012), file RG026.VSCAS.Y8091, use *Starlight II* on line 13714 in 1982 and *Starlight* on line 6831 in 1983. The second row lacks dimensions. Lines 48234 and 62664 use *Alente Jo* in 1988 and *Alentejo* in 1991. The [1989 vessel entry](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092173&seq=111) is faint at the left edge. The [managing-owner index, page 2-961](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092223&seq=977), clearly pairs 517000 with *Alentejo* under Starlight I, Inc. The suffix varies between sources.
 

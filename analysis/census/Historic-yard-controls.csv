@@ -1,0 +1,4 @@
+number,summary_rows,registered_row,profile,current,year,role,status,cases,closed,later,later_activities,selection,summary_link,register_link,particulars_link,case_link
+281713,1,,,,,,,,,,,Historical comparison only,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselSummary,,,
+246614,1,,,,,,,,,,,Historical comparison only,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselSummary,,,
+246644,2,203743,62301,LUCKY STAR,1944,Commercial Fishing Vessel,Active,0,0,0,,Historical comparison only,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselSummary,https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselParticulars,https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases
