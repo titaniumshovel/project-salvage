@@ -30,7 +30,7 @@ NOTES = ['photographs', 'photo-review', 'six-dives', 'second-look', 'film', 'rec
          'scale-check', 'trade-evidence', 'comparison', 'boardings', 'sarah-marie', 'hull-268', 'records',
          'sonar', 'newspapers', 'field-review']
 DOCUMENTS = ['notes/' + n + '.md' for n in NOTES] + ['README.md', 'CONTRIBUTING.md']
-TABLES = ('Pilothouse-points august-2009 boardings boarding-review later-boardings sarah-marie sector-ix-2015 sector-ix-events brightness-control dive-checks dive-copies '
+TABLES = ('Pilothouse-points august-2009 boardings boarding-review later-boardings sarah-marie star-lookups star-permits sector-ix-2015 sector-ix-events brightness-control dive-checks dive-copies '
           'dive-matches fit-inputs guide-areas guide-overlap guide-photo hull-tilt last-109-events '
           'last-109-lengths lengths position-review six-dives shot-tests wall-motion wall-points wall-tests '
           'sonar-excerpts sonar-ranks sonar-settings camera-coverage dive-point-controls record-gaps '
@@ -291,7 +291,9 @@ def build():
              'The most useful clue would be a dated photograph or a refit record showing the wheelhouse and working deck.',
              CREDIT, '## Reading editions',
              f'- [Complete Markdown]({SITE}site.md)\n- [Text and structured records]({SITE}site.json)\n'
-             f'- [Source repository]({GIT})\n- [Share a clue]({SITE}#contact)']
+             f'- [Source repository]({GIT})\n- [Share a clue]({SITE}#contact)\n'
+             '- [Project Salvage on YouTube](https://www.youtube.com/@ProjectSalvage)\n'
+             '- [Community discussion](https://www.reddit.com/r/ProjectSalvage/)']
     for heading, docs in [('Public pages', pages), ('Research notes and project guides', notes)]:
         index += ['## ' + heading, '\n'.join(f"- [{d['title']}]({d['url']})" for d in docs)]
     short = '\n\n'.join(index) + '\n'

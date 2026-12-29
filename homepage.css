@@ -235,7 +235,7 @@ p+p {margin-top:1rem}
 .invite>p {max-width:44ch;margin-top:1.33rem}
 .public-choices {border-top:1px solid #a9bfb3;padding-top:1.8rem;margin-top:2.4rem;max-width:30rem}
 .public-choices h3 {font-size:1.64rem}
-.public-choices .links {margin:.6rem 0}
+.public-choices .links {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12.5rem),1fr));justify-items:start;margin:.6rem 0}
 .public-choices p {font-size:.94rem}
 .letters {background:var(--page);color:var(--ink);padding:clamp(1.3rem,2.65vw,3rem);scroll-margin-block-start:1.25rem}
 .letters h3 {font-size:clamp(1.95rem,2.65vw,2.65rem);line-height:1.06;letter-spacing:-.04em;text-wrap:balance}

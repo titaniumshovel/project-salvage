@@ -36,6 +36,16 @@ The [Coast Guard casualty file](https://catalog.archives.gov/id/1900012), RG026.
 
 **Where the trail stops.** The [March 1989 entry](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092173&seq=1633) still leaves the boat’s fate open. In the [December 2026 Coast Guard file](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip), we found no match to 504715, WX6890 or vessel key 90275 across 397,821 rows. Four fishing vessels called *Sarah Marie* had other numbers. The [Coast Guard vessel summary](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselSummary) for 90275 says Active without a dated trip. [NOAA explains the limits of registration data](https://www.st.nmfs.noaa.gov/st1/CoastGuard/VesselDataCaveats.html).
 
+## A seven-year gap in the permit search
+
+[Three searches of the Coast Guard database](../analysis/star-lookups.csv) returned the same record, 90275, for WX6890, 504715 and *New Bedford Star*. They all draw on one source. The word “Active” gives us no date when anyone last saw the vessel afloat.
+
+[NOAA dates its Northeast permit records to 1987](https://www.fisheries.noaa.gov/inport/item/16840/full-list). The earliest [annual file we found](https://apps-garfo.fisheries.noaa.gov/permits/data/) covers 1994. The missing years, **1987–93**, include the March 1989 listing. Does anyone have a public permit directory from those years?
+
+We checked [33 annual files for 1994–2026](../analysis/star-permits.csv). Across 169,430 rows we found neither hull ID 504715 nor the exact name *New Bedford Star*. Boats can repeat across years. Five rows lack a permit year and four lack a hull ID. We removed leading zeros from numeric IDs and kept only letters and digits in names, converted to uppercase. The [hull ID and permit number](https://www.fisheries.noaa.gov/inport/item/4019/full-list) are separate fields. A change of registration could also explain a missing match.
+
+[Discuss the five names on Reddit](https://www.reddit.com/r/ProjectSalvage/comments/1yw61oi/five_names_one_hull_what_happened_to_new_bedford/) or [share a reference privately](https://titaniumshovel.github.io/project-salvage/#contact).
+
 **What would resolve it.** A dated surrender, transfer, export, repair or scrapping record could establish what happened next. The [historical Coast Guard schedule, item 9](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-homeland-security/rg-0026/n1-026-02-002_sf115.pdf#page=7), names fields for rebuilding and the last document surrendered. [The archived series](https://catalog.archives.gov/id/3478075) has access restrictions. We have no entry from those tables for 504715.
 
 Steel and registered length fit the broad search. We have no sinking position, water depth or loss date for this hull, and no confirmed separate wreck under this number. The boat remains outside the [fixed comparison of 475](boardings.md). The vessel in [the New Bedford parade footage](boardings.md#reading-the-number-on-starlight) carries a different number.

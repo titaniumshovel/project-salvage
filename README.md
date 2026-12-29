@@ -7,6 +7,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 <p align="center">
   <a href="https://titaniumshovel.github.io/project-salvage/"><strong>Stellwagen Bank shipwreck guide</strong></a> &nbsp; · &nbsp;
   <a href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/"><strong>Public research log on ChatGPT</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/@ProjectSalvage"><strong>Watch on YouTube</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.reddit.com/r/ProjectSalvage/"><strong>Join r/ProjectSalvage</strong></a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/sonar/">1994 sonar</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/frames/">Frame viewer</a> &nbsp; · &nbsp;
   <a href="https://titaniumshovel.github.io/project-salvage/review/">Image review</a> &nbsp; · &nbsp;
