@@ -24,6 +24,8 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 *The detached wheelhouse. Photograph by [Matthew Lawrence](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1) / [NOAA, Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).*
 
+**Wreck position.** [NOAA’s Unidentified Trawler page](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) gives **42° 18.73056′ N, 70° 17.8425′ W** in degrees and decimal minutes. The [comparison map](https://titaniumshovel.github.io/project-salvage/map/) measures distances from the wreck. A casualty report may record where a crew called for help or came aboard another boat.
+
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
 **Are you an agent?** The [full Markdown guide](https://titaniumshovel.github.io/project-salvage/site.md), [JSON edition](https://titaniumshovel.github.io/project-salvage/site.json) and [short index](https://titaniumshovel.github.io/project-salvage/llms.txt) include links to the original evidence. AI analysis awaits human review. The wreck is still unidentified.
@@ -44,7 +46,7 @@ We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/p
 
 ## Can you help find five charts?
 
-The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](notes/newspapers.md#five-charts-of-massachusetts-bay).
+The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please include the chart number if you know it. [Why the date matters](notes/newspapers.md#five-charts-of-massachusetts-bay).
 
 ## What changed after checking the sources?
 
@@ -144,7 +146,7 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 ## How to help
 
-[**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We will ask before publishing anything you send. Please omit coordinates, fishing marks and other people’s personal information.
+[**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We share research findings publicly. We’ll ask before quoting your message or posting your files. Please tell us about any restrictions on publication and omit other people’s personal information.
 
 - **Photographs or film** — A public archive link, approximate year and frame or timecode help us check details without guessing.
 - **Yard or service records** — Look for an official number, a builder’s hull number or an equipment serial linked to a specific installation.
@@ -152,7 +154,7 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 [Submit a public observation](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Discuss the wheelhouse on gCaptain](https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974) · [Read the contribution guide](CONTRIBUTING.md)
 
-Please use existing material. Leave the site undisturbed. Keep private details, coordinates and fishing marks out of the public discussion.
+Please use existing material. Leave the site undisturbed. Cite the source of any position. Keep private correspondence and personal details out of the public discussion.
 
 ---
 

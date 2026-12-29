@@ -6,6 +6,8 @@ The 55 ft estimate comes from the 19 ft beam. The dive team’s wreck page and N
 
 The most useful clue would be a dated photograph or a refit record showing the wheelhouse and working deck.
 
+[NOAA wreck position](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) · 42° 18.73056′ N, 70° 17.8425′ W
+
 Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine Sanctuary. K photographs © Heather Knowles, used with permission. Ask Heather Knowles before reuse. Credit the original photographer for each image. This edition links to the images.
 
 ## Reading editions
@@ -68,6 +70,8 @@ Detached wheelhouse [Matthew Lawrence / NOAA, SBNMS](https://nmsstellwagen.blob.
 This steel fishing boat lies in pieces on Stellwagen Bank, off Cape Cod. Divers photographed it in 2009. Its name and the date it sank are still unknown.
 
 A dated photograph or a shipyard refit record could help. Look for the curved wheelhouse and the little triangle above the windows.
+
+[NOAA wreck position](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) 42° 18.73056′ N, 70° 17.8425′ W
 
 [Share a clue](https://titaniumshovel.github.io/project-salvage/#contact) [More questions](https://titaniumshovel.github.io/project-salvage/#questions)
 
@@ -137,7 +141,7 @@ The [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/
 
 ### Do you have this issue of The Fisherman?
 
-According to the Boston Globe, five charts of Massachusetts Bay wrecks appeared in the October 11–17, 1990 issue. Did fishermen already know this spot? [Send a library name or page number](https://titaniumshovel.github.io/project-salvage/#contact) to help us check. Please leave out coordinates and fishing marks.
+According to the Boston Globe, five charts of Massachusetts Bay wrecks appeared in the October 11–17, 1990 issue. Did fishermen already know this spot? [Send a library name or page number](https://titaniumshovel.github.io/project-salvage/#contact) to help us check.
 
 [See the newspaper clues](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay)
 
@@ -147,7 +151,7 @@ According to the Boston Globe, five charts of Massachusetts Bay wrecks appeared 
 
 An older Coast Guard export filled gaps in 44 investigations. All 26 newly available positions fall outside our 15-nautical-mile search area. We’re still looking for the original 1992–2001 casualty tables.
 
-If you worked with those records, a file list or a guide to the field names would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) without personal details or coordinates.
+If you worked with those records, a file list or a guide to the field names would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) without personal contact details.
 
 [Check the 44 records and the coverage gaps](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md#what-the-older-coast-guard-tables-add)
 
@@ -293,7 +297,7 @@ Before the photos surfaced, these buoy readings helped us choose which weekend t
 
 For an old photograph or a refit record, include the boat’s name if you know it, the port and a rough date. If it’s private, describe what you have and we’ll follow up.
 
-For a dive photo or film, give the photo number or timestamp and the detail you noticed. For the sonar, mention the ping or setting. Please leave out coordinates and private fishing marks.
+For a dive photo or film, give the photo number or timestamp and the detail you noticed. For the sonar, mention the ping or setting.
 
 ### Follow the search
 
@@ -303,9 +307,9 @@ Share only what you have permission to post. Please use existing evidence and le
 
 ### Send a private message
 
-Your note goes to the project inbox. We’ll use your email to reply and ask before sharing anything you send.
+We publish research findings. We’ll use your email to reply and ask before quoting your note or posting your files.
 
-Please leave out coordinates, fishing marks and other people’s personal details.
+Tell us about any limits on sharing your material. Leave out other people’s personal contact details.
 
 [FormSubmit](https://formsubmit.co/documentation) delivers your message and retains it for 30 days.
 
@@ -359,7 +363,7 @@ A continuous view around the corner could help place the entrances on [both reco
 
 A viewer recognized a rim and a curve when comparing K49 and K67 with film. Read the [two comparisons](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md) and see why the joints remain uncertain.
 
-If you know this gear, [send the photo ID and the feature you recognize](https://titaniumshovel.github.io/project-salvage/#contact). Please keep site positions and personal details private.
+If you know this gear, [send the photo ID and the feature you recognize](https://titaniumshovel.github.io/project-salvage/#contact). Please leave out personal contact details.
 
 Photographs © Heather Knowles Selected images used with permission. Ask Heather Knowles before reusing them.
 
@@ -641,7 +645,7 @@ AI produced the analysis, markings and code. A viewer also [compared two shapes 
 
 [Send a private message](https://titaniumshovel.github.io/project-salvage/#contact) [Post a correction on GitHub](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) [Read the full analysis](https://github.com/titaniumshovel/project-salvage/blob/main/notes/photo-review.md) [Python code](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/photo_review.py) [All results (JSON)](https://titaniumshovel.github.io/project-salvage/analysis/photo-review.json)
 
-Use existing records and imagery. Keep locations, fishing marks, personal information and material you lack permission to publish out of public replies. Please leave the wreck undisturbed.
+Use existing records and imagery. Keep personal information and material you lack permission to publish out of public replies. Please leave the wreck undisturbed.
 
 [Project Salvage](https://titaniumshovel.github.io/project-salvage/)
 
@@ -1051,7 +1055,7 @@ In the 1980–91 file, none of the 31 steel fishing-vessel entries placed within
 
 NOAA reference Total loss Foundering only Actual loss Constructive loss Neither flag
 
-A mark locates a report. It can refer to distress, rescue or another stage of an incident. One mark can include several records. For research only.
+[NOAA places the wreck](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) at 42° 18.73056′ N, 70° 17.8425′ W. The rings measure distance from that point. Other marks show reported events, including distress calls and rescues. A mark may represent several records. For research only.
 
 ## Two files, two ways of counting
 
@@ -1486,7 +1490,7 @@ These counts are not odds. Consecutive intervals share five hours. We deliberate
 
 A dated log naming a boat and giving two timed positions could distinguish a fishing pass from a transit. Even one fix plus a reported heading or tow pickup would help. Keep the first distress call, last sighting and sinking separate. A later net snag dates an obstruction at best. The [sample fishing records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md#fishing-records) gave no local match under the interpretation tested.
 
-[Describe a record privately](https://titaniumshovel.github.io/project-salvage/#contact). Please keep exact locations and personal details out of public comments.
+[Describe a record privately](https://titaniumshovel.github.io/project-salvage/#contact). Please leave personal details out of public comments.
 
 ### Check the sources and arithmetic
 
@@ -1635,7 +1639,7 @@ In an [April 1989 interview](https://www.newspapers.com/image/1310562989/), John
 
 We don’t know how many sites the two counts share. Neither account describes this trawler. A dated sonar image and the track of the survey boat could tell us whether the wreck was already here.
 
-The Historical Maritime Group of New England conducted the search. [NOAA records](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease12_16_02.html) how the team shared two schooner locations. Did the sanctuary receive a fuller list? If you know a collection name, a report title or a logbook date, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please leave out coordinates and fishing marks.
+The Historical Maritime Group of New England conducted the search. [NOAA records](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease12_16_02.html) how the team shared two schooner locations. Did the sanctuary receive a fuller list? If you know a collection name, a report title or a logbook date, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact).
 
 A [1985 filing note](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#a-letter-in-the-1985-field-records) points to a letter from the group. The three surveys we checked covered waters well away from this wreck.
 
@@ -1681,11 +1685,11 @@ On the first June pass, the depth sounder briefly read about two meters shallowe
 
 The [June expedition report](https://web.archive.org/web/20070527221909/http://stellwagen.noaa.gov/maritime/nancy_foster_maritime_2006.html) describes a camera team checking several targets. The team judged those sites to be outside the maritime heritage category. The report doesn’t say whether this stop was one of them.
 
-A sonar image with a line number or a camera log with a target description could explain the visit. [Check the ship records and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006) or [share an archive reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit locations.
+A sonar image with a line number or a camera log with a target description could explain the visit. [Check the ship records and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006) or [share an archive reference](https://titaniumshovel.github.io/project-salvage/#contact).
 
 ## Worked with a Simrad EM 1000?
 
-We’ve asked a survey specialist how to check the gain change. A manual, processing note or field example showing how the outer beams behave would help. Please leave out coordinates and fishing marks.
+We’ve asked a survey specialist how to check the gain change. A manual, processing note or field example showing how the outer beams behave would help.
 
 [Send a technical note](https://titaniumshovel.github.io/project-salvage/#contact) [Compare the wreck images](https://titaniumshovel.github.io/project-salvage/review/#sonar) [More evidence](https://titaniumshovel.github.io/project-salvage/#evidence)
 
@@ -1761,7 +1765,7 @@ Flag a photo or a time to come back to it. Export a copy before closing this pag
 
 ## What would help?
 
-Describe the shape and where it sits. A second angle, a few adjacent frames or a matching yard photograph would help someone else test the reading. Please leave out precise locations.
+Describe the shape and where it sits. A second angle, a few adjacent frames or a matching yard photograph would help someone else test the reading.
 
 The trawler is unidentified. AI analysis awaiting human review. A shape that resembles a letter could be worn paint, corrosion or marine growth.
 
@@ -2041,9 +2045,9 @@ python3 analysis/compare.py window-check --controls
 1. **Check unmarked originals first.** Mark both hub centers on G before viewing our lines. Share a second perspective if it shows an actual connection to a drive.
 2. **Trace the stern.** Look in existing footage for a continuous path from shaft tunnel to tip. A separate shot of the rudder post from the same sequence could distinguish the parts.
 3. **Find a durable identifier.** A frame of a structural number, builder’s plate or legible stern lettering, together with a dated independent record, could test a name. A serial on replaceable gear needs installation history.
-4. **Identify the survey.** A survey name, date, frame number or scale could resolve the ambiguous sonar assignment without anyone posting coordinates.
+4. **Identify the survey.** A survey name, date, frame number or scale could resolve the ambiguous sonar assignment from the survey record.
 
-[Submit a public correction or reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) with an image letter and pixel pair, source page or timecode. Use existing imagery. Omit locations, private correspondence, fishing marks and material you do not have permission to publish. Please leave the wreck undisturbed.
+[Submit a public correction or reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) with an image letter and pixel pair, source page or timecode. Use existing imagery. Omit private correspondence and material you do not have permission to publish. Please leave the wreck undisturbed.
 
 ---
 
@@ -2152,7 +2156,7 @@ A second angle appears in the **middle photograph on page 53** of NOAA’s activ
 2. **[The two coils, K39](https://titaniumshovel.github.io/project-salvage/dives/#sill).** Select *Tip* to check the pale lead and *Coil* to see the small object under the black cord. Can you make out a switch or grille? [What the radio reports support](https://github.com/titaniumshovel/project-salvage/blob/main/notes/six-dives.md#the-two-most-useful-checks).
 3. **[Backlight, K64 and K15](https://titaniumshovel.github.io/project-salvage/dives/#backlight).** Does the patch on the right have an edge of its own? It meets the nearer rim. Two areas of light are visible and only one has a clear outline. K04 and K05 no longer look like reliable evidence of a round port. See [K60](https://titaniumshovel.github.io/project-salvage/dives/photos/K60.jpg) for a better example.
 
-The original photo stays visible when you brighten the magnified detail. [Send the image ID and the edge or feature you can follow](https://titaniumshovel.github.io/project-salvage/#contact). Please omit locations and private information.
+The original photo stays visible when you brighten the magnified detail. [Send the image ID and the edge or feature you can follow](https://titaniumshovel.github.io/project-salvage/#contact). Please leave out private correspondence and personal information.
 
 ## What else changed
 
@@ -2294,7 +2298,7 @@ We estimated each plate’s center near the barrel by eye in a 1,145 × 644 play
 
 Calculate the fraction as `(middle − left) / (right − left)`. The [reproducible check](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/reel_video.py) tries every combination of ±50 pixels at the outer plates and ±25 at the divider. Those are chosen offsets, not statistical confidence intervals. Even ±10 pixels at all three marks allows 50% in each view. The calculation does not correct for depth or lens distortion. We cannot assign a drive side, regional practice, make or model from these marks.
 
-**For a second opinion**, use the unmarked video first. Please include the time, which features you used and any equipment catalog or comparison photograph that supports your reading. Keep locations and private details out of public replies.
+**For a second opinion**, use the unmarked video first. Please include the time, which features you used and any equipment catalog or comparison photograph that supports your reading. Keep personal details out of public replies.
 
 ## How the accounts fit
 
@@ -2330,7 +2334,7 @@ In [a firsthand account](https://kirstinmeyer.blogspot.com/2021/09/artificial-re
 
 Ten of the 18 entries in the publisher’s *Totals* sheet use an `STB-` label. The three 2009 entries, `STB-024`, `STB-025` and `STB-027`, are all wood. A gap between numbers tells us nothing about the steel trawler. The numbers also do not follow sampling year. For example, the team sampled `STB-016` in 2004 and `STB-005` in 2012.
 
-[NOAA’s management plan, activity MH 3.3 on PDF page 42](https://stellwagen.noaa.gov/media/docs/2023-sbnms-final-management-plan.pdf#page=42) describes an inventory of sites and survey targets. We have no verified link between those inventory records and the study labels. A public catalog reference or a staff-confirmed search term could help locate older images. Please keep locations and restricted records private.
+[NOAA’s management plan, activity MH 3.3 on PDF page 42](https://stellwagen.noaa.gov/media/docs/2023-sbnms-final-management-plan.pdf#page=42) describes an inventory of sites and survey targets. We have no verified link between those inventory records and the study labels. A public catalog reference or a staff-confirmed search term could help locate older images. Please respect the archive’s sharing restrictions.
 
 ## Dating the council dive
 
@@ -2369,7 +2373,7 @@ Use the [hourly extract](https://titaniumshovel.github.io/project-salvage/analys
 | EXIF original and digitized times | June 11, 2016 at 12:03:00 |
 | EXIF modification time | June 11, 2016 at 16:47:31 |
 
-Search for the **filename and date together**. If the image matches the one on page 5, check the photographs taken just before and after it for another angle on the doorway, a beam or the back of the helm. A [private note](https://titaniumshovel.github.io/project-salvage/#contact) describing what you see would help. Leave out coordinates and personal details.
+Search for the **filename and date together**. If the image matches the one on page 5, check the photographs taken just before and after it for another angle on the doorway, a beam or the back of the helm. A [private note](https://titaniumshovel.github.io/project-salvage/#contact) describing what you see would help. Leave out personal details.
 
 Filenames can repeat. The camera clock and time zone are unverified. Both time fields come from one file. We have the published photograph only. Whether the raw file survives, who holds it and what the adjacent images show are open questions. This 2016 image cannot date the 2009 recording or establish the boat’s identity.
 
@@ -2417,7 +2421,7 @@ The [2009 helm image](https://northernatlanticdive.com/wp-content/uploads/2016/0
 
 An existing shot of the transom, a structural number, the inside of the wheelhouse doorway or the reverse of the helm would give us a new test. A serial on replaceable equipment also needs an installation record.
 
-If you remember the screening, a **public link, title or timecode** is enough. Please leave out wreck coordinates, fishing marks, private contact information and material you do not have permission to share. No new dive or disturbance is requested.
+If you remember the screening, a **public link, title or timecode** is enough. Please leave out private contact information and material you do not have permission to share. No new dive or disturbance is requested.
 
 ## Matching a patch across two shots
 
@@ -2544,7 +2548,7 @@ We also tried focal lengths of 0.4, 0.5 and 0.6 times each image width independe
 
 These trials compare two locations on two related house shapes. They are not an exhaustive search, a probability or an uncertainty interval. Placement of the marks, camera housing, refraction, cropping, the chosen wall angles and damage can all affect the result. The same house rides on both hulls, so this test cannot pick a length.
 
-**Best human check.** Find a continuous side view that includes the front roof seam, the attachment points and the center pillar. A dated photograph showing a similar arrangement on a named boat would give us something independent to compare. Please share a source, a frame time or a description without posting locations.
+**Best human check.** Find a continuous side view that includes the front roof seam, the attachment points and the center pillar. A dated photograph showing a similar arrangement on a named boat would give us something independent to compare. Please share a source, a frame time or a description of what you saw.
 
 ## Reproducing the models
 
@@ -2819,7 +2823,7 @@ The independent Python and [browser](https://github.com/titaniumshovel/project-s
 
 A photograph of the stern of an older conversion, a dated image of the wheelhouse or a confirmed build number can change the evidence itself. In particular, the [builder](https://derecktor.com/derecktor-built-vessels/) lists an unnamed 1979 steel stern dragger. The [compiled list](https://navalmarinearchive.com/sbh/shipyards/yachtlarge/derecktor.html) associates it with 116. We need an independent order, launch or delivery record to establish whether this was a separate boat. We are also [looking for a film screened in Plymouth](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md).
 
-[Share a public reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md). Please omit private details, coordinates and fishing marks.
+[Share a public reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md). Please omit private correspondence and personal details.
 
 ---
 
@@ -2964,7 +2968,7 @@ These histories lie outside the 475. One is excluded, two are probably reefed el
 
 The six other histories still lack a secure final fate. Useful checks include a dated stern view of [*Bay King*, later *Praia da Torreira*](https://navalmarinearchive.com/sbh/shipyards/small/marinebuilders.html), a yard record for [*Falcon*, 296621](https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=233), and a numbered record of the fate of [*Alliance*, 530910](https://navalmarinearchive.com/sbh/shipyards/small/atlanticjax.html). For *Miss Helena* (507185), *Mariano Bucolo* (512527) and *High Chaparral* (524293), [historical reports](https://catalog.archives.gov/id/1900012) contain inconsistencies in names, size or build years. None of these checks establishes a matching stern arrangement or identity.
 
-[Share a correction or dated reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md). Omit coordinates, fishing marks and private contact details.
+[Share a correction or dated reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md). Include a source for any position and omit private contact details.
 
 ---
 
@@ -3062,6 +3066,8 @@ The yard-to-number link rests on converging records. The name changes and the lo
 
 [Open the interactive map](https://titaniumshovel.github.io/project-salvage/map/) · [Public research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
+The sanctuary publishes the [wreck position](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) as **42° 18.73056′ N, 70° 17.8425′ W**. NOAA writes this as `N 42-18.73056 W 70-17.8425`. In decimal degrees, the same point is 42.312176, −70.297375 (latitude, longitude). The conversion preserves the published digits. They do not tell us the survey uncertainty.
+
 The map covers two specific samples within **15 nautical miles** of [NOAA’s reference for the unidentified trawler](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). We use that circle to describe the records we checked. A tow, an imprecise report or a missing position could put the right vessel outside it.
 
 The [newspaper follow-up](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) compares early reports with later discoveries. The [December 27 archive check](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md#what-the-older-coast-guard-tables-add) covers a separate export. We kept the original recorded values and the plotted samples unchanged. The [1994 echo samples](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md) do not establish that the trawler was present during either reporting period.
@@ -3133,7 +3139,7 @@ The event rows describe a collision involving *Fugitive* (damaged) and *Josephin
 
 **Confirmed calculation.** In the [1980–91 vessel file](https://catalog.archives.gov/id/1900012), 14,121 rows record US fishing vessels in 1981–91. Of those, 2,730 have their own [total loss code A](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=27). Assigning that code to every fishing vessel in a case where any vessel was lost would give 2,798. That would add 68 rows across 66 cases. The map already uses the code on each vessel’s own row.
 
-**Still missing.** We are looking for the historical Marine Safety Information System (MSIS) files underlying 1992–2001 casualty reports. The [National Archives catalog](https://catalog.archives.gov/id/3478075) describes the series. The 2015 export comes from the successor system, MISLE. Its sparse early coverage leaves most of the 1990s unresolved. [Published research, p. 410, note 8](https://www.whoi.edu/science/MPC/dept/meetings/Luce_presentations/TRD%202001%20Paper.pdf#page=6) names the earlier tables CIRT, CIVT and VIDT. A dated file inventory, field dictionary or accession reference would help us check the link between a case and each vessel. [Send a public reference](https://titaniumshovel.github.io/project-salvage/#contact) without personal information, fishing marks or coordinates.
+**Still missing.** We are looking for the historical Marine Safety Information System (MSIS) files underlying 1992–2001 casualty reports. The [National Archives catalog](https://catalog.archives.gov/id/3478075) describes the series. The 2015 export comes from the successor system, MISLE. Its sparse early coverage leaves most of the 1990s unresolved. [Published research, p. 410, note 8](https://www.whoi.edu/science/MPC/dept/meetings/Luce_presentations/TRD%202001%20Paper.pdf#page=6) names the earlier tables CIRT, CIVT and VIDT. A dated file inventory, field dictionary or accession reference would help us check the link between a case and each vessel. [Send a public reference](https://titaniumshovel.github.io/project-salvage/#contact) without personal contact information.
 
 ## Inspect and export
 
@@ -3163,7 +3169,7 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 **Why look for these records?** [NOAA documents](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease12_16_02.html) how Fish and Arnold Carr found the schooners *Frank A. Palmer* and *Louise B. Crary* during the search for *Portland*. The team shared the two wrecks’ locations with the sanctuary. The [sanctuary later imaged the pair](https://stellwagen.noaa.gov/maritime/palmer-and-crary.html). We cannot place the schooners in either total from those sources. The newspaper and the plan both draw on Fish, cover potentially different areas and use different standards. We cannot add the counts together or tie either to the [later federal mapping](https://sanctuaries.noaa.gov/news/pressreleases/pressrelease08_29_02.html).
 
-**What would help.** Did the sanctuary receive an index of other sightings, or only information about particular wrecks? A log, sonar strip or index with a survey date and a track reference could answer the coverage question. A custodian could check coverage privately, then compare the depth, shape, scale and arrangement of the remains against later images. A position alone could describe a nearby feature. A blank strip might miss a low or broken hull. The sinking window remains open. Please [send only a collection name or citation](https://titaniumshovel.github.io/project-salvage/#contact), without coordinates.
+**What would help.** Did the sanctuary receive an index of other sightings, or only information about particular wrecks? A log, sonar strip or index with a survey date and a track reference could answer the coverage question. A custodian could check coverage privately, then compare the depth, shape, scale and arrangement of the remains against later images. A position alone could describe a nearby feature. A blank strip might miss a low or broken hull. The sinking window remains open. Please [send only a collection name or citation](https://titaniumshovel.github.io/project-salvage/#contact).
 
 **Two archival leads.** A [2002 retrospective, scan 37](https://lobstermen.com/PDF/2002/October-2002.pdf#page=37) distinguishes the field search from the study of floating debris. [Richard Limeburner’s bibliography, p. 13](https://www.whoi.edu/science/PO/coastal/RL2007/pdfs/2019%20Limeburner-CV.pdf#page=13) lists S. V. Seligson’s article in the December 1989 *Yankee*, pp. 68–75 and 122–125. We have the citation alone. A [research preprint, reference 11](https://www.researchgate.net/publication/366413364_A_Case_Study_in_Maritime_Heritage_Ecology_Understanding_How_Structural_Changes_to_the_1898_Shipwreck_Portland_Affect_Biological_Diversity_and_Colonization) cites a 2020 interview with Fish and Carr. We have yet to see the interview. A drift plot would describe debris motion. Testing sonar coverage needs the search vessel’s actual path.
 
@@ -3415,7 +3421,7 @@ The July 23–24 dives belong to [a second project, leg 2](https://web.archive.o
 
 **Clock and position check.** The [archive journal](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/about/journal.txt) distinguishes the original files from NOAA’s index. The first four navigation logs give western longitude as positive and the fifth as negative. We checked the westward reading against [NOAA’s position index](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/about/0001613_lonlat.txt) and the [USGS photograph catalog](https://pubs.usgs.gov/ds/469/html/DataCatalog.html). For each of 1,038 photographs at 36 stations on leg 2, we used the two ship fixes bracketing the photograph time in the same file. The median separation was 19 m. Moving the time four hours earlier or later increased that to 7.6 or 16.9 km. The [USGS methods](https://pubs.usgs.gov/ds/469/DataCatalog/sb_photolocs/sb_photolocs.txt) say the logbook used ship navigation. This checks how we read those records, with no independent calibration of the sonar.
 
-**What would settle the question?** A contact sheet from the *Nancy Foster* survey, a line name from the Isis sonar recording or an entry linking a contact to a July dive could pair an early interpretation with a camera observation. The [sanctuary plan, p. 6](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/workinggroups/wgpdf/mhraction.pdf#page=6) describes how discoveries were to be recorded. It does not establish that every sonar contact made it into the inventory. Please leave out site positions and fishing marks.
+**What would settle the question?** A contact sheet from the *Nancy Foster* survey, a line name from the Isis sonar recording or an entry linking a contact to a July dive could pair an early interpretation with a camera observation. The [sanctuary plan, p. 6](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/workinggroups/wgpdf/mhraction.pdf#page=6) describes how discoveries were to be recorded. It does not establish that every sonar contact made it into the inventory. Please cite the survey for any position you share.
 
 **Repeat the counts offline.** Download the five `NODC_NAV1` files from [Leg 1](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-SB%20Leg%201/) and [legs 2–3](https://www.nodc.noaa.gov/archive/arc0006/0001613/1.1/data/0-data/NODC%20NF-04-12-LEG%202%20AND%203/), plus [the 2003 ZIP](https://www.nodc.noaa.gov/archive/arc0001/0001339/1.2/data/0-data/THOMASJEFFERSON_2003.zip) and [the USGS photo locations](https://pubs.usgs.gov/ds/469/DataCatalog/sb_photolocs.zip). Keep the ZIP files intact. Run [check_ship_logs.py](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_ship_logs.py) on that folder with Python 3.9 or later. The script checks file fingerprints, cast times, GPS intervals and photo timing. The optional distance check uses a point supplied privately by the reader and a spherical approximation. Our analysis uses the GRS80 ellipsoid.
 
@@ -3498,7 +3504,7 @@ The links open specific pages. Some require library or subscriber access. Search
 
 ## Five charts of Massachusetts Bay
 
-**Reported by one source.** The [Boston Globe, October 12, 1990, p. 66](https://www.newspapers.com/image/439409050/) describes five Massachusetts Bay charts with LORAN numbers for wrecks in the October 11–17 issue of *The Fisherman*. We have yet to see that issue. A library holding, regional edition, page number or chart caption would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) without any positions or fishing marks.
+**Reported by one source.** The [Boston Globe, October 12, 1990, p. 66](https://www.newspapers.com/image/439409050/) describes five Massachusetts Bay charts with LORAN numbers for wrecks in the October 11–17 issue of *The Fisherman*. We have yet to see that issue. A library holding, regional edition, page number or chart caption would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) with the publication date and page if known.
 
 The [September 7 Globe column, p. 68](https://www.newspapers.com/image/439421920/) describes a trip with Roger Jarvis and editor Tim Coleman and explains how dragger crews supplied marks. The first spot in the story was about 225 feet deep, far deeper than the unidentified trawler. A [June 27, 1991 Patriot Ledger column, p. 32](https://www.newspapers.com/image/1346788594/) also connects Coleman and Jarvis. A [1989 review](https://www.newspapers.com/image/532183065/) concerns the separate book *Fishable Wrecks & Rockpiles* by Coleman and Charley Soares.
 
@@ -3680,11 +3686,11 @@ These totals cover different things. We cannot subtract one from another to coun
 
 A [June 2007 news brief](https://www.newspapers.com/image/444410657/) and [NOAA’s project description](https://sanctuaries.noaa.gov/news/press/2007/pr061207.html) identify the Scituate crew of *Barbara L. Peters*. They recorded where and when they recovered lost gear. [The August report](https://www.newspapers.com/image/1332732705/) and [its continuation](https://www.newspapers.com/image/1332732710/) describe a trip. [The July 2008 follow-up](https://www.newspapers.com/image/444346025/) reports a total weight across 14 months. Recovery of loose netting cannot establish a wreck below it.
 
-[NOAA described a proposed camera tow](https://sanctuaries.noaa.gov/news/features/0108_marine_debris.html). [The February 2009 council minutes, pp. 7–8](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/26th_sac_minutes.pdf#page=7) say the crew tried to keep the towed camera clear of wrecks because it responded slowly to steering. We have no tow or recovery entry linked to this hull. A dated note describing a fixed steel obstruction, a detached house or a reel would be worth comparing. Please leave location details out of public comments.
+[NOAA described a proposed camera tow](https://sanctuaries.noaa.gov/news/features/0108_marine_debris.html). [The February 2009 council minutes, pp. 7–8](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/management/sac/26th_sac_minutes.pdf#page=7) say the crew tried to keep the towed camera clear of wrecks because it responded slowly to steering. We have no tow or recovery entry linked to this hull. A dated note describing a fixed steel obstruction, a detached house or a reel would be worth comparing. Cite the source for any position.
 
 ## Limits of this search
 
-A blank keyword search can reflect gaps in coverage, indexing errors or a missing edition. The New Bedford Standard-Times calendar we saw skipped from 1969 to 2021. This search cannot rule out notices in the interval. No subscription scans, private correspondence or exact wreck positions are included here.
+A blank keyword search can reflect gaps in coverage, indexing errors or a missing edition. The New Bedford Standard-Times calendar we saw skipped from 1969 to 2021. This search cannot rule out notices in the interval. We link to newspaper pages so readers can check the originals. These notes omit private correspondence.
 
 ---
 
@@ -3736,6 +3742,8 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 
 *The detached wheelhouse. Photograph by [Matthew Lawrence](https://nmsstellwagen.blob.core.windows.net/stellwagen-prod/media/archive/library/pdfs/sb_lib_mhr_diving.pdf#page=1) / [NOAA, Stellwagen Bank National Marine Sanctuary](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html).*
 
+**Wreck position.** [NOAA’s Unidentified Trawler page](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) gives **42° 18.73056′ N, 70° 17.8425′ W** in degrees and decimal minutes. The [comparison map](https://titaniumshovel.github.io/project-salvage/map/) measures distances from the wreck. A casualty report may record where a crew called for help or came aboard another boat.
+
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
 **Are you an agent?** The [full Markdown guide](https://titaniumshovel.github.io/project-salvage/site.md), [JSON edition](https://titaniumshovel.github.io/project-salvage/site.json) and [short index](https://titaniumshovel.github.io/project-salvage/llms.txt) include links to the original evidence. AI analysis awaits human review. The wreck is still unidentified.
@@ -3756,7 +3764,7 @@ We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/p
 
 ## Can you help find five charts?
 
-The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please omit positions and fishing marks. [Why the date matters](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay).
+The [Boston Globe reported](https://www.newspapers.com/image/439409050/) that the October 11–17, 1990 issue of *The Fisherman* included five charts of Massachusetts Bay wrecks. We haven’t seen the charts. If you can point us to a library, edition or page number, [send a reference](https://titaniumshovel.github.io/project-salvage/#contact). Please include the chart number if you know it. [Why the date matters](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay).
 
 ## What changed after checking the sources?
 
@@ -3856,7 +3864,7 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 ## How to help
 
-[**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We will ask before publishing anything you send. Please omit coordinates, fishing marks and other people’s personal information.
+[**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We share research findings publicly. We’ll ask before quoting your message or posting your files. Please tell us about any restrictions on publication and omit other people’s personal information.
 
 - **Photographs or film** — A public archive link, approximate year and frame or timecode help us check details without guessing.
 - **Yard or service records** — Look for an official number, a builder’s hull number or an equipment serial linked to a specific installation.
@@ -3864,7 +3872,7 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 [Submit a public observation](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Discuss the wheelhouse on gCaptain](https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974) · [Read the contribution guide](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)
 
-Please use existing material. Leave the site undisturbed. Keep private details, coordinates and fishing marks out of the public discussion.
+Please use existing material. Leave the site undisturbed. Cite the source of any position. Keep private correspondence and personal details out of the public discussion.
 
 ---
 
@@ -3902,7 +3910,7 @@ Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#e
 
 ## Contact the project privately
 
-[Use the contact form](https://titaniumshovel.github.io/project-salvage/#contact) for a lead you would prefer to keep out of a public thread. We ask for a reply address. Your name is optional. We’ll ask before publishing anything you send. [FormSubmit](https://formsubmit.co/documentation) forwards your message and keeps a copy for 30 days. Describe a private image or record first. Leave out coordinates, fishing marks and other people’s personal information.
+[Use the contact form](https://titaniumshovel.github.io/project-salvage/#contact) for a lead you would prefer to keep out of a public thread. We ask for a reply address. Your name is optional. We share research findings publicly. We’ll ask before quoting your message or posting your files. [FormSubmit](https://formsubmit.co/documentation) forwards your message and keeps a copy for 30 days. Describe a private image or record first. Please flag any limits on sharing the material and leave out other people’s personal information.
 
 ## Check an image
 
@@ -3910,7 +3918,7 @@ Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#e
 
 ## Check the November 1994 sonar
 
-[Compare the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) with the [sample table](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv). If you have worked with EM 1000 or SwathEd records, what would cause strong returns on an outer beam around a change of settings? A reference to an instrument manual, a test using the table or a description of a similar pattern would help. Please keep locations out of public comments.
+[Compare the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) with the [sample table](https://titaniumshovel.github.io/project-salvage/analysis/sonar-excerpts.csv). If you have worked with EM 1000 or SwathEd records, what would cause strong returns on an outer beam around a change of settings? A reference to an instrument manual, a test using the table or a description of a similar pattern would help. If you cite a position, include the survey or chart it came from.
 
 ## What makes a useful report
 
@@ -3924,9 +3932,13 @@ Start with [the photographs](https://titaniumshovel.github.io/project-salvage/#e
 
 [Verify that example](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md) · [Open an evidence issue](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) · [Discuss the wheelhouse on gCaptain](https://forum.gcaptain.com/t/does-this-stellwagen-bank-trawler-s-wheelhouse-point-to-a-particular-yard/78974)
 
+## Sharing research
+
+We share findings, sources, corrections and open questions on the project site and in the public research log. Tell us if you or the collection that gave you access has placed limits on publication. The [sanctuary’s trawler page](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) gives the public position we use for comparisons.
+
 ## Protect the source and the site
 
-Both discussion channels are public. Keep vessel coordinates, private fishing marks, identifying details about private people, personal correspondence and sensitive records out of submissions. Share links to collections whenever possible. Check your rights before attaching an image, and check attachments for location metadata and personal details.
+Both discussion channels are public. Cite the source of any position and say what it represents. Keep private correspondence and personal details out of public posts. Respect any sharing limits set by the source. Share links to collections whenever possible. Check your rights before attaching an image, and check attachments for location metadata and personal details.
 
 Please use existing observations. We are not requesting dives, retrievals, cleaning or disturbance of the wreck. The maps are for historical research only.
 

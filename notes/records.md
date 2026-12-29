@@ -2,6 +2,8 @@
 
 [Open the interactive map](https://titaniumshovel.github.io/project-salvage/map/) · [Public research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
+The sanctuary publishes the [wreck position](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) as **42° 18.73056′ N, 70° 17.8425′ W**. NOAA writes this as `N 42-18.73056 W 70-17.8425`. In decimal degrees, the same point is 42.312176, −70.297375 (latitude, longitude). The conversion preserves the published digits. They do not tell us the survey uncertainty.
+
 The map covers two specific samples within **15 nautical miles** of [NOAA’s reference for the unidentified trawler](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html). We use that circle to describe the records we checked. A tow, an imprecise report or a missing position could put the right vessel outside it.
 
 The [newspaper follow-up](newspapers.md) compares early reports with later discoveries. The [December 27 archive check](#what-the-older-coast-guard-tables-add) covers a separate export. We kept the original recorded values and the plotted samples unchanged. The [1994 echo samples](sonar.md) do not establish that the trawler was present during either reporting period.
@@ -73,7 +75,7 @@ The event rows describe a collision involving *Fugitive* (damaged) and *Josephin
 
 **Confirmed calculation.** In the [1980–91 vessel file](https://catalog.archives.gov/id/1900012), 14,121 rows record US fishing vessels in 1981–91. Of those, 2,730 have their own [total loss code A](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=27). Assigning that code to every fishing vessel in a case where any vessel was lost would give 2,798. That would add 68 rows across 66 cases. The map already uses the code on each vessel’s own row.
 
-**Still missing.** We are looking for the historical Marine Safety Information System (MSIS) files underlying 1992–2001 casualty reports. The [National Archives catalog](https://catalog.archives.gov/id/3478075) describes the series. The 2015 export comes from the successor system, MISLE. Its sparse early coverage leaves most of the 1990s unresolved. [Published research, p. 410, note 8](https://www.whoi.edu/science/MPC/dept/meetings/Luce_presentations/TRD%202001%20Paper.pdf#page=6) names the earlier tables CIRT, CIVT and VIDT. A dated file inventory, field dictionary or accession reference would help us check the link between a case and each vessel. [Send a public reference](https://titaniumshovel.github.io/project-salvage/#contact) without personal information, fishing marks or coordinates.
+**Still missing.** We are looking for the historical Marine Safety Information System (MSIS) files underlying 1992–2001 casualty reports. The [National Archives catalog](https://catalog.archives.gov/id/3478075) describes the series. The 2015 export comes from the successor system, MISLE. Its sparse early coverage leaves most of the 1990s unresolved. [Published research, p. 410, note 8](https://www.whoi.edu/science/MPC/dept/meetings/Luce_presentations/TRD%202001%20Paper.pdf#page=6) names the earlier tables CIRT, CIVT and VIDT. A dated file inventory, field dictionary or accession reference would help us check the link between a case and each vessel. [Send a public reference](https://titaniumshovel.github.io/project-salvage/#contact) without personal contact information.
 
 ## Inspect and export
 

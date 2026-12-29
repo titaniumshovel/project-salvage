@@ -16,6 +16,13 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://titaniumshovel.github.io/project-salvage/'
 GIT = 'https://github.com/titaniumshovel/project-salvage'
 BLOB = GIT + '/blob/main/'
+# NOAA prints degrees followed by decimal minutes. Keep the source precision.
+WRECK_POSITION = dict(
+    source='https://stellwagen.noaa.gov/maritime/unidentified-trawler.html',
+    as_published='N 42-18.73056 W 70-17.8425',
+    degrees_decimal_minutes='42° 18.73056′ N, 70° 17.8425′ W',
+    latitude_decimal_degrees=42.312176, longitude_decimal_degrees=-70.297375,
+)
 STATUS = 'Unidentified. AI analysis awaiting human review.'
 NOTICE = ('The 55 ft estimate comes from the 19 ft beam. The dive team’s wreck page and NOAA both give about 65 ft. '
           'We do not know if their estimates are independent. A physical fit does not identify a vessel. '
@@ -272,6 +279,10 @@ def extra_content(pages):
 def build():
     pages = [source_page(p) for p in PAGES]
     notes = [note(p) for p in DOCUMENTS]
+    for page in (pages[0], next(p for p in pages if p['url'] == SITE + 'map/')):
+        for key in ('source', 'degrees_decimal_minutes'):
+            if WRECK_POSITION[key] not in page['markdown']:
+                raise ValueError('Check NOAA position on ' + page['url'])
     exhibits = extra_content(pages)
     assets = [asset(p) for p in DATA]
     date = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', read(PAGES[0]))[1]
@@ -284,11 +295,12 @@ def build():
     stats = dict(cohort=len(boards), accepted_later_boarding=accepted,
                  without_accepted_later_boarding=len(boards) - accepted,
                  conflicts_included_in_without=len(conflict), source=SITE + 'analysis/boardings.csv')
-    public = dict(title='Project Salvage · Stellwagen Bank', as_of=date, home=SITE,
+    public = dict(title='Project Salvage · Stellwagen Bank', as_of=date, home=SITE, wreck_position=WRECK_POSITION,
                   status=STATUS, interpretation=NOTICE, image_credit=CREDIT, boarding_counts=stats,
                   pages=pages, documents=notes, **exhibits, public_files=assets)
     index = ['# Project Salvage · Stellwagen Bank', '> ' + STATUS, NOTICE,
              'The most useful clue would be a dated photograph or a refit record showing the wheelhouse and working deck.',
+             f"[NOAA wreck position]({WRECK_POSITION['source']}) · {WRECK_POSITION['degrees_decimal_minutes']}",
              CREDIT, '## Reading editions',
              f'- [Complete Markdown]({SITE}site.md)\n- [Text and structured records]({SITE}site.json)\n'
              f'- [Source repository]({GIT})\n- [Share a clue]({SITE}#contact)\n'
@@ -308,7 +320,7 @@ def build():
     for name, text in rendered.items():
         if re.search(r'(?i)(<script|<form|mailto:|[\w.+-]+@[\w-]+\.\w+|formsubmit\.co/(?!documentation)|'
                      r'/(?:Users|home)/|file:///|\.local/|mail\.google|drive\.google|google-site-verification|'
-                     r'localhost|127\.0\.0\.1|\b(?:42|70)[°º]\s*\d|(?:east|north)_nm")', text):
+                     r'localhost|127\.0\.0\.1|(?:east|north)_nm")', text):
             raise ValueError('Unexpected sensitive content in ' + name)
     return rendered
 

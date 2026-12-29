@@ -87,7 +87,7 @@ We estimated each plate’s center near the barrel by eye in a 1,145 × 644 play
 
 Calculate the fraction as `(middle − left) / (right − left)`. The [reproducible check](../analysis/reel_video.py) tries every combination of ±50 pixels at the outer plates and ±25 at the divider. Those are chosen offsets, not statistical confidence intervals. Even ±10 pixels at all three marks allows 50% in each view. The calculation does not correct for depth or lens distortion. We cannot assign a drive side, regional practice, make or model from these marks.
 
-**For a second opinion**, use the unmarked video first. Please include the time, which features you used and any equipment catalog or comparison photograph that supports your reading. Keep locations and private details out of public replies.
+**For a second opinion**, use the unmarked video first. Please include the time, which features you used and any equipment catalog or comparison photograph that supports your reading. Keep personal details out of public replies.
 
 ## How the accounts fit
 
@@ -123,7 +123,7 @@ In [a firsthand account](https://kirstinmeyer.blogspot.com/2021/09/artificial-re
 
 Ten of the 18 entries in the publisher’s *Totals* sheet use an `STB-` label. The three 2009 entries, `STB-024`, `STB-025` and `STB-027`, are all wood. A gap between numbers tells us nothing about the steel trawler. The numbers also do not follow sampling year. For example, the team sampled `STB-016` in 2004 and `STB-005` in 2012.
 
-[NOAA’s management plan, activity MH 3.3 on PDF page 42](https://stellwagen.noaa.gov/media/docs/2023-sbnms-final-management-plan.pdf#page=42) describes an inventory of sites and survey targets. We have no verified link between those inventory records and the study labels. A public catalog reference or a staff-confirmed search term could help locate older images. Please keep locations and restricted records private.
+[NOAA’s management plan, activity MH 3.3 on PDF page 42](https://stellwagen.noaa.gov/media/docs/2023-sbnms-final-management-plan.pdf#page=42) describes an inventory of sites and survey targets. We have no verified link between those inventory records and the study labels. A public catalog reference or a staff-confirmed search term could help locate older images. Please respect the archive’s sharing restrictions.
 
 ## Dating the council dive
 
@@ -162,7 +162,7 @@ Use the [hourly extract](../analysis/august-2009.csv) and [Python script](../ana
 | EXIF original and digitized times | June 11, 2016 at 12:03:00 |
 | EXIF modification time | June 11, 2016 at 16:47:31 |
 
-Search for the **filename and date together**. If the image matches the one on page 5, check the photographs taken just before and after it for another angle on the doorway, a beam or the back of the helm. A [private note](https://titaniumshovel.github.io/project-salvage/#contact) describing what you see would help. Leave out coordinates and personal details.
+Search for the **filename and date together**. If the image matches the one on page 5, check the photographs taken just before and after it for another angle on the doorway, a beam or the back of the helm. A [private note](https://titaniumshovel.github.io/project-salvage/#contact) describing what you see would help. Leave out personal details.
 
 Filenames can repeat. The camera clock and time zone are unverified. Both time fields come from one file. We have the published photograph only. Whether the raw file survives, who holds it and what the adjacent images show are open questions. This 2016 image cannot date the 2009 recording or establish the boat’s identity.
 
@@ -210,7 +210,7 @@ The [2009 helm image](https://northernatlanticdive.com/wp-content/uploads/2016/0
 
 An existing shot of the transom, a structural number, the inside of the wheelhouse doorway or the reverse of the helm would give us a new test. A serial on replaceable equipment also needs an installation record.
 
-If you remember the screening, a **public link, title or timecode** is enough. Please leave out wreck coordinates, fishing marks, private contact information and material you do not have permission to share. No new dive or disturbance is requested.
+If you remember the screening, a **public link, title or timecode** is enough. Please leave out private contact information and material you do not have permission to share. No new dive or disturbance is requested.
 
 ## Matching a patch across two shots
 

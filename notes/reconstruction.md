@@ -60,7 +60,7 @@ We also tried focal lengths of 0.4, 0.5 and 0.6 times each image width independe
 
 These trials compare two locations on two related house shapes. They are not an exhaustive search, a probability or an uncertainty interval. Placement of the marks, camera housing, refraction, cropping, the chosen wall angles and damage can all affect the result. The same house rides on both hulls, so this test cannot pick a length.
 
-**Best human check.** Find a continuous side view that includes the front roof seam, the attachment points and the center pillar. A dated photograph showing a similar arrangement on a named boat would give us something independent to compare. Please share a source, a frame time or a description without posting locations.
+**Best human check.** Find a continuous side view that includes the front roof seam, the attachment points and the center pillar. A dated photograph showing a similar arrangement on a named boat would give us something independent to compare. Please share a source, a frame time or a description of what you saw.
 
 ## Reproducing the models
 

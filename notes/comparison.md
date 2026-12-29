@@ -108,4 +108,4 @@ The independent Python and [browser](../hulls/compare.js) implementations were c
 
 A photograph of the stern of an older conversion, a dated image of the wheelhouse or a confirmed build number can change the evidence itself. In particular, the [builder](https://derecktor.com/derecktor-built-vessels/) lists an unnamed 1979 steel stern dragger. The [compiled list](https://navalmarinearchive.com/sbh/shipyards/yachtlarge/derecktor.html) associates it with 116. We need an independent order, launch or delivery record to establish whether this was a separate boat. We are also [looking for a film screened in Plymouth](film.md).
 
-[Share a public reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md). Please omit private details, coordinates and fishing marks.
+[Share a public reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md). Please omit private correspondence and personal details.

@@ -4,7 +4,7 @@ about: Share a dated observation, source, photo reference or correction about th
 title: ""
 ---
 
-<!-- This issue will be public. Omit exact locations, fishing marks, contact details and information about private individuals. Use existing evidence only. Post only material you are authorized to share. -->
+<!-- This issue will be public. Cite the source for any position. Omit personal contact details and information shared in confidence. Use existing evidence only. Post only material you are authorized to share. -->
 
 **What did you notice?**
 

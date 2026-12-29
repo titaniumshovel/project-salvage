@@ -28,7 +28,7 @@ A second angle appears in the **middle photograph on page 53** of NOAA’s activ
 2. **[The two coils, K39](https://titaniumshovel.github.io/project-salvage/dives/#sill).** Select *Tip* to check the pale lead and *Coil* to see the small object under the black cord. Can you make out a switch or grille? [What the radio reports support](six-dives.md#the-two-most-useful-checks).
 3. **[Backlight, K64 and K15](https://titaniumshovel.github.io/project-salvage/dives/#backlight).** Does the patch on the right have an edge of its own? It meets the nearer rim. Two areas of light are visible and only one has a clear outline. K04 and K05 no longer look like reliable evidence of a round port. See [K60](../dives/photos/K60.jpg) for a better example.
 
-The original photo stays visible when you brighten the magnified detail. [Send the image ID and the edge or feature you can follow](https://titaniumshovel.github.io/project-salvage/#contact). Please omit locations and private information.
+The original photo stays visible when you brighten the magnified detail. [Send the image ID and the edge or feature you can follow](https://titaniumshovel.github.io/project-salvage/#contact). Please leave out private correspondence and personal information.
 
 ## What else changed
 

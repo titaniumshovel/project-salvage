@@ -175,6 +175,6 @@ python3 analysis/compare.py window-check --controls
 1. **Check unmarked originals first.** Mark both hub centers on G before viewing our lines. Share a second perspective if it shows an actual connection to a drive.
 2. **Trace the stern.** Look in existing footage for a continuous path from shaft tunnel to tip. A separate shot of the rudder post from the same sequence could distinguish the parts.
 3. **Find a durable identifier.** A frame of a structural number, builder’s plate or legible stern lettering, together with a dated independent record, could test a name. A serial on replaceable gear needs installation history.
-4. **Identify the survey.** A survey name, date, frame number or scale could resolve the ambiguous sonar assignment without anyone posting coordinates.
+4. **Identify the survey.** A survey name, date, frame number or scale could resolve the ambiguous sonar assignment from the survey record.
 
-[Submit a public correction or reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) with an image letter and pixel pair, source page or timecode. Use existing imagery. Omit locations, private correspondence, fishing marks and material you do not have permission to publish. Please leave the wreck undisturbed.
+[Submit a public correction or reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md) with an image letter and pixel pair, source page or timecode. Use existing imagery. Omit private correspondence and material you do not have permission to publish. Please leave the wreck undisturbed.

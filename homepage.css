@@ -71,6 +71,13 @@ p+p {margin-top:1rem}
 .lead {grid-area:copy;align-self:start;max-width:34rem;padding-top:clamp(1.2rem,1.65vw,1.8rem)}
 .lead>p:not(.disclosure) {font-size:clamp(1.065rem,1.35vw,1.34rem);line-height:1.52;letter-spacing:-.012em}
 .lead>p+p {margin-top:.85rem}
+.site-position {
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .85rem;
+  margin-top:1.25rem;color:var(--tone);font-size:1rem;line-height:1.5;
+  font-variant-numeric:tabular-nums;scroll-margin-top:1.5rem;
+}
+.site-position a {color:var(--water);font-weight:600;text-underline-offset:.22em}
+.site-position span {text-wrap:balance}
 .disclosure {font-size:.89rem;line-height:1.43;max-width:53ch;margin-top:1.35rem}
 .actions,.links {display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.65rem;margin-top:1.75rem}
 .action,.under,.links a,.tell,.copy-message,.anew {
