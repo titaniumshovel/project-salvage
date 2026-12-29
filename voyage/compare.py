@@ -1,7 +1,13 @@
 """Reproduce the historical illustrations with Python 3, netCDF4, NumPy and pyproj.
 Use python compare.py [folder-of-CDF-files]. Otherwise reads public USGS files in memory.
-Prints relative distances only. No voyage or date is inferred.
+Enter a local reference latitude and longitude in signed decimal degrees, north and
+east positive, separated by a comma. The terminal hides your entry. For a batch
+run, pass one line on standard input. The point stays on your computer and is
+used only for the local calculations. The downloads use fixed USGS URLs.
+
+The results are illustrations of distances and drift. They do not identify a voyage.
 """
+import getpass
 import hashlib
 from pathlib import Path
 import sys
@@ -10,12 +16,25 @@ import netCDF4
 import numpy as np
 from pyproj import Geod, Transformer
 
-# NOAA published reference, not the buoy. Tabulated western separator ends, IMO A.284(VIII).
-# Inputs are signed decimal minutes after 70 W and 42 N, with west positive.
+# Tabulated western separator ends, IMO A.284(VIII).
+# Chart marks use signed minutes after 70 W and 42 N, with west positive.
 def point(w, n):
     return -70-w/60, 42+n/60
 
-site = point(17.8425, 18.73056)
+
+def local_reference():
+    prompt = "Reference latitude, longitude (decimal degrees, west negative): "
+    try:
+        line = getpass.getpass(prompt) if sys.stdin.isatty() else sys.stdin.readline()
+        lat, lon = (float(v) for v in line.split(","))
+    except (EOFError, ValueError):
+        raise SystemExit("Enter one latitude, longitude pair in decimal degrees.") from None
+    if not (40 < lat < 45 and -73 < lon < -65):
+        raise SystemExit("Check latitude first and a negative western longitude for the Gulf of Maine.")
+    return lon, lat
+
+
+site = local_reference()
 a, b = point(40.7, 21), point(-6.4, 8.5)
 geo = Geod(ellps='WGS84')
 chart = Transformer.from_crs(4326, 3395, always_xy=True)
@@ -63,6 +82,9 @@ def compare(path, digest, keys):
             # For illustration take the greatest cross-lane displacement in the
             # relevant strip, never the strongest current irrespective of start.
             ids = np.flatnonzero(outbound if outbound.any() else inbound)
+            if not ids.size:
+                print("No six-hour starts in the selected strips for this reference.")
+                continue
             i = ids[np.argmax(across[ids])]
             print('Illustrative start UTC', t[i], across[i])
             print('Hourly east,north nmi from endpoint', (track[i:i+h+1]-track[i+h]).round(3))
