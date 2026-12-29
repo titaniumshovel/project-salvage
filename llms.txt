@@ -40,6 +40,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [When the pilothouse moved forward](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md)
 - [What can three measurements tell us?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md)
 - [Which boats were still afloat after the dive?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+- [Where did New Bedford Star go?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sarah-marie.md)
 - [One hull, three names and a different wreck](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
 - [How to read the exclusion map](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md)
 - [Did the 1994 survey see the wreck?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md)

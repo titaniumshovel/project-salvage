@@ -103,6 +103,26 @@ The zero-based sample index follows the first 475 rows of [the hull inputs](../h
 
 The last batch also supplied 14 formal [overall measurements](../analysis/last-109-lengths.csv). Two length values changed. Seven scores changed at one or both estimates because a measured length can also replace the allowance for a registered length. All 14 still lack an established layout in this comparison. None earns full points. The earlier [11-length exercise](comparison.md#checking-11-lengths) is separate.
 
+## Reading the number on Starlight
+
+**AI analysis awaiting human review.** In [New Bedford fleet parade footage from M.L. Baron](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4599s), follow the bow around to the side of the wheelhouse. This is a useful comparison for anyone looking for a number in an old film.
+
+| Time | What to look for |
+| --- | --- |
+| [1:16:39](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4599s) | The bow appears to read *Starlight* with a final mark shaped like an I. |
+| [1:16:44](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4604s) | Read **5170**, skip the dark round opening, then read **00**. A doorway sits close to the wheelhouse windows. |
+| [1:16:50](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4610s) | Watch the yellow net and what looks like a reel aft. Its presence leaves the exact rig uncertain. |
+
+The footage is labeled August 16, 1987. A cutaway elsewhere in the program carries a 1986 caption. We checked 174 timed samples, including this pass, and have no independent date for this shot. Our reading is **517000**. If you were there or have another dated photograph, [tell us what you see](https://titaniumshovel.github.io/project-salvage/#contact).
+
+**Why the number matters.** The [1981 register, page 1713](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=1725), lists a wooden *Starlight* 294992 alongside a steel *Starlight* 517000. The steel boat was built in 1968, carried WY5337 and measured 72.8 by 22.2 ft on the register. Its [1975 listing, row 464](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=31), uses [OTB1 for side trawling](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=5). The [1977 entry, row 640](https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=31), uses the less specific [OTB](https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=7). We don’t have a record of a conversion.
+
+**A change of name.** [Coast Guard records](https://catalog.archives.gov/id/1900012), file RG026.VSCAS.Y8091, use *Starlight II* on line 13714 in 1982 and *Starlight* on line 6831 in 1983. The second row lacks dimensions. Lines 48234 and 62664 use *Alente Jo* in 1988 and *Alentejo* in 1991. The [1989 vessel entry](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092173&seq=111) is faint at the left edge. The [managing-owner index, page 2-961](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092223&seq=977), clearly pairs 517000 with *Alentejo* under Starlight I, Inc. The suffix varies between sources.
+
+**The fire and the tow.** [The Daily Item of Lynn, October 27, 1994, page 15](https://www.newspapers.com/image/948734269/) describes a fire 60 miles east of Nantucket and a helicopter rescue. A newspaper subscription may be required. [Coast Guard investigation 80596](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx), case 880893, dates the fire to October 22 and describes pilothouse damage, a tow to Fairhaven Shipyard and an insurance write-off. The August 2009 date on that case is its closing date. We counted eight exports of this event once.
+
+We still need a yard or disposal record from after the fire. The film offers a likely earlier view of the boat, before the reported damage. Nothing here places it on Stellwagen Bank. The other vessel we were looking for, [*New Bedford Star*, formerly *Sarah Marie*](sarah-marie.md), carried 504715. Both are outside the 475.
+
 ## A second check on eleven other boats
 
 These histories lie outside the 475. One is excluded, two are probably reefed elsewhere, two are weakened but open and six are unresolved. We used independent public records to test whether a name, an incident or a later piece of paperwork could be misleading.
@@ -113,7 +133,7 @@ These histories lie outside the 475. One is excluded, two are probably reefed el
 | *Ana Palmira* · 569464 | [USCG investigation 148750](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx) records a fire in 2000. A [yard history](https://navalmarinearchive.com/sbh/shipyards/small/mastermarine.html) links the number to the name. The [New York reef guide, p. 36](https://dec.ny.gov/sites/default/files/2024-03/New%20York%20State%20Artificial%20Reef%20Guide.pdf#page=36) lists an 80-foot steel trawler by that name in 2002. | Strong reef link. The guide omits the number. |
 | *Mt Sinai* · 575694 | [NOAA permit data for 2014](https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv) put this number at Belford. The [state reef record, item 2](https://www.nj.gov/dep/fgw/pdf/reefs/manasquan_inlet.pdf#page=2) and a [local report](https://tworivertimes.com/belford-boat-sunk-the-first-for-new-artificial-reef/) support a 2017 sinking for a reef. | The reported lengths differ. A donation record bearing the number would resolve the link. |
 | *Deborah Ann* · 544789 | [Coast Guard entry 5572](https://catalog.archives.gov/id/1900012), case 0052PRO84, reports a total loss on April 24, 1984. [Waterway code 01AIBB](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=11) denotes Buzzards Bay. | The numeric position falls on land. We did not move it or use it to calculate a distance. |
-| *Alentejo* · 517000 | [USCG investigation 80596](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx), case 880893, records a 1994 fire, severe pilothouse damage, a tow into Fairhaven and an insurance write-off. | Final disposal unknown. A write-off alone cannot establish a sinking. |
+| [*Alentejo* · 517000](#reading-the-number-on-starlight) | [USCG investigation 80596](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx), case 880893, records a 1994 fire, severe pilothouse damage, a tow into Fairhaven and an insurance write-off. | Final disposal unknown. A write-off alone cannot establish a sinking. |
 
 The six other histories still lack a secure final fate. Useful checks include a dated stern view of [*Bay King*, later *Praia da Torreira*](https://navalmarinearchive.com/sbh/shipyards/small/marinebuilders.html), a yard record for [*Falcon*, 296621](https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=233), and a numbered record of the fate of [*Alliance*, 530910](https://navalmarinearchive.com/sbh/shipyards/small/atlanticjax.html). For *Miss Helena* (507185), *Mariano Bucolo* (512527) and *High Chaparral* (524293), [historical reports](https://catalog.archives.gov/id/1900012) contain inconsistencies in names, size or build years. None of these checks establishes a matching stern arrangement or identity.
 

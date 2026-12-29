@@ -40,6 +40,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [When the pilothouse moved forward](https://github.com/titaniumshovel/project-salvage/blob/main/notes/trade-evidence.md)
 - [What can three measurements tell us?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md)
 - [Which boats were still afloat after the dive?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+- [Where did New Bedford Star go?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sarah-marie.md)
 - [One hull, three names and a different wreck](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
 - [How to read the exclusion map](https://github.com/titaniumshovel/project-salvage/blob/main/notes/records.md)
 - [Did the 1994 survey see the wreck?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md)
@@ -232,7 +233,7 @@ Four [Coast Guard entries](https://catalog.archives.gov/id/1900012) and a radio 
 
 Coast Guard records tie this number to Infinity. A [Coast Guard report](https://fishsafewest.info/PDFs/CFVCasualties92to2010.pdf#page=37) places the loss off Maine without giving the number.
 
-369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. We’re still looking for [later photographs of Edna Mae and Edward L. Moore](https://titaniumshovel.github.io/project-salvage/hulls/#two-trawlers). [Check the dates and photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. We’re looking for later photos of [Edna Mae and Edward L. Moore](https://titaniumshovel.github.io/project-salvage/hulls/#two-trawlers). Outside this list, can you place [New Bedford Star after March 1989](https://titaniumshovel.github.io/project-salvage/hulls/#new-bedford-star)? [Check the dates and photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
 
 [Compare 475 records](https://titaniumshovel.github.io/project-salvage/hulls/) [Read the full trace for hull 268](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
 
@@ -811,6 +812,8 @@ Limits of the fit. Sixteen boats fit under one set of assumptions. Other reasona
 After the dive. 369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. The other 106 include that conflict, 32 with only earlier boardings, 68 with no dated closed boarding and five without a verified link to the activity records. AI analysis awaiting human review. [Review the dates and photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
 
 Can you place either boat after August 2009? In a [2006 photograph of Edna Mae](https://www.newspapers.com/image/972906320/) (subscription may be required), look above the crewman’s glove for the digits 12943. In [a 2007 view of Edward L. Moore](https://www.flickr.com/photos/lishness/487454742), count the seven windows on the boat to the right. We’re looking for a later photo or yard record tied to either hull. [Check the numbers and later permits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#two-photographs-before-the-dive) · [Share a reference](https://titaniumshovel.github.io/project-salvage/#contact)
+
+Where did New Bedford Star go? We traced 504715 through [five names, including Sarah Marie](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sarah-marie.md). Can you place the boat after March 1989? In [this parade film](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4599s) a round opening splits the number on a different boat. [Check our reading of 517000](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#reading-the-number-on-starlight) · [Share a dated photo or record](https://titaniumshovel.github.io/project-salvage/#contact)
 
 Length check. We reran this first comparison with 11 more Coast Guard overall measurements. Nine scores changed. The same 16 boats still earned full points. [See what changed](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#checking-11-lengths)
 
@@ -2925,6 +2928,26 @@ The zero-based sample index follows the first 475 rows of [the hull inputs](http
 
 The last batch also supplied 14 formal [overall measurements](https://titaniumshovel.github.io/project-salvage/analysis/last-109-lengths.csv). Two length values changed. Seven scores changed at one or both estimates because a measured length can also replace the allowance for a registered length. All 14 still lack an established layout in this comparison. None earns full points. The earlier [11-length exercise](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#checking-11-lengths) is separate.
 
+## Reading the number on Starlight
+
+**AI analysis awaiting human review.** In [New Bedford fleet parade footage from M.L. Baron](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4599s), follow the bow around to the side of the wheelhouse. This is a useful comparison for anyone looking for a number in an old film.
+
+| Time | What to look for |
+| --- | --- |
+| [1:16:39](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4599s) | The bow appears to read *Starlight* with a final mark shaped like an I. |
+| [1:16:44](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4604s) | Read **5170**, skip the dark round opening, then read **00**. A doorway sits close to the wheelhouse windows. |
+| [1:16:50](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4610s) | Watch the yellow net and what looks like a reel aft. Its presence leaves the exact rig uncertain. |
+
+The footage is labeled August 16, 1987. A cutaway elsewhere in the program carries a 1986 caption. We checked 174 timed samples, including this pass, and have no independent date for this shot. Our reading is **517000**. If you were there or have another dated photograph, [tell us what you see](https://titaniumshovel.github.io/project-salvage/#contact).
+
+**Why the number matters.** The [1981 register, page 1713](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=1725), lists a wooden *Starlight* 294992 alongside a steel *Starlight* 517000. The steel boat was built in 1968, carried WY5337 and measured 72.8 by 22.2 ft on the register. Its [1975 listing, row 464](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=31), uses [OTB1 for side trawling](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=5). The [1977 entry, row 640](https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=31), uses the less specific [OTB](https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=7). We don’t have a record of a conversion.
+
+**A change of name.** [Coast Guard records](https://catalog.archives.gov/id/1900012), file RG026.VSCAS.Y8091, use *Starlight II* on line 13714 in 1982 and *Starlight* on line 6831 in 1983. The second row lacks dimensions. Lines 48234 and 62664 use *Alente Jo* in 1988 and *Alentejo* in 1991. The [1989 vessel entry](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092173&seq=111) is faint at the left edge. The [managing-owner index, page 2-961](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092223&seq=977), clearly pairs 517000 with *Alentejo* under Starlight I, Inc. The suffix varies between sources.
+
+**The fire and the tow.** [The Daily Item of Lynn, October 27, 1994, page 15](https://www.newspapers.com/image/948734269/) describes a fire 60 miles east of Nantucket and a helicopter rescue. A newspaper subscription may be required. [Coast Guard investigation 80596](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx), case 880893, dates the fire to October 22 and describes pilothouse damage, a tow to Fairhaven Shipyard and an insurance write-off. The August 2009 date on that case is its closing date. We counted eight exports of this event once.
+
+We still need a yard or disposal record from after the fire. The film offers a likely earlier view of the boat, before the reported damage. Nothing here places it on Stellwagen Bank. The other vessel we were looking for, [*New Bedford Star*, formerly *Sarah Marie*](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sarah-marie.md), carried 504715. Both are outside the 475.
+
 ## A second check on eleven other boats
 
 These histories lie outside the 475. One is excluded, two are probably reefed elsewhere, two are weakened but open and six are unresolved. We used independent public records to test whether a name, an incident or a later piece of paperwork could be misleading.
@@ -2935,11 +2958,57 @@ These histories lie outside the 475. One is excluded, two are probably reefed el
 | *Ana Palmira* · 569464 | [USCG investigation 148750](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx) records a fire in 2000. A [yard history](https://navalmarinearchive.com/sbh/shipyards/small/mastermarine.html) links the number to the name. The [New York reef guide, p. 36](https://dec.ny.gov/sites/default/files/2024-03/New%20York%20State%20Artificial%20Reef%20Guide.pdf#page=36) lists an 80-foot steel trawler by that name in 2002. | Strong reef link. The guide omits the number. |
 | *Mt Sinai* · 575694 | [NOAA permit data for 2014](https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv) put this number at Belford. The [state reef record, item 2](https://www.nj.gov/dep/fgw/pdf/reefs/manasquan_inlet.pdf#page=2) and a [local report](https://tworivertimes.com/belford-boat-sunk-the-first-for-new-artificial-reef/) support a 2017 sinking for a reef. | The reported lengths differ. A donation record bearing the number would resolve the link. |
 | *Deborah Ann* · 544789 | [Coast Guard entry 5572](https://catalog.archives.gov/id/1900012), case 0052PRO84, reports a total loss on April 24, 1984. [Waterway code 01AIBB](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=11) denotes Buzzards Bay. | The numeric position falls on land. We did not move it or use it to calculate a distance. |
-| *Alentejo* · 517000 | [USCG investigation 80596](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx), case 880893, records a 1994 fire, severe pilothouse damage, a tow into Fairhaven and an insurance write-off. | Final disposal unknown. A write-off alone cannot establish a sinking. |
+| [*Alentejo* · 517000](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#reading-the-number-on-starlight) | [USCG investigation 80596](https://cgmix.uscg.mil/XML/IIRExportSearch.aspx), case 880893, records a 1994 fire, severe pilothouse damage, a tow into Fairhaven and an insurance write-off. | Final disposal unknown. A write-off alone cannot establish a sinking. |
 
 The six other histories still lack a secure final fate. Useful checks include a dated stern view of [*Bay King*, later *Praia da Torreira*](https://navalmarinearchive.com/sbh/shipyards/small/marinebuilders.html), a yard record for [*Falcon*, 296621](https://www.ibiblio.org/hyperwar/AMH/USMM/Annual_List/1965.pdf#page=233), and a numbered record of the fate of [*Alliance*, 530910](https://navalmarinearchive.com/sbh/shipyards/small/atlanticjax.html). For *Miss Helena* (507185), *Mariano Bucolo* (512527) and *High Chaparral* (524293), [historical reports](https://catalog.archives.gov/id/1900012) contain inconsistencies in names, size or build years. None of these checks establishes a matching stern arrangement or identity.
 
 [Share a correction or dated reference](https://github.com/titaniumshovel/project-salvage/issues/new?template=evidence.md). Omit coordinates, fishing marks and private contact details.
+
+---
+
+[Source · Where did New Bedford Star go?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sarah-marie.md)
+
+# Where did New Bedford Star go?
+
+**AI analysis awaiting human review · December 28, 2026.** The Stellwagen trawler remains unidentified. We’re looking for a dated photograph, yard record or change of title for **504715**, especially after March 1989. A photo showing both the name and number would help us verify the boat. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) or [download the 13 register entries](https://titaniumshovel.github.io/project-salvage/analysis/sarah-marie.csv).
+
+## Five names for one steel hull
+
+Three boats called *Sarah Marie* appear together on [a single page of the 1981 Coast Guard register](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=1567). Look for **504715** and the radio call sign **WX6890**. The [former-name index on page 2172](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129642&seq=184) connects that row to the first three names below. The last name comes from the same number in the 1989 register.
+
+| Register dates checked | Name and listed port | What the records establish |
+| --- | --- | --- |
+| [1968](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129808&seq=72) to [1972](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129766&seq=90) | *Arsco* · Corpus Christi | Steel fishing vessel built at Rockport, Texas, in 1966. The register gives 59.6 ft in length, 19.5 ft in breadth and 9.9 ft in hull depth. |
+| [1974](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129741&seq=739) | *Miss Perri* · Galveston | The [National Archives title catalog](https://catalog.archives.gov/id/178951799) also pairs this name with 504715. The catalog entry gives a reference to pursue. We haven’t seen the transactions. |
+| [1975](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129733&seq=478) | *Golden Greek I* · Philadelphia | The register lists Flamos Draggers. The [1975 fishing roster](https://www.nafo.int/icnaf/library/docs/1977/sum-04.pdf#page=31), row 415, already uses *Sarah Marie*. These are separate snapshots. |
+| [1976](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129717&seq=1133), [1977](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129691&seq=1192), [1978](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129675&seq=1262), [1979](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129659&seq=1330), [1981](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=1567) | *Sarah Marie* · Providence | The Coast Guard lists Hospital Trust Leasing. A [1976 fishing list](https://www.nafo.int/icnaf/library/docs/1977/com-10.pdf#page=33) gives Point Judith and a [1977 list](https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=30) gives Newport. The [gear key](https://www.nafo.int/icnaf/library/docs/1979/sum-13.pdf#page=7) leaves side versus stern trawling open. |
+| [March 31, 1989](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092173&seq=1633) | *New Bedford Star* · Boston | The managing owner was [New Bedford Star Fisheries, Inc.](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092223&seq=745). Boston is the [documentation port](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092173&seq=16). Code [E](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092173&seq=14) means the document had expired. |
+
+The dimensions and 82 gross tons persist across those entries. Net tonnage changes from 56 to 26 in the last one. We have no record explaining that change. The [Massachusetts corporate index](https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx) gives July 30, 1987 and December 31, 1990 as the company’s formation and dissolution dates under ID 000259610. Neither date tells us when the vessel last sailed.
+
+## What the court advertised
+
+The [federal court index](https://microfiche.njd.uscourts.gov/CriminalandCivilIndex/Box%2002%20A/Flamos%20Draggers,Inc.%20-%20Flashner,B.pdf#page=2) and [October 30 notice](https://www.newspapers.com/image/920863565/) put Flamos Draggers in New Jersey civil case 74-1512. The [November 30, 1974 notice](https://www.newspapers.com/image/921819549/) names *Golden Greek I* 504715 and advertises a December 3 marshal’s sale at Atlantic City. Its description agrees with the register on Rockport, 1966, 59.6 ft and 250 hp. The [November 27 printing](https://www.newspapers.com/image/921819084/) describes the same proposed sale. The next useful document would be a return of sale or a bill of sale naming the purchaser. Newspaper links may require a subscription.
+
+Two details could send a search astray. A [June 1974 story](https://www.newspapers.com/image/180357257/) describes an 85 ft lobster boat called *Golden Greek* without a number. We can’t assign its measurements to 504715. A [later sale at the same wharf](https://www.newspapers.com/image/920886446/) names *Vagabond* 254213.
+
+## Could a 59.6 ft entry describe a 65 ft boat?
+
+**A plausible yard connection.** On [June 9, 1966](https://newspapers.swco.ttu.edu/server/api/core/bitstreams/46e486fb-ac37-4a19-a9f3-5abf1f731e1f/content#page=1), *The Rockport Pilot* reported orders for 65 ft steel trawlers with a 19 ft 4 in beam. One customer was the owner listed for *Arsco* in 1968. The boat whose delivery the paper described went to different buyers. The article gives no name or official number for the order we’re interested in.
+
+Four 1966 Rockport boats in the 1968 register have the same registered dimensions and tonnage. Compare [*Arsco* 504715](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129808&seq=72), [*Mister Richard* 504010](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129808&seq=551), [*Captain Robert* 505917](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129808&seq=151) and [*Kelly K* 506245](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129808&seq=424). Engine ratings range from 220 to 340 hp. The [retrospective yard list](https://navalmarinearchive.com/sbh/shipyards/small/rysco.html) contains the latter three numbers under other names. We couldn’t find 504715 there.
+
+The published design breadth differs by two inches from the registered 19 ft 6 in. The wreck estimate of about 19 ft comes from near the stern. The 55 ft length estimate was derived from that measurement. We cannot count the beam and that estimate as two independent matches. A yard contract, hull number or builder’s certificate could test the design connection.
+
+## The last event we can place
+
+The [Coast Guard casualty file](https://catalog.archives.gov/id/1900012), RG026.VSCAS.Y8091, line 25781, case 4763PRO81, puts *Sarah Marie* 504715 at a [hydraulic controls casualty](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=17) on September 22, 1981. The incident occurred about 76 nautical miles from the wreck. [Code B](https://catalog.archives.gov/medialz/electronic-records/rg-026/CASMAIN/322.2DP.pdf#page=27) records an effect on seaworthiness. The record supplies no sinking at the site.
+
+**Where the trail stops.** The [March 1989 entry](https://babel.hathitrust.org/cgi/pt?id=osu.32435057092173&seq=1633) still leaves the boat’s fate open. In the [December 2026 Coast Guard file](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocDec26Rtab.zip), we found no match to 504715, WX6890 or vessel key 90275 across 397,821 rows. Four fishing vessels called *Sarah Marie* had other numbers. The [Coast Guard vessel summary](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselSummary) for 90275 says Active without a dated trip. [NOAA explains the limits of registration data](https://www.st.nmfs.noaa.gov/st1/CoastGuard/VesselDataCaveats.html).
+
+**What would resolve it.** A dated surrender, transfer, export, repair or scrapping record could establish what happened next. The [historical Coast Guard schedule, item 9](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-homeland-security/rg-0026/n1-026-02-002_sf115.pdf#page=7), names fields for rebuilding and the last document surrendered. [The archived series](https://catalog.archives.gov/id/3478075) has access restrictions. We have no entry from those tables for 504715.
+
+Steel and registered length fit the broad search. We have no sinking position, water depth or loss date for this hull, and no confirmed separate wreck under this number. The boat remains outside the [fixed comparison of 475](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md). The vessel in [the New Bedford parade footage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#reading-the-number-on-starlight) carries a different number.
 
 ---
 
@@ -3771,6 +3840,8 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 **Can you place either boat after August 2009?** A 2006 newspaper photograph shows five digits on gear aboard *Edna Mae*. A 2007 view of *Edward L. Moore* shows seven wheelhouse windows. [See the photographs and check what the later permits tell us](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#two-photographs-before-the-dive).
 
+**Do you have a photograph of *New Bedford Star*?** The Coast Guard listed 504715 under [five names, including *Sarah Marie*](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sarah-marie.md). We’re looking for a dated view or yard record after March 1989. [The boat in this parade film](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#reading-the-number-on-starlight) carries a different number, split by a round opening.
+
 ## How to help
 
 [**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We will ask before publishing anything you send. Please omit coordinates, fishing marks and other people’s personal information.
@@ -3802,6 +3873,7 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | [Hull comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/hulls.py) |
 | [Later boardings](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md) | [475 rows](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv), [1,272 activities in the last batch](https://titaniumshovel.github.io/project-salvage/analysis/last-109-events.csv) and [offline recount](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/boardings.py) |
 | [2009 footage](https://github.com/titaniumshovel/project-salvage/blob/main/notes/film.md) | Timed views, screening records, [published study check](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_study.py), [hourly buoy data](https://titaniumshovel.github.io/project-salvage/analysis/august-2009.csv) and [date comparison](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/dive_dates.py) |
+| [Five names for 504715](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sarah-marie.md) | [13 register entries](https://titaniumshovel.github.io/project-salvage/analysis/sarah-marie.csv), a proposed marshal’s sale and a possible Rockport yard connection |
 | [Hull 268](https://titaniumshovel.github.io/project-salvage/notes/hull-268.json) | A worked example with register, license and investigation identifiers |
 
 The [field guide](https://titaniumshovel.github.io/project-salvage/) has no build step. Serve the folder over HTTP for the image review to load its bundled results.
@@ -3859,6 +3931,7 @@ A well-supported correction should include the previous reading, the new reading
 - [analysis/boardings.csv](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv)
 - [analysis/boarding-review.csv](https://titaniumshovel.github.io/project-salvage/analysis/boarding-review.csv)
 - [analysis/later-boardings.csv](https://titaniumshovel.github.io/project-salvage/analysis/later-boardings.csv)
+- [analysis/sarah-marie.csv](https://titaniumshovel.github.io/project-salvage/analysis/sarah-marie.csv)
 - [analysis/sector-ix-2015.csv](https://titaniumshovel.github.io/project-salvage/analysis/sector-ix-2015.csv)
 - [analysis/sector-ix-events.csv](https://titaniumshovel.github.io/project-salvage/analysis/sector-ix-events.csv)
 - [analysis/brightness-control.csv](https://titaniumshovel.github.io/project-salvage/analysis/brightness-control.csv)

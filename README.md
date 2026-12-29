@@ -138,6 +138,8 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 **Can you place either boat after August 2009?** A 2006 newspaper photograph shows five digits on gear aboard *Edna Mae*. A 2007 view of *Edward L. Moore* shows seven wheelhouse windows. [See the photographs and check what the later permits tell us](notes/boardings.md#two-photographs-before-the-dive).
 
+**Do you have a photograph of *New Bedford Star*?** The Coast Guard listed 504715 under [five names, including *Sarah Marie*](notes/sarah-marie.md). We’re looking for a dated view or yard record after March 1989. [The boat in this parade film](notes/boardings.md#reading-the-number-on-starlight) carries a different number, split by a round opening.
+
 ## How to help
 
 [**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We will ask before publishing anything you send. Please omit coordinates, fishing marks and other people’s personal information.
@@ -169,6 +171,7 @@ To rebuild the text editions locally, run `python3 -B analysis/site_text.py` fro
 | [Hull comparison](notes/comparison.md) | 475 records, 26 examples with sources and an [offline calculation](analysis/hulls.py) |
 | [Later boardings](notes/boardings.md) | [475 rows](analysis/boardings.csv), [1,272 activities in the last batch](analysis/last-109-events.csv) and [offline recount](analysis/boardings.py) |
 | [2009 footage](notes/film.md) | Timed views, screening records, [published study check](analysis/check_study.py), [hourly buoy data](analysis/august-2009.csv) and [date comparison](analysis/dive_dates.py) |
+| [Five names for 504715](notes/sarah-marie.md) | [13 register entries](analysis/sarah-marie.csv), a proposed marshal’s sale and a possible Rockport yard connection |
 | [Hull 268](notes/hull-268.json) | A worked example with register, license and investigation identifiers |
 
 The [field guide](https://titaniumshovel.github.io/project-salvage/) has no build step. Serve the folder over HTTP for the image review to load its bundled results. To preview it from a clone, run `python3 -m http.server 8000 --bind 127.0.0.1` and open <http://127.0.0.1:8000/>.
