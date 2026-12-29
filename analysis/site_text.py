@@ -30,7 +30,7 @@ NOTES = ['photographs', 'photo-review', 'six-dives', 'second-look', 'film', 'rec
          'scale-check', 'trade-evidence', 'comparison', 'boardings', 'hull-268', 'records',
          'sonar', 'newspapers', 'field-review']
 DOCUMENTS = ['notes/' + n + '.md' for n in NOTES] + ['README.md', 'CONTRIBUTING.md']
-TABLES = ('Pilothouse-points august-2009 boardings boarding-review later-boardings brightness-control dive-checks dive-copies '
+TABLES = ('Pilothouse-points august-2009 boardings boarding-review later-boardings sector-ix-2015 sector-ix-events brightness-control dive-checks dive-copies '
           'dive-matches fit-inputs guide-areas guide-overlap guide-photo hull-tilt last-109-events '
           'last-109-lengths lengths position-review six-dives shot-tests wall-motion wall-points wall-tests '
           'sonar-excerpts sonar-ranks sonar-settings camera-coverage dive-point-controls record-gaps '

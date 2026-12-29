@@ -232,7 +232,7 @@ Four [Coast Guard entries](https://catalog.archives.gov/id/1900012) and a radio 
 
 Coast Guard records tie this number to Infinity. A [Coast Guard report](https://fishsafewest.info/PDFs/CFVCasualties92to2010.pdf#page=37) places the loss off Maine without giving the number.
 
-369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. [Check the dates and two photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. We’re still looking for [later photographs of Edna Mae and Edward L. Moore](https://titaniumshovel.github.io/project-salvage/hulls/#two-trawlers). [Check the dates and photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
 
 [Compare 475 records](https://titaniumshovel.github.io/project-salvage/hulls/) [Read the full trace for hull 268](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
 
@@ -802,13 +802,15 @@ Missing evidence earns no points. We also show how high a score could go if thos
 
 Was the [unnamed 1979 dragger](https://titaniumshovel.github.io/project-salvage/hulls/#example) a separate boat? A yard order, delivery photograph or contemporary register could settle that. A second listing alone cannot.
 
-Scope. We’ve paused expansion at 475 boats. The [newspaper checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) concern existing leads and equipment. They do not change the scores.
+Scope. This comparison uses a fixed set of 475 boats. The [newspaper checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md) concern existing leads and equipment. They do not change the scores.
 
 Coverage. This list favours boats that survived into modern records. In one test it held 12 of 43 comparable known losses. The wreck may not be on it. The list omits 37 records with registered lengths from 43 to under 55 ft and no reported length in the main range. It also omits Derecktor hull 116, which lacks an official number in the yard table. These are gaps in coverage. [Check the selection rules](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#which-records-entered-the-comparison)
 
 Limits of the fit. Sixteen boats fit under one set of assumptions. Other reasonable choices keep between 4 and 16 of them, and some add others. The scores are not probabilities. At 55 ft, the length and width share an observation worth up to 60 points under the default weights. [Test those assumptions](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#how-stable-is-the-result)
 
-After the dive. 369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. The other 106 include that conflict, 32 with only earlier boardings, 68 with no dated closed boarding and five without a verified link to the activity records. AI analysis awaiting human review. [Review the dates and the two photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+After the dive. 369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. The other 106 include that conflict, 32 with only earlier boardings, 68 with no dated closed boarding and five without a verified link to the activity records. AI analysis awaiting human review. [Review the dates and photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+
+Can you place either boat after August 2009? In a [2006 photograph of Edna Mae](https://www.newspapers.com/image/972906320/) (subscription may be required), look above the crewman’s glove for the digits 12943. In [a 2007 view of Edward L. Moore](https://www.flickr.com/photos/lishness/487454742), count the seven windows on the boat to the right. We’re looking for a later photo or yard record tied to either hull. [Check the numbers and later permits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#two-photographs-before-the-dive) · [Share a reference](https://titaniumshovel.github.io/project-salvage/#contact)
 
 Length check. We reran this first comparison with 11 more Coast Guard overall measurements. Nine scores changed. The same 16 boats still earned full points. [See what changed](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md#checking-11-lengths)
 
@@ -2876,6 +2878,34 @@ Row 438 stays outside the direct boarding count. [Coast Guard investigation](htt
 
 The [1980–91 casualty file](https://catalog.archives.gov/id/1900012), row 52771, uses the same number for *Duc Tien I* and reports a total loss in 1989. The photograph and the later record warrant caution about the number and the loss code. PSIX vessel 289026 has boarding 3893018 on November 16, 2010. That boarding was already counted in row 37. There is no verified explanation for the discrepancy.
 
+## Two photographs before the dive
+
+Can you place either boat **after August 2009**? A dated haul-out photograph, survey or repair invoice that connects the hull to its official number would help. [Share a reference](https://titaniumshovel.github.io/project-salvage/#contact). Both boats have earlier boardings and neither has a verified position of loss here. The comparison still stands at 369 of the 475.
+
+### Edna Mae, formerly Gloucesterman · 612943
+
+**Confirmed from the records.** [Rob Jagodzinski’s photograph at the Penobscot Marine Museum](https://penobscotmarinemuseum.historyit.com/items/view/digital-collection/262061/search) shows *Gloucesterman* and **612943** on the bow. [Derecktor](https://derecktor.com/derecktor-built-vessels/) lists her at 76.5 feet and gives the later name *Edna Mae*. Fishing permit 330384 and hull number 612943 stay together as the name changes between [1998, row 4918](https://apps-garfo.fisheries.noaa.gov/permits/data/1998/permits_1998.csv) and [1999, row 5137](https://apps-garfo.fisheries.noaa.gov/permits/data/1999/permits_1999.csv). Row counts here include the header. The [last closed boarding we found](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv) is November 5, 2006, activity 2814648.
+
+**Reported by one newspaper.** In [Tim Martin’s photograph for *The Day*, November 22, 2006, p. 23](https://www.newspapers.com/image/972906320/) (subscription may be required), a crewman works on a net in New London, Connecticut. The caption names *Edna Mae*. A line above his glove obscures part of the first character on a rounded piece of gear. We read the remaining digits as **12943**.
+
+**Our inference.** The name and the visible digits point to the same vessel. In the [2006 Northeast permit file](https://apps-garfo.fisheries.noaa.gov/permits/data/2006/permits_2006.csv), just one of 5,940 rows has a hull ID ending in 12943. That row, 5411, is also the only *Edna Mae*. The similar *Edna May* on row 5440 carries 625859. Gear can move between boats. The photograph gives us a strong lead for a wider view, and leaves the later history open.
+
+### Edward L. Moore · 597172
+
+**What to look for.** In [Alan Lishness’s Portland Fish Pier photograph](https://www.flickr.com/photos/lishness/487454742), *Drake* is on the left and *Edward L. Moore* on the right. The photographer’s page dates it May 6, 2007. We count seven closely spaced windows across the right-hand boat’s wheelhouse. Compare them with the [four visible openings in the sanctuary view](https://stellwagen.noaa.gov/media/img/20200731-unidentified-trawler-1-1000.jpg) and [Earl Dotter’s earlier series](https://aliciapatterson.org/earl-dotter/a-diary-of-danger-on-the-seas/). The window spacing weighs against a match if the house stayed the same. The paired names in [the 2007 permit file](https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv) support the identification. We cannot read an official number in the pier view.
+
+**Confirmed in the paperwork.** The [2012 Sector IX plan, PDF pp. 7, 37 and 43](https://www.regulations.gov/document/NOAA-NMFS-2011-0264-0008) links *Edward Moore*, 597172, to permit 410194. It lists 23 authorized vessels and anticipates active fishing under 18 of 60 enrolled permits. The [2015–16 plan, PDF pp. 1 and 40](https://www.regulations.gov/document/NOAA-NMFS-2014-0111-0046) again lists 597172. A [Massachusetts list labeled 2017](https://www.mass.gov/doc/massachusetts-2016-diesel-particulate-matter-inventory-appendices-3-7-april-2018/download) gives 958.8 inches, or 79.9 feet, on sheet App 5.2-DMF, row 282. An [earlier state list, scan 94](https://www.mass.gov/doc/massachusetts-2002-diesel-particulate-matter-inventory-appendices-september-2007-0/download#page=94) gives 87 feet. The basis for the difference is unclear.
+
+**A check against the other boats.** We compared the 22 rows on page 40 with [NOAA’s 2015 file](https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv) by permit and hull number, then checked the U.S. official number in the Coast Guard vessel particulars. Two numbers disagree and two more links remain unverified. For the remaining 18 boats we counted closed boardings from May 1, 2015 through April 30, 2017, the span of the plan. Seventeen of the 18 account for 46 boardings. *Edward Moore* is the only one with none in those records. Its last closed boarding was June 13, 2006, activity 2704772. The gap gives us a reason to look for a yard record. It cannot date a loss.
+
+[Review all 22 rows](https://titaniumshovel.github.io/project-salvage/analysis/sector-ix-2015.csv) · [Check the 46 dates and activity IDs](https://titaniumshovel.github.io/project-salvage/analysis/sector-ix-events.csv) · [Look up Coast Guard cases](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases)
+
+**What happened to the permit?** The [March 2018 Sector VII submission, pp. 2–4](https://d23h0vhsm26o6d.cloudfront.net/4_180326_7-NEFS-FY_2018_RosterEnrollment_signed.pdf#page=3) lists *Edward L Moore* and *Drake* together under inactive enrollment. [NOAA’s July decision](https://www.govinfo.gov/content/pkg/FR-2018-07-20/pdf/2018-15477.pdf) says all 56 vessels enrolled with that sector were listed as inactive for the groundfish fishery. The agency would issue letters marked inactive.
+
+**Two records from the same fishing year.** The [Sector VII plan dated March 8, 2019, pp. 4 and 42–44](https://media.fisheries.noaa.gov/dam-migration/fy19-20_nefs_7_ops_plan.pdf#page=44) still lists 410194 under Rafaella LLC with restrictions. [NOAA’s 2019 file, row 4105](https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv) lists IMT AssetCo LLC with 597172. The two documents give different company names. Neither establishes when or whether the hull itself changed hands.
+
+*AI analysis awaiting human review. These two histories are separate from the question of which vessel lies on Stellwagen Bank.*
+
 ## Expectation and Act II
 
 **What changed on December 27.** Row 275, counting from zero, was empty in the [previous activity table](https://github.com/titaniumshovel/project-salvage/blob/34133a9cfab432a2a81740e5ed73cd6f73695bee/analysis/boardings.csv). A fresh lookup for **602888** raised the accepted count from 314 to 315. The sample, the September 2009 cutoff and the decision on *Hattie Rose* stayed the same.
@@ -3739,6 +3769,8 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 **Which later records hold up?** 369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. Of the 106 outside that count, one can be ruled out by a photograph. The Coast Guard photographed *Ruthie B* afloat in 2026 with **610395** visible below the wheelhouse. [Check the photographs, the dates and the eleven separate histories](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md).
 
+**Can you place either boat after August 2009?** A 2006 newspaper photograph shows five digits on gear aboard *Edna Mae*. A 2007 view of *Edward L. Moore* shows seven wheelhouse windows. [See the photographs and check what the later permits tell us](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#two-photographs-before-the-dive).
+
 ## How to help
 
 [**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We will ask before publishing anything you send. Please omit coordinates, fishing marks and other people’s personal information.
@@ -3827,6 +3859,8 @@ A well-supported correction should include the previous reading, the new reading
 - [analysis/boardings.csv](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv)
 - [analysis/boarding-review.csv](https://titaniumshovel.github.io/project-salvage/analysis/boarding-review.csv)
 - [analysis/later-boardings.csv](https://titaniumshovel.github.io/project-salvage/analysis/later-boardings.csv)
+- [analysis/sector-ix-2015.csv](https://titaniumshovel.github.io/project-salvage/analysis/sector-ix-2015.csv)
+- [analysis/sector-ix-events.csv](https://titaniumshovel.github.io/project-salvage/analysis/sector-ix-events.csv)
 - [analysis/brightness-control.csv](https://titaniumshovel.github.io/project-salvage/analysis/brightness-control.csv)
 - [analysis/dive-checks.csv](https://titaniumshovel.github.io/project-salvage/analysis/dive-checks.csv)
 - [analysis/dive-copies.csv](https://titaniumshovel.github.io/project-salvage/analysis/dive-copies.csv)

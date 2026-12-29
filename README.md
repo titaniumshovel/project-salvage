@@ -136,6 +136,8 @@ A deckhand might remember the view from inside. A yard worker might recognize ho
 
 **Which later records hold up?** 369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. Of the 106 outside that count, one can be ruled out by a photograph. The Coast Guard photographed *Ruthie B* afloat in 2026 with **610395** visible below the wheelhouse. [Check the photographs, the dates and the eleven separate histories](notes/boardings.md).
 
+**Can you place either boat after August 2009?** A 2006 newspaper photograph shows five digits on gear aboard *Edna Mae*. A 2007 view of *Edward L. Moore* shows seven wheelhouse windows. [See the photographs and check what the later permits tell us](notes/boardings.md#two-photographs-before-the-dive).
+
 ## How to help
 
 [**Send a private message**](https://titaniumshovel.github.io/project-salvage/#contact) to the project inbox without a GitHub account. Please include a reply address. Your name is optional. FormSubmit processes messages and [retains them for 30 days](https://formsubmit.co/documentation). We will ask before publishing anything you send. Please omit coordinates, fishing marks and other people’s personal information.
