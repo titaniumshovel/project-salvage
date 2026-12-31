@@ -1,0 +1,19 @@
+FY,records,ON_matches,permit_matches,entity_matches,mail_matches,phone_matches,base_years,source,sha256
+2008,5521,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv,cca894c21d73ee168d60593f6a1a8571ef6fa39b147b552f30d7db485196ce4d
+2009,5428,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/2009/permits_2009.csv,a643230ac5e5ecacd33e65e99b3ecc34cf7c6df013dc5fcc4b00d789f337f9c6
+2010,5321,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/2010/permits_2010.csv,ffae6e7b99021124122e8d8baca6c093123b7bc48448f05f6b26159e5485e4e6
+2011,5071,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2011.csv,de17e8eba3fd1e963af4a9135d3a6405af347f5e3b65ec1fb01c82fcf895cbd9
+2012,4608,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2012.csv,bcae312aac547eaa3e3396ad1f690959165139c87031c871edaf3a3f60c64306
+2013,4807,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2013.csv,2ccb8c18800d5bc1e63ba6fa818fbc38224a0f9c290e2fb1305a3a220c9f548f
+2014,4712,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2014.csv,dc327a971bf6ee57acc06439aca74159b374f8c55c48b719f81c33c370135c77
+2015,4628,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2015.csv,6e4707bb49f2f8ab002429e28cbd4d8ad996dc89bd9605c5bd2daba2d22b2206
+2016,4620,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2016.csv,331731d2b97868b6f29a479867948afeab8189f8c0bdcdf2b573ba6d95a6661b
+2017,4321,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2017.csv,b73c9cb1d29bf0622299fc8935f23eee65d9ed44b05dbc774b59406b4a92b693
+2018,4350,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2018.csv,4eb40ee4f1d42e78ce5fc956f785b7ed678b304f4df5451aae2ac31bd9b86cea
+2019,4327,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2019.csv,f1be1e7a03f8fd1bf93ec9f0ac4a7e031b27ed82041ede55001383c7326c8681
+2020,4279,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2020.csv,cd50d61a2934ab40a8860f38b2ff1307f4c22ed31ab38bcb3bdbe6cd3fdcac6b
+2021,4273,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2021.csv,ebb275adf3b033316d7de18c7e59f9d14e720477192d5d3d4017eca97b919c6a
+2022,4195,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2022.csv,9ad37f1f12083f2f760f6a4c0f99d27f1444596ccb633351a6a93e70a5ab9ea1
+2023,4140,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2023.csv,7caaffa1bcdaa347698b4f7f0712af0169bc72dbcc583c3c25a2facb50360b6d
+2024,4176,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2024.csv,bf2882300a4171963491569cbb68e89c4733df4eda55a33342c933cb6dcc6d36
+2025,4169,0,0,0,0,0,1999 2000 2001 2002 2003 2004 2005 2006 2007,https://apps-garfo.fisheries.noaa.gov/permits/data/permits_2025.csv,2f9f8a2ce486d1af391e5db7e538e366ed2ffeeee9ce775805372f5b85eafb0d

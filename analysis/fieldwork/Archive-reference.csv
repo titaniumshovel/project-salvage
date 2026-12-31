@@ -1,0 +1,5 @@
+date,start_EST,cruise,station,tow,survey,station_code,NARA_accession,Boston_box,range_low,range_high,file_NAID,roll_box,roll,roll_NAID,College_Park_box,from_month,to_month,container_line,deck_NAID,file_link,roll_link
+1979-11-02,02:03,79-12,0552,014,197910,111,0370-2024-0008,73,412,603,542915681,105,11,542915872,12,1979-10,1980-04,12,5812409,https://catalog.archives.gov/id/542915681,https://catalog.archives.gov/id/542915872
+1981-11-03,08:55,81-13,0506,001,198106,111,0370-2024-0008,81,381,551,542915728,105,13,542915879,16,1981-10,1982-03,16,5812409,https://catalog.archives.gov/id/542915728,https://catalog.archives.gov/id/542915879
+1982-11-08,09:20,82-11,0415,004,198206,123,0370-2024-0008,83,365,449,542915740,105,14,542915882,18,1982-09,1983-02,18,5812409,https://catalog.archives.gov/id/542915740,https://catalog.archives.gov/id/542915882
+1983-10-26,08:48,83-08,0385,009,198306,335,0370-2024-0008,87,378,476,542915754,105,15,542915883,20,1983-08,1984-01,20,5812409,https://catalog.archives.gov/id/542915754,https://catalog.archives.gov/id/542915883

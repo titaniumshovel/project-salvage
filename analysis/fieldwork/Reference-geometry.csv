@@ -1,0 +1,5 @@
+reference,source_filename,W,H,top_x,top_y,left_x,left_y,right_x,right_y,hanger_x,hanger_y,feature_x,feature_y,cord_x,cord_y,center_feature,lower_spacing_over_height,min_perturb_5,max_perturb_5,source_sha256
+Max Marine SKU 701537,01-Standard-model-unknown.avif,2000,2000,923,110,687,1102,1166,1095,923,433,930,870,923,1450,switch,0.4847,0.4697,0.4999,102d405ee0c0cf081bf59a564b473355ec5f16a367488fda0562df1e4f2c2e36
+Yaesu YM-21,02-Yaesu-YM-21.webp,1088,1600,609,153,491,829,821,805,642,317,653,651,656,1071,switch,0.4971,0.4747,0.5201,89a407953f1cc678f8f692e6ddea221c56fab16c8b6f79e6afe4ef315d557550
+Yaesu YM-36,03-Yaesu-YM-36.webp,1199,1599,585,192,388,987,782,990,600,402,591,791,576,1325,switch,0.4947,0.4761,0.5137,304b5fcc6a5d6fbecb0f3822e663b4399b17c2c3cea387b2640e1f6461557d45
+"Modar, attributed TMN6068A",modar-rear.png,473,630,234,73,117,310,357,305,238,184,241,319,241,500,label,1.0236,0.9405,1.1142,6f81adaa701fcacd8b3b152c047811475873d084e3bc44356fd0b7346a9511a4

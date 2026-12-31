@@ -1,6 +1,6 @@
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 29, 2026.** The Stellwagen trawler remains unidentified. We’re looking for earlier traces in a steamer search, five fishing charts, a Coast Guard chart and a television program. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [original 475](comparison.md) retain their scores. Search the [expanded index](https://titaniumshovel.github.io/project-salvage/census/) for a name or number.
+**AI analysis awaiting human review · December 31, 2026.** The Stellwagen trawler remains unidentified. We’re looking for earlier traces in a steamer search, five fishing charts, a Coast Guard chart and a television program. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [original 475](comparison.md) retain their scores. Search the [expanded index](https://titaniumshovel.github.io/project-salvage/census/) for a name or number.
 
 Jump to the [1982 discovery](#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](#where-sweet-sue-sank-after-a-tow), [1980s sonar search](#other-wrecks-in-the-search-for-portland), [1990 charts](#five-charts-of-massachusetts-bay), [Weymouth photograph](#the-weymouth-yard-photo), [*Challenge* register entry](#how-long-was-challenge), [Palatka boatyard](#who-built-martha-m), [refit photographs](#what-a-refit-can-change) or [survey timeline](#does-an-early-survey-establish-a-sinking-date).
 
@@ -44,6 +44,8 @@ Two numbered auction notices give the fishing layout directly. The [1995 notice 
 **Inference.** June 21–29 is the best starting window for a records search. Keep July open. A schedule cannot tell us which dive found the boat. Neither the [survey symbols](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=456) nor [later sampling areas](https://archive.org/details/globalventingmid00unit/page/430/mode/2up) provide the missing track. The account does not establish that the unidentified trawler was on Stellwagen Bank in 1984.
 
 ## Five charts of Massachusetts Bay
+
+**December 31 catalog check.** The New England edition is ISSN 1040-0125. The Boston holdings statement starts in 1993. A separate trail leads to a collection of fishermen’s hang logs. [Check the catalog, interview and survey folders](field-records.md#fishing-charts-and-tow-sheets).
 
 **Reported by one source.** The [Boston Globe, October 12, 1990, p. 66](https://www.newspapers.com/image/439409050/) describes five Massachusetts Bay charts with LORAN numbers for wrecks in the October 11–17 issue of *The Fisherman*. We have yet to see that issue. A library holding, regional edition, page number or chart caption would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) with the publication date and page if known.
 

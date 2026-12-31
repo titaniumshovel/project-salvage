@@ -1,0 +1,5 @@
+survey,step,digest,source,radius_m,valid,median_m,median_ft,reader_check
+W00040,5,1350eb981462b6db5fe61c87d31e93439fdc217d5110debda93f4205882a8da6,https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/BAG/W00040_MB_5m_MLLW_1of2.bag,30,110,29.2197,95.865,netCDF4 and local HDF reader agree
+W00041,5,709e6c99fc78e6a626c07b2f5819017e15ab413c8eaa872d009b4af5c2ca8007,https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/BAG/W00041_MB_5m_MLLW_1of2.bag,30,110,29.2187,95.862,netCDF4 and local HDF reader agree
+W00040,10,6998ddbc2496bcb8d45fa392069d758ae7009de9d81d79ab294467eba822826b,https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/BAG/W00040_MB_10m_MLLW_2of2.bag,30,29,29.2176,95.858,netCDF4 and local HDF reader agree
+W00041,10,153aca617edc53753945f23298779fd9eeef86ea6ac99d83adfd095241fb2b17,https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/BAG/W00041_MB_10m_MLLW_2of2.bag,30,28,29.2183,95.86,netCDF4 and local HDF reader agree

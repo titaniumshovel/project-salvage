@@ -1,0 +1,7 @@
+dive,source,reported,interpreted_EDT,station,tide_code,predicted_event_EDT,height_ft_MLLW,relative_to_start_min,Boston_hourly_local_extremum_EDT,Boston_observed_ft_MLLW
+1991-08-14,gd2,"low, rising",10:00-13:00,8446121 Provincetown,L,09:04,-0.444,-56,,
+1991-08-14,gd2,"low, rising",10:00-13:00,8443970 Boston,L,08:58,-0.224,-62,09:00,-0.346
+1992-08-28,gd3,high,11:00-13:00,8446121 Provincetown,H,11:54,10.914,54,,
+1992-08-28,gd3,high,11:00-13:00,8443970 Boston,H,11:47,11.096,47,12:00,11.485
+1993-05-09,gd4,"low, rising",09:30-10:00,8446121 Provincetown,L,08:24,-0.9,-66,,
+1993-05-09,gd4,"low, rising",09:30-10:00,8443970 Boston,L,08:18,-0.877,-72,08:00,-1.445

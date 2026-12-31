@@ -34,10 +34,11 @@ CREDIT = ('Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank Nati
           'Credit the original photographer for each image. This edition links to the images.')
 PAGES = ['index.html', 'dives/index.html', 'review/index.html', 'model/index.html',
          'hulls/index.html', 'map/index.html', 'voyage/index.html', 'sonar/index.html',
-         'frames/index.html', 'frames/files.html', 'census/index.html']
+         'frames/index.html', 'frames/files.html', 'census/index.html', 'fieldwork/index.html',
+         'fieldwork/1991.html', 'fieldwork/microphone.html']
 NOTES = ['photographs', 'photo-review', 'six-dives', 'second-look', 'film', 'reconstruction',
          'scale-check', 'trade-evidence', 'comparison', 'boardings', 'sarah-marie', 'hull-268', 'records',
-         'sonar', 'newspapers', 'field-review']
+         'sonar', 'newspapers', 'field-review', 'field-records']
 DOCUMENTS = ['notes/' + n + '.md' for n in NOTES] + ['README.md', 'CONTRIBUTING.md']
 TABLES = ('Pilothouse-points august-2009 boardings boarding-review later-boardings sarah-marie star-lookups star-permits sector-ix-2015 sector-ix-events brightness-control dive-checks dive-copies '
           'dive-matches fit-inputs guide-areas guide-overlap guide-photo hull-tilt last-109-events '
@@ -48,7 +49,10 @@ DATA = ['analysis/' + n + '.csv' for n in TABLES.split()] + [
     'analysis/Pilothouse.json', 'analysis/photo-review.json', 'analysis/review-outlines.json',
     'analysis/sheet-review.json', 'images/sources.json', 'notes/trade-sources.csv',
     'notes/hull-268.json', 'model/Stellwagen-trawler.pdf']
-for folder in ('analysis/census', 'analysis/press'):
+DATA += ['fieldwork/1991-Archive-Guide.pdf', 'fieldwork/Survey-locator.pdf',
+         'fieldwork/Albatross-IV-archive-guide.pdf', 'fieldwork/tracks.svg',
+         'analysis/fieldwork/Mic-guides.json']
+for folder in ('analysis/census', 'analysis/press', 'analysis/fieldwork'):
     DOCUMENTS += sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / folder).glob('*.md'))
     DATA += sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / folder).glob('*.csv'))
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())

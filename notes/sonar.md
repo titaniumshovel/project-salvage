@@ -1,6 +1,6 @@
 # Did the 1994 survey see the wreck?
 
-**AI analysis awaiting human review · December 28, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
+**AI analysis awaiting human review · December 31, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) · [Compare the other sonar images](https://titaniumshovel.github.io/project-salvage/review/#sonar) · [Newspaper trail](newspapers.md)
 
@@ -271,6 +271,10 @@ The July 23–24 dives belong to [a second project, leg 2](https://web.archive.o
 **Weather log check.** A separate source gives much coarser positions. [Massachusetts board minutes, p. 2](https://www.mass.gov/doc/board-of-underwater-archaeological-resources-meeting-minutes-september-2004/download#page=2) mention mid-June participation. The season summary covers June and July. The [June](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-06.gz) and [July](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/final-untrim/IMMA1_R3.1.0_2004-07.gz) weather archives contain 26 and 53 observations with the ship’s call sign WTER. [NOAA’s tally](https://www.vos.noaa.gov/MWL/dec_04/report.shtml) gives 26 and 55. The discrepancy is unresolved. All 79 stored positions have [precision code 0, scan 49](https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf#page=49), indicating tenths of a degree. They are too coarse to establish where the crew towed the sonar.
 
 ## Two survey ships in 2006
+
+[Compare both ship tracks](https://titaniumshovel.github.io/project-salvage/fieldwork/#watch) · [What the records leave out](field-records.md#two-ships-in-2006) · [Archive lookup sheets, PDF](https://titaniumshovel.github.io/project-salvage/fieldwork/Survey-locator.pdf)
+
+**December 31 follow-up.** Look for the June 29 science watch log at 19:45–22:30 UTC and the March 8 side-scan runs overlapping 20:00–20:40 and 20:55–21:40 UTC. An empty comments file also occurs alongside known camera work on the preceding leg.
 
 **Why we’re looking for a watch log.** The [March ship files](https://www.ncei.noaa.gov/archive/accession/0002636) and [June ship files](https://www.ncei.noaa.gov/archive/accession/0014941) place two NOAA vessels close to the site. Their crews were looking for wrecks. This gives us two specific archives to search for an early image. It leaves the date of the sinking unchanged.
 

@@ -32,6 +32,9 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Inspect the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/)
 - [Review your own frames](https://titaniumshovel.github.io/project-salvage/frames/files.html)
 - [Where did these two draggers go?](https://titaniumshovel.github.io/project-salvage/census/)
+- [Did anyone record the wreck before 2009?](https://titaniumshovel.github.io/project-salvage/fieldwork/)
+- [Where did the 1991 divers go?](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html)
+- [Can you see a screw beneath the coil?](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html)
 
 ## Research notes and project guides
 
@@ -51,6 +54,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Did the 1994 survey see the wreck?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md)
 - [What the newspapers changed](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
 - [Which observations are independent?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md)
+- [Looking for a dated record of the Stellwagen trawler](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md)
 - [Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 - [Share a clue](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)
 - [The histories that matter most](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/Findings.md)
@@ -59,8 +63,9 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Scope, tests and exceptions](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/Methods.md)
 - [Shipyard census · 29 December 2026](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/README.md)
 - [Fishing boats, newspaper notices and the search for earlier records](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/press/README.md)
+- [How to check the archive research](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/fieldwork/README.md)
 
-Text edition · 2026-12-29
+Text edition · 2026-12-31
 
 The interactive settings remain on the linked pages. The report index omits map geometry. Source files are linked below. The separate public research log is not part of this snapshot.
 
@@ -84,6 +89,12 @@ A dated photograph or a shipyard refit record could help. Look for the curved wh
 
 AI analysis awaiting human review. The [reconstructions](https://titaniumshovel.github.io/project-salvage/model/) show two possible lengths.
 
+31 Dec 2026
+
+Did someone film the wreck before 2009? We’re tracing five dive sites from 1991 and a 79-minute stop by a NOAA survey ship in 2006.
+
+[Find the missing records](https://titaniumshovel.github.io/project-salvage/fieldwork/)
+
 ## Do you recognize the gear?
 
 Look closely at two details from Heather Knowles’s dives. A part name, a drawing or a photo of similar gear in use could help.
@@ -106,9 +117,9 @@ K39 · 25 Aug 2012 © Heather Knowles
 
 ### What did these cords connect to?
 
-A pale cord curls away from a case at the wheelhouse sill. Farther down, a black coil crosses a smaller object. Can you trace either cord to a connector?
+The object under the black coil looks like a hand microphone. Can you see a screw on its back, or trace the dark cord to the case beside the pale one?
 
-[Inspect both coils](https://titaniumshovel.github.io/project-salvage/dives/#sill) [Look through the doorway](https://titaniumshovel.github.io/project-salvage/dives/#openings)
+[Inspect both coils](https://titaniumshovel.github.io/project-salvage/dives/#sill) [Compare screw layouts](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html)
 
 [Share a cord detail](https://titaniumshovel.github.io/project-salvage/#contact)
 
@@ -120,9 +131,9 @@ On [four 2003 survey lines](https://titaniumshovel.github.io/project-salvage/son
 
 While searching for Portland, one team reported finding 12 other wrecks. [Did their 1980s survey logs survive?](https://titaniumshovel.github.io/project-salvage/sonar/#portland-search)
 
-In 2004 a sonar crew reported a possible fishing boat. [Can you connect a sonar contact to a July dive?](https://titaniumshovel.github.io/project-salvage/sonar/#ship-log) In 2006, [two ships worked much closer](https://titaniumshovel.github.io/project-salvage/sonar/#two-ships). We’re looking for a sonar image or camera log from either cruise.
+In 2004 a sonar crew reported a possible fishing boat. [Can you connect a sonar contact to a July dive?](https://titaniumshovel.github.io/project-salvage/sonar/#ship-log) In 2006, [two ships worked much closer](https://titaniumshovel.github.io/project-salvage/sonar/#two-ships). [Check the March sonar runs and June watch times.](https://titaniumshovel.github.io/project-salvage/fieldwork/#watch)
 
-We also need [footage from six nearby dives](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives).
+Earlier still, one diver described depths of 104 and 94 feet. [Test the 1991 dives against the seabed](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html) or help find [footage from six other dives](https://titaniumshovel.github.io/project-salvage/sonar/#earlier-dives).
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/)
 
@@ -154,9 +165,19 @@ Fairhaven auction notices describe two steel stern draggers. Did you see either 
 
 ### Do you have this issue of The Fisherman?
 
-According to the Boston Globe, five charts of Massachusetts Bay wrecks appeared in the October 11–17, 1990 issue. Did fishermen already know this spot? [Send a library name or page number](https://titaniumshovel.github.io/project-salvage/#contact) to help us check.
+According to the Boston Globe, five charts of Massachusetts Bay wrecks appeared in the October 11–17, 1990 issue of the New England edition. Did fishermen already know this spot? [Send a library name or page number](https://titaniumshovel.github.io/project-salvage/#contact) to help us check.
 
 [See the newspaper clues](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay)
+
+### What snagged a survey net in 1982?
+
+### Station 0415
+
+The Albatross IV survey recorded a snag on November 8. A crew note or chart mark could tell us where along the tow it happened. We have no evidence yet that the net touched this wreck.
+
+Box 83 at the National Archives in Boston covers this station. Roll 14 in box 105 covers the same voyage. We haven’t seen the sheets.
+
+[Find all four tow records (PDF) ↓](https://titaniumshovel.github.io/project-salvage/fieldwork/Albatross-IV-archive-guide.pdf)
 
 ### Did you record New England Rod and Reel around 1990?
 
@@ -262,7 +283,7 @@ Four [Coast Guard entries](https://catalog.archives.gov/id/1900012) and a radio 
 
 Coast Guard records tie this number to Infinity. A [Coast Guard report](https://fishsafewest.info/PDFs/CFVCasualties92to2010.pdf#page=37) places the loss off Maine without giving the number.
 
-369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. We’re looking for later photos of [Edna Mae and Edward L. Moore](https://titaniumshovel.github.io/project-salvage/hulls/#two-trawlers). Outside this list, can you place [New Bedford Star after March 1989](https://titaniumshovel.github.io/project-salvage/hulls/#new-bedford-star)? [Check the dates and photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+369 of the 475 records have a later Coast Guard boarding that we accept. We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. We’re looking for later photos of [Edna Mae and Edward L. Moore](https://titaniumshovel.github.io/project-salvage/hulls/#two-trawlers). [Can you identify the four green boats in a 2022 harbor photograph?](https://titaniumshovel.github.io/project-salvage/fieldwork/#hulls) Outside this list, can you place [New Bedford Star after March 1989](https://titaniumshovel.github.io/project-salvage/hulls/#new-bedford-star)? [Check the dates and photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
 
 [Compare 475 records](https://titaniumshovel.github.io/project-salvage/hulls/) [Read the full trace for hull 268](https://github.com/titaniumshovel/project-salvage/blob/main/notes/hull-268.md)
 
@@ -340,7 +361,7 @@ Tell us about any limits on sharing your material. Leave out other people’s pe
 
 [Contact](https://titaniumshovel.github.io/project-salvage/#contact) [NOAA account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) [YouTube](https://www.youtube.com/@ProjectSalvage) [Reddit](https://www.reddit.com/r/ProjectSalvage/) [GitHub](https://github.com/titaniumshovel/project-salvage) [Public research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
-Independent research. AI analysis awaits human review. Project Salvage has no agency affiliation or endorsement. Updated 29 December 2026.
+Independent research. AI analysis awaits human review. Project Salvage has no agency affiliation or endorsement. Updated 31 December 2026.
 
 The wide view is by Matthew Lawrence. NOAA / Stellwagen Bank National Marine Sanctuary supplied the wide view, close view and reel photograph. Numbered K photographs are © Heather Knowles, used with permission. Ask before reusing them.
 
@@ -842,7 +863,7 @@ After the dive. 369 of the 475 records have a later Coast Guard boarding that we
 
 Tracing a boat under another name? The [vessel index](https://titaniumshovel.github.io/project-salvage/census/) connects this original list to 1,370 supplementary records and 11 Gulf comparisons. It includes the 1995 sale notice for [Susie S., 291259](https://titaniumshovel.github.io/project-salvage/census/#susie). The original fit scores are unchanged.
 
-Can you place either boat after August 2009? In a [2006 photograph of Edna Mae](https://www.newspapers.com/image/972906320/) (subscription may be required), look above the crewman’s glove for the digits 12943. In [a 2007 view of Edward L. Moore](https://www.flickr.com/photos/lishness/487454742), count the seven windows on the boat to the right. We’re looking for a later photo or yard record tied to either hull. [Check the numbers and later permits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#two-photographs-before-the-dive) · [Share a reference](https://titaniumshovel.github.io/project-salvage/#contact)
+Can you place either boat after August 2009? In a [2006 photograph of Edna Mae](https://www.newspapers.com/image/972906320/) (subscription may be required), look above the crewman’s glove for the digits 12943. In [a 2007 view of Edward L. Moore](https://www.flickr.com/photos/lishness/487454742), count the seven windows on the boat to the right. We’re looking for a later photo or yard record tied to either hull. [Check the numbers and later permits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#two-photographs-before-the-dive) · [Compare the four green boats from 2022](https://titaniumshovel.github.io/project-salvage/fieldwork/#hulls) · [Share a reference](https://titaniumshovel.github.io/project-salvage/#contact)
 
 Where did New Bedford Star go? We traced 504715 through [five names, including Sarah Marie](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sarah-marie.md). Can you place the boat after March 1989? In [this parade film](https://www.youtube.com/watch?v=pQ8SigYHtIg&t=4599s) a round opening splits the number on a different boat. [Check our reading of 517000](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md#reading-the-number-on-starlight) · [Share a dated photo or record](https://titaniumshovel.github.io/project-salvage/#contact)
 
@@ -1702,7 +1723,7 @@ By 2009 Stellwagen staff had entered [38 archaeological sites](https://github.co
 
 ## Why did the ship stop?
 
-In March 2006, NOAA’s [Delaware II](https://www.ncei.noaa.gov/archive/accession/0002636) made two slow passes on opposite sides of the wreck site. In June, the [Nancy Foster](https://www.ncei.noaa.gov/archive/accession/0014941) made three passes and came back. Both GPS receivers then put the ship nearby for more than an hour.
+In March 2006, NOAA’s [Delaware II](https://www.ncei.noaa.gov/archive/accession/0002636) made two slow passes on opposite sides of the wreck site. In June, the [Nancy Foster](https://www.ncei.noaa.gov/archive/accession/0014941) made three passes and came back. For 79 minutes both GPS receivers placed the ship within 100 meters of NOAA’s wreck position. [Compare the two tracks and the exact search windows.](https://titaniumshovel.github.io/project-salvage/fieldwork/#watch)
 
 On the first June pass, the depth sounder briefly read about two meters shallower than the readings on either side. No later GPS fix repeated that exact position. We can’t tell what caused the change.
 
@@ -1710,7 +1731,7 @@ On the first June pass, the depth sounder briefly read about two meters shallowe
 
 The [June expedition report](https://web.archive.org/web/20070527221909/http://stellwagen.noaa.gov/maritime/nancy_foster_maritime_2006.html) describes a camera team checking several targets. The team judged those sites to be outside the maritime heritage category. The report doesn’t say whether this stop was one of them.
 
-A sonar image with a line number or a camera log with a target description could explain the visit. [Check the ship records and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006) or [share an archive reference](https://titaniumshovel.github.io/project-salvage/#contact).
+The ship’s comment file is empty. The crew on an earlier leg also left it blank despite documented camera work. We need the June 29 science watch log or camera index. [Download the March and June lookup sheets (PDF).](https://titaniumshovel.github.io/project-salvage/fieldwork/Survey-locator.pdf) [Check the ship records and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006) or [share an archive reference](https://titaniumshovel.github.io/project-salvage/#contact).
 
 ## Worked with a Simrad EM 1000?
 
@@ -1922,6 +1943,216 @@ A [1991 column](https://www.newspapers.com/image/1308578747/) mentions Roger Jar
 [Contact](https://titaniumshovel.github.io/project-salvage/#contact) [NOAA account](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) [2009 dive report](https://northernatlanticdive.com/wp-content/uploads/2016/03/NADE_The_Lookout_Issue3_2009-5952.pdf#page=8) [YouTube](https://www.youtube.com/@ProjectSalvage) [Reddit](https://www.reddit.com/r/ProjectSalvage/) [GitHub](https://github.com/titaniumshovel/project-salvage) [Public research log](https://stellwagen-salvage.keen-box-7386.chatgpt.site/)
 
 Independent research. AI analysis awaits human review. Project Salvage has no agency affiliation or endorsement. Updated 29 December 2026.
+
+---
+
+[Source · Did anyone record the wreck before 2009?](https://titaniumshovel.github.io/project-salvage/fieldwork/)
+
+[← Open questions](https://titaniumshovel.github.io/project-salvage/) 31 December 2026 · AI analysis awaiting human review
+
+# Did anyone record the wreck before 2009?
+
+Two sets of records could help narrow the date. A volunteer dive team reported five stops on Stellwagen Bank in 1991. In 2006, two survey ships passed close to the wreck. We’re looking for the original positions, sonar or video that could connect either trip to this trawler.
+
+[2006 ship logs](https://titaniumshovel.github.io/project-salvage/fieldwork/#watch) [1991 dive records](https://titaniumshovel.github.io/project-salvage/fieldwork/#survey91) [Fishing charts](https://titaniumshovel.github.io/project-salvage/fieldwork/#fishing) [Fleet photographs](https://titaniumshovel.github.io/project-salvage/fieldwork/#hulls) [Radio records](https://titaniumshovel.github.io/project-salvage/fieldwork/#sill)
+
+29 June 2006
+
+## Why did the ship stay for 79 minutes?
+
+After three passes, Nancy Foster turned back. Both GPS receivers kept the ship within 100 meters of [NOAA’s trawler position](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) for 159 consecutive pairs of fixes. The first receiver recorded that interval from 20:58:30 to 22:17:30 UTC.
+
+The [expedition report](https://web.archive.org/web/20070527221909/http://stellwagen.noaa.gov/maritime/nancy_foster_maritime_2006.html) describes camera work at several sites. The crew judged those sites to be outside the maritime heritage category. We don’t know if this was one of them. The receivers tracked the ship, leaving the camera’s position unknown.
+
+Look for a science watch log, camera tape index or target sheet covering 19:45–22:30 UTC. The ship called this NF-06-08, Leg 2. The [archive folder](https://www.nodc.noaa.gov/archive/arc0005/0014941/1.1/data/0-data/Foster_20050218_20070424/NF-06-09%20Foster_20060512_20060713/) says NF-06-09. Look for event 003.
+
+[Download the two ship guides (PDF) ↓](https://titaniumshovel.github.io/project-salvage/fieldwork/Survey-locator.pdf)
+
+[Delaware II passed north on opposite sides of the wreck position in March. In June Nancy Foster made three passes, returned and stayed close by.](https://titaniumshovel.github.io/project-salvage/fieldwork/tracks.svg)
+
+[Enlarge the ship tracks](https://titaniumshovel.github.io/project-salvage/fieldwork/tracks.svg) · Calculated from NOAA’s [March](https://www.ncei.noaa.gov/archive/accession/0002636) and [June](https://www.ncei.noaa.gov/archive/accession/0014941) records. Times are UTC.
+
+8 March 2006
+
+### Two sonar runs to check
+
+Delaware II passed on each side of the site. For [cruise DE0604](https://web.archive.org/web/20070526033849/http://stellwagen.noaa.gov/maritime/delaware_II_RS_2006.html), look for the side-scan line index, original recordings and towfish navigation on day 067. Search 20:00–20:40 and 20:55–21:40 UTC. These windows include time to start each run.
+
+The [ship files](https://www.nodc.noaa.gov/archive/arc0006/0002636/1.1/data/0-data/MAR_APR2006/DE0604/1%20thru%2010%20Mar%2006/) give us a route. The sonar could have been some distance behind the ship. An original image and a matched tow track would let us check what the instrument actually passed.
+
+[Check the cruise numbers and times](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#two-ships-in-2006)
+
+14 August 1991
+
+### Five dive locations
+
+In a [letter addressed to the New England Aquarium](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073742402#u1073742403), John Hicks-Courant said he had the LORAN navigation readings for five volunteer dive sites. The posted copy gives no readings. The dive depths alone fit hundreds of places.
+
+He later described [plans to film five areas](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073742402#u1073742687) around [September 18 or 19](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073742402#u1073742806). A tape label, boat log or contractor’s line sheet could tell us whether the trip took place and where. The two groups of five could be different.
+
+[Try the depth comparison →](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html) [1991 guide (PDF) ↓](https://titaniumshovel.github.io/project-salvage/fieldwork/1991-Archive-Guide.pdf)
+
+1982 and 1990
+
+### Where did fishing gear catch?
+
+One [Boston Globe column](https://www.newspapers.com/image/439409050/) points to five charts in the October 11–17, 1990 New England edition of The Fisherman. We still need the issue and the original date of any mark at this site.
+
+A separate Albatross IV survey recorded a snag on November 8, 1982. The [National Archives inventory](https://catalog.archives.gov/id/542915740) puts station 0415 in the range for box 83. The crew’s notes could say what happened and where along the tow.
+
+[Find the journal and survey folders](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#fishing-charts-and-tow-sheets)
+
+[Four trawl stations (PDF) ↓](https://titaniumshovel.github.io/project-salvage/fieldwork/Albatross-IV-archive-guide.pdf)
+
+Vessel histories
+
+### Who photographed the four green boats?
+
+A [New Bedford photograph from April 6, 2022](https://newbedfordlight.org/codfather-rafaels-fleet-scrapped-amid-blue-harvest-bankruptcy/) shows two names we can read. A register for the same month lists those two boats, Edward L. Moore and Destiny under one company. A wider view could tell us if either of the latter two was there.
+
+We’re also seeking a later photograph or final record for Edna Mae (612943). Neither hull has been linked to this wreck. Changes in permits or company status leave both histories open.
+
+[Follow the names and permit numbers](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#two-histories-still-open)
+
+[The wheelhouse sill. A pale lead falls from a rectangular case. A dark coil crosses a smaller object lower in the sand.](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html)
+
+K39 · August 25, 2012 · Photograph © Heather Knowles, used with permission.
+
+Radio equipment
+
+## What’s under the black coil?
+
+We think it’s a hand microphone. One reader suggested three screws on the back. Compare that possibility with two other layouts and see which details the cord hides. The photograph leaves the make, radio type and connection to the nearby case open.
+
+[Compare three microphone backs →](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html) [Check the inspection files](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#radio-and-inspection-records)
+
+### Can you point us to an original?
+
+A dated image, station number or archive reference could let us match a distinctive part of the wreck. Please include the date and source, even for a rough location.
+
+[Share a clue →](https://titaniumshovel.github.io/project-salvage/#contact) [Read the evidence notes](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md) [Source index (CSV) ↓](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Sources.csv)
+
+[Project Salvage](https://titaniumshovel.github.io/project-salvage/)
+
+[Share a clue](https://titaniumshovel.github.io/project-salvage/#contact) [Research files](https://github.com/titaniumshovel/project-salvage/tree/main/analysis/fieldwork) [Reddit](https://www.reddit.com/r/ProjectSalvage/) [YouTube](https://www.youtube.com/@ProjectSalvage)
+
+The Stellwagen Bank trawler remains unidentified. Independent research with no agency affiliation or endorsement.
+
+---
+
+[Source · Where did the 1991 divers go?](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html)
+
+[← Archive search](https://titaniumshovel.github.io/project-salvage/fieldwork/) 31 December 2026 · AI analysis awaiting human review
+
+# Where did the 1991 divers go?
+
+Joe Gobbini reported two dives on Stellwagen Bank on August 14, 1991. He gave depths of 104 and 94 feet. How many places around the wreck could match each depth?
+
+With the Provincetown tide prediction, 358 of 1,063 points within one nautical mile fit 104 ft. Another test at 94 ft gives 141 matches. The two dives were separate. [Read the sources and limits](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#five-stops-in-1991).
+
+Depth comparison
+
+● Fits depth · Outside range ✚ Wreck reference
+
+Point to or tap a dot to inspect the bottom depth.
+
+Grid north up. Each dot represents a 30 m neighborhood sampled every 100 m. Gaps lack enough data. The cross is NOAA’s published wreck position. No diver track was recovered.
+
+Grid points that could fit
+
+The records to find
+
+## Which records could place them?
+
+14 Aug 1991
+
+### Five reported stops
+
+The [survey entry](https://groups.google.com/g/rec.scuba/c/P2ET8_isqjk/m/2nM-r93pHvQJ) gives one time window for a group of six. Another pair surfaced near the western edge. We can’t use that detail to place Gobbini’s dives.
+
+26 Aug 1991
+
+### The missing positions
+
+A [letter to the Aquarium](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073742402#u1073742403) says the writer had the LORAN fixes. The letter gives no numbers. A dated log showing the station pair and drift start or end would let us test actual locations.
+
+17 Sep 1991
+
+### Five areas to film
+
+The organizer [expected a camera trip](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073742402#u1073742806) on September 18 or 19. We don’t know whether it sailed, where the camera went or whether any tapes survive.
+
+### How to read the comparison
+
+The survey account gives a window of 10 to 1. This test assumes 10 a.m. to 1 p.m. local daylight time and treats each dive separately. For each dot, add the entire range of coastal water levels during those hours to its median seabed depth. Count it if that range comes within the selected allowance of the diver’s reading. The cross is tested separately.
+
+The coastal predictions are six minutes apart. Boston observations are hourly. Both use mean lower low water. Neither station measures water above the wreck. The surveys came later, the seabed can change, and a moving diver’s reported depth may describe only part of a dive. The allowances illustrate sensitivity. Counts describe this grid alone and carry no probabilities.
+
+NOAA’s [wreck description](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) and these later gridded survey depths have different contexts. The plot uses the median depth of the surrounding seabed. NOAA describes the wreck itself. These depths cannot establish a sinking date or tell us whether a diver would have seen the wreck.
+
+[One-page archive guide](https://titaniumshovel.github.io/project-salvage/fieldwork/1991-Archive-Guide.pdf) [All 72 comparisons](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-sensitivity.csv) [Water levels](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-window.csv) [Grid data](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Depth-neighborhoods.csv) [Source index](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Sources.csv)
+
+[Project Salvage](https://titaniumshovel.github.io/project-salvage/)
+
+[Share a clue](https://titaniumshovel.github.io/project-salvage/#contact) [Research files](https://github.com/titaniumshovel/project-salvage/tree/main/analysis/fieldwork) [Reddit](https://www.reddit.com/r/ProjectSalvage/) [YouTube](https://www.youtube.com/@ProjectSalvage)
+
+The Stellwagen Bank trawler remains unidentified. Independent research with no agency affiliation or endorsement.
+
+---
+
+[Source · Can you see a screw beneath the coil?](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html)
+
+[← Archive search](https://titaniumshovel.github.io/project-salvage/fieldwork/) 31 December 2026 · AI analysis awaiting human review
+
+# Can you see a screw beneath the coil?
+
+Start with the photograph. Look for the edges of a screw head or a recess in the dark object. Try marking what you see before turning on a guide. Leave out any mark that could just as easily be sand.
+
+Detail from [K39](https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg) · August 25, 2012 · Photograph © Heather Knowles. Used with permission. Please ask the photographer before reuse.
+
+K39 · At the wheelhouse sill
+
+## Try three different backs
+
+Two screws high on a microphone could fit more than one model. The lower half is where the patterns separate.
+
+Your marks Predicted locations
+
+### What we can see
+
+The taper and the lead suggest a hand microphone. The black coil crosses the housing. We can’t read a label or tell whether this object connects to the larger case beside the pale cord.
+
+The yellow rings show predictions based on two uncertain reference points. A ring around a light patch does not establish a screw. [Inspect both cords in the sill viewer](https://titaniumshovel.github.io/project-salvage/dives/#sill).
+
+### Which patterns overlap?
+
+A seller attributes the two-over-one example to a [Yaesu YM-37](https://www.ebay.com/itm/840201375102). The [Standard CMP347B](https://www.ebay.com/itm/407420694766) has the same upper pair but two lower screws. A [different Standard microphone](https://maxmarineelectronics.com/product/vintage-standard-horizon-replacement-fist-mic-open-box-new/) reverses the three-screw pattern. Its exact model is unknown.
+
+On the Yaesu example, the lower screw projects near the edge of the dark crossing. A clearer view of that patch would be especially useful. The photo doesn’t establish a brand or a sinking date.
+
+### How the rings work
+
+For each comparison we align a round hanger with a dark disk and the cable exit with the apparent end of the housing. A rotation and a single change of scale put each screw in its predicted position. Neither anchor is certain, and the camera angle may distort the pattern.
+
+Shifting each anchor by up to five original pixels in both directions moved the single lower screw across about ten pixels on each axis. These variations test sensitivity. They give no odds of a match.
+
+### Check the points and measurements
+
+The original photograph is 3,008 × 2,000 pixels. The marks use those coordinates, measured from the upper left. The public image is 2,160 × 1,436. The viewer aligns the two image sizes. The proposed hanger is at (1887, 1464) and the lead at (1815, 1587). The same anchors apply to all three reference photographs.
+
+[Reference geometry (JSON)](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Mic-guides.json) · [Ranges from 81 trials per screw (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-positions.csv) · [Brightness along the axis (CSV)](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/K39-green-profile.csv) · [Equipment and inspection notes](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#radio-and-inspection-records)
+
+### Have a clearer comparison?
+
+A second view, the back of a labeled microphone, or a repair manual showing the lead entry would help. Mention K39 and include the location of any detail you can read.
+
+[Share a reference →](https://titaniumshovel.github.io/project-salvage/#contact) [Other records we need](https://titaniumshovel.github.io/project-salvage/fieldwork/)
+
+[Project Salvage](https://titaniumshovel.github.io/project-salvage/)
+
+[Share a clue](https://titaniumshovel.github.io/project-salvage/#contact) [Research files](https://github.com/titaniumshovel/project-salvage/tree/main/analysis/fieldwork) [Reddit](https://www.reddit.com/r/ProjectSalvage/) [YouTube](https://www.youtube.com/@ProjectSalvage)
+
+The Stellwagen Bank trawler remains unidentified. Independent research with no agency affiliation or endorsement.
 
 ---
 
@@ -2186,6 +2417,8 @@ python3 analysis/compare.py window-check --controls
 **What can we trace in K39?** [Heather Knowles’s August 25, 2012 photograph](https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg) shows a pale cord beside a dark case at the wheelhouse sill. Select *Case* and *Tip* in the [detail viewer](https://titaniumshovel.github.io/project-salvage/dives/#sill). Fine strands lie near a gray taper on the sand. At the case, the lead disappears before we can see a connection.
 
 **A second coil.** Select *Coil* to inspect the black lead farther down the same photograph. Follow the straight section toward the narrower end of the small object underneath. A hand microphone is our leading interpretation. A second angle showing a grille, a push-to-talk switch or a maker’s mark would help distinguish a microphone from another corded device.
+
+**What could be hiding under the coil?** [Compare three back layouts](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html) on a detail from K39. Two models can have an upper pair of fasteners and different numbers below. The guide positions depend on two uncertain points. [Radio evidence and inspection records](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#radio-and-inspection-records)
 
 **What the reports say.** [NOAA](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) and [Northern Atlantic Dive Expeditions](https://northernatlanticdive.com/shipwrecks/unidentified-trawler/) describe radio equipment in the pilothouse. Neither identifies a particular item in K39. We cannot tell whether the two leads belonged to the same unit, whether the larger case was a radio or when either object arrived. The photograph supplies no date for the sinking.
 
@@ -2955,7 +3188,7 @@ A photograph of the stern of an older conversion, a dated image of the wheelhous
 
 **369 of the 475 records have a later Coast Guard boarding that we accept.** We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. The other 106 include that conflict, gaps and losses elsewhere. Even an accepted boarding depends on a correct identity link.
 
-**AI analysis awaiting human review. Updated December 29, 2026.** [Source table](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv) · [Final batch of activities](https://titaniumshovel.github.io/project-salvage/analysis/last-109-events.csv) · [Offline recount](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
+**AI analysis awaiting human review. Updated December 31, 2026.** [Source table](https://titaniumshovel.github.io/project-salvage/analysis/boardings.csv) · [Final batch of activities](https://titaniumshovel.github.io/project-salvage/analysis/last-109-events.csv) · [Offline recount](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
 
 ## How the broader search fits
 
@@ -3016,6 +3249,8 @@ Row 438 stays outside the direct boarding count. [Coast Guard investigation](htt
 The [1980–91 casualty file](https://catalog.archives.gov/id/1900012), row 52771, uses the same number for *Duc Tien I* and reports a total loss in 1989. The photograph and the later record warrant caution about the number and the loss code. PSIX vessel 289026 has boarding 3893018 on November 16, 2010. That boarding was already counted in row 37. There is no verified explanation for the discrepancy.
 
 ## Two photographs before the dive
+
+**December 31 follow-up.** Can anyone place the two obscured boats in the April 2022 New Bedford fleet photograph? The [register and permit checks](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#two-histories-still-open) give us names to test. The number of accepted later boardings is unchanged.
 
 Can you place either boat **after August 2009**? A dated haul-out photograph, survey or repair invoice that connects the hull to its official number would help. [Share a reference](https://titaniumshovel.github.io/project-salvage/#contact). Both boats have earlier boardings and neither has a verified position of loss here. The comparison still stands at 369 of the 475.
 
@@ -3290,7 +3525,7 @@ The downloadable fields include WGS84 geodesic distances from the published refe
 
 # Did the 1994 survey see the wreck?
 
-**AI analysis awaiting human review · December 28, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
+**AI analysis awaiting human review · December 31, 2026.** Two passes covered the area. A group of three short, unusually strong peaks is worth checking. We cannot attribute it to a wreck, infer a loss date or identify a vessel.
 
 [Inspect the four pings](https://titaniumshovel.github.io/project-salvage/sonar/) · [Compare the other sonar images](https://titaniumshovel.github.io/project-salvage/review/#sonar) · [Newspaper trail](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
 
@@ -3562,6 +3797,10 @@ The July 23–24 dives belong to [a second project, leg 2](https://web.archive.o
 
 ## Two survey ships in 2006
 
+[Compare both ship tracks](https://titaniumshovel.github.io/project-salvage/fieldwork/#watch) · [What the records leave out](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#two-ships-in-2006) · [Archive lookup sheets, PDF](https://titaniumshovel.github.io/project-salvage/fieldwork/Survey-locator.pdf)
+
+**December 31 follow-up.** Look for the June 29 science watch log at 19:45–22:30 UTC and the March 8 side-scan runs overlapping 20:00–20:40 and 20:55–21:40 UTC. An empty comments file also occurs alongside known camera work on the preceding leg.
+
 **Why we’re looking for a watch log.** The [March ship files](https://www.ncei.noaa.gov/archive/accession/0002636) and [June ship files](https://www.ncei.noaa.gov/archive/accession/0014941) place two NOAA vessels close to the site. Their crews were looking for wrecks. This gives us two specific archives to search for an early image. It leaves the date of the sinking unchanged.
 
 **March.** The [Delaware II survey account](https://web.archive.org/web/20070526033849/http://stellwagen.noaa.gov/maritime/delaware_II_RS_2006.html) describes side scan sonar work in areas chosen partly from fishing gear snags. In the DE0604 files, both GPS receivers show two slow northbound passes on opposite sides of the site at just over three knots. Their paths tell us where the ship went. A towed sonar can trail a considerable distance behind it.
@@ -3606,7 +3845,7 @@ A dated independent pass with recognizable structure or a survey note linking an
 
 # What the newspapers changed
 
-**AI analysis awaiting human review · December 29, 2026.** The Stellwagen trawler remains unidentified. We’re looking for earlier traces in a steamer search, five fishing charts, a Coast Guard chart and a television program. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [original 475](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) retain their scores. Search the [expanded index](https://titaniumshovel.github.io/project-salvage/census/) for a name or number.
+**AI analysis awaiting human review · December 31, 2026.** The Stellwagen trawler remains unidentified. We’re looking for earlier traces in a steamer search, five fishing charts, a Coast Guard chart and a television program. The earlier comparisons with *Sue C. II*, *Rebecca Ann II*, *Alligator* and *Atlantis* all remain **Unlikely**. The [original 475](https://github.com/titaniumshovel/project-salvage/blob/main/notes/comparison.md) retain their scores. Search the [expanded index](https://titaniumshovel.github.io/project-salvage/census/) for a name or number.
 
 Jump to the [1982 discovery](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-divers-found-irene-and-hilda), [*Sweet Sue* tow](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#where-sweet-sue-sank-after-a-tow), [1980s sonar search](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#other-wrecks-in-the-search-for-portland), [1990 charts](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#five-charts-of-massachusetts-bay), [Weymouth photograph](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-weymouth-yard-photo), [*Challenge* register entry](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#how-long-was-challenge), [Palatka boatyard](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#who-built-martha-m), [refit photographs](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#what-a-refit-can-change) or [survey timeline](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#does-an-early-survey-establish-a-sinking-date).
 
@@ -3650,6 +3889,8 @@ Two numbered auction notices give the fishing layout directly. The [1995 notice 
 **Inference.** June 21–29 is the best starting window for a records search. Keep July open. A schedule cannot tell us which dive found the boat. Neither the [survey symbols](https://repository.library.noaa.gov/view/noaa/36632/noaa_36632_DS1.pdf#page=456) nor [later sampling areas](https://archive.org/details/globalventingmid00unit/page/430/mode/2up) provide the missing track. The account does not establish that the unidentified trawler was on Stellwagen Bank in 1984.
 
 ## Five charts of Massachusetts Bay
+
+**December 31 catalog check.** The New England edition is ISSN 1040-0125. The Boston holdings statement starts in 1993. A separate trail leads to a collection of fishermen’s hang logs. [Check the catalog, interview and survey folders](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#fishing-charts-and-tow-sheets).
 
 **Reported by one source.** The [Boston Globe, October 12, 1990, p. 66](https://www.newspapers.com/image/439409050/) describes five Massachusetts Bay charts with LORAN numbers for wrecks in the October 11–17 issue of *The Fisherman*. We have yet to see that issue. A library holding, regional edition, page number or chart caption would help. [Send a reference](https://titaniumshovel.github.io/project-salvage/#contact) with the publication date and page if known.
 
@@ -3879,6 +4120,125 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 
 ---
 
+[Source · Looking for a dated record of the Stellwagen trawler](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md)
+
+# Looking for a dated record of the Stellwagen trawler
+
+**31 December 2026 · AI analysis awaiting human review.** The boat remains unidentified. We have photographs from 2009. A dated sonar image, a survey log or an earlier photograph would need to place the same wreck here before we could move that date back.
+
+[Archive search](https://titaniumshovel.github.io/project-salvage/fieldwork/) · [1991 depth comparison](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html) · [K39 photograph](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html) · [Data guide](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/fieldwork/README.md) · [Source index](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Sources.csv)
+
+## Five stops in 1991
+
+**What a diver reported.** On August 14, the Divers’ Environmental Survey visited three locations in the middle of Stellwagen Bank and two to the south. Joe Gobbini described two dives reaching 104 and 94 ft. Another pair surfaced near the western edge. We cannot give their position to Gobbini. The [August account](https://groups.google.com/g/rec.scuba/c/KykQGnR9nRg/m/2UnKhaPZ3zYJ), a letter quoting it and the [log reproduced in 1993](https://groups.google.com/g/rec.scuba/c/P2ET8_isqjk/m/2nM-r93pHvQJ) all draw on the same diver. The [March 1992 issue of *Through the Looking Glass*](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073743032#u1073744905) is worth checking for a chart or extra notes.
+
+**Confirmed in the text.** In an [August 26 letter to the New England Aquarium](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073742402#u1073742403), John Hicks-Courant said he had LORAN fixes for the five sites and for a second expedition. A copy survives inside printing instructions in the Digital Equipment Corporation’s Fishing-V2 discussion, entry 50.1. It gives no readings and establishes no receipt by the aquarium. A useful sheet would preserve the station pair, the original numbers and the times and endpoints of each drift.
+
+**Reported plan.** On [September 12](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073742402#u1073742687), Hicks-Courant said he had hired a contractor to record five areas from south to north with a remote camera. The [September 17 update](https://decnotes.datacellar.net/showtopic.php?conf=1620&topic=1073742402#u1073742806) suggests the 18th or 19th. At [regional buoy 44013](https://www.ndbc.noaa.gov/view_text_file.php?filename=44013h1991.txt.gz&dir=data/historical/stdmet/), median winds over the 12 daytime readings were 2.85 m/s on the 18th and 9.15 m/s on the 19th. That gives a reason to check the 18th first. We have no confirmation the trip ran, that the contractor filmed the five August locations or that tapes survive. [One-page archive guide](https://titaniumshovel.github.io/project-salvage/fieldwork/1991-Archive-Guide.pdf)
+
+**Three potential mix-ups.** The [August 1992 account](https://groups.google.com/g/rec.scuba/c/-wg0IU_BK7U/m/DD0gOdtJDvoJ) names *Donna 3* for a northern trip. The 1991 boat is unknown. A [May 1993 account](https://groups.google.com/g/rec.scuba/c/-16x5uaY5jg/m/fJ09SUAcRDEJ) describes close-up work over about 45 feet square on the southwest bank. [Surviving discussion headings](https://decnotes.datacellar.net/showtopic.php?conf=1058&topic=1073747875#u1073751520) refer back to the earlier trip, with the relevant message bodies missing from that copy. Neither establishes a repeat station. A third study by [Cahoon and colleagues, Fig. 1 and Table 3](https://www.int-res.com/articles/meps/102/m102p179.pdf), used *Seaward Explorer* on UCAT-91-02. Their table covers August 1–7, seven sampling dates. The letter describes eight days. The map labels appear roughly 11–15 km from NOAA’s trawler reference. Station records would be better evidence than label positions.
+
+### How far can a depth take us?
+
+**Calculated.** We treated the account’s “10 to 1” as 10 a.m. to 1 p.m. local daylight time. For each point we added the range of coastal water levels in that interval to the depth of the surrounding seabed. The table counts the points at which a diver might have reported each depth. The two dives are separate. A count is neither a track nor the probability that a dive happened near the wreck.
+
+| Coastal water level | 94 ft | 104 ft | 94 ft ±2 ft | 104 ft ±2 ft |
+|---|---:|---:|---:|---:|
+| [Provincetown predictions](https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=19910814&end_date=19910815&station=8446121&product=predictions&datum=MLLW&time_zone=gmt&units=english&application=ProjectSalvage&format=json&interval=6) | 141 | 358 | 272 | 582 |
+| [Boston predictions](https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=19910814&end_date=19910815&station=8443970&product=predictions&datum=MLLW&time_zone=gmt&units=english&application=ProjectSalvage&format=json&interval=6) | 123 | 380 | 245 | 608 |
+| [Boston hourly observations](https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=19910814&end_date=19910815&station=8443970&product=hourly_height&datum=MLLW&time_zone=gmt&units=english&application=ProjectSalvage&format=json) | 125 | 364 | 246 | 588 |
+
+**Why the depths differ.** [NOAA’s wreck page](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) gives 105–110 ft. Four overlapping products from [W00040, p. 29](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00040/DR/W00040.pdf#page=29) and [W00041, p. 26](https://data.ngdc.noaa.gov/platforms/ocean/nos/coast/W00001-W02000/W00041/DR/W00041.pdf#page=26) give a median seabed depth near 95.86 ft below mean lower low water within 30 m of the published point. These later grids share underlying measurements. The wreck page does not specify a comparable tidal reference or method. With the Provincetown tide estimate the center would have 96.08–102.75 ft of water. Each reported depth misses the range, yet either fits with three feet of allowance. The center was tested separately. Offshore tides, diver movement and changes in the seabed remain unknown.
+
+[Try the 72 scenarios](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html) · [Depth data](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Depth-neighborhoods.csv) · [Tide windows](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-window.csv)
+
+## Two ships in 2006
+
+**What we can time.** On March 8 the [*Delaware II* science party](https://web.archive.org/web/20070526033849/http://stellwagen.noaa.gov/maritime/delaware_II_RS_2006.html) was surveying with side-scan sonar. Two northbound runs in [DE0604](https://www.nodc.noaa.gov/archive/arc0006/0002636/1.1/data/0-data/MAR_APR2006/DE0604/1%20thru%2010%20Mar%2006/NODC_NEW_001.HDR) bracket the wreck position. The [*Nancy Foster* report](https://web.archive.org/web/20070527221909/http://stellwagen.noaa.gov/maritime/nancy_foster_maritime_2006.html) describes a later camera survey. On June 29 both GPS receivers on that ship stayed within 100 m of the published point for 159 consecutive pairs of readings, 79 minutes from first to last. Receiver 1 gives 20:58:30–22:17:30 UTC. The associated ship logger ran 40 seconds ahead. The navigation records locate the ships, with no position for a towed instrument or camera.
+
+| Record to find | Search window in UTC | How to look it up |
+|---|---|---|
+| [March side-scan, run 1](https://www.nodc.noaa.gov/archive/arc0006/0002636/1.1/data/0-data/MAR_APR2006/DE0604/1%20thru%2010%20Mar%2006/) | 20:00–20:40 | Day 067, event 001. GPS 1 passed closest at 20:15:49. The two receiver distances were 56 and 61 m. |
+| [March side-scan, run 3](https://www.nodc.noaa.gov/archive/arc0006/0002636/1.1/data/0-data/MAR_APR2006/DE0604/1%20thru%2010%20Mar%2006/) | 20:55–21:40 | Closest sampled GPS 1 fix at 21:11:19. Distances were 55 and 51 m. |
+| [June science watch](https://www.nodc.noaa.gov/archive/arc0005/0014941/1.1/data/0-data/Foster_20050218_20070424/NF-06-09%20Foster_20060512_20060713/ReportFile_003.TXT) | 19:45–22:30 | Event 003, SBNMS Leg 2. The header says NF-06-08. The [directory](https://www.nodc.noaa.gov/archive/arc0005/0014941/1.1/data/0-data/Foster_20050218_20070424/NF-06-09%20Foster_20060512_20060713/) says NF-06-09. Seek a target list, launch or recovery time and a reason for the stop. |
+
+**Search windows are estimates.** Varying the definition of a steady heading gives March starts near 20:08–20:11 and 21:03–21:05. Check both sides of each swath. If the tow path follows the ship, start with starboard on run 1 and port on run 3. Look for Isis, XTF, HYPACK, DF-1000 and day 067. The [cruise description](https://web.archive.org/web/20070526033849/http://stellwagen.noaa.gov/maritime/delaware_II_RS_2006.html) gives 100/500 kHz and a [broader methods account](https://npgallery.nps.gov/GetAsset/2c6e6977-e299-421c-8d78-a1c9038c7bd9) gives 100/384 kHz. The files would have to settle this. An [EK500 note](https://www.nodc.noaa.gov/archive/arc0006/0002636/1.1/data/0-data/MAR_APR2006/March%20April%20Data%20Notes.txt) concerns DE0607. DE0615 and NF0610 also refer to different work.
+
+**How unusual was the June stop?** We tested about 43,000 paired records across three legs. A half hour within a box with a diagonal of 20 m yielded 23 separate periods, 22 with sufficient preceding track. This one came closest to a slow March 8 track. Both June receivers show three alternating passes before the return even when the test requires 250 m on each side. At 150 m an earlier stop 11.4 km away also qualifies. Tightening the limit on movement to 15 m removes the trawler-area stop. The test was devised after seeing the track. Its uniqueness depends on the thresholds. [Controls](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Control-thresholds.csv) · [Earlier sounder comparison](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006)
+
+**Tests of false leads.** The [June account](https://web.archive.org/web/20070527221909/http://stellwagen.noaa.gov/maritime/nancy_foster_maritime_2006.html) reports several targets judged outside the maritime heritage category without locating them. It illustrates *Josephine Marie*. The image shares 52 distinct matching points with [another copy](https://web.archive.org/web/20100527154142im_/http://stellwagen.noaa.gov/images/sb_mar_jm_2005_Sonar.jpg) carrying an earlier edit date. Leg 2’s GP90 fixes stayed at least 11.9 km from [that named wreck](https://stellwagen.noaa.gov/maritime/josephine-marie.html). The illustration appears to have been reused. Its edit date cannot date a sonar run. In four later sessions marked SBNMS Leg 3, all 29,114 GPS 1 rows that passed validation were south of 30° N. A [copied header](https://www.nodc.noaa.gov/archive/arc0005/0014941/1.1/data/0-data/Foster_20050218_20070424/NF-07-01%20Foster_20061008_20061019/NODCNF_001.HDR) can misdirect a search.
+
+**What is missing.** The March and June inventories cover 466 files. Each date has 2,880 separate entries per navigation and observation stream. The 15 files for the two target sessions include no science watch narrative or original sonar recordings. The June [first](https://www.nodc.noaa.gov/archive/arc0005/0014941/1.1/data/0-data/Foster_20050218_20070424/NF-06-09%20Foster_20060512_20060713/Annotations_002.ELG) and [second](https://www.nodc.noaa.gov/archive/arc0005/0014941/1.1/data/0-data/Foster_20050218_20070424/NF-06-09%20Foster_20060512_20060713/Annotations_003.ELG) legs have empty operator annotations. On the first leg, both receivers came within 20 m of five [indexed camera locations](https://lismap.uconn.edu/wp-content/uploads/sites/2333/2019/02/NURTEC-UConn-Total-Dives-1985-2018.kmz) on the listed dates. Empty comments leave camera use unresolved. This also happened during [instrument work in October](https://repository.library.noaa.gov/view/noaa/781/noaa_781_DS1.pdf).
+
+**Records that could help.** The two NOAA side-scan indexes contained [97 map IDs](https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/trackline_combined_dynamic/MapServer/7?f=pjson) and [69 table IDs](https://data.ngdc.noaa.gov/platforms/ocean/mgg/trackline_survey_table.json), with 67 in common. None of the 99 date ranges covered 2006. A check of 160 additional public catalog records did not locate the material. [NOAA explains](https://www.ncei.noaa.gov/iho-data-centre-digital-bathymetry/submitting-marine-geophysical-data) why a deposit without navigation may only be discoverable on request. Check for a [daily activity appendix](https://repository.library.noaa.gov/view/noaa/9290/noaa_9290_DS1.pdf), a [cruise or season report](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-commerce/rg-0370/n1-370-96-002_sf115.pdf) under 1703-08 and a [Form 61-29 transmittal and separate science inventory](https://repository.library.noaa.gov/view/noaa/16630/noaa_16630_DS1.pdf). The existence and custody of the originals remain open.
+
+[Ship tracks](https://titaniumshovel.github.io/project-salvage/fieldwork/tracks.svg) · [Two-page lookup guide](https://titaniumshovel.github.io/project-salvage/fieldwork/Survey-locator.pdf) · [Target files](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Target-files.csv) · [Paired tracks](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Tracks-relative.csv)
+
+## Fishing charts and tow sheets
+
+**Reported by one newspaper.** The [October 12, 1990 *Boston Globe*, p. 66](https://www.newspapers.com/image/439409050/) points to five Massachusetts Bay charts in *The Fisherman*, October 11–17. The [New England weekly](https://portal.issn.org/resource/ISSN/1040-0125) is ISSN 1040-0125, [OCLC 18294925](https://search.worldcat.org/title/18294925). The [Boston holding](https://bpl.bibliocommons.com/v2/record/S75C49624/originalrecord) begins in July 1993. The [Connecticut catalog](https://finditct.org/eg/opac/record/3392256?modifier=metabib;query=1040-0125;qtype=keyword;locg=1;detail_record_view=1;copy_limit=50;copy_offset=0) and [737 Montauk text records](https://archive.org/advancedsearch.php?q=collection%3Amontauklibrary+AND+mediatype%3Atexts&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=year&fl%5B%5D=volume&fl%5B%5D=publisher&fl%5B%5D=description&rows=1750) did not establish a copy of that issue. The New England, Long Island and Maine titles can be confused. We have yet to see those chart pages.
+
+**Reported by the collectors.** [Tim Coleman](https://soundingsonline.com/news/a-conversation-with-a-fisherman-2/) described four cabinets of wreck material. [Eric Takakjian, *Around the Buoy* 86, 58:35–59:49](https://aroundthebuoy.com/episode/ep86-wreck-diving-with-eric-takakjian) recalled exchanging fishermen’s snag records and a friend digitizing material. [Charley Soares](https://www.thefisherman.com/article/wreck-hunting-the-vineyard-sound-lightship/) recalled more than 100 investigated sites, with 75 published in 1989. This gives us a trail to follow alongside the [television episode](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md#the-missing-television-episode). Copies can repeat one observer’s report. We need the original date, tow direction and gear distance before treating any mark as evidence here.
+
+**Confirmed catalog locations.** The [NOAA fall survey data](https://storage.googleapis.com/nmfs_odp_nefsc/PARR/PEMAD/ESB/22560/22560_NEFSCFallFisheriesIndependentBottomTrawlData.zip) identify the first tow below as a snag. The [Woods Hole survey inventory](https://catalog.archives.gov/id/352794520) in Boston groups stations by range. The [College Park deck log inventory](https://catalog.archives.gov/id/5812409) is separate. The Boston film titles below are in box 105. We have not inspected the sheets, confirmed the film coverage or identified the obstruction.
+
+| *Albatross IV* tow | Boston folder range | Film roll | Deck box | Check |
+|---|---|---:|---:|---|
+| 8 Nov 1982, 82-11, 0415 | [Box 83](https://catalog.archives.gov/id/542915740) | [14](https://catalog.archives.gov/id/542915882) | 18 | Time of snag, repairs, notes and marks on the chart |
+| 26 Oct 1983, 83-08, 0385 | [Box 87](https://catalog.archives.gov/id/542915754) | [15](https://catalog.archives.gov/id/542915883) | 20 | Tear in the net. Station 0386 was a separate tow. |
+| 2 Nov 1979, 79-12, 0552 | [Box 73](https://catalog.archives.gov/id/542915681) | [11](https://catalog.archives.gov/id/542915872) | 12 | Track and end fix |
+| 3 Nov 1981, 81-13, 0506 | [Box 81](https://catalog.archives.gov/id/542915728) | [13](https://catalog.archives.gov/id/542915879) | 16 | Track and end fix |
+
+The [deck log guide](https://www.archives.gov/research/military/logbooks/noaa-vessels.html) and the catalog give different end years, 1991 and 1999, and 1983 is sparsely represented. A survey can include multiple ships. Keep the ship cruise and the survey ID together. The [weather comparison](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Weather-check.csv) found 147 WMVF reports at 145 distinct times, none within an hour of a selected tow start. The site falls about 11.25 nautical miles outside the mapped state trawl extent and inside the federal extent. Neither boundary can fill a missing tow track. [Archive guide for all four tows](https://titaniumshovel.github.io/project-salvage/fieldwork/Albatross-IV-archive-guide.pdf)
+
+## Two histories still open
+
+The [six checks for these two boats](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Six-tests.csv) keep position, depth, construction, size, date and evidence of a separate wreck distinct. Both boats have documented activity later than the estimated loss interval. Neither has a verified sinking here, a known loss depth to compare or a confirmed separate wreck in the records we checked. A missing record of later activity cannot establish a loss. [Existing comparison and boarding decisions](https://github.com/titaniumshovel/project-salvage/blob/main/notes/boardings.md)
+
+### Edward L. Moore, 597172
+
+**Records and photographs.** The [1981 register, p. 543](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=555) gives 79.9 by 22.6 ft. This steel stern trawler is at the upper end of the extended size screen. [Alan Lishness’s 2007 photograph](https://www.flickr.com/photos/lishness/487454742) gives us a name to compare. A [Coast Guard documents query](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselDocuments) for vessel ID 162604 gives a May 22, 2007 decal issue date. We still need the underlying examination record.
+
+**Can we place her in 2022?** The [September 2019 register](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/docs/documents/VesDocSep19Rtab.zip?ver=2019-09-17-095612-567) lists *Moore* and *Drake* together. In [May 2020](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/VesDocMay20Rtab.zip?ver=2020-05-06-125235-060), 618310 is *Lynn & William* and 597172 is under IMT AssetCo. The [April 2022 register](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/VesDocApr22Rtab.zip?ver=2AnmJoB_iG11Jc5_hf1Y4g%3d%3d) lists four vessels under the same managing party. It is dated two days after [Will Sennott’s April 6 photograph for *The New Bedford Light*](https://newbedfordlight.org/codfather-rafaels-fleet-scrapped-amid-blue-harvest-bankruptcy/). We can read *Ilha Do Corvo* and *Ilha Brava II* in that image. The other two names in this group are *Edward L. Moore* and *Destiny*. A different frame or an original caption could test those names. A list of four boats cannot identify the two obscured hulls. [Four records in two file formats](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/April-2022.csv)
+
+**A fishing right can move.** Of 55 entries in a [2018 withdrawal letter](https://d23h0vhsm26o6d.cloudfront.net/5_180326_NEFS-9-letter-re-Roster-submission.pdf), 27 match both a permit and a fishing-right identifier on the [2020 roster](https://media.fisheries.noaa.gov/dam-migration/200501_addendum_3_for_shs_3_ops_plan_redfish_final.pdf). Permit numbers alone introduce three extra combinations. The [2018](https://apps-garfo.fisheries.noaa.gov/quota-monitoring/groundfish/PSC/psc_percent_2018.csv) and [2020](https://apps-garfo.fisheries.noaa.gov/quota-monitoring/groundfish/PSC/psc_percent_2020.csv) annual files reproduce the 27 moves. Moore’s right 1007 and permit 410194 moved to Sustainable Harvest Sector 3. Drake’s 2295 and 410246 stayed in Northeast Fishery Sector 7. [Blue Harvest](https://www.accessnewswire.com/newsroom/en/food-and-beverage-products/blue-harvest-completes-acquisition-of-12-groundfish-vessels-reaffirms-com-577166) reported acquiring 27 permits and 12 boats. Three [announced refits](https://itbusinessnet.com/2020/08/blue-harvest-makes-good-on-commitment-to-new-bedford-fishing-community-with-launch-of-refitted-groundfish-vessels/) trace by number from *Cowboy*, *Southern Crusader II* and *Glaucus* to *Carrabassett*, *Allagash* and *Schelvis*. The 27 rights and 11 company-list changes do not disclose all 12 delivered hulls. [Pair-by-pair check](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Sector-pairs.csv)
+
+**Why status alone fails.** The [May 2021 list](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/Merchant%20Vessels%20of%20US/vesdocmay21tab.zip?ver=fVlj8eFko83Gz0D0YbIdsg%3d%3d) marked only *Moore* expired among seven boats with that managing party. The later switch from Expired to No Operation - PM occurred on 4,368 matched vessel and number pairs. Seven of eight [rights in the later comparison](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Fleet-rights.csv) appear as CPH, a confirmation of permit history. The earlier hulls include three with qualifying boardings and [*Emmy Rose*, lost in 2020](https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2221.pdf). Neither change establishes the fate of *Moore*. [Register history](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/IMT-matrix.csv)
+
+### Edna Mae, 612943
+
+**Records and photographs.** This steel fishing vessel appears at 69.4 by 23.7 ft in the [1981 register, p. 687](https://babel.hathitrust.org/cgi/pt?id=osu.32435027129634&seq=699) and 76.5 by 23.7 ft in the [archived Coast Guard file](https://web.archive.org/web/20220623200755id_/https://homeport.uscg.mil/Lists/Content/Attachments/211/MISLE%20DATA.zip). The measurement basis and exact rig remain unresolved. [*The Day*, November 22, 2006, p. 23](https://www.newspapers.com/image/972906320/) reported unloading at New London the previous day. Five digits visible on gear in Tim Martin’s photo agree with the end of the official number. The newspaper may require a subscription.
+
+**Company and permit evidence.** [New York](https://data.ny.gov/resource/n9v6-gdp6.json?dos_id=2433481&%24select=dos_id%2Ccurrent_entity_name%2Cinitial_dos_filing_date%2Ccounty%2Cdos_process_city%2Cdos_process_state%2Centity_type) and [Massachusetts](https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSearch.aspx) list Edna Mae Inc. under 2433481 and 223692529. The [Massachusetts certificate](https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSearchRedirector.aspx?Action=PDF&Path=CORP_DRIVE1/2003/0919/000062899/0015/200353077960_1.pdf) dates the registration to 2003. Annual reports for 2003–07 were filed together in March 2008. The index shows revocation in 2012. The filings and [FY2007 permit file, row 5219](https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv) tie the company to a fishing operation. Neither gives a retirement date for the hull.
+
+**An alternative explanation.** *Edna Mae* and the later *Midnight Sun* 1051185 share 503 hp and agree on 12 of 14 tested fishery codes. The previous *Midnight Sun* 546527 matches all 14 codes and the company. Compare [FY2007, rows 5219 and 5230](https://apps-garfo.fisheries.noaa.gov/permits/data/2007/permits_2007.csv) with [FY2008, row 4674](https://apps-garfo.fisheries.noaa.gov/permits/data/2008/permits_2008.csv). There is no demonstrated transfer from *Edna Mae*. Searching [82,946 permit rows for FY2008–25](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Edna-continuity.csv) returned no exact matches for 612943, permit 330384 or the company fields tested.
+
+**Next record.** Connecticut’s [Public Act 04-97, section 3](https://www.cga.ct.gov/2004/act/Pa/2004PA-00097-R00SB-00447-PA.htm) covered qualifying landings, with exceptions. The [current vessel form](https://portal.ct.gov/-/media/deep/fishing/fishing_forms/fishingvesselpermitapplicationpdf.pdf?la=en) asks for federal identifiers, landing port and colors. The 2006–09 form and entries remain unverified. The Connecticut records request has been acknowledged. A permit would help link a name and a number. We would still need a dated physical record.
+
+**A weak negative test for both boats.** The [24 monthly vessel lists for 2009](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/NOAA-2009.csv) in AIS zones 18 and 19 contained 44,635 rows, including repeats. Neither target matched. Twelve comparison boats also returned no matches despite other evidence of activity. These extracts cannot establish that either vessel was absent.
+
+## Radio and inspection records
+
+**Photograph.** In [K39, August 25, 2012](https://titaniumshovel.github.io/project-salvage/dives/photos/K39.jpg), © Heather Knowles, the taper and straight lead suggest a hand microphone. Two [reader observations](https://www.reddit.com/r/amateurradio/comments/1yxevx7/comment/19uyhiw9m63qa/) in [one discussion](https://www.reddit.com/r/amateurradio/comments/1yxevx7/comment/19uyi42mpajj6/) question its connection to the case. A Triton comparison and three screws are suggestions. The proposed connector type was [reconsidered](https://www.reddit.com/r/amateurradio/comments/1yxevx7/comment/19uwvmq8n110j/). Neither the number of radios nor their service can be read here.
+
+**Calculated comparisons.** Three of the eleven backs examined in the first comparison, a [Standard of unknown model](https://maxmarineelectronics.com/product/vintage-standard-horizon-replacement-fist-mic-open-box-new/) and Yaesu [YM-21](https://www.ebay.com/itm/298344237582) and [YM-36](https://www.ebay.com/itm/257451938689) examples, share a round hanger and one upper and two lower fasteners. With two assumed anchors in K39 all three projected switches land under the coil. A [Modar example](https://www.ebay.com/itm/840057362606) has wider spacing relative to its height. The same dark crossing interferes with the Modar tag and a screw on a [microphone sold with an IC-M55](https://second-wind.net/products/icom-ic-m55-boat-marine-25-watt-vhf-radio-fm-transceiver-with-microphone). These are comparison specimens. The visible spots on K39 remain unresolved.
+
+The [interactive comparison](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html) adds the opposite three-screw arrangement, a seller-attributed [Yaesu YM-37](https://www.ebay.com/itm/840201375102), and a four-screw [Standard CMP347B](https://www.ebay.com/itm/407420694766). The projected single lower screw falls about halfway down the axis between the proposed hanger and cord exit, at a dark crossing. A second view is needed. [Switch positions](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-measurements.csv) · [Spacing comparison](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-geometry.csv)
+
+**Dating limit.** [Motorola in 1978](https://www.motorolasolutions.com/content/dam/msi/docs/en-xw/static_files/1978_Motorola_Annual_Report.pdf#page=11), a [1981 dealer listing](https://www.worldradiohistory.com/UK/Short-Wave-UK/80s/SWM-1981-05.pdf#page=10), [Modar in 1982](https://www.worldradiohistory.com/Archive-Popular-Communications/80s/Popular-Communications-1982-10.pdf#page=59) and [Icom in 1987](https://www.worldradiohistory.com/AUSTRALIA/Australian-Electronics/AU-AEM-1987-05.pdf#page=77) document products and names. They cannot date a particular back molding, its installation, the color of every cord or the wreck. A [1978 *Gloucester Daily Times* photograph](https://sawyer.historyarchives.online/viewer?i=f&d=09251978-10151978&k=alligator&m=between&ord=k1&fn=gloucester_daily_times_usa_massachusetts_gloucester_19780928_english_1&df=1&dt=10&cid=3196) shows *Alligator* dressed for the 1977 Fiesta. The [continuation](https://sawyer.historyarchives.online/viewer?i=f&d=09251978-10151978&k=alligator&m=between&ord=k1&fn=gloucester_daily_times_usa_massachusetts_gloucester_19780928_english_9&df=1&dt=10&cid=3196) reports fishermen recalling difficulties with old radios. No model or link to K39 follows. The [1975 call sign index](https://books.google.com/books?id=AL428_uMAAEC&pg=PA1446#v=onepage&q=WYZ9044&f=true) and [1976 register](https://books.google.com/books?id=utksmoKGzUYC&pg=PA60#v=onepage&q=529506&f=true) trace WYZ9044 from *Martha M.* to *Alligator* 529506. Its call at loss is unconfirmed. *Alligator* stays **Unlikely**. The breadth comparison has unknown error, and the drift test carries no weight.
+
+**Where to look for a number.** A [1984 radio handbook](https://www.navy-radio.com/manuals/acp/ruth-1984.pdf#page=105) recommended a card by the transmitter listing the vessel, call sign and registration or documentation number. Look for a card in old wheelhouse photographs. The FCC’s [1978](https://www.archives.gov/files/records-mgmt/rcs/schedules/independent-agencies/rg-0173/nc1-173-78-03_sf115.pdf#page=5), [1983](https://www.archives.gov/files/records-mgmt/rcs/schedules/independent-agencies/rg-0173/nc1-173-83-04_sf115.pdf#page=4) and [1987](https://www.archives.gov/files/records-mgmt/rcs/schedules/independent-agencies/rg-0173/n1-173-87-003_sf115.pdf#page=2) schedules distinguish offices and violations. Some routine records could be destroyed after one year. A schedule cannot tell us whether any specific report was made or still exists.
+
+**A useful comparison vessel.** The [*Rebecca Mary* docket, items 11, 13, 16 and 17](https://web.ntsb.gov/Docket/?NTSBNumber=DCA20FM021) contains 2018 and 2020 examinations and earlier insurance surveys. Row 5 of each exam appears to put the number on the main bulkhead. Row 13 lists radio types. The surveys identify makes and include a single-sideband set absent from the 2018 exam. The [accident brief, p. 6](https://www.ntsb.gov/investigations/AccidentReports/Reports/MAB2112.pdf#page=6) confirms a decal. Neither examination month appears in the [public cases](https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getVesselCases) we checked. An empty result in that system is weak evidence. This comparison vessel sank elsewhere. It does not tell us where the Stellwagen vessel carried its number.
+
+**What the archives might hold.** [Coast Guard testimony in 2008](https://www.commerce.senate.gov/wp-content/uploads/meetings/E832D086-5E1F-4817-A3B8-EF16A360EB96/USCG9JulyTestimonyFishingVesselSafety.pdf#page=3) describes an earlier voluntary initiative from 1978 to 1981. The [1992 account](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/Proceedings%20Magazine/Archive/1992/Vol49_No4_Jul-Aug1992.pdf?ver=8uaokODq3AvksJa98wp0XA%3D%3D#page=32) describes the later fishing vessel program. Under the [1995 instructions, p. 4](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/CVC3/policy/COMDINST_16711_13B.pdf#page=4), a decal could appear on or near a forward starboard pilothouse window. Display was voluntary. We cannot read a decal in Heather Knowles’s K01, K14, K50 or K62 photographs.
+
+The [1995 recording instructions](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/CVC3/policy/COMDINST_16711_13B.pdf#page=11) point to MSIS MIAR. In [N1-026-02-002](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-homeland-security/rg-0026/n1-026-02-002_sf115.pdf), item 4 covers the inspection table and item 5 covers the investigation module. Seek the field definitions, code tables and vessel links for [NAID 3478075](https://catalog.archives.gov/id/3478075), which has access restrictions. Compare the [2003](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/CVC3/references/MISLE_Guide-2003.pdf#page=33) and [2012](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/CVC3/training/misle/CFV_Dockside_Exam_MISLE_User_Guide.pdf#page=37) guidance and [signed MISLE schedule](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-homeland-security/rg-0026/n1-026-05-015_sf115.pdf#page=7). A database entry need not include a scan of the sheet.
+
+**Boston archive check.** A [First District transfer](https://www.archives.gov/research/accessions#:~:text=TR-0026-2023-0042) points into [series 2842782](https://catalog.archives.gov/id/2842782). Of 1,549 catalog titles, [50 records](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Boston-crosswalk.csv) mention 45 comparison numbers, including 11 folders for ten numbers in the original group. The nine newly located files all concern boats with later boardings. These are title matches. We have not seen the contents. No vessel decision or boarding count changed.
+
+---
+
 [Source · Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 
 # Project Salvage
@@ -3892,6 +4252,15 @@ A dated index covering the relevant grounds could direct a closer check. Please 
 **Wreck position.** [NOAA’s Unidentified Trawler page](https://stellwagen.noaa.gov/maritime/unidentified-trawler.html) gives **42° 18.73056′ N, 70° 17.8425′ W** in degrees and decimal minutes. The [comparison map](https://titaniumshovel.github.io/project-salvage/map/) measures distances from the wreck. A casualty report may record where a crew called for help or came aboard another boat.
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
+
+### Can you help find the early records?
+
+**December 31, 2026.** A 1991 letter describes navigation readings for five dive locations. In 2006 a NOAA survey ship stayed near the wreck for 79 minutes. The original recordings and positions could establish what the crews saw. Neither lead gives us an earlier sighting yet.
+
+- [Compare the two ships’ tracks and check the archive references](https://titaniumshovel.github.io/project-salvage/fieldwork/). The search includes a 1982 snag and the 1990 fishing charts.
+- [Test two 1991 dive depths](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html) against the tide and survey grids.
+- [Check three fastener layouts](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html) against Heather Knowles’s photograph of a probable hand microphone.
+- [Read the new findings](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md), including the search for a wider view of four boats in New Bedford, or [download the supporting tables](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/fieldwork/README.md).
 
 **Are you an agent?** The [full Markdown guide](https://titaniumshovel.github.io/project-salvage/site.md), [JSON edition](https://titaniumshovel.github.io/project-salvage/site.json) and [short index](https://titaniumshovel.github.io/project-salvage/llms.txt) include links to the original evidence. AI analysis awaits human review. The wreck is still unidentified.
 
@@ -3918,7 +4287,7 @@ We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/p
 
 **Can you connect a sonar contact to a July dive?** We found [32,410 ship positions in a 2004 weather archive](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#the-2004-ship-track). The *Nancy Foster* crew reported six finds, including a possible fishing boat. The [July camera record](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#a-fishing-boat-in-the-june-2004-search) describes a wooden boat at 475 feet. We need the original list to learn which contact led to that dive. [Repeat the counts offline](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/check_ship_logs.py).
 
-**Why did a survey ship stop here in 2006?** Two NOAA ships made close passes months apart. One returned and stayed nearby for more than an hour. We’re looking for a sonar line or camera log describing the target. [See what the two cruises recorded](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006).
+**Why did a survey ship stop here in 2006?** Two NOAA ships made close passes months apart. For 79 minutes, both GPS receivers on one ship put it within 100 meters of NOAA’s point. We’re looking for a sonar line or camera log describing the target. [See what the two cruises recorded](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md#two-survey-ships-in-2006).
 
 ## Can you help find five charts?
 
@@ -5769,6 +6138,51 @@ Confirmed permit distinction. In the 2003 New Jersey fire coverage the prominent
 - [NOAA Fisheries | Northeast vessel permits, 2003](https://apps-garfo.fisheries.noaa.gov/permits/data/2003/permits_2003.csv)
 - [The Boston Globe · p. 13 Monday, 1 November 1976 Boston, Massachusetts · regional namesake, boat doing recovery](https://www.newspapers.com/image/436142639/)
 
+---
+
+[Source · How to check the archive research](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/fieldwork/README.md)
+
+# How to check the archive research
+
+**31 December 2026 · AI analysis awaiting human review.** The Stellwagen trawler remains unidentified. [Explore the records](https://titaniumshovel.github.io/project-salvage/fieldwork/) · [Evidence and citations](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md) · [Public sources by topic](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Sources.csv)
+
+The tables include the observations that challenge each interpretation. The source index combines references used across the checks. An item can be a catalog entry, a recollection or one of several copies of a record. The number of links is not a count of independent witnesses. Some scans require a library or newspaper subscription. The data are for historical research, not navigation.
+
+## August and September 1991
+
+- [Depth test](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html) · [Archive guide](https://titaniumshovel.github.io/project-salvage/fieldwork/1991-Archive-Guide.pdf)
+- [Sample grid](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Depth-neighborhoods.csv) · [Depth at the reference](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Depth-anchors.csv) · [Water levels](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-window.csv) · [All 72 scenarios](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-sensitivity.csv)
+- [Survey times and tide stages](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-clocks.csv) · [Buoy windows](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Buoy-windows.csv) · [Cahoon figure estimates](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Figure-1-check.csv)
+
+Use NOAA’s published trawler position as the center. The grid uses NAD83 / UTM zone 19N. A step is 100 m. Within 30 m of each point, take the median of at least 80 valid 5 m cells, falling back to at least 20 valid 10 m cells. Use W00040 at and west of the center easting, W00041 to the east. The center is evaluated separately. Of 1,084 other points within one nautical mile, 409 use the finer layer, 654 the coarser one and 21 have insufficient coverage.
+
+For each water-level series, use the minimum and maximum from 10 a.m. through 1 p.m. Eastern daylight time. Add these to the median depth below mean lower low water. Count a point if the resulting interval overlaps the diver’s depth plus or minus the selected allowance. Test 94 and 104 ft separately. The 72 scenarios combine two depths, four allowances, three coastal series and three radii. The chart uses the finer layer first. The table also gives an alternate count using the coarser layer first.
+
+## March and June 2006
+
+- [Ship lookup sheets](https://titaniumshovel.github.io/project-salvage/fieldwork/Survey-locator.pdf) · [Ship tracks](https://titaniumshovel.github.io/project-salvage/fieldwork/tracks.svg) · [15 session files with NOAA links and checksums](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Target-files.csv)
+- [Receiver times and distances](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Tracks-relative.csv) · [Logger intervals](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Cadence.csv) · [Run starts](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Approach-times.csv) · [Nearest passes](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Recording-windows.csv)
+- [Stationary periods](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Control-thresholds.csv) · [Distances between stops](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Stop-separation.csv) · [Camera stations on the preceding leg](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Camera-control.csv)
+- [Sonar illustration comparison](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Illustration-comparison.csv) · [Survey IDs in the two NOAA side-scan indexes](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Side-scan-crosswalk.csv)
+
+In the ship tracks, DE means *Delaware II* and NF means *Nancy Foster*. Distances are meters relative to NOAA’s wreck position. Join the two June receivers by ship file line. For each line, take the larger of the two ranges. The longest consecutive run at or below 100 m contains 159 paired rows spanning 79 minutes on the first receiver’s clock. Keep ship logger time separate. The passes and distances describe the ship. No towfish position, sonar image or deployment is implied.
+
+## Fishing and vessel history
+
+- [Four tow folders and film rolls](https://titaniumshovel.github.io/project-salvage/fieldwork/Albatross-IV-archive-guide.pdf) · [Archive links](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Archive-reference.csv) · [Survey rows](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Cruise-lookup.csv) · [Weather log comparison](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Weather-check.csv)
+- [Two open vessel histories](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Six-tests.csv) · [Four boats in the April 2022 register](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/April-2022.csv) · [Registration changes](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/IMT-matrix.csv)
+- [55 sector entries and later permits](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Sector-pairs.csv) · [Eight fishing rights](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Fleet-rights.csv) · [Edna Mae permit checks](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Edna-continuity.csv)
+- [2009 AIS files](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/NOAA-2009.csv) · [Boston inspection catalog matches](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Boston-crosswalk.csv)
+
+Keep leading zeros in station codes and accession identifiers. In the fishing tables, MRI identifies a fishery right, ON identifies a documented vessel and FY is fishing year. The eight rights are a comparison group. A federal certificate, permit or transfer can outlast a particular hull. The inspection catalog compares numbers as printed in folder titles. The records inside remain unexamined.
+
+## Photograph K39
+
+- [Inspect the photograph](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html) · [Guide coordinates and source listings](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Mic-guides.json) · [Projected positions and ranges](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-positions.csv)
+- [Brightness profile](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/K39-green-profile.csv) · [Switch positions](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-measurements.csv) · [Fastener spacing](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-geometry.csv)
+
+Photograph © Heather Knowles, August 25, 2012, used with permission. Ask the photographer before reuse. Comparison photographs remain with their publishers. The coordinates refer to the original 3,008 × 2,000 frame, measured from the top left. For each reference, align the hanger and cable exit with the two provisional points by translation, rotation and uniform scaling. To check sensitivity, shift each of the four anchor coordinates independently by −5, 0 or +5 pixels. The table gives the extreme values across those 81 trials. A projected fastener is a prediction to test against the photograph.
+
 ## Data and model sheet
 
 - [analysis/Pilothouse-points.csv](https://titaniumshovel.github.io/project-salvage/analysis/Pilothouse-points.csv)
@@ -5816,6 +6230,11 @@ Confirmed permit distinction. In the 2003 New Jersey fire coverage the prominent
 - [notes/trade-sources.csv](https://titaniumshovel.github.io/project-salvage/notes/trade-sources.csv)
 - [notes/hull-268.json](https://titaniumshovel.github.io/project-salvage/notes/hull-268.json)
 - [model/Stellwagen-trawler.pdf](https://titaniumshovel.github.io/project-salvage/model/Stellwagen-trawler.pdf)
+- [fieldwork/1991-Archive-Guide.pdf](https://titaniumshovel.github.io/project-salvage/fieldwork/1991-Archive-Guide.pdf)
+- [fieldwork/Survey-locator.pdf](https://titaniumshovel.github.io/project-salvage/fieldwork/Survey-locator.pdf)
+- [fieldwork/Albatross-IV-archive-guide.pdf](https://titaniumshovel.github.io/project-salvage/fieldwork/Albatross-IV-archive-guide.pdf)
+- [fieldwork/tracks.svg](https://titaniumshovel.github.io/project-salvage/fieldwork/tracks.svg)
+- [analysis/fieldwork/Mic-guides.json](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Mic-guides.json)
 - [analysis/census/Added-history-roles.csv](https://titaniumshovel.github.io/project-salvage/analysis/census/Added-history-roles.csv)
 - [analysis/census/Added-initial-coverage.csv](https://titaniumshovel.github.io/project-salvage/analysis/census/Added-initial-coverage.csv)
 - [analysis/census/Added-initial-reports.csv](https://titaniumshovel.github.io/project-salvage/analysis/census/Added-initial-reports.csv)
@@ -5981,3 +6400,36 @@ Confirmed permit distinction. In the 2003 New Jersey fire coverage the prominent
 - [analysis/press/newspaper-queries.csv](https://titaniumshovel.github.io/project-salvage/analysis/press/newspaper-queries.csv)
 - [analysis/press/research-citations.csv](https://titaniumshovel.github.io/project-salvage/analysis/press/research-citations.csv)
 - [analysis/press/research-findings.csv](https://titaniumshovel.github.io/project-salvage/analysis/press/research-findings.csv)
+- [analysis/fieldwork/Approach-times.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Approach-times.csv)
+- [analysis/fieldwork/April-2022.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/April-2022.csv)
+- [analysis/fieldwork/Archive-reference.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Archive-reference.csv)
+- [analysis/fieldwork/Boston-crosswalk.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Boston-crosswalk.csv)
+- [analysis/fieldwork/Buoy-windows.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Buoy-windows.csv)
+- [analysis/fieldwork/Cadence.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Cadence.csv)
+- [analysis/fieldwork/Camera-control.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Camera-control.csv)
+- [analysis/fieldwork/Control-thresholds.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Control-thresholds.csv)
+- [analysis/fieldwork/Cruise-lookup.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Cruise-lookup.csv)
+- [analysis/fieldwork/Depth-anchors.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Depth-anchors.csv)
+- [analysis/fieldwork/Depth-neighborhoods.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Depth-neighborhoods.csv)
+- [analysis/fieldwork/Dive-clocks.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-clocks.csv)
+- [analysis/fieldwork/Dive-sensitivity.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-sensitivity.csv)
+- [analysis/fieldwork/Dive-window.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Dive-window.csv)
+- [analysis/fieldwork/Edna-continuity.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Edna-continuity.csv)
+- [analysis/fieldwork/Figure-1-check.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Figure-1-check.csv)
+- [analysis/fieldwork/Fleet-rights.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Fleet-rights.csv)
+- [analysis/fieldwork/IMT-matrix.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/IMT-matrix.csv)
+- [analysis/fieldwork/Illustration-comparison.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Illustration-comparison.csv)
+- [analysis/fieldwork/K39-green-profile.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/K39-green-profile.csv)
+- [analysis/fieldwork/NOAA-2009.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/NOAA-2009.csv)
+- [analysis/fieldwork/Recording-windows.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Recording-windows.csv)
+- [analysis/fieldwork/Reference-geometry.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-geometry.csv)
+- [analysis/fieldwork/Reference-measurements.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-measurements.csv)
+- [analysis/fieldwork/Reference-positions.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Reference-positions.csv)
+- [analysis/fieldwork/Sector-pairs.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Sector-pairs.csv)
+- [analysis/fieldwork/Side-scan-crosswalk.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Side-scan-crosswalk.csv)
+- [analysis/fieldwork/Six-tests.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Six-tests.csv)
+- [analysis/fieldwork/Sources.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Sources.csv)
+- [analysis/fieldwork/Stop-separation.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Stop-separation.csv)
+- [analysis/fieldwork/Target-files.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Target-files.csv)
+- [analysis/fieldwork/Tracks-relative.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Tracks-relative.csv)
+- [analysis/fieldwork/Weather-check.csv](https://titaniumshovel.github.io/project-salvage/analysis/fieldwork/Weather-check.csv)

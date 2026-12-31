@@ -2,7 +2,7 @@
 
 **369 of the 475 records have a later Coast Guard boarding that we accept.** We set aside a 2012 entry for 585098 because a rescue account describes its sinking in 1980. The other 106 include that conflict, gaps and losses elsewhere. Even an accepted boarding depends on a correct identity link.
 
-**AI analysis awaiting human review. Updated December 29, 2026.** [Source table](../analysis/boardings.csv) · [Final batch of activities](../analysis/last-109-events.csv) · [Offline recount](../analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
+**AI analysis awaiting human review. Updated December 31, 2026.** [Source table](../analysis/boardings.csv) · [Final batch of activities](../analysis/last-109-events.csv) · [Offline recount](../analysis/boardings.py) · [Compare the hulls](https://titaniumshovel.github.io/project-salvage/hulls/)
 
 ## How the broader search fits
 
@@ -63,6 +63,8 @@ Row 438 stays outside the direct boarding count. [Coast Guard investigation](htt
 The [1980–91 casualty file](https://catalog.archives.gov/id/1900012), row 52771, uses the same number for *Duc Tien I* and reports a total loss in 1989. The photograph and the later record warrant caution about the number and the loss code. PSIX vessel 289026 has boarding 3893018 on November 16, 2010. That boarding was already counted in row 37. There is no verified explanation for the discrepancy.
 
 ## Two photographs before the dive
+
+**December 31 follow-up.** Can anyone place the two obscured boats in the April 2022 New Bedford fleet photograph? The [register and permit checks](field-records.md#two-histories-still-open) give us names to test. The number of accepted later boardings is unchanged.
 
 Can you place either boat **after August 2009**? A dated haul-out photograph, survey or repair invoice that connects the hull to its official number would help. [Share a reference](https://titaniumshovel.github.io/project-salvage/#contact). Both boats have earlier boardings and neither has a verified position of loss here. The comparison still stands at 369 of the 475.
 

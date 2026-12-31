@@ -32,6 +32,9 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Inspect the 2009 dive](https://titaniumshovel.github.io/project-salvage/frames/)
 - [Review your own frames](https://titaniumshovel.github.io/project-salvage/frames/files.html)
 - [Where did these two draggers go?](https://titaniumshovel.github.io/project-salvage/census/)
+- [Did anyone record the wreck before 2009?](https://titaniumshovel.github.io/project-salvage/fieldwork/)
+- [Where did the 1991 divers go?](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html)
+- [Can you see a screw beneath the coil?](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html)
 
 ## Research notes and project guides
 
@@ -51,6 +54,7 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Did the 1994 survey see the wreck?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/sonar.md)
 - [What the newspapers changed](https://github.com/titaniumshovel/project-salvage/blob/main/notes/newspapers.md)
 - [Which observations are independent?](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-review.md)
+- [Looking for a dated record of the Stellwagen trawler](https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md)
 - [Project Salvage](https://github.com/titaniumshovel/project-salvage/blob/main/README.md)
 - [Share a clue](https://github.com/titaniumshovel/project-salvage/blob/main/CONTRIBUTING.md)
 - [The histories that matter most](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/Findings.md)
@@ -59,3 +63,4 @@ Wide wheelhouse view by Matthew Lawrence / NOAA, Stellwagen Bank National Marine
 - [Scope, tests and exceptions](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/Methods.md)
 - [Shipyard census · 29 December 2026](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/census/README.md)
 - [Fishing boats, newspaper notices and the search for earlier records](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/press/README.md)
+- [How to check the archive research](https://github.com/titaniumshovel/project-salvage/blob/main/analysis/fieldwork/README.md)

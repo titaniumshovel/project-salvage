@@ -398,3 +398,13 @@ html:has(dialog[open]) {overflow:hidden}
   .film-grid,.contribute {display:block}
   .objects article,figure,.timeline li,.dive-scenes {break-inside:avoid}
 }
+
+.archive-update {border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.archive-update .width {display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(1.4rem,3vw,3.4rem);padding-block:1.5rem}
+.archive-update time {color:var(--water);font:600 .84rem/1.45 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+.archive-update p {max-width:74ch;font-size:clamp(1rem,1.16vw,1.24rem);line-height:1.52}
+.archive-update .under {color:var(--deep)}
+@media (max-width:48rem) {
+  .archive-update .width {grid-template-columns:1fr;gap:.6rem;padding-block:1.25rem .85rem}
+  .archive-update .under {justify-self:start}
+}

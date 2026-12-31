@@ -28,6 +28,15 @@ An independent investigation of an unidentified steel fishing vessel wreck off C
 
 **The boat is still unidentified.** A wheelhouse, hull section, inverted stern and separate net reel lie in 105–110 feet of water. We’re trying to connect the wreck to a dated photograph, shipyard record or permanent identifier. The boat’s name, loss date and cause remain unknown.
 
+### Can you help find the early records?
+
+**December 31, 2026.** A 1991 letter describes navigation readings for five dive locations. In 2006 a NOAA survey ship stayed near the wreck for 79 minutes. The original recordings and positions could establish what the crews saw. Neither lead gives us an earlier sighting yet.
+
+- [Compare the two ships’ tracks and check the archive references](https://titaniumshovel.github.io/project-salvage/fieldwork/). The search includes a 1982 snag and the 1990 fishing charts.
+- [Test two 1991 dive depths](https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html) against the tide and survey grids.
+- [Check three fastener layouts](https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html) against Heather Knowles’s photograph of a probable hand microphone.
+- [Read the new findings](notes/field-records.md), including the search for a wider view of four boats in New Bedford, or [download the supporting tables](analysis/fieldwork/README.md).
+
 **Are you an agent?** The [full Markdown guide](https://titaniumshovel.github.io/project-salvage/site.md), [JSON edition](https://titaniumshovel.github.io/project-salvage/site.json) and [short index](https://titaniumshovel.github.io/project-salvage/llms.txt) include links to the original evidence. AI analysis awaits human review. The wreck is still unidentified.
 
 ## Who bought these two draggers?
@@ -53,7 +62,7 @@ We also checked [four lines recorded in 2003](https://titaniumshovel.github.io/p
 
 **Can you connect a sonar contact to a July dive?** We found [32,410 ship positions in a 2004 weather archive](notes/sonar.md#the-2004-ship-track). The *Nancy Foster* crew reported six finds, including a possible fishing boat. The [July camera record](notes/sonar.md#a-fishing-boat-in-the-june-2004-search) describes a wooden boat at 475 feet. We need the original list to learn which contact led to that dive. [Repeat the counts offline](analysis/check_ship_logs.py).
 
-**Why did a survey ship stop here in 2006?** Two NOAA ships made close passes months apart. One returned and stayed nearby for more than an hour. We’re looking for a sonar line or camera log describing the target. [See what the two cruises recorded](notes/sonar.md#two-survey-ships-in-2006).
+**Why did a survey ship stop here in 2006?** Two NOAA ships made close passes months apart. For 79 minutes, both GPS receivers on one ship put it within 100 meters of NOAA’s point. We’re looking for a sonar line or camera log describing the target. [See what the two cruises recorded](notes/sonar.md#two-survey-ships-in-2006).
 
 ## Can you help find five charts?
 

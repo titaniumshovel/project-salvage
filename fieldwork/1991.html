@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing the 1991 Stellwagen dive depths · Project Salvage</title>
+<meta name="description" content="Compare two reported dive depths against coastal tide estimates and historical survey grids. Explore the missing dive records.">
+<link rel="canonical" href="https://titaniumshovel.github.io/project-salvage/fieldwork/1991.html">
+<link rel="icon" href="../images/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../homepage.css">
+<link rel="stylesheet" href="fieldwork.css">
+<link rel="stylesheet" href="depths.css">
+<script defer src="depths.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="width">
+    <a class="brand" href="../"><img src="../images/mark.svg" alt="" width="46" height="42">Project Salvage</a>
+    <nav aria-label="Field guide">
+      <a href="index.html">Archive search</a>
+      <a href="../sonar/">Sonar</a>
+      <a href="../dives/">Dive photos</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+    <a class="log-link" href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Research log ↗</a>
+  </div>
+</header>
+<main id="main" class="width">
+  <div class="edition"><a href="index.html">← Archive search</a><span>31 December 2026 · AI analysis awaiting human review</span></div>
+<div class="depthstudy"><h1>Where did the 1991 divers go?</h1>
+<p class="depthlede">Joe Gobbini reported two dives on Stellwagen Bank on August 14, 1991. He gave depths of 104 and 94 feet. How many places around the wreck could match each depth?</p>
+<p class="summary"><strong>With the Provincetown tide prediction,</strong> 358 of 1,063 points within one nautical mile fit 104 ft. Another test at 94 ft gives 141 matches. The two dives were separate. <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#five-stops-in-1991">Read the sources and limits</a>.</p>
+<noscript><p>Use the tables at the foot of this page for all 72 results. The interactive chart needs JavaScript.</p></noscript>
+<section aria-label="Test the dive depths">
+<figure><div class="ocean">
+<div class="row"><span class="mono">Depth comparison</span><span id="range"></span></div>
+<canvas id="chart" width="1140" height="1090" role="img" aria-label="Relative grid centered on the wreck. The result alongside gives counts for each depth choice."></canvas>
+<div class="row"><span><i class="key">●</i> Fits depth</span><span><i class="key ghost">·</i> Outside range</span><span><span class="br">✚</span> Wreck reference</span></div>
+<div id="sample">Point to or tap a dot to inspect the bottom depth.</div></div>
+<figcaption class="foot">Grid north up. Each dot represents a 30 m neighborhood sampled every 100 m. Gaps lack enough data. The cross is NOAA’s published wreck position. No diver track was recovered.</figcaption>
+</figure>
+<div class="controls">
+<fieldset><legend>Reported dive depth</legend><div class="buttons" id="d">
+<button data-value="104" aria-pressed="true">104 ft</button><button data-value="94" aria-pressed="false">94 ft</button></div></fieldset>
+<fieldset><legend>Extra depth allowance</legend><div class="buttons" id="a">
+<button data-value="0" aria-pressed="true">None</button><button data-value="1" aria-pressed="false">±1 ft</button><button data-value="2" aria-pressed="false">±2 ft</button><button data-value="3" aria-pressed="false">±3 ft</button></div></fieldset>
+<div class="twin"><div><label class="title" for="t">Coastal tide</label><select id="t"><option value="pt6">Provincetown prediction</option><option value="bos6">Boston prediction</option><option value="bosobs91">Boston observed</option></select></div>
+<div><label class="title" for="r">Search radius</label><select id="r"><option value="1">1 nautical mile</option><option value="2">2 nautical miles</option><option value="3">3 nautical miles</option></select></div></div>
+<div id="result" class="result" aria-live="polite"><div class="ey">Grid points that could fit</div><div id="hits"></div>
+<p id="describe"></p><p id="center"></p><p id="data" class="foot"></p></div>
+</div></section>
+<div class="note"><span class="ey">The records to find</span>
+<h2>Which records could place them?</h2>
+<div class="sections">
+<article><span class="mono">14 Aug 1991</span><h3>Five reported stops</h3><p>The <a href="https://groups.google.com/g/rec.scuba/c/P2ET8_isqjk/m/2nM-r93pHvQJ">survey entry</a> gives one time window for a group of six. Another pair surfaced near the western edge. We can’t use that detail to place Gobbini’s dives.</p></article>
+<article><span class="mono">26 Aug 1991</span><h3>The missing positions</h3><p>A <a href="https://decnotes.datacellar.net/showtopic.php?conf=1620&amp;topic=1073742402#u1073742403">letter to the Aquarium</a> says the writer had the LORAN fixes. The letter gives no numbers. A dated log showing the station pair and drift start or end would let us test actual locations.</p></article>
+<article><span class="mono">17 Sep 1991</span><h3>Five areas to film</h3><p>The organizer <a href="https://decnotes.datacellar.net/showtopic.php?conf=1620&amp;topic=1073742402#u1073742806">expected a camera trip</a> on September 18 or 19. We don’t know whether it sailed, where the camera went or whether any tapes survive.</p></article>
+</div></div>
+<details open><summary>How to read the comparison</summary><p>The survey account gives a window of 10 to 1. This test assumes 10 a.m. to 1 p.m. local daylight time and treats each dive separately. For each dot, add the entire range of coastal water levels during those hours to its median seabed depth. Count it if that range comes within the selected allowance of the diver’s reading. The cross is tested separately.</p>
+<p>The coastal predictions are six minutes apart. Boston observations are hourly. Both use mean lower low water. Neither station measures water above the wreck. The surveys came later, the seabed can change, and a moving diver’s reported depth may describe only part of a dive. The allowances illustrate sensitivity. Counts describe this grid alone and carry no probabilities.</p>
+<p>NOAA’s <a href="https://stellwagen.noaa.gov/maritime/unidentified-trawler.html">wreck description</a> and these later gridded survey depths have different contexts. The plot uses the median depth of the surrounding seabed. NOAA describes the wreck itself. These depths cannot establish a sinking date or tell us whether a diver would have seen the wreck.</p>
+</details>
+<div class="linkrow downloads"><a href="1991-Archive-Guide.pdf">One-page archive guide</a><a href="../analysis/fieldwork/Dive-sensitivity.csv">All 72 comparisons</a><a href="../analysis/fieldwork/Dive-window.csv">Water levels</a><a href="../analysis/fieldwork/Depth-neighborhoods.csv">Grid data</a><a href="../analysis/fieldwork/Sources.csv">Source index</a></div>
+
+</div>
+</main>
+<footer class="width">
+  <div class="signoff">
+    <a class="brand" href="../"><img src="../images/mark.svg" width="46" height="42" alt="">Project Salvage</a>
+    <nav aria-label="Project links">
+      <a href="../#contact">Share a clue</a>
+      <a href="https://github.com/titaniumshovel/project-salvage/tree/main/analysis/fieldwork">Research files ↗</a>
+      <a href="https://www.reddit.com/r/ProjectSalvage/">Reddit ↗</a>
+      <a href="https://www.youtube.com/@ProjectSalvage">YouTube ↗</a>
+    </nav>
+  </div>
+  <p>The Stellwagen Bank trawler remains unidentified. Independent research with no agency affiliation or endorsement.</p>
+</footer>
+</body>
+</html>

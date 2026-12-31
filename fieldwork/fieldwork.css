@@ -1,0 +1,63 @@
+.edition, .contents, .linkrow {display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.45rem}
+.edition {padding-block:1.45rem 2.15rem;justify-content:space-between;color:var(--tone);font-size:.94rem}
+.edition a {font-weight:600;color:var(--water)}
+.head,.ledger,.spread {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,5vw,5rem);align-items:start}
+.head {padding-block:clamp(1.2rem,3vw,2rem) clamp(2.35rem,4.1vw,4.3rem);align-items:center}
+.head h1 {font-size:clamp(2.7rem,5.2vw,5.25rem);line-height:1.025}
+.head p {font-size:clamp(1.13rem,1.55vw,1.55rem);max-width:51ch;line-height:1.52}
+.contents {border-block:1px solid var(--line);padding:.85rem 0;justify-content:space-between;font-weight:550}
+.contents a {display:inline-block;line-height:1.3;padding:.5rem 0;text-underline-offset:.3em}
+.ledger, .spread, .closing {padding-block:clamp(2rem,4.2vw,4.5rem);border-bottom:1px solid var(--line)}
+.spread {align-items:center}
+.spread img {width:100%;height:auto}
+.spread h2 {font-size:clamp(2.25rem,3.55vw,3.75rem);max-width:22ch}
+.ledger h3 {max-width:26ch}
+.spread h2,.ledger h3,.closing h3 {margin-bottom:1.12rem}
+.ledger p,.spread p,.closing p,.mic p {font-size:clamp(1.02rem,1.2vw,1.22rem);max-width:65ch;line-height:1.56}
+p.date {font:600 .85rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.065em;color:var(--water);margin-bottom:1.05rem}
+.spread figcaption, .mic figcaption {font-size:.94rem;margin-top:.7rem;color:var(--tone)}
+.spread .under, .ledger .under, .linkrow {margin-top:1.25rem}
+.linkrow .under {margin-top:0}
+.closing {border:none}
+.closing p {max-width:61ch}
+.spread.gear {align-items:center}
+.closing .action {padding:.9rem 1.4rem}
+article,section {min-width:0}
+.mic {display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(1.8rem,4.1vw,4rem);align-items:start;border-block:1px solid var(--line);padding-block:2.4rem}
+.mic h2 {margin-bottom:1.15rem;font-size:clamp(1.95rem,2.8vw,3rem)}
+.mic figure {margin:0}
+.mic svg {width:100%;height:auto;overflow:hidden;background:var(--deep);cursor:crosshair;aspect-ratio:1.22}
+.mic .cap {display:flex;flex-wrap:wrap;justify-content:space-between;gap:.55rem;margin:0 0 .9rem;color:var(--ink)}
+.mic button {border:1px solid var(--water);font-weight:550;padding:.67rem .91rem;border-radius:.25rem;min-height:2.8rem}
+.mic .cap button {padding:.38rem .7rem;font-size:.87rem;min-height:2.5rem}
+.mic button:hover:not(:disabled) {background:var(--mist)}
+.mic button:disabled {opacity:.5;cursor:default}
+.mic .choices {display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.45rem}
+.mic button[aria-pressed=true],.mic button[aria-pressed=true]:hover:not(:disabled) {color:var(--page);background:var(--deep)}
+.mic .verdict {margin:1.3rem 0 0;border-top:1px solid var(--line);padding:1.35rem 0}
+.mic .verdict p {font-size:1rem}
+.mic .verdict h3 {font-size:1.65rem;margin-bottom:.55rem}
+.mic .guide {font-size:.97rem}
+.mic figure .choices {margin:.85rem 0 .75rem;display:grid;grid-template-columns:repeat(2, minmax(0,1fr))}
+.mic figure .choices button {padding:.5rem .2rem;font-size:.91rem}
+@media (max-width:52rem) and (pointer:coarse){.mic .keys{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}}
+@media (max-width:22rem){.mic figure .choices button{font-size:.82rem}}
+.mic .key, .mic .mine {display:inline-block;width:.95em;height:.95em;border-radius:50%;vertical-align:-.09em;border:2px solid #fff585;box-shadow:0 0 0 1px #123934,inset 0 0 0 1px #123934;background:#1b4347}
+.mic .mine {border-color:#9afeff}
+.mic .capline {font-weight:600;font-size:.96rem;color:var(--deep);margin-block:1.2rem .7rem}
+.mic .positions {font-size:.86rem;color:var(--tone);font-family:var(--mono);overflow-wrap:anywhere}
+.mic a {text-decoration-thickness:1px}
+details.method {border-bottom:1px solid var(--line);padding:1.65rem 0}
+details.method summary {font-size:1.13rem;font-weight:600;cursor:pointer}
+details.method p {margin-top:1rem;max-width:76ch}
+@media(max-width:52rem){
+  .head,.ledger,.spread,.mic {grid-template-columns:1fr;gap:1.55rem}
+  .head h1 {max-width:19ch}
+  .head {padding-top:.5rem}
+  .contents {justify-content:flex-start;gap:.12rem 1.3rem}
+  .ledger article + article {border-top:1px solid var(--line);padding-top:1.7rem}
+  .edition {font-size:.85rem;gap:.55rem}
+  .gear figure {order:1}
+  .spread figure,.mic figure {width:100%;max-width:37rem}
+}
+@media(max-width:25rem){.mic .cap button{padding:.35rem .6rem}.mic .cap {gap:.4rem}.mic .choices button{font-size:.925rem}}

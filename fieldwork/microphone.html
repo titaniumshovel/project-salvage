@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare the possible microphone in K39 · Project Salvage</title>
+<meta name="description" content="Inspect Heather Knowles’s 2012 wheelhouse photograph and test three predicted microphone fastener layouts. No manufacturer has been confirmed.">
+<link rel="canonical" href="https://titaniumshovel.github.io/project-salvage/fieldwork/microphone.html">
+<link rel="icon" href="../images/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../homepage.css">
+<link rel="stylesheet" href="fieldwork.css">
+<script defer src="microphone.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="width">
+    <a class="brand" href="../"><img src="../images/mark.svg" alt="" width="46" height="42">Project Salvage</a>
+    <nav aria-label="Field guide">
+      <a href="index.html">Archive search</a>
+      <a href="../sonar/">Sonar</a>
+      <a href="../dives/">Dive photos</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+    <a class="log-link" href="https://stellwagen-salvage.keen-box-7386.chatgpt.site/">Research log ↗</a>
+  </div>
+</header>
+<main id="main" class="width">
+  <div class="edition"><a href="index.html">← Archive search</a><span>31 December 2026 · AI analysis awaiting human review</span></div>
+<div class="head">
+  <h1>Can you see a screw beneath the coil?</h1>
+  <p>Start with the photograph. Look for the edges of a screw head or a recess in the dark object. Try marking what you see before turning on a guide. Leave out any mark that could just as easily be sand.</p>
+</div>
+<section class="mic" aria-label="Microphone back comparison">
+  <figure id="photo-panel">
+    <div class="cap" id="tools" hidden>
+      <button type="button" id="zoom" aria-pressed="false">Show more context</button>
+      <button type="button" id="back" disabled>Undo mark</button>
+      <button type="button" id="clear" disabled>Clear</button>
+    </div>
+    <svg id="scene" viewBox="1685 1345 380 312" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="mic-title mic-desc">
+      <title id="mic-title">Close view of the smaller object in K39</title>
+      <desc id="mic-desc">A curved dark cord crosses a tapered shape. Use a guide to see predicted screw locations. The public photograph appears at the scale of the original coordinate system.</desc>
+      <image href="../dives/photos/K39.jpg" x="0" y="0" width="3008" height="2000" preserveAspectRatio="none"/>
+      <g id="marks"></g><g id="overlay"></g><g id="cursor"></g>
+    </svg>
+    <figcaption>Detail from <a href="../dives/photos/K39.jpg">K39</a> · August 25, 2012 · Photograph © Heather Knowles. Used with permission. Please ask the photographer before reuse.</figcaption>
+    <p id="instructions" class="guide" hidden>Tap to mark a detail. Your points stay in this tab until you reload.<span class="keys"> Keyboard users can select the photo, move with the arrows and press Enter to mark. Hold Shift for larger steps.</span></p>
+    <p id="points" class="positions" aria-live="polite"></p>
+  </figure>
+  <div>
+    <p class="date">K39 · At the wheelhouse sill</p>
+    <h2>Try three different backs</h2>
+    <p>Two screws high on a microphone could fit more than one model. The lower half is where the patterns separate.</p>
+    <div class="choices" id="choices" role="group" aria-label="Predicted screw layout" hidden>
+      <button type="button" data-id="off" aria-pressed="true">Photo only</button>
+      <button type="button" data-id="y37" aria-pressed="false">2 upper · 1 lower</button>
+      <button type="button" data-id="c347" aria-pressed="false">2 upper · 2 lower</button>
+      <button type="button" data-id="std" aria-pressed="false">1 upper · 2 lower</button>
+    </div>
+    <p class="capline"><span aria-hidden="true" class="mine"></span> Your marks &nbsp; <span aria-hidden="true" class="key"></span> Predicted locations</p>
+    <div class="verdict" aria-live="polite" aria-atomic="true">
+      <h3 id="name">What we can see</h3>
+      <p id="observation">The taper and the lead suggest a hand microphone. The black coil crosses the housing. We can’t read a label or tell whether this object connects to the larger case beside the pale cord.</p>
+      <p id="listing" hidden><a id="specimen" href="../dives/#sill">See the reference photograph ↗</a></p>
+    </div>
+    <p class="guide">The yellow rings show predictions based on two uncertain reference points. A ring around a light patch does not establish a screw. <a href="../dives/#sill">Inspect both cords in the sill viewer</a>.</p>
+    <noscript><p>Enable JavaScript to compare the guides or use the three source links below.</p></noscript>
+  </div>
+</section>
+<div class="ledger">
+  <article><h3>Which patterns overlap?</h3>
+    <p>A seller attributes the two-over-one example to a <a href="https://www.ebay.com/itm/840201375102">Yaesu YM-37</a>. The <a href="https://www.ebay.com/itm/407420694766">Standard CMP347B</a> has the same upper pair but two lower screws. A <a href="https://maxmarineelectronics.com/product/vintage-standard-horizon-replacement-fist-mic-open-box-new/">different Standard microphone</a> reverses the three-screw pattern. Its exact model is unknown.</p>
+    <p>On the Yaesu example, the lower screw projects near the edge of the dark crossing. A clearer view of that patch would be especially useful. The photo doesn’t establish a brand or a sinking date.</p>
+  </article>
+  <article><h3>How the rings work</h3>
+    <p>For each comparison we align a round hanger with a dark disk and the cable exit with the apparent end of the housing. A rotation and a single change of scale put each screw in its predicted position. Neither anchor is certain, and the camera angle may distort the pattern.</p>
+    <p>Shifting each anchor by up to five original pixels in both directions moved the single lower screw across about ten pixels on each axis. These variations test sensitivity. They give no odds of a match.</p>
+  </article>
+</div>
+<details class="method"><summary>Check the points and measurements</summary>
+  <p>The original photograph is 3,008 × 2,000 pixels. The marks use those coordinates, measured from the upper left. The public image is 2,160 × 1,436. The viewer aligns the two image sizes. The proposed hanger is at (1887, 1464) and the lead at (1815, 1587). The same anchors apply to all three reference photographs.</p>
+  <p><a href="../analysis/fieldwork/Mic-guides.json">Reference geometry (JSON)</a> · <a href="../analysis/fieldwork/Reference-positions.csv">Ranges from 81 trials per screw (CSV)</a> · <a href="../analysis/fieldwork/K39-green-profile.csv">Brightness along the axis (CSV)</a> · <a href="https://github.com/titaniumshovel/project-salvage/blob/main/notes/field-records.md#radio-and-inspection-records">Equipment and inspection notes</a></p>
+</details>
+<div class="closing"><h3>Have a clearer comparison?</h3><p>A second view, the back of a labeled microphone, or a repair manual showing the lead entry would help. Mention K39 and include the location of any detail you can read.</p>
+<div class="linkrow"><a class="action" href="../#contact">Share a reference →</a><a class="under" href="index.html">Other records we need</a></div></div>
+<script type="application/json" id="models">[{"key":"y37","title":"Yaesu, sold as YM-37","source":"https://www.ebay.com/itm/840201375102","predicted":{"L":[1866.13,1403.63],"R":[1949.63,1456.48],"B":[1850.25,1527.03]}},{"key":"c347","title":"Standard CMP347B","source":"https://www.ebay.com/itm/407420694766","predicted":{"L":[1869.82,1392.78],"R":[1957.36,1443.51],"BL":[1794.94,1549.0],"BR":[1858.9,1586.45]}},{"key":"std","title":"Standard, model unknown","source":"https://maxmarineelectronics.com/product/vintage-standard-horizon-replacement-fist-mic-open-box-new/","predicted":{"T":[1909.87,1424.94],"BL":[1811.09,1528.2],"BR":[1869.52,1561.27]}}]</script>
+</main>
+<footer class="width">
+  <div class="signoff">
+    <a class="brand" href="../"><img src="../images/mark.svg" width="46" height="42" alt="">Project Salvage</a>
+    <nav aria-label="Project links">
+      <a href="../#contact">Share a clue</a>
+      <a href="https://github.com/titaniumshovel/project-salvage/tree/main/analysis/fieldwork">Research files ↗</a>
+      <a href="https://www.reddit.com/r/ProjectSalvage/">Reddit ↗</a>
+      <a href="https://www.youtube.com/@ProjectSalvage">YouTube ↗</a>
+    </nav>
+  </div>
+  <p>The Stellwagen Bank trawler remains unidentified. Independent research with no agency affiliation or endorsement.</p>
+</footer>
+</body>
+</html>

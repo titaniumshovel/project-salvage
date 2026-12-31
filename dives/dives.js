@@ -63,7 +63,13 @@ function openCheck(i,go=false){
   link.replaceChildren();
   const times={openings:[34,'00:34'],stern:[150,'02:30'],overlap:[82,'01:22'],reel:[172,'02:52']};
   const match=times[ck.slug];
-  link.hidden=!match;
+  link.hidden=!match && ck.slug!=='sill';
+  if(ck.slug==='sill'){
+    const a=document.createElement('a');
+    a.href='../fieldwork/microphone.html';
+    a.textContent='Compare three microphone screw layouts';
+    link.append(a);
+  }
   if(match){
     const a=document.createElement('a');
     a.href='https://www.youtube.com/watch?v=oQ1LG955zWY&t='+match[0]+'s';

@@ -1,0 +1,4 @@
+key,image,top_screw_x,top_screw_y,left_screw_x,left_screw_y,right_screw_x,right_screw_y,button_x,button_y,switch_x,switch_y,cord_exit_x,cord_exit_y,lower_screw_spacing_over_altitude,switch_along_button_to_lead,illustrative_switch_x_in_K39,illustrative_switch_y_in_K39
+std,stdsite-3.avif,923,110,687,1102,1166,1095,923,433,930,870,923,1450,0.4847,0.4297,1856.9,1517.3
+y21,yx21-2.webp,609,153,491,829,821,805,642,317,653,651,656,1071,0.4971,0.4431,1855.9,1519.0
+y36,yx36-3.webp,585,192,388,987,782,990,600,402,591,791,576,1325,0.4947,0.4214,1856.8,1515.9

@@ -1,0 +1,100 @@
+survey,member,table_platform,map_platform,table_type,date_out,date_in,map_start,map_end,map_year,reversed_map_interval,year_envelope_includes_2006,regional_map_hit,objectid
+25GOA01,map only,,Expedition,,,,2025,2025,2025,False,False,False,69176
+82031601,both,Kana Keoki,Kana Keoki,ANALOG,1982-03-16,1982-03-29,1982,1982,1982,False,False,False,50929
+82031605,both,Kana Keoki,Kana Keoki,ANALOG,1982-06-11,1982-07-01,1982,1982,1982,False,False,False,50935
+82090300,both,Kana Keoki,Kana Keoki,ANALOG,1982-09-03,1982-09-08,1982,1982,1982,False,False,False,50939
+83081201,both,Kana Keoki,Kana Keoki,ANALOG,1983-08-24,1983-09-13,1983,1983,1983,False,False,False,50962
+84030600,both,Kana Keoki,Kana Keoki,ANALOG,1984-03-05,1984-03-07,1984,1984,1984,False,False,False,50966
+84040400,both,Kana Keoki,Kana Keoki,ANALOG,1984-04-04,1984-04-05,1984,1984,1984,False,False,False,50984
+84041800,both,Kana Keoki,Kana Keoki,ANALOG,1984-04-19,1984-04-21,1984,1984,1984,False,False,False,50988
+AE2020,map only,,Atlantic Explorer,,,,2020,2020,2020,False,False,False,68477
+AR28-A,map only,,Neil Armstrong,,,,2018,2018,2018,False,False,False,68603
+AR28-B,map only,,Neil Armstrong,,,,2018,2018,2018,False,False,False,68610
+AR29,map only,,Neil Armstrong,,,,2018,2018,2018,False,False,False,68512
+AR30-01,map only,,Neil Armstrong,,,,2018,2018,2018,False,False,False,68596
+AR30-04,map only,,Neil Armstrong,,,,2018,2018,2018,False,False,False,68484
+AR31-B,map only,,Neil Armstrong,,,,2018,2018,2018,False,False,False,68491
+AR34A,map only,,Neil Armstrong,,,,2019,2019,2019,False,False,False,68505
+AR9-03,map only,,Neil Armstrong,,,,2017,2017,2017,False,False,False,68498
+AS01PH1A,both,Asterias,Asterias,ANALOG,1973-06-22,1973-07-05,1973,1973,1973,False,False,True,63067
+AS01PH1B,both,Asterias,Asterias,ANALOG,1973-10-01,1973-10-13,1973,1973,1973,False,False,False,63071
+AS01PH1C,both,Asterias,Asterias,ANALOG,1974-10-22,1974-10-24,1974,1974,1974,False,False,True,63075
+AS01PH1D,both,Phipps,Phipps,ANALOG,1972-05-02,1972-05-26,1972,1972,1972,False,False,True,63109
+AVIATORSDOWN18,both,Storm,Storm,DIGITAL,2018-06-26,2018-09-26,2018,2018,2018,False,False,False,67932
+BH12-14,map only,,Blue Heron,,,,2012,2012,2012,False,False,False,69169
+BH17-03,map only,,Blue Heron,,,,2017,2017,2017,False,False,False,68519
+BH17-16,map only,,Blue Heron,,,,2017,2017,2017,False,False,False,68533
+BH17-18,map only,,Blue Heron,,,,2017,2017,2017,False,False,False,68540
+BH18-09,map only,,Blue Heron,,,,2018,2018,2018,False,False,False,68582
+BH18-10,map only,,Blue Heron,,,,2018,2018,2018,False,False,False,68547
+BH18-11,map only,,Blue Heron,,,,2018,2018,2018,False,False,False,68554
+BH18-12,map only,,Blue Heron,,,,2018,2018,2018,False,False,False,68526
+BH18-15,map only,,Blue Heron,,,,2018,2018,2018,False,False,False,68624
+BH18-19,map only,,Blue Heron,,,,2018,2018,2018,False,False,False,68561
+BH18-20,map only,,Blue Heron,,,,2018,2018,2018,False,False,False,68568
+BH19-05,map only,,Blue Heron,,,,2019,2019,2019,False,False,False,68617
+BH19-06,map only,,Blue Heron,,,,2019,2019,2019,False,False,False,68575
+BH19-07,map only,,Blue Heron,,,,2019,2019,2019,False,False,False,68589
+BOEM-2015-L1,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2015-04-19,2015-05-01,2015,2015,2015,False,False,False,68383
+BOEM-2015-L10,both,Northstar Commander,Northstar Commander,DIGITAL,2015-07-19,2015-07-20,2015,2015,2015,False,False,False,68419
+BOEM-2015-L11,both,Northstar Commander,Northstar Commander,DIGITAL,2015-07-20,2015-07-27,2015,2015,2015,False,False,True,68423
+BOEM-2015-L2,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2015-05-01,2015-05-04,2015,2015,2015,False,False,False,68387
+BOEM-2015-L3,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2015-05-05,2015-05-21,2015,2015,2015,False,False,False,68391
+BOEM-2015-L4,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2015-05-21,2015-06-02,2015,2015,2015,False,False,False,68395
+BOEM-2015-L5,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2015-06-02,2015-06-11,2015,2015,2015,False,False,False,68399
+BOEM-2015-L6,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2015-06-12,2015-06-13,2015,2015,2015,False,False,False,68403
+BOEM-2015-L7,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2015-06-13,2015-06-16,2015,2015,2015,False,False,False,68407
+BOEM-2015-L8,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2015-06-16,2015-07-02,2015,2015,2015,False,False,False,68411
+BOEM-2015-L9,both,Multiple Platforms,Multiple Platforms,DIGITAL,2015-07-02,2015-07-19,2015,2015,2015,False,False,False,68415
+BOEM-2016-L1,both,Scarlett Isabella,Scarlett Isabella,DIGITAL,2016-05-16,2015-06-18,2016,2015,2016,True,False,False,68427
+BOEM-2016-L2,both,Scarlett Isabella,Scarlett Isabella,DIGITAL,2016-06-19,2015-06-29,2016,2015,2016,True,False,False,68431
+BOEM-2017-L1,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2017-04-22,2017-04-30,2017,2017,2017,False,False,False,68435
+BOEM-2017-L2,both,Atlantic Surveyor,Atlantic Surveyor,DIGITAL,2017-05-03,2017-05-12,2017,2017,2017,False,False,False,68439
+F00887,map only,,Blake,,,,2025,2025,2025,False,False,False,69952
+FAY-01-1,both,Fay,Fay,ANALOG,1975-09-05,1975-09-06,1975,1975,1975,False,False,False,63057
+K183AR,table only,Karluk,,ANALOG,1983-07-20,1983-08-03,,,,False,False,False,
+K283AR,table only,Karluk,,ANALOG,1983-08-07,1983-08-22,,,,False,False,False,
+KK830802,both,Kana Keoki,Kana Keoki,ANALOG,1983-09-16,1983-10-07,1983,1983,1983,False,False,False,50972
+LSAL236B,both,Liberty Star,Liberty Star,ANALOG,1989-06-18,1989-07-02,1989,1989,1989,False,False,False,55548
+LSAL6769,both,Multiple Platforms,Multiple Platforms,ANALOG,1980-08-20,1981-01-22,1980,1981,1980,False,False,False,55654
+LSALE58A,both,Multiple Platforms,Multiple Platforms,ANALOG,1978-10-19,1978-12-13,1978,1978,1978,False,False,False,55568
+LSALE70B,both,Multiple Platforms,Multiple Platforms,ANALOG,1980-07-14,1980-08-10,1980,1980,1980,False,False,False,55618
+LSSALE46,both,Multiple Platforms,Multiple Platforms,ANALOG,1976-01-01,1977-06-09,1976,1977,1976,False,False,False,55553
+LSSALE52,both,Multiple Platforms,Multiple Platforms,ANALOG,1980-11-08,1981-09-20,1980,1981,1980,False,False,False,55642
+LSSALE53,both,Multiple Platforms,Multiple Platforms,ANALOG,1979-07-15,1980-06-20,1979,1980,1979,False,False,False,4709
+LSSALE55,both,Multiple Platforms,Multiple Platforms,ANALOG,1979-08-01,1979-07-21,1979,1979,1979,False,False,False,55578
+LSSALE56,both,Multiple Platforms,Multiple Platforms,ANALOG,1979-11-10,1980-01-03,1979,1980,1979,False,False,False,55596
+LSSALE57,both,Multiple Platforms,Multiple Platforms,ANALOG,1980-08-17,1980-09-17,1980,1980,1980,False,False,False,55624
+LSSALE60,both,Multiple Platforms,Multiple Platforms,ANALOG,1979-08-25,1979-08-28,1979,1979,1979,False,False,False,55590
+LSSALE62,both,Multiple Platforms,Multiple Platforms,ANALOG,1979-08-23,1979-08-24,1979,1979,1979,False,False,False,55584
+LSSALE66,both,Multiple Platforms,Multiple Platforms,ANALOG,1980-03-10,1980-07-04,1980,1980,1980,False,False,False,55630
+LSSALE68,both,Multiple Platforms,Multiple Platforms,ANALOG,1980-10-26,1980-12-12,1980,1980,1980,False,False,False,55636
+LSSALE71,both,Multiple Platforms,Multiple Platforms,ANALOG,1980-07-25,1980-09-21,1980,1980,1980,False,False,False,55606
+LSSALE92,both,Multiple Platforms,Multiple Platforms,ANALOG,1981-08-10,1981-07-17,1981,1981,1981,False,False,False,55648
+MW8706,both,Moana Wave,Moana Wave,ANALOG,1987-05-09,1987-06-03,1987,1987,1987,False,False,False,65195
+MW8707,both,Moana Wave,Moana Wave,ANALOG,1987-06-07,1987-07-09,1987,1987,1987,False,False,False,51241
+MW8709,both,Moana Wave,Moana Wave,ANALOG,1987-08-01,1987-09-02,1987,1987,1987,False,False,False,51247
+MW8803,both,Moana Wave,Moana Wave,ANALOG,1988-03-12,1988-03-27,1988,1988,1988,False,False,False,51280
+MW8804,both,Moana Wave,Moana Wave,ANALOG,1988-04-01,1988-04-20,1988,1988,1988,False,False,False,51286
+NA137,map only,,Nautilus,,,,2022,2022,2022,False,False,False,68314
+NA138,map only,,Nautilus,,,,2022,2022,2022,False,False,False,68320
+S777WG,both,Sea Sounder,Sea Sounder,ANALOG,1977-09-14,1977-10-10,1977,1977,1977,False,False,False,63724
+S978BS,both,Sea Sounder,Sea Sounder,ANALOG,1978-08-31,1978-09-27,1978,1978,1978,False,False,False,63728
+SENTRY454,map only,,Sentry,,,,2017,2017,2017,False,False,False,69849
+SENTRY455,map only,,Sentry,,,,2017,2017,2017,False,False,False,69848
+SENTRY456,map only,,Sentry,,,,2017,2017,2017,False,False,False,69850
+SP080617,both,Scott Petty,Scott Petty,DIGITAL,2017-08-06,2017-08-08,2017,2017,2017,False,False,False,67273
+SUMP1,both,Oregon II,Oregon II,ANALOG,1973-10-18,1973-10-20,1973,1973,1973,False,False,False,55843
+SUMP2,both,Oregon II,Oregon II,ANALOG,197310,197310,1973,1973,1973,False,False,False,55845
+SUMP3,both,Oregon II,Oregon II,ANALOG,197310,197310,1973,1973,1973,False,False,False,55847
+SUMP4,both,Oregon II,Oregon II,ANALOG,197310,197310,1973,1973,1973,False,False,False,55849
+SUMP5,both,Oregon II,Oregon II,ANALOG,197310,197310,1973,1973,1973,False,False,False,55851
+SUMP6,both,Oregon II,Oregon II,ANALOG,197310,197310,1973,1973,1973,False,False,False,55853
+TR051718,both,Trident,Trident,DIGITAL,2018-05-17,2018-05-19,2018,2018,2018,False,False,False,67278
+TR092418,both,Trident,Trident,DIGITAL,2018-09-24,2018-09-25,2018,2018,2018,False,False,False,67280
+TR111917,both,Trident,Trident,DIGITAL,2017-11-19,2017-11-22,2017,2017,2017,False,False,False,67282
+W1104B,both,Wecoma,Wecoma,DIGITAL,2011-06-09,2011-06-10,2011,2011,2011,False,False,False,68454
+W1106A,both,Wecoma,Wecoma,DIGITAL,2011-07-08,2011-07-14,2011,2011,2011,False,False,False,68461
+W1108C,both,Wecoma,Wecoma,DIGITAL,2011-08-11,2011-09-03,2011,2011,2011,False,False,False,68464
+W1109C,both,Wecoma,Wecoma,DIGITAL,2011-09-18,2011-09-25,2011,2011,2011,False,False,False,68453
+WHALINGFLEET2015,both,Ukpik,Ukpik,DIGITAL,2015-08-08,2015-08-26,2015,2015,2015,False,False,False,67844

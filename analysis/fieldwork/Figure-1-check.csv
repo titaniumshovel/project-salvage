@@ -1,0 +1,4 @@
+site_number,table_3_span,pixel_x,pixel_y,distance_label_to_reference_km_approx,within_20_pixel_box_nearest_km,within_20_pixel_box_farthest_km
+1,1991-08-01/03,377,323,15.2,11.3,19.7
+2,1991-08-04/05,397,311,13.6,8.9,18.8
+3,1991-08-06/07,339,200,11.4,5.9,16.9

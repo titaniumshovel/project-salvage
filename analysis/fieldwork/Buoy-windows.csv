@@ -1,0 +1,4 @@
+month_day,n,window_EDT,WSPD_m_per_s_min,WSPD_m_per_s_median,WSPD_m_per_s_max,gust_m_per_s_min,gust_m_per_s_median,gust_m_per_s_max,WVHT_m_min,WVHT_m_median,WVHT_m_max
+08-14,12,07:00 to 18:00,3.0,4.9,6.0,3.5,5.55,6.7,0.2,0.2,0.3
+09-18,12,07:00 to 18:00,1.7,2.85,4.8,2.1,3.2,5.6,0.2,0.2,0.2
+09-19,12,07:00 to 18:00,6.9,9.15,13.5,9.4,10.9,18.7,0.3,0.4,0.7

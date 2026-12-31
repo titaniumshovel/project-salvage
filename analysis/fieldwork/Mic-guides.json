@@ -1,0 +1,158 @@
+{
+  "label": "AI reading awaiting human review. Each prediction assumes the patch is a hanger and the taper meets the lead at the selected point.",
+  "K39_sha256": "b8add417b9e497620d67c152f978ef707a0b428eed4786541be019c7fa2b21d0",
+  "A": [
+    1887.0,
+    1464.0
+  ],
+  "B": [
+    1815.0,
+    1587.0
+  ],
+  "comparators": [
+    {
+      "key": "y37",
+      "title": "Yaesu, sold as YM-37",
+      "source": "https://www.ebay.com/itm/840201375102",
+      "credit": "edwilkinsauto",
+      "width": 1199,
+      "height": 1599,
+      "sha256": "165d753447a4853bbdb173789582bcd752c445fe0dd26e55f028d87d38d0c089",
+      "hanger": [
+        511.0,
+        416.0
+      ],
+      "exit": [
+        533.0,
+        1258.0
+      ],
+      "screws": {
+        "L": [
+          218.0,
+          178.0
+        ],
+        "R": [
+          802.0,
+          183.0
+        ],
+        "B": [
+          523.0,
+          847.0
+        ]
+      },
+      "predicted": {
+        "L": [
+          1866.13,
+          1403.63
+        ],
+        "R": [
+          1949.63,
+          1456.48
+        ],
+        "B": [
+          1850.25,
+          1527.03
+        ]
+      }
+    },
+    {
+      "key": "c347",
+      "title": "Standard CMP347B",
+      "source": "https://www.ebay.com/itm/407420694766",
+      "credit": "Max Marine Electronics",
+      "width": 1600,
+      "height": 1600,
+      "sha256": "8005123f8ffd3c02e45c130a498a3877889325b55eeeaa387a0e75109b40f68c",
+      "hanger": [
+        776.0,
+        488.0
+      ],
+      "exit": [
+        776.0,
+        1136.0
+      ],
+      "screws": {
+        "L": [
+          545.0,
+          248.0
+        ],
+        "R": [
+          1005.0,
+          246.0
+        ],
+        "BL": [
+          610.0,
+          1033.0
+        ],
+        "BR": [
+          947.0,
+          1033.0
+        ]
+      },
+      "predicted": {
+        "L": [
+          1869.82,
+          1392.78
+        ],
+        "R": [
+          1957.36,
+          1443.51
+        ],
+        "BL": [
+          1794.94,
+          1549.0
+        ],
+        "BR": [
+          1858.9,
+          1586.45
+        ]
+      }
+    },
+    {
+      "key": "std",
+      "title": "Standard, model unknown",
+      "source": "https://maxmarineelectronics.com/product/vintage-standard-horizon-replacement-fist-mic-open-box-new/",
+      "credit": "Max Marine Electronics",
+      "width": 2000,
+      "height": 2000,
+      "sha256": "102d405ee0c0cf081bf59a564b473355ec5f16a367488fda0562df1e4f2c2e36",
+      "hanger": [
+        923.0,
+        433.0
+      ],
+      "exit": [
+        923.0,
+        1450.0
+      ],
+      "screws": {
+        "T": [
+          923.0,
+          110.0
+        ],
+        "BL": [
+          687.0,
+          1102.0
+        ],
+        "BR": [
+          1166.0,
+          1095.0
+        ]
+      },
+      "predicted": {
+        "T": [
+          1909.87,
+          1424.94
+        ],
+        "BL": [
+          1811.09,
+          1528.2
+        ],
+        "BR": [
+          1869.52,
+          1561.27
+        ]
+      }
+    }
+  ],
+  "dimension_note": "Reference points are in the 3008 by 2000 pixel K39 original by Heather Knowles. The viewer scales those coordinates onto the existing 2160 by 1436 public copy."
+}
